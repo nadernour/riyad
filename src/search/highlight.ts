@@ -1,4 +1,4 @@
-import { MIN_QUERY_LENGTH, simplify } from './simplify';
+import { searchWords, simplify } from './simplify';
 
 // Where a search matched in a text as it is shown, with its tashkeel. Search matches the simplified text, which has
 // fewer characters (database/README.md, "Search"), so the text is simplified here one character at a time, keeping
@@ -9,8 +9,8 @@ export interface Range {
 }
 
 // Written with escapes: Arabic in a character class shows reordered, and is easily copied so.
-const MARK = /[\u0610-\u061A\u064B-\u065F\u0670\u06D6-\u06ED\u0640]/; // tashkeel and tatweel, as simplify() removes them
-const LETTER = /[\u0621-\u064A]/;
+export const MARK = /[\u0610-\u061A\u064B-\u065F\u0670\u06D6-\u06ED\u0640]/; // tashkeel and tatweel, as simplify() removes them
+export const LETTER = /[\u0621-\u064A]/;
 const SALUTATION = ' صلي الله عليه وسلم '; // ﷺ written out, as simplify() writes it, with ى as ي
 
 function normalize(char: string): string {
@@ -46,22 +46,46 @@ export function simplifyMapped(text: string): { simplified: string; origin: numb
   return { simplified: out.join(''), origin };
 }
 
-// Every place in the text a query matches, as search finds it: anywhere, even inside a word. A match takes in the
-// marks on its last letter.
+// Every place in the text a query matches, as search finds it: each of its words, anywhere, even inside a word, and
+// the whole query where it is together as typed (short words and all, as relevance ranks it), so a phrase is one
+// highlight. A match takes in the marks on its last letter.
 export function findMatches(text: string, query: string): Range[] {
-  const wanted = simplify(query);
-  if (wanted.length < MIN_QUERY_LENGTH) return [];
-  const { simplified, origin } = simplifyMapped(text);
+  const words = searchWords(query);
+  if (words.length === 0) return [];
+  const phrase = simplify(query);
+  const mapped = simplifyMapped(text);
+  const found = (words.includes(phrase) ? words : [phrase, ...words]).flatMap((needle) => places(text, mapped, needle));
+  found.sort((a, b) => a.start - b.start);
   const ranges: Range[] = [];
-  for (let at = simplified.indexOf(wanted); at >= 0; at = simplified.indexOf(wanted, at + 1)) {
-    const start = origin[at];
-    let end = origin[at + wanted.length - 1] + 1;
-    while (end < text.length && MARK.test(text[end])) end++;
+  for (const range of found) {
     const last = ranges[ranges.length - 1];
-    if (last && start <= last.end) last.end = Math.max(last.end, end);
-    else ranges.push({ start, end });
+    if (last && range.start <= last.end) last.end = Math.max(last.end, range.end);
+    else ranges.push({ ...range });
   }
   return ranges;
+}
+
+// The first place the whole query is together, as typed, in the text: what a search result's excerpt shows when
+// there is one, rather than the first of its words, which can be a common word far from it.
+export function findPhrase(text: string, query: string): Range | null {
+  const phrase = simplify(query);
+  if (searchWords(query).length === 0) return null;
+  return places(text, simplifyMapped(text), phrase, 1)[0] ?? null;
+}
+
+function places(
+  text: string,
+  { simplified, origin }: { simplified: string; origin: number[] },
+  needle: string,
+  most = Infinity,
+): Range[] {
+  const found: Range[] = [];
+  for (let at = simplified.indexOf(needle); at >= 0 && found.length < most; at = simplified.indexOf(needle, at + 1)) {
+    let end = origin[at + needle.length - 1] + 1;
+    while (end < text.length && MARK.test(text[end])) end++;
+    found.push({ start: origin[at], end });
+  }
+  return found;
 }
 
 // A text cut into spans, each in a match or not, for drawing the matches apart.
@@ -93,12 +117,12 @@ export function splitAt<T extends { text: string }>(
 const BEFORE = 30;
 const LENGTH = 200;
 
-// The part of a text a search result shows: from a little before the first match, starting at a word, with the
-// matches in it. Without a match, the text's start.
-export function snippet(text: string, ranges: Range[]): { text: string; ranges: Range[] } {
+// The part of a text a search result shows: from a little before the first match, or the match given, starting at a
+// word, with the matches in it. Without a match, the text's start.
+export function snippet(text: string, ranges: Range[], focus?: Range | null): { text: string; ranges: Range[] } {
   // One space for each line break, so the ranges still fit.
   const flat = text.replace(/\s/g, ' ');
-  const first = ranges[0];
+  const first = focus ?? ranges[0];
   let from = 0;
   if (first && first.start > BEFORE) {
     const space = flat.indexOf(' ', first.start - BEFORE);

@@ -11,5 +11,11 @@ export function simplify(text: string): string {
     .trim();
 }
 
-// The shortest simplified query search runs: the index is of trigrams, so a shorter one matches nothing.
+// The shortest word search looks for: the index is of trigrams, so a shorter one matches nothing.
 export const MIN_QUERY_LENGTH = 3;
+
+// The words of a query that search looks for, simplified: each one anywhere in a hadith, in any order, even inside a
+// word. Shorter words (من، في) are left out, as they match nothing.
+export function searchWords(query: string): string[] {
+  return [...new Set(simplify(query).split(' ').filter((word) => word.length >= MIN_QUERY_LENGTH))];
+}

@@ -13,6 +13,7 @@ import {
   listHadith,
   search,
   SEARCH_LIMIT,
+  suggest,
 } from './content';
 import { simplify } from '@/search/simplify';
 
@@ -142,8 +143,11 @@ describe('search', () => {
     const { excerpt, title, titleMatches } = results.hadith[0];
     expect(excerpt.ranges.length).toBeGreaterThan(0);
     for (const range of excerpt.ranges) {
-      expect(simplify(excerpt.text.slice(range.start, range.end))).toBe('انما الاعمال بالنيات');
+      expect(['انما الاعمال بالنيات', 'انما', 'الاعمال', 'بالنيات']).toContain(
+        simplify(excerpt.text.slice(range.start, range.end)),
+      );
     }
+    expect(simplify(excerpt.text.slice(excerpt.ranges[0].start, excerpt.ranges[0].end))).toBe('انما الاعمال بالنيات');
     expect(simplify(title.slice(titleMatches[0].start, titleMatches[0].end))).toBe('انما الاعمال بالنيات');
     // A number: the text's start, with nothing to highlight.
     const byNumber = (await search(db, '12', 'book')).hadith[0];
@@ -151,7 +155,56 @@ describe('search', () => {
     expect(byNumber.excerpt.ranges).toEqual([]);
   });
 
+  test('finds hadith with every word of the query, in any order, each anywhere in the text', async () => {
+    expect(await ids('بالنيات إنما الأعمال')).toEqual(await ids('إنما الأعمال بالنيات'));
+    const both = await ids('الصلاة الزكاة');
+    const withBoth = await db.getAllAsync<{ id: number }>(
+      "SELECT id FROM hadith WHERE search_text LIKE '%الصلاه%' AND search_text LIKE '%الزكاه%' ORDER BY id",
+      [],
+    );
+    expect(both).toEqual(withBoth.map((row) => row.id));
+    expect(both.length).toBeGreaterThan(1);
+  });
+
+  test('leaves out words too short to search', async () => {
+    expect(await ids('في الصلاة')).toEqual(await ids('الصلاة'));
+  });
+
+  test('in order of relevance, the hadith with the words together as typed come first', async () => {
+    const results = await search(db, 'الصلاة والزكاة', 'relevance');
+    const together = await db.getAllAsync<{ rowid: number }>(
+      'SELECT rowid FROM hadith_search WHERE hadith_search MATCH ?',
+      ['"الصلاه والزكاه"'],
+    );
+    expect(together.length).toBeGreaterThan(0);
+    const first = results.hadith.slice(0, together.length).map((hadith) => hadith.id);
+    expect(first.sort((a, b) => a - b)).toEqual(together.map((row) => row.rowid).sort((a, b) => a - b));
+  });
+
+  test("a result's excerpt shows the words together, where the hadith has them so", async () => {
+    // The closest first are those with the words together; in most, «الله» is somewhere before them too.
+    const results = await search(db, 'سبيل الله', 'relevance');
+    const first = results.hadith.slice(0, 20);
+    for (const hadith of first) expect(simplify(hadith.excerpt.text)).toContain('سبيل الله');
+  });
+
   test('quotes in a query cannot break the search', async () => {
     await expect(search(db, 'الله" OR "', 'book')).resolves.toBeDefined();
+  });
+});
+
+describe('suggest', () => {
+  test('replaces a word the book does not have with the closest one, as the text writes it', async () => {
+    expect(await suggest(db, 'الاحسات')).toBe('الإحسان');
+    // The words found are kept as typed.
+    expect(await suggest(db, 'الصَّلاة الزكات')).toBe('الصَّلاة الزكاة');
+    // A word written with punctuation inside is the words it makes.
+    expect(await suggest(db, 'الصلاة،الزكات')).toBe('الصلاه الزكاة');
+  });
+
+  test('suggests nothing when every word is found, for a number, or for a word too far from any', async () => {
+    expect(await suggest(db, 'الصلاة')).toBeNull();
+    expect(await suggest(db, '12')).toBeNull();
+    expect(await suggest(db, 'كمبيوتر')).toBeNull();
   });
 });

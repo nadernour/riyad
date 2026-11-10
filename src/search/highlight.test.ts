@@ -37,10 +37,21 @@ test('finds each place a query matches, with its marks, where search finds it', 
   expect(ranges.map((range) => text.slice(range.start, range.end))).toEqual(['إِنَّمَا', 'إِنَّمَا']);
   // Inside a word, and across words.
   expect(findMatches(text, 'اعمال').map((r) => text.slice(r.start, r.end))).toEqual(['أَعْمَالُ']);
-  expect(findMatches(text, 'انما الاعمال').map((r) => text.slice(r.start, r.end))).toEqual(['إِنَّمَا الأَعْمَالُ']);
+  // Words together as typed are one highlight; each word is found elsewhere too.
+  expect(findMatches(text, 'انما الاعمال').map((r) => text.slice(r.start, r.end))).toEqual([
+    'إِنَّمَا الأَعْمَالُ',
+    'إِنَّمَا',
+  ]);
+  // Words in any order, each where it is; a short word is left out.
+  expect(findMatches(text, 'بالنيات في رسول').map((r) => text.slice(r.start, r.end))).toEqual([
+    'رَسُولُ',
+    'بِالنِّيَّاتِ',
+  ]);
   // The salutation, written out.
   expect(findMatches(text, 'عليه وسلم').map((r) => text.slice(r.start, r.end))).toEqual(['ﷺ']);
   expect(findMatches(text, 'في')).toEqual([]);
+  // The whole query together is one highlight, short words and all, as relevance ranks it.
+  expect(findMatches(text, 'لكل امرئ').map((r) => text.slice(r.start, r.end))).toEqual(['لِكُلِّ امْرِئٍ']);
 });
 
 test('every match, in every hadith search finds, is the query once simplified', async () => {
