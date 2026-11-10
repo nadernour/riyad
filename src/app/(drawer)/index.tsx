@@ -4,6 +4,7 @@ import { NavigationBar } from 'expo-navigation-bar';
 import { StatusBar } from 'expo-status-bar';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { AccessibilityInfo, ActivityIndicator, StyleSheet, View } from 'react-native';
+import { useSharedValue, withTiming } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { ErrorView } from '@/components/ErrorView';
@@ -14,7 +15,7 @@ import { HadithPage } from '@/reader/HadithPage';
 import { rememberHadith } from '@/reader/lastHadith';
 import { Pager } from '@/reader/Pager';
 import { useReaderPosition } from '@/reader/readerPosition';
-import { HEADER_HEIGHT, ReaderHeader } from '@/reader/ReaderHeader';
+import { HEADER_HEIGHT, HEADER_SLIDE_MS, ReaderHeader } from '@/reader/ReaderHeader';
 import { tapClaimed } from '@/reader/tapGuard';
 import { useColors } from '@/theme';
 
@@ -45,13 +46,20 @@ export default function ReaderScreen() {
     };
   }, [focused]);
 
-  // The phone's bars change the safe-area insets when they hide for full screen. The pages and header keep the
-  // largest insets seen, so full screen slides the header away without moving the text.
+  // The phone's bars change the safe-area insets when they hide for full screen. The header and the bottom of the
+  // pages keep the largest insets seen, so they don't move as the bars come and go.
   const insets = useSafeAreaInsets();
   const [margins, setMargins] = useState({ top: insets.top, bottom: insets.bottom });
   if (insets.top > margins.top || insets.bottom > margins.bottom) {
     setMargins({ top: Math.max(insets.top, margins.top), bottom: Math.max(insets.bottom, margins.bottom) });
   }
+  // The room above the text: under the header, or in full screen only what the phone keeps for itself (a notch, or
+  // nothing once its status bar hides). It moves as the header slides, in step with it (src/reader/ReaderHeader.tsx).
+  const textTop = useSharedValue(margins.top + HEADER_HEIGHT);
+  const room = fullScreen ? insets.top : margins.top + HEADER_HEIGHT;
+  useEffect(() => {
+    textTop.set(withTiming(room, { duration: HEADER_SLIDE_MS }));
+  }, [room, textTop]);
 
   // A hadith number past the last one (an old link, or a position saved with a larger database) opens the last.
   const last = count.status === 'done' ? count.value : null;
@@ -94,11 +102,12 @@ export default function ReaderScreen() {
         fontSize={fontSize}
         insetTop={margins.top + HEADER_HEIGHT}
         insetBottom={margins.bottom}
+        textTop={textTop}
         onTurn={turn}
         highlight={highlight?.id === id ? highlight.query : undefined}
       />
     ),
-    [last, fontSize, margins.top, margins.bottom, turn, highlight],
+    [last, fontSize, margins.top, margins.bottom, textTop, turn, highlight],
   );
 
   if (count.status === 'error') {

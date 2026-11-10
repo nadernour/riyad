@@ -1,5 +1,6 @@
-import { findMatches, snippet, type Range } from '@/search/highlight';
-import { MIN_QUERY_LENGTH, simplify } from '@/search/simplify';
+import { findMatches, findPhrase, LETTER, MARK, snippet, type Range } from '@/search/highlight';
+import { closestWord } from '@/search/suggest';
+import { searchWords, simplify } from '@/search/simplify';
 
 // Reads database/riyad.db; database/README.md describes its tables. The functions take this interface rather than
 // expo-sqlite's SQLiteDatabase, which has it, so that the tests can run the same SQL with Node's own SQLite.
@@ -144,12 +145,17 @@ export interface SearchHit extends HadithSummary {
   excerpt: { text: string; ranges: Range[] };
 }
 
-// The order of the results: the closest matches first (FTS5's bm25 rank: more of the query, in a shorter text, comes
-// first), or the book's order.
+// The order of the results: the closest matches first (those with the query's words together, as typed, then FTS5's
+// bm25 rank: more of the words, in a shorter text, come first), or the book's order.
 export type SearchOrder = 'relevance' | 'book';
 
-// Each order, as SQL, for the full-text match and for the results from it: `hit` is the matched hadith's number.
-const ORDER: Record<SearchOrder, string> = { relevance: 'rank, hit', book: 'hit' };
+// Each order, as SQL, for the full-text match and for the results from it: `hit` is the matched hadith's number, and
+// `together` whether it has the query's words together, as typed, which only relevance needs.
+const ORDER: Record<SearchOrder, string> = { relevance: 'together DESC, rank, hit', book: 'hit' };
+const TOGETHER: Record<SearchOrder, string> = {
+  relevance: 'rowid IN (SELECT rowid FROM hadith_search WHERE hadith_search MATCH ?)',
+  book: '0',
+};
 
 export interface SearchResults {
   // The query these are the results of, which can be behind the one being typed.
@@ -159,8 +165,9 @@ export interface SearchResults {
   more: boolean;
 }
 
-// A query of digits only opens the hadith with that number; otherwise it is simplified as the text was, and found
-// anywhere in a hadith's text, even inside a word (database/README.md, "Search"). It returns the first `limit` matches.
+// A query of digits only opens the hadith with that number; otherwise it is simplified as the text was, and the
+// hadith found are those with every one of its words, in any order, each anywhere in the text, even inside a word
+// (database/README.md, "Search"). It returns the first `limit` matches.
 export async function search(
   db: ContentDb,
   query: string,
@@ -173,25 +180,99 @@ export async function search(
     return { query, hadith: await withMatches(db, hadith, null), more: false };
   }
 
-  const simplified = simplify(query);
-  if (simplified.length < MIN_QUERY_LENGTH) return { query, hadith: [], more: false };
-  // simplify() leaves only letters and spaces, so the query can't break out of the double quotes. The limit is inside
+  const words = searchWords(query);
+  if (words.length === 0) return { query, hadith: [], more: false };
+  // simplify() leaves only letters and spaces, so the words can't break out of the double quotes. The limit is inside
   // the full-text query, as database/README.md has it: in the book's order a common word stops at the first matches,
   // while the closest first has to rank every match before it keeps the first (all 1,898 hadith at most, which
   // SQLite ranks in milliseconds). One more than shown tells whether there are more.
   const hadith = await db.getAllAsync<HadithSummary>(
     `WITH found AS (
-       SELECT rowid AS hit, rank FROM hadith_search WHERE hadith_search MATCH ? ORDER BY ${ORDER[order]} LIMIT ?
+       SELECT rowid AS hit, rank, ${TOGETHER[order]} AS together
+       FROM hadith_search WHERE hadith_search MATCH ? ORDER BY ${ORDER[order]} LIMIT ?
      )
      ${SUMMARY} JOIN found ON found.hit = h.id
      ORDER BY ${ORDER[order]}`,
-    [`"${simplified}"`, limit + 1],
+    [
+      ...(order === 'relevance' ? [`"${simplify(query)}"`] : []),
+      words.map((word) => `"${word}"`).join(' '),
+      limit + 1,
+    ],
   );
   return {
     query,
     hadith: await withMatches(db, hadith.slice(0, limit), query),
     more: hadith.length > limit,
   };
+}
+
+// Words found in no hadith, each the closest word the book has instead: the query with them replaced, for «هل تقصد؟»
+// when a search finds nothing. Null when every word is found (the hadith just don't have them together), or when one
+// is too far from any word to tell what was meant.
+export async function suggest(db: ContentDb, query: string): Promise<string | null> {
+  if (hadithNumber(query) !== null) return null;
+  const vocabulary = await getVocabulary(db);
+  const replaced = new Map<string, string>();
+  for (const word of searchWords(query)) {
+    if (vocabulary.some(([known]) => known.includes(word))) continue;
+    const closest = closestWord(word, vocabulary);
+    if (!closest) return null;
+    replaced.set(word, await shownAs(db, closest));
+  }
+  if (replaced.size === 0) return null;
+  // A word typed is kept as typed, marks and all, unless part of it is replaced: then it is the words simplify() makes
+  // of it (one written «الصلاة،الزكات» is two), each replaced or not.
+  return query
+    .trim()
+    .split(/\s+/)
+    .map((typed) => {
+      const parts = simplify(typed).split(' ');
+      if (!parts.some((part) => replaced.has(part))) return typed;
+      return parts.map((part) => replaced.get(part) ?? part).join(' ');
+    })
+    .join(' ');
+}
+
+// Every word of the hadith text, simplified, with how many times it is there, read once for the app's life.
+const vocabularies = new WeakMap<ContentDb, Promise<[string, number][]>>();
+function getVocabulary(db: ContentDb): Promise<[string, number][]> {
+  let vocabulary = vocabularies.get(db);
+  if (!vocabulary) {
+    vocabulary = db.getAllAsync<{ text: string }>('SELECT search_text AS text FROM hadith', []).then((rows) => {
+      const counts = new Map<string, number>();
+      for (const row of rows) for (const word of row.text.split(' ')) counts.set(word, (counts.get(word) ?? 0) + 1);
+      return [...counts];
+    });
+    vocabularies.set(db, vocabulary);
+    // A failed read is tried again at the next search.
+    vocabulary.catch(() => vocabularies.delete(db));
+  }
+  return vocabulary;
+}
+
+// A simplified word as the text writes it, with its hamzas and ta marbuta but not its tashkeel: where it is a whole
+// word in one of the first hadith that have it. As simplified when it isn't found so.
+async function shownAs(db: ContentDb, word: string): Promise<string> {
+  const rows = await db.getAllAsync<{ id: number; text: string }>(
+    `SELECT hadith_id AS id, text FROM matn_pieces
+     WHERE hadith_id IN (SELECT rowid FROM hadith_search WHERE hadith_search MATCH ? ORDER BY rowid LIMIT 5)
+     ORDER BY hadith_id, seq`,
+    [`"${word}"`],
+  );
+  const texts = new Map<number, string>();
+  for (const row of rows) texts.set(row.id, (texts.get(row.id) ?? '') + row.text);
+  for (const text of texts.values()) {
+    for (const range of findMatches(text, word)) {
+      const shown = text.slice(range.start, range.end);
+      // A whole word: no letter before it, past the marks on the letter before, nor after it.
+      let before = range.start - 1;
+      while (before >= 0 && MARK.test(text[before])) before--;
+      if (simplify(shown) === word && !LETTER.test(text[before] ?? '') && !LETTER.test(text[range.end] ?? '')) {
+        return shown.replace(new RegExp(MARK.source, 'g'), '');
+      }
+    }
+  }
+  return word;
 }
 
 // Where the query is in each hadith's title and text, as the reader shows them; a number has no matches, and shows
@@ -210,7 +291,7 @@ async function withMatches(db: ContentDb, hadith: HadithSummary[], query: string
     return {
       ...h,
       titleMatches: query ? findMatches(h.title, query) : [],
-      excerpt: snippet(text, query ? findMatches(text, query) : []),
+      excerpt: snippet(text, query ? findMatches(text, query) : [], query ? findPhrase(text, query) : null),
     };
   });
 }

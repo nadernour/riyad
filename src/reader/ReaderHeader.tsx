@@ -13,6 +13,8 @@ import { fonts, MAX_SCALE, useColors } from '@/theme';
 import { shareText } from './shareText';
 
 export const HEADER_HEIGHT = 56;
+// How long the header takes to slide away for full screen, or back.
+export const HEADER_SLIDE_MS = 200;
 
 type Props = {
   title: string;
@@ -26,8 +28,8 @@ type Props = {
 };
 
 // The reader's bar: the menu, the current book's title, and the search, share and bookmark buttons. v1 shares on a
-// long press, which nothing shows; v2 has a button for it. It lies over the
-// pages rather than above them, so hiding it for full screen slides it away without moving the text under it.
+// long press, which nothing shows; v2 has a button for it. It lies over the pages rather than above them, and as it
+// slides away for full screen the text rises into its place (src/reader/HadithPage.tsx).
 export function ReaderHeader({ title, hadithId, hadith, insetTop, hidden }: Props) {
   const colors = useColors();
   const bookmarked = useIsBookmarked(hadithId);
@@ -35,7 +37,7 @@ export function ReaderHeader({ title, hadithId, hadith, insetTop, hidden }: Prop
   const offset = useSharedValue(0);
 
   useEffect(() => {
-    offset.set(withTiming(hidden ? -height : 0, { duration: 200 }));
+    offset.set(withTiming(hidden ? -height : 0, { duration: HEADER_SLIDE_MS }));
   }, [hidden, height, offset]);
 
   const style = useAnimatedStyle(() => ({ transform: [{ translateY: offset.get() }] }));

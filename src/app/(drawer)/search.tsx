@@ -9,18 +9,19 @@ import { ErrorView } from '@/components/ErrorView';
 import { HadithRow } from '@/components/HadithRow';
 import { Icon } from '@/components/Icon';
 import { Text } from '@/components/Text';
-import { hadithNumber, MIN_QUERY_LENGTH, search, SEARCH_LIMIT, type SearchOrder } from '@/db/content';
+import { hadithNumber, MIN_QUERY_LENGTH, search, SEARCH_LIMIT, suggest, type SearchOrder } from '@/db/content';
 import { useQuery } from '@/db/hooks';
 import { setSearchOrder, useSearchOrder } from '@/db/settings';
 import { openHadith } from '@/reader/openHadith';
-import { simplify } from '@/search/simplify';
+import { searchWords } from '@/search/simplify';
 import { count, HADITH } from '@/text/count';
 import { fonts, MAX_SCALE, useColors } from '@/theme';
 
 // How long typing pauses before the search runs.
 const DELAY = 250;
 
-// Search the hadith text by word, ignoring tashkeel, or open a hadith by its number (database/README.md, "Search").
+// Search the hadith text by words, in any order, ignoring tashkeel, or open a hadith by its number (database/README.md,
+// "Search"). When nothing is found for a word the book doesn't have, it suggests the closest one: «هل تقصد؟».
 export default function SearchScreen() {
   const colors = useColors();
   const [typed, setTyped] = useState('');
@@ -52,7 +53,7 @@ export default function SearchScreen() {
     [progress, focusField],
   );
 
-  const tooShort = hadithNumber(query) === null && simplify(query).length < MIN_QUERY_LENGTH;
+  const tooShort = hadithNumber(query) === null && searchWords(query).length === 0;
   // While a new search runs, the last results stay on screen rather than flashing away at each pause in typing.
   const order = useSearchOrder();
   // «عرض المزيد» shows the next SEARCH_LIMIT results; a new query or order starts again from the first.
@@ -71,12 +72,24 @@ export default function SearchScreen() {
   // being typed while the next search runs.
   const foundFor = results.status === 'done' ? results.value.query : '';
   const highlightFor = hadithNumber(foundFor) === null ? foundFor : undefined;
+  const nothing = byWord && results.status === 'done' && !results.stale && hadith.length === 0;
+  // Read only when a search finds nothing.
+  const suggestion = useQuery(`suggest:${foundFor}`, (db) => suggest(db, foundFor), {
+    cached: nothing ? undefined : null,
+  });
+  const meant = nothing && suggestion.status === 'done' ? suggestion.value : null;
+  const searchFor = (text: string) => {
+    setTyped(text);
+    setQuery(text);
+  };
 
   let note: string | null = null;
   if (!query.trim()) note = 'ابحث بكلمة من نص الحديث، بلا حاجة إلى التشكيل، أو برقم الحديث';
-  else if (tooShort) note = `اكتب ${MIN_QUERY_LENGTH} أحرف على الأقل`;
+  else if (tooShort) note = `اكتب كلمة من ${MIN_QUERY_LENGTH} أحرف على الأقل`;
   else if (results.status === 'done' && !results.stale) {
-    if (hadith.length === 0) note = 'لم يوجد حديث فيه هذا النص';
+    if (hadith.length === 0) {
+      note = searchWords(query).length > 1 ? 'لم يوجد حديث فيه كل هذه الكلمات' : 'لم يوجد حديث فيه هذه الكلمة';
+    }
     else if (results.value.more) note = `أول ${count(hadith.length, HADITH)}`;
     else note = count(hadith.length, HADITH);
   }
@@ -109,6 +122,18 @@ export default function SearchScreen() {
           {note && <Text style={[styles.note, { color: colors.muted }]}>{note}</Text>}
           {byWord && <OrderChoice order={order} />}
         </View>
+      )}
+      {meant && (
+        <Pressable
+          onPress={() => searchFor(meant)}
+          style={({ pressed }) => [styles.meant, pressed && { backgroundColor: colors.surface }]}
+          accessibilityRole="button"
+          accessibilityLabel={`هل تقصد: ${meant}؟`}
+          accessibilityHint="يبحث عنها">
+          <Text style={[styles.note, { color: colors.text }]}>
+            هل تقصد: <Text style={[styles.meantText, { color: colors.accent }]}>{meant}</Text>؟
+          </Text>
+        </Pressable>
       )}
       {results.status === 'error' && !tooShort ? (
         <ErrorView error={results.error} onRetry={results.retry} />
@@ -196,6 +221,8 @@ const styles = StyleSheet.create({
   },
   input: { flex: 1, paddingVertical: 10, fontFamily: fonts.ui, fontSize: 17, textAlign: 'left' },
   note: { flexShrink: 1, fontFamily: fonts.ui, fontSize: 14, textAlign: 'left' },
+  meant: { marginHorizontal: 8, marginBottom: 8, paddingHorizontal: 8, paddingVertical: 6, borderRadius: 8 },
+  meantText: { fontFamily: fonts.uiBold, fontSize: 15 },
   more: { alignItems: 'center', padding: 16 },
   moreText: { fontFamily: fonts.uiSemiBold, fontSize: 15 },
 });

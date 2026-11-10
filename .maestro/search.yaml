@@ -1,4 +1,5 @@
-# Search by hadith number, and by a word without its marks; a result opens the reader at it.
+# Search by hadith number, by a word without its marks, and by words in any order; a slip gets «هل تقصد؟». A result
+# opens the reader at it.
 appId: com.nad.riyadalsalheen.dev
 ---
 - launchApp:
@@ -54,3 +55,24 @@ appId: com.nad.riyadalsalheen.dev
 - assertVisible:
     text: 'ترتيب النتائج: ترتيب الكتاب'
     selected: true
+# Words in any order, apart in the text. Back from the reader, Android leaves the field without the focus, so it is
+# tapped before pasting.
+- tapOn: 'مسح'
+- tapOn: 'كلمة أو رقم حديث'
+- setClipboard: 'بالنيات الأعمال'
+- pasteText
+- extendedWaitUntil:
+    visible: 'الحديث رقم 1:.*'
+    timeout: 5000
+# A slip: no hadith has the word, and the closest one is suggested, and searched for when tapped.
+- tapOn: 'مسح'
+- tapOn: 'كلمة أو رقم حديث'
+- setClipboard: 'الاحسات'
+- pasteText
+- extendedWaitUntil:
+    visible: 'هل تقصد: الإحسان؟'
+    timeout: 8000
+- tapOn: 'هل تقصد: الإحسان؟'
+- extendedWaitUntil:
+    visible: 'حديثان'
+    timeout: 5000

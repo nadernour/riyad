@@ -10,6 +10,14 @@ import {
   type ViewStyle,
 } from 'react-native';
 import { ScrollView } from 'react-native-gesture-handler';
+import Animated, {
+  scrollTo,
+  useAnimatedReaction,
+  useAnimatedRef,
+  useAnimatedStyle,
+  useScrollOffset,
+  type SharedValue,
+} from 'react-native-reanimated';
 
 import { ErrorView } from '@/components/ErrorView';
 import { Text } from '@/components/Text';
@@ -28,6 +36,8 @@ type Props = {
   // Room left at the top for the header, which lies over the page, and at the bottom for the phone's own bars.
   insetTop: number;
   insetBottom: number;
+  // The room above the text, which shrinks as the header hides for full screen, so the text rises into its place.
+  textTop: SharedValue<number>;
   // Turns to the next (1) or previous (-1) hadith, for a screen reader, which takes the swipes for itself.
   onTurn?: (step: 1 | -1) => void;
   // A search query, opened from search: where it is in the text is highlighted.
@@ -36,10 +46,23 @@ type Props = {
 
 // One hadith, as v1 shows it: its chapter and number, its short title, its text, then the word meanings and benefits
 // from Nuzhat al-Muttaqin, which show only once they are transcribed (content step 5).
-export function HadithPage({ id, total, fontSize, insetTop, insetBottom, onTurn, highlight }: Props) {
+export function HadithPage({ id, total, fontSize, insetTop, insetBottom, textTop, onTurn, highlight }: Props) {
   const colors = useColors();
   const state = useHadith(id);
   const previewDb = usePreviewCommentary();
+  const scroll = useAnimatedRef<ScrollView>();
+  const offset = useScrollOffset(scroll);
+  const space = useAnimatedStyle(() => ({ height: textTop.get() }));
+  // A page scrolled past its top already fills the room the header leaves: it is scrolled along with the room's
+  // change, so its text stays where it is. Nearer the top, the text moves with the room, as far as the top allows.
+  useAnimatedReaction(
+    () => textTop.get(),
+    (now, before) => {
+      if (before === null || now === before) return;
+      const y = offset.get();
+      if (y > 0) scrollTo(scroll, 0, Math.max(0, y + now - before), false);
+    },
+  );
 
   if (state.status === 'loading') {
     return <ActivityIndicator style={[styles.fill, { paddingTop: insetTop }]} color={colors.accent} />;
@@ -78,9 +101,12 @@ export function HadithPage({ id, total, fontSize, insetTop, insetBottom, onTurn,
   const body = { fontFamily: fonts.text, fontSize: bodySize, lineHeight: bodySize * TEXT_LINE_HEIGHT };
 
   return (
-    <ScrollView
+    <AnimatedScrollView
+      ref={scroll}
       style={{ backgroundColor: colors.background }}
-      contentContainerStyle={[styles.content, { paddingTop: insetTop + 12, paddingBottom: insetBottom + 32 }]}>
+      contentContainerStyle={[styles.content, { paddingBottom: insetBottom + 32 }]}>
+      {/* With the content's gap under it, 12 more than the room. */}
+      <Animated.View style={space} />
       {/* The chapter opens Books & chapters, which shows it among the book's chapters, and the number opens search,
           where a number typed opens that hadith. A press here is not the pager's tap for full screen. */}
       <View style={styles.headingRow}>
@@ -145,9 +171,11 @@ export function HadithPage({ id, total, fontSize, insetTop, insetBottom, onTurn,
           نزهة المتقين، صفحة {hadith.page}
         </Text>
       )}
-    </ScrollView>
+    </AnimatedScrollView>
   );
 }
+
+const AnimatedScrollView = Animated.createAnimatedComponent(ScrollView);
 
 // A link on the page, to another screen. Its press is not the pager's tap for full screen (src/reader/tapGuard.ts).
 function PageLink({
