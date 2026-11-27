@@ -1,0 +1,142 @@
+{
+ "1394": {
+  "id": 1394,
+  "pages": [
+   959,
+   960
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "أسري به",
+    "meaning": "أي إلى بيت المقدس ثم عرج به إلى السماء ، وسرى وأسرى : مشى في الليل ."
+   },
+   {
+    "term": "بقدحين من خمر ولبن",
+    "meaning": "أحدهما مملوء خمراً والآخر لبناً ."
+   },
+   {
+    "term": "هداك",
+    "meaning": "أرشدك وألهمك أن تختار علامة الفطرة ، والمراد بها هنا الاستقامة والتوحيد وسلامة العاقبة ، وجعل اللبن علامة عليها ، لكونه سهلاً طيباً طاهراً سائغاً للشاربين يفيد البدن ولا يؤذيه ."
+   },
+   {
+    "term": "لو أخذت الخمر غوت أمتك",
+    "meaning": "أي انهمكت في الجهل والضلال ، لأن الخمر أم الخبائث ومجلبة الشرور ."
+   }
+  ],
+  "benefits": [
+   "أن الإسلام دين الفطرة الذي تتقبله النفس السليمة ، وتدركه الأفهام القويمة .",
+   "الحث على حمد الله تعالى على ما يوفق إليه من خير وفضل .",
+   "حمد الله تعالى على ما يكون من نعم عامة على الأمة .",
+   "استحباب التفاؤل بالبشائر الحسنة والأمارات السارة .",
+   "الخمر أم الخبائث ، وتعاطي الأمه لها عنوان الجهل وانحراف الفهم ، ونذير الدمار والهلاك ."
+  ],
+  "shared_with": [],
+  "corrections": [
+   {
+    "part": "benefits.4",
+    "printed": "الأمه لها",
+    "correction": "الأمة لها",
+    "reason": "«ة» printed as «ه»: «الأمه» isn't the word here, and the book prints «الأمة» in benefit 2 of the same hadith"
+   }
+  ],
+  "notes": [
+   "The book prints no full stop before «لو أخذت الخمر غوت أمتك :» (p. 960, after «ولا يؤذيه», a wide space only); the words are the hadith's with a colon, so they start a new item and «هداك» ends with « .».",
+   "«وسرى وأسرى : مشى في الليل» keeps the book's colon inside the meaning of «أسري به» (a word of the meaning explained in turn).",
+   "The OCR joined the five bulleted benefits into three; split at the bullets. «مايوفق» written «ما يوفق» (the ما rule).",
+   "Zoomed p. 960: «لبناً» has tanween (stretched with kashida); «الأمه» is printed with «ه»; «للشاربين» has a wide space before it only.",
+   "Before «لأن الخمر» the book prints «،» at the end of the line after «والضلال»; kept."
+  ]
+ },
+ "1395": {
+  "id": 1395,
+  "pages": [
+   960
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "أمر",
+    "meaning": "شأن من شؤون الدنيا أو الآخرة ."
+   },
+   {
+    "term": "ذي بال",
+    "meaning": "أهمية ، والبال في الأصل القلب والخاطر ."
+   },
+   {
+    "term": "بالحمد لله",
+    "meaning": "أي بهذه الصيغة ، أو بأي صيغة فيها معنى الحمد ."
+   },
+   {
+    "term": "أقطع",
+    "meaning": "ناقص وقليل البركة والخير ."
+   }
+  ],
+  "benefits": [
+   "من آداب المسلم أن يبدأ قوله أو فعله بحمد الله تعالى ، والأفضل الجمع بين البسملة والحمد لله .",
+   "تستحب البداءة بالبسملة والحمد إذا كان الفعل أو القول مباحاً أو مندوباً أو واجباً ، ويكره إن كان مكروهاً ، ويحرم إن كان حراماً ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "Zoomed p. 960, 0.69–0.75: «مكروهاً» and «حراماً» are printed with tanween; the OCR had «مكروها» and «حرا»."
+  ]
+ },
+ "1396": {
+  "id": 1396,
+  "pages": [
+   961
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "قبضتم .. ؟",
+    "meaning": "الاستفهام للتنبيه على عظم المقام ."
+   },
+   {
+    "term": "ولد عبدي",
+    "meaning": "الولد يطلق للصغير والكبير ."
+   },
+   {
+    "term": "ثمرة فؤاده",
+    "meaning": "كناية عن الولد لشدة تعلق القلب به ، فصار كأنه ثمرته المقصودة ."
+   },
+   {
+    "term": "استرجع",
+    "meaning": "أي قال : إنا لله وإنا إليه راجعون ."
+   }
+  ],
+  "benefits": [
+   "فضل الصبر عند المصيبة ، وحمد الله تعالى على قضائه ، وكلما كانت المصيبة أكبر كان الأجر أعظم .",
+   "العبد مبتلى ، والمؤمن يرضى بقضاء الله ويحتسب المصاب عنده .",
+   "الحث على حمد الله تعالى في كل حال .",
+   "مراعاة الإسلام للفطرة وتقريره لتعلق الوالد بولده ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The first term is printed «قبضتم..؟:» (zoomed p. 961, 0.18–0.28): the OCR split it into an empty term and a «؟» term; joined, with the dots and «؟» spaced as the conventions space punctuation.",
+   "«بــه» written without kashida; «و تقريره» joined to «وتقريره» as printed."
+  ]
+ },
+ "1397": {
+  "id": 1397,
+  "pages": [
+   961
+  ],
+  "see": "انظر تخريج الحديث وشرحه في باب بيان كثرة طرق الخير رقم ١٤٠ .",
+  "meanings": [],
+  "benefits": [
+   "فضل حمد الله تعالى وعظيم أجره ، والحث عليه مهما قلّ المحمود عليه أم كثر .",
+   "فضل الله عز وجل وسعة رحمته ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The number in `see` is printed as a fraction, ٢٤ over ١٤٠ (the hadith's number in its chapter over its number in the book); only «رقم ١٤٠» is kept, as the sentence reads.",
+   "The benefits' heading is «أفاد الحديث هنا :»: the draft's benefit «هنا .» was the heading's word and is dropped.",
+   "The commentary ends on p. 961; the draft's «كتاب الصلاة على رَسُول الله من الله» is the next book's heading at the top of p. 962 (zoomed) and is left out, so `pages` is [961].",
+   "«قلّ» is printed with a shadda (zoomed p. 961, 0.57–0.72)."
+  ]
+ }
+}

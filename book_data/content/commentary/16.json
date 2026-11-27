@@ -1,4 +1,539 @@
 {
+ "1409": {
+  "id": 1409,
+  "pages": [
+   969,
+   970
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "كلمتان",
+    "meaning": "المراد بالكلمة هنا المعنى اللغوي وهو الجملة المفيدة ."
+   },
+   {
+    "term": "خفيفتان",
+    "meaning": "سهلتان . قال الطيبي : والخفة هنا مستعارة للسهولة ، شبَّه سهولة جريان هذا الكلام على اللسان بما يخف حمله على الحامل من بعض المحمولات ."
+   },
+   {
+    "term": "ثقيلتان",
+    "meaning": "قيل الثقل فيهما على حقيقته ، لأن الأعمال تتجسم عند الميزان كالأعيان ويكون لها ثقل يوزن ، وقيل توزن صحف الأعمال ."
+   },
+   {
+    "term": "في الميزان",
+    "meaning": "قيل الأصح أنه جسم محسوس ذو لسان وكفتين والله أعلم ."
+   },
+   {
+    "term": "حبيبتان إلى الرحمن",
+    "meaning": "محبة الله تعني الرضا عن قائلهما ."
+   },
+   {
+    "term": "سبحان الله وبحمده",
+    "meaning": "أي أنزهه متلبساً بحمده والثناء عليه ، فالأول : من باب التخلية له سبحانه عما لا يليق به ، والثاني : من باب التحلية بالثناء عليه بكمال الصفات ."
+   }
+  ],
+  "benefits": [],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "«قال الطيبي : …» follows «خفيفتان : سهلتان .» after a full stop but isn't a word of the hadith, so it stays inside that meaning (the draft had made it a term).",
+   "Zoomed: «شبَّه» is printed with a shadda and fatha; «قيل الأصح» (not «قبل»); «قائلهما» (same ligature as «فيهما» two lines up)."
+  ]
+ },
+ "1410": {
+  "id": 1410,
+  "pages": [
+   970
+  ],
+  "see": null,
+  "meanings": [],
+  "benefits": [
+   "الحث على ذكر الله تعالى بتنزيهه وحمده وتعظيمه وتوحيده وتكبيره ، وإنما كانت هذه الأذكار خيراً من الدنيا ، لأنها من أعمال الآخرة ، وهي الباقيات الصالحات ، وثوابها لا يبيد ، وأجرها لا ينقطع ، بينما الدنيا صائرة إلى زوال وآيلة إلى فناء ، قال تعالى : ( ما عندكم ينفد وما عند الله باق ) ."
+  ],
+  "shared_with": [
+   1409
+  ],
+  "corrections": [],
+  "notes": [
+   "The heading is printed «أفاد الحديث : والذي قبله •», i.e. «أفاد الحديث والذي قبله»: shared with 1409. The draft had left «والذي قبله .» inside the benefit."
+  ]
+ },
+ "1411": {
+  "id": 1411,
+  "pages": [
+   970,
+   971
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "له الملك",
+    "meaning": "أي له السلطنة والقهر دون سواه ."
+   },
+   {
+    "term": "عدل عشر رقاب",
+    "meaning": "أي ما يساوي ثواب إعتاق عشر رقاب ."
+   },
+   {
+    "term": "حِرزاً",
+    "meaning": "حِفظاً ."
+   },
+   {
+    "term": "عمل أكثر منه",
+    "meaning": "أي زاد على المائة ."
+   },
+   {
+    "term": "زبد البحر",
+    "meaning": "رغوته وما يطفو على وجهه ."
+   }
+  ],
+  "benefits": [],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "Zoomed: «حِرزاً : حِفظاً» are both printed with a kasra on the ح (the OCR read the second as «حيفظاً»). The draft's trailing «قال» came from the next matn: removed. No benefits are printed."
+  ]
+ },
+ "1412": {
+  "id": 1412,
+  "pages": [
+   971
+  ],
+  "see": null,
+  "meanings": [],
+  "benefits": [],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The book prints only the source note after this hadith: no meanings, no benefits."
+  ]
+ },
+ "1413": {
+  "id": 1413,
+  "pages": [
+   971
+  ],
+  "see": null,
+  "meanings": [],
+  "benefits": [
+   "عظيم ثواب هذه الأذكار في رفع الدرجات وتكفير السيئات ، والحفظ من غوايات الشيطان ، وذلك لاشتمالها على التقديس والتنزيه والثناء بأنواع الجميل ، وقد قيل إن ما تمحوه هذه الأذكار من السيئات إنما هو الصغائر ، وأما الكبائر ، فلا بد لها من التوبة ."
+  ],
+  "shared_with": [
+   1411,
+   1412
+  ],
+  "corrections": [],
+  "notes": [
+   "The heading is printed «أفاد الحديث : وما قبله : •». «وما قبله» isn't among the headings the doc lists; read as «what precedes it», like «المتقدمة»: each hadith since the last with benefits of its own (1410), i.e. 1411 and 1412, which have none. The benefit itself speaks of 1411 (protection from Satan, sins wiped out). If it should mean only the one before, shared_with is [1412]."
+  ]
+ },
+ "1414": {
+  "id": 1414,
+  "pages": [
+   972
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "الطُّهور",
+    "meaning": "بضم الطاء فعل الطهارة ، وبفتحها ما يتطهر به ."
+   },
+   {
+    "term": "شطر الإيمان",
+    "meaning": "أصل الشطر النصف ، وقيل معناه : شطر الصلاة ، فالإيمان يطلق على الصلاة ، قال تعالى : ( وما كان الله ليضيع إيمانكم ) يعني صلاتكم . وقيل : المراد بالإيمان : الإيمان المعروف شرعاً ، وهو التصديق القلبي بما جاء به النبي ﷺ ، ومعنى كون الطهارة شطره ؛ أنها أهم أمره ، وذلك كقول الرسول ﷺ : ( اخج عرفة ) ، أي الوقوف بعرفة أهم أركان الحج ."
+   }
+  ],
+  "benefits": [
+   "الحث على الطهارة الحسية والمعنوية ، وعظيم ثواب هذه الأذكار ، بحيث لو كانت هذه الكلمات أجساماً لملأت الميزان ، وملأت ما بين السماء والأرض .",
+   "بيان سعة فضل الله سبحانه وعظيم رحمته ."
+  ],
+  "shared_with": [],
+  "corrections": [
+   {
+    "part": "meanings.1.meaning",
+    "printed": "( اخج عرفة )",
+    "correction": "( الحج عرفة )",
+    "reason": "a misprinted letter: «اخج» isn't a word; the hadith is «الحج عرفة», as the explanation «أي الوقوف بعرفة أهم أركان الحج» shows"
+   }
+  ],
+  "notes": [
+   "Zoomed: «الطُّهور» is printed with a shadda and damma on the ط; «اخج عرفة» is printed so (alif, خ with its dot, ج): corrected.",
+   "«وقيل : المراد بالإيمان …» follows a full stop and a colon but «وقيل» isn't a word of the hadith, so it stays inside the meaning of «شطر الإيمان» (the draft had made it a term).",
+   "The two ﷺ glyphs the OCR dropped (after «النبي» and «الرسول») are restored; the two benefits the OCR joined (bullet lost) are split, and the next hadith's opening words are removed."
+  ]
+ },
+ "1415": {
+  "id": 1415,
+  "pages": [
+   972
+  ],
+  "see": null,
+  "meanings": [],
+  "benefits": [
+   "استحباب الإكثار من هذه الأذكار ؛ إذ هي أطيب الكلام وأحبه إلى الله تعالى ، ولأن فيها الثناء عليه مع إثبات الوحدانية له دون غيره ، وتنزيهه سبحانه عما لا يليق به .",
+   "يستحب أن يدعو الإنسان لنفسه بأطيب الدعاء وبما كان مأثوراً مما فيه جوامع خير الدين والدنيا ، فأهم أمر الدين الهداية الموصلة إلى مرضاة الله تعالى ، وأهم أمر الدنيا الرزق الذي به قوام البدن وستر الوجه عن ذل السؤال ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The draft's second benefit ran on into the next hadith's first words («١١٦ وَعَنْ تَوْبَانَ»), shown on the second crop: left out."
+  ]
+ },
+ "1416": {
+  "id": 1416,
+  "pages": [
+   973
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "السلام",
+    "meaning": "ذو السلامة من كل ما لا يليق بجلاله تعالى ، والسلام : اسم من أسماء الله تعالى ."
+   },
+   {
+    "term": "ومنك السلام",
+    "meaning": "أي يرجى منك السلامة ."
+   },
+   {
+    "term": "تباركت",
+    "meaning": "كثرت خيراتك ."
+   },
+   {
+    "term": "يا ذا الجلال",
+    "meaning": "يا صاحب العظمة والغلبة والقهر ."
+   },
+   {
+    "term": "أستغفر الله",
+    "meaning": "أسأله المغفرة لذنوبي ."
+   }
+  ],
+  "benefits": [],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "No benefits printed after this hadith: they are printed after h. 1418, headed «أفادت الأحاديث»."
+  ]
+ },
+ "1417": {
+  "id": 1417,
+  "pages": [
+   973
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "الجَدْ",
+    "meaning": "الحظ والغنى ، أي لا ينتفع الغني من غناه ، ولا يجديه منه إلا ما قدمه من عمل صالح ."
+   }
+  ],
+  "benefits": [],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "Zoomed on the term: the book prints «الجَدْ» with a fatha and a sukun, kept as printed.",
+   "«يجديـه» is stretched with tatweel in print: written plain.",
+   "No benefits printed after this hadith: they are printed after h. 1418, headed «أفادت الأحاديث»."
+  ]
+ },
+ "1418": {
+  "id": 1418,
+  "pages": [
+   974
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "دبر كل صلاة",
+    "meaning": "خلفها وبعد الفراغ منها ."
+   },
+   {
+    "term": "لا حول",
+    "meaning": "أي لا قوة ."
+   },
+   {
+    "term": "النعمة",
+    "meaning": "الأمر المستلذ المحمود العاقبة ."
+   },
+   {
+    "term": "الفضل",
+    "meaning": "الكمال المطلق ."
+   },
+   {
+    "term": "الثناء",
+    "meaning": "المدح والذكر الحسن الجميل ."
+   }
+  ],
+  "benefits": [
+   "استحباب المحافظة على هذه الأذكار الجامعة لنعوت الكمالات الإلهية بعد كل صلاة مكتوبة .",
+   "التوجيه إلى الاعتماد على الله تعالى والتسليم لحكمه ."
+  ],
+  "shared_with": [
+   1416,
+   1417
+  ],
+  "corrections": [],
+  "notes": [
+   "The draft joined three meanings: «لا حول : أي لا قوة .» ends at the line's end, and «النعمة» starts the next line; «النعمة : الأمر المستلذ المحمود العاقبة ، الفضل : الكمال المطلق .» has a comma where the full stop between items belongs. «الفضل» is the hadith's word followed by a colon, so it is an item of its own, and the comma before it is replaced by the item's « .».",
+   "The heading is «أفادت الأحاديث» with no count or «المتقدمة»; h. 1416 and 1417 are the hadith of this chapter (nos. 8 and 9 in it) since h. 1415, the last with benefits of its own, and neither has benefits: shared_with [1416, 1417]."
+  ]
+ },
+ "1419": {
+  "id": 1419,
+  "pages": [
+   975
+  ],
+  "see": "انظر شرحه في باب بيان كثرة طرق الخير رقم ٤ / ١٢٠ .",
+  "meanings": [],
+  "benefits": [
+   "قال في فتح الإله : ما بينه أبو صالح من أن الإتيان بها مختلطات لا بكل نوع على حدته غير معمول به بالنسبة للأكمل إذ هو أن يأتي بكل عدد على حدته . قال القاضي عياض : وهو أولى من تأويل أبي صالح .",
+   "ثم هل يأتي بكل واحدة ثلاثاً وثلاثين ؟ أم يكون مجموعهن ثلاثاً وثلاثين ؟ فقد دلت الروايات على هذا وهذا ، والأكمل بأن يؤتى بكل واحدة منها ثلاثاً وثلاثين على حدة كما يدل على ذلك الحديث الآتي ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The see sentence prints the number as a fraction, ٤ over ١٢٠ (the OCR read «١٣٠ وقد», taking «وقد» from the next line); zoomed: ١٢٠. Written «٤ / ١٢٠» as in earlier entries.",
+   "The benefits are headed «وقد أفاد هنا :».",
+   "Zoomed on the dot after «أبي صالح»: it is a bullet, the size of the one after the heading (the full stop after «حدته» is small), so «ثم هل يأتي …» is a second benefit, though it continues the quotation.",
+   "A stray speck over «القاضي» on the scan is not a mark: left out. The draft's «هذا وهذا : ،» has no colon in print."
+  ]
+ },
+ "1420": {
+  "id": 1420,
+  "pages": [
+   976
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "زبد البحر",
+    "meaning": "كناية عن الكثرة ."
+   }
+  ],
+  "benefits": [],
+  "shared_with": [],
+  "corrections": [],
+  "notes": []
+ },
+ "1421": {
+  "id": 1421,
+  "pages": [
+   976
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "معقبات",
+    "meaning": "تسبيحات تقال أعقاب الصلاة ، أي بعدها ."
+   }
+  ],
+  "benefits": [],
+  "shared_with": [],
+  "corrections": [],
+  "notes": []
+ },
+ "1422": {
+  "id": 1422,
+  "pages": [
+   976
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "أعوذ",
+    "meaning": "ألتجىء ."
+   },
+   {
+    "term": "الجبن",
+    "meaning": "الخوف ضد الشجاعة ، وهو ضعف القلب ."
+   },
+   {
+    "term": "البخل",
+    "meaning": "وهو شرعاً منع الواجب ومنع السائل مما يفضل عنه ."
+   },
+   {
+    "term": "أرذل العمر",
+    "meaning": "أردؤه وأخسه وهو الهرم ."
+   },
+   {
+    "term": "فتنة الدنيا",
+    "meaning": "الانشغال بها عن الآخرة ."
+   },
+   {
+    "term": "فتنة القبر",
+    "meaning": "سؤال الملكين ."
+   }
+  ],
+  "benefits": [
+   "استحباب المواظبة على هذا الذكر في دبر الصلوات ، والجمع بينه وبين الأذكار السابقة أفضل .",
+   "وقيل : هذه الكلمات كان النبي ﷺ يقولها في آخر الصلاة قبل السلام ، والتسبيحات السابقة كان يقولها دبر الصلاة بعد السلام ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "Zoomed on «ألتجىء» (printed with alif-hamza and a dotless ya before the hamza, kept as printed), «أردؤه» (hamza on waw) and «الانشغال» (the lam-alif carries stray broken marks, read as plain «الانشغال»).",
+   "The first benefit has no full stop before the second bullet: the bullet ends it."
+  ]
+ },
+ "1423": {
+  "id": 1423,
+  "pages": [
+   977
+  ],
+  "see": null,
+  "meanings": [],
+  "benefits": [
+   "بيان فضل معاذ بن جبل رضي الله عنه ، ومحبة النبي ﷺ له .",
+   "ذكر الله تعالى يسوق المؤمن إلى شكره سبحانه ، والشكر يسوقه إلى العبودية الصادقة ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "No word meanings printed. The first benefit has no full stop before the second bullet: the bullet ends it."
+  ]
+ },
+ "1424": {
+  "id": 1424,
+  "pages": [
+   977
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "فتنة المحيا",
+    "meaning": "أي من جميع البلايا والمحن الواقعة في الحياة مما يضر ببدن أو دين ."
+   },
+   {
+    "term": "الممات",
+    "meaning": "أي من الابتلاء الذي يتعرض له الإنسان عند الاحتضار قبيل الممات ."
+   },
+   {
+    "term": "المسيح",
+    "meaning": "الممسوح إحدى عينيه ."
+   },
+   {
+    "term": "الدجال",
+    "meaning": "الكذاب ، والمسيح الدجال رجل كذاب يظهر قرب يوم القيامة ، يدعي الألوهية ويُفتن به كثير من الناس ."
+   }
+  ],
+  "benefits": [
+   "استحباب التعوذ بالله من هذه الأمور التي ذكرت في الحديث ، وبيان فتنة القبر والسؤال فيه ، وظهور الدجال ، وهو من علامات دنو يوم القيامة ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": []
+ },
+ "1425": {
+  "id": 1425,
+  "pages": [
+   978
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "أسررت",
+    "meaning": "أخفيت ."
+   },
+   {
+    "term": "أعلنت",
+    "meaning": "أظهرت ."
+   },
+   {
+    "term": "أسرفت",
+    "meaning": "أكثرت ."
+   }
+  ],
+  "benefits": [
+   "كمال خضوعه ﷺ لربه ، وأداؤه لحق مقام العبودية له .",
+   "الحث على الاستغفار واستشعار الخضوع لمقام الربوبية .",
+   "وإذا كان الرسول الذي عصمه الله من الذنوب يأتي بهذا الكلام فمن دونه من الناس غير المعصومين أولى بالإكثار من هذا الذكر المبارك ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "Zoomed on «كمال» (printed with the font's kaf-meem ligature, OCR «كال»).",
+   "The second benefit has no full stop before the third bullet: the bullet ends it."
+  ]
+ },
+ "1426": {
+  "id": 1426,
+  "pages": [
+   978
+  ],
+  "see": null,
+  "meanings": [],
+  "benefits": [],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The book prints only the source note after this hadith (p. 978), then h. 1427: no meanings and no benefits."
+  ]
+ },
+ "1427": {
+  "id": 1427,
+  "pages": [
+   978
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "سبوح قدوس",
+    "meaning": "اسمان من أسماء الله تعالى يدلان على المبالغة في النزاهة والطهارة عن كل ما لا يليق بجلاله تعالى وكبريائه وعظمته ."
+   },
+   {
+    "term": "الروح",
+    "meaning": "جبريل عليه السلام ."
+   }
+  ],
+  "benefits": [
+   "استحباب أن يقول المصلي ذلك في ركوعه وسجوده ، اقتداء برسول الله ﷺ ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The benefit runs on to the top of the next crop (p. 978): «برسول الله ﷺ .»."
+  ]
+ },
+ "1428": {
+  "id": 1428,
+  "pages": [
+   979
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "قَمينٌ",
+    "meaning": "أي جدير .",
+    "in_text": "فَقَمِنٌ"
+   }
+  ],
+  "benefits": [],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "Zoomed on the term (p. 979, 0.08–0.13): printed with a fatha on the qaf and tanween on the nun; the meaning is «جدير», not the OCR's «جديد».",
+   "The book glosses «قمين», a variant of the hadith's «فقمن»: in_text is «فَقَمِنٌ».",
+   "No benefits after it: h. 1429's benefits are headed «أفاد الحديث والذي قبله»."
+  ]
+ },
+ "1429": {
+  "id": 1429,
+  "pages": [
+   979
+  ],
+  "see": null,
+  "meanings": [],
+  "benefits": [
+   "استحباب التسبيح في الركوع ، وأفضله : سبحان ربي العظيم وبحمده . وأقل السُّنة مرة ، وأقل الكمال ثلاث ، والأكمل إحدى عشرة مرة . ويستحب في السجود أن يكثر من الدعاء مع التسبيح ، لكمال تواضع الانسان لربه في تلك الحالة وهو واضع رأسه على الأرض امتثالاً لأمر الله ، ولذلك كان وهو في هذه الحال أقرب ما يكون من ربه ، وهو قرب معنوي ينبيء عن رضى الله على عبده واستجابته لطلبه ."
+  ],
+  "shared_with": [
+   1428
+  ],
+  "corrections": [],
+  "notes": [
+   "The heading is «أفاد الحديث : والذي قبله :», so the benefit is shared with h. 1428; the draft had «والذي قبله» as a benefit.",
+   "Zoomed on «السُّنة» (p. 979, 0.31–0.36): printed with shadda and damma."
+  ]
+ },
  "1430": {
   "id": 1430,
   "pages": [
@@ -81,6 +616,936 @@
    "The benefits' heading is printed «أفاد الحديث : • و الذي قبله :», i.e. «أفاد الحديث والذي قبله»: shared_with h. 1430; the OCR had kept «و الذي قبله :» in the first benefit and joined the two bulleted benefits.",
    "Zoom (p. 980, 0.22–0.28): «ألتجىء» has a hamza on its alif (the draft had «التجىء»).",
    "The book sets «لا يبلغ» as one word («لايبلغ»); written as two, as for «ما حرم»."
+  ]
+ },
+ "1432": {
+  "id": 1432,
+  "pages": [
+   980,
+   981
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "يُحَطُّ",
+    "meaning": "أي يوضع عنه فلا يؤاخذ به ."
+   }
+  ],
+  "benefits": [
+   "مضاعفة الحسنات إلى عشر أمثالها ، وذلك مثل قوله تعالى : ( من جاء بالحسنة فله عشر أمثالها ) وهذا أقل درجات التضعيف ، وإلا فقد ورد إلى سبعمائة ضعف . وقيل ( أو ) في الحديث بمعنى ( الواو ) ، أي ويمحي عنه ألف معصية ، وقيل للتنويع : فمن التسبيح ما يكتب له به حسنات ، ومنه ما يمحي به عنه من السيئات ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "Zoomed on the term (p. 980, 0.85–0.91): printed «يُحَطُّ» with damma, fatha, and shadda with damma.",
+   "The OCR had the brackets reversed; the book prints «( من جاء … )» and «( أو )»."
+  ]
+ },
+ "1433": {
+  "id": 1433,
+  "pages": [
+   981
+  ],
+  "see": "وانظر شرحه في باب كثرة طرق الخير رقم ٢ / ١١٨ .",
+  "meanings": [],
+  "benefits": [
+   "تأكيد فضل صلاة الضحى إذ قامت بأداء شكر عافية الأعضاء وسلامتها من الأدواء ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The cross-reference prints the number as a fraction, ٢ over ١١٨, written «٢ / ١١٨» as in earlier entries; the OCR lost it.",
+   "The benefits are headed «أفاد الحديث هنا :»; «هنا» is the heading's, not a benefit."
+  ]
+ },
+ "1434": {
+  "id": 1434,
+  "pages": [
+   982
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "في مسجدها",
+    "meaning": "موضع صلاتها في بيتها ."
+   },
+   {
+    "term": "أضحى",
+    "meaning": "دخل في وقت الضحى ، أي بعد أن ارتفعت الشمس ."
+   },
+   {
+    "term": "الحال التي سارقتك عليها",
+    "meaning": "أي من التوجه للذكر .",
+    "in_text": "الْحَالِ الَّتِي فَارَقْتُكِ عَلَيْهَا"
+   },
+   {
+    "term": "وزنت",
+    "meaning": "قوبلت ."
+   },
+   {
+    "term": "لوزنتهن",
+    "meaning": "لساوتهن في الأجر والفضل ."
+   },
+   {
+    "term": "رضا نفسه",
+    "meaning": "رضا ذاته العلية ."
+   },
+   {
+    "term": "زنة عرشه",
+    "meaning": "أي مقدار ما يزن عرشه ، والعرش السرير ، وعرش الرحمن مخلوقٌ الله أعلم به ."
+   },
+   {
+    "term": "مداد كلماته",
+    "meaning": "كثرة كلماته ، وكلمات الله قيل : هي كلامه القديم المنزه عن أوصاف الكلام الحادث ، وقيل : علمه وكلامه ، أو علمه لا يحد إن يحد ، ولا يعد إن يعد ."
+   }
+  ],
+  "benefits": [
+   "شرف هذا الذكر بأي صيغة من صيغه المذكورة ، في هذه الأحاديث .",
+   "أن الله تعالى يثيب على العمل القليل بالأجر الجزيل ."
+  ],
+  "shared_with": [],
+  "corrections": [
+   {
+    "part": "meanings.2.term",
+    "printed": "سارقتك",
+    "correction": "فارقتك",
+    "reason": "a misprinted letter: the hadith reads «فارقتك», and «سارقتك» makes no sense here"
+   }
+  ],
+  "notes": [
+   "Zoomed on «سارقتك» (p. 982): the book prints «سارقتك», corrected to the hadith's «فارقتك»; in_text points to the hadith's words.",
+   "The OCR joined «وزنت : قوبلت .» and «لوزنتهن : لساوتهن …»: two items on the scan.",
+   "Zoomed on «مخلوقٌ الله أعلم به» (p. 982): the book prints a tanween on «مخلوقٌ» and no «و» before «الله أعلم»; kept as printed (readable as a separate sentence). The OCR had moved «به .» to the end of the benefits."
+  ]
+ },
+ "1435": {
+  "id": 1435,
+  "pages": [
+   982,
+   983
+  ],
+  "see": null,
+  "meanings": [],
+  "benefits": [
+   "أن ترك الذكر يشبه الموت إذ أن تركه يورث الغفلة المبعدة عن فعل الخير فيقل النفع أو ينعدم ، وهذا يشبه الميت في عدم الانتفاع به ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": []
+ },
+ "1436": {
+  "id": 1436,
+  "pages": [
+   983
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "عند ظن عبدي بي",
+    "meaning": "أي أنا عند اعتقاد عبدي بي وتيقنه من الوثوق بوعدي والرهبة من وعيدي ."
+   },
+   {
+    "term": "ذكرني في نفسه",
+    "meaning": "أي سراً ."
+   },
+   {
+    "term": "ذكرته في ملأ",
+    "meaning": "في جماعة من الذاكرين ."
+   },
+   {
+    "term": "خير من ملئه",
+    "meaning": "وهم الملائكة الكرام ، وتفضيل ملئهم إنما هر بسبب أن الله تعالى في جانبهم .",
+    "in_text": "مَلأٍ خَيْرٍ مِنْهُمْ"
+   }
+  ],
+  "benefits": [
+   "وجوب حسن الظن بالله تعالى ، فلا يظن به إلا خيراً ، فهو يقبل التوب ويغسل الحوب ويجير المضطر ويكشف السوء ، لذلك كان اليأس من رحمته كفراً .",
+   "الله تعالى مع عبده يسمع ذكره ويعلم سره ويقبل طاعته ويثيبه عليها .",
+   "قال العلماء : إن خواص البشر من الأنبياء أفضل من خواص الملائكة كجبريل ، وخواص الملائكة أفضل من عوام البشر ، وعوام البشر وهم المطيعون أفضل من عوام الملائكة ، وعوام الملائكة أفضل من عصاة البشر ."
+  ],
+  "shared_with": [],
+  "corrections": [
+   {
+    "part": "meanings.3.meaning",
+    "printed": "إنما هر",
+    "correction": "إنما هو",
+    "reason": "a misprinted letter: «هر» isn't a word here"
+   }
+  ],
+  "notes": [
+   "Zoomed on «إنما هر» (p. 983): the book prints «هر», corrected to «هو».",
+   "Zoomed on the first benefit (p. 983): «ويجير المضطر» and «اليأس» (the OCR read «ويحير» and «الناس»). The first benefit's bullet is printed as a hollow circle; the OCR had joined the three bullets into one."
+  ]
+ },
+ "1437": {
+  "id": 1437,
+  "pages": [
+   984
+  ],
+  "see": null,
+  "meanings": [],
+  "benefits": [
+   "استحباب الذكر والانشغال به عن اتباع الشهوات وإتيان اللذات ، فإن السبق في الآخرة إنما يكون بكثرة الطاعات والإخلاص في العبادات ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": []
+ },
+ "1438": {
+  "id": 1438,
+  "pages": [
+   984
+  ],
+  "see": null,
+  "meanings": [],
+  "benefits": [
+   "إن كلمة التوحيد أفضل الكلام ، لأنها إثبات للوحدانية ونفي للشركاء ، وهي أفضل ما قاله الأنبياء ، ومن أجلها بُعثوا ، وتحت رايتها قاتلوا ، وفي سبيلها استشهدوا ، وهي مفتاح الجنة والخلاص من النار ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": []
+ },
+ "1439": {
+  "id": 1439,
+  "pages": [
+   984
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "شرائع الإسلام",
+    "meaning": "أحكامه من الواجبات والمندوبات التي شرعها الله لعباده ."
+   },
+   {
+    "term": "أتشبث",
+    "meaning": "أتعلق به وأعتصم ، ليكون مغنياً عن كثرة النوافل التي غلبتني وعجزت عن استقصائها ."
+   },
+   {
+    "term": "رطباً",
+    "meaning": "قال الطيبي : رطوبة اللسان عبارة عن سهولة جريانه ، وهذا كناية عن المداومة على الذكر ."
+   }
+  ],
+  "benefits": [
+   "عجز الإنسان عن استقصاء الطاعات لكثرتها ، فإذا أراد أن يعوض عن استقصائها ثواباً ؛ فليكن لسانه مع قلبه مشغولين بذكر الله تعالى وتسبيحه وهذا سهل يسير على الإنسان .",
+   "سعة فضل الله تعالى فيعطي الثواب الجزيل على العمل القليل ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": []
+ },
+ "1440": {
+  "id": 1440,
+  "pages": [
+   985
+  ],
+  "see": null,
+  "meanings": [],
+  "benefits": [
+   "أن جنة الله واسعة ، ويحتمل أن يكون الغرس على حقيقته فضلاً من الله تعالى على تسبيح العبد ربه ، ويحتمل أن يكون المراد مجازاً عن تثبيت الأجر وزيادة الثواب ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": []
+ },
+ "1441": {
+  "id": 1441,
+  "pages": [
+   985
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "قيمان",
+    "meaning": "جمع قاع ، وهو المكان الواسع المستوي من الأرض .",
+    "in_text": "قيعان"
+   }
+  ],
+  "benefits": [
+   "أن ذكر الله بهذه الألفاظ يزيد من نعيم الجنة وأشجارها وبهائها ، فليحرص المسلم على مثل ذلك ، فإنه من فضل الله سبحانه على عباده ومن واسع رحمته ."
+  ],
+  "shared_with": [],
+  "corrections": [
+   {
+    "part": "meanings.0.term",
+    "printed": "قيمان",
+    "correction": "قيعان",
+    "reason": "a dotted letter misprinted: the hadith reads «قيعان», plural of «قاع» as the meaning says; «قيمان» isn't the word"
+   }
+  ],
+  "notes": [
+   "Zoomed on the term (p. 985, 0.58–0.63): the book prints «قيمان» (ميم, not عين), so it is kept with a correction and in_text «قيعان»."
+  ]
+ },
+ "1442": {
+  "id": 1442,
+  "pages": [
+   986
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "أزكاها",
+    "meaning": "أطهرها وأكثرها ثواباً ."
+   },
+   {
+    "term": "مليككم",
+    "meaning": "مالككم ."
+   },
+   {
+    "term": "أرفعها",
+    "meaning": "أعلاها وأزيدها ."
+   }
+  ],
+  "benefits": [
+   "أن المداومة على ذكر الله ظاهراً وباطناً من أعظم القرب وأنفعها عند الله تعالى ، لأنها تشغل الوقت كله والعمر كله ، فهو نوع من الجهاد الذي يحمل الناس على التقوى ، ويبعدهم عن الفتن وشهوات النفس الأمارة بالسوء ، فيكون المؤمن على صلة دائمة بربه ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": []
+ },
+ "1443": {
+  "id": 1443,
+  "pages": [
+   986
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "نوى",
+    "meaning": "جمع نواة وهي بذرة التمر ."
+   }
+  ],
+  "benefits": [
+   "أن الإتيان بهذه الألفاظ على نحو ما ورد في الحديث أفضل من استعمال الحصي أو السبحة ، لأن قوله عدد ما خلق وما ذكر بعد يكتب له به ثواب بعدد المذكورات ، وما تعده بالحصى أو النوى قليل بالنسبة لذلك الكثير الذي لا يعلم كنهه وعدده إلا الله تعالى ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "Zoomed on «الحصي» (p. 986, 0.81–0.86): the final letter has a mark below it, read as the dots of «ي» run into one stroke, not a kasra; the same benefit prints «بالحصى» later with «ى». Not corrected: both spellings are used in the print. The book prints the benefit's last full stop with no space before it; written « .» as the conventions say."
+  ]
+ },
+ "1444": {
+  "id": 1444,
+  "pages": [
+   987
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "كنز",
+    "meaning": "الكنز المال المدفون ، والمراد به ذخائر الجنة ونفائسها ."
+   }
+  ],
+  "benefits": [
+   "استحباب الإكثار من الحوقلة ، لأنها تعني الاستسلام والتفويض لله ، وأن العبد لا يملك من أمره شيئاً وليس له حيلة في دفع شر ولا في جلب خير إلا بإرادة الله تعالى ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": []
+ },
+ "1445": {
+  "id": 1445,
+  "pages": [
+   987,
+   988
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "على كل أحيانه",
+    "meaning": "أي في كل أوقاته وأحواله ، سواء كان متطهراً من الحدثين أو كان به أحدهما ."
+   }
+  ],
+  "benefits": [
+   "مشروعية الذكر واستحبابه في كل وقت وعلى كل حال به ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": []
+ },
+ "1446": {
+  "id": 1446,
+  "pages": [
+   988
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "جنبنا الشيطان",
+    "meaning": "أبعده عنا ."
+   },
+   {
+    "term": "فقضي",
+    "meaning": "فقدر ."
+   }
+  ],
+  "benefits": [
+   "استحباب أن يقول الإنسان هذا الذكر قبل الشروع في الجماع . أما في حين الجماع فإنه يكره الكلام .",
+   "حفظ المولود من مسّ الشيطان وأذاه ببركة هذا الذكر فيما إذا حملت المرأة من ذلك الجماع ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "Zoomed p. 988, 0.51-0.57: the book prints a shadda on «مسّ»."
+  ]
+ },
+ "1447": {
+  "id": 1447,
+  "pages": [
+   988,
+   989
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "أحيانا",
+    "meaning": "أيقظنا ."
+   },
+   {
+    "term": "أماتنا",
+    "meaning": "أنامنا ."
+   },
+   {
+    "term": "النشور",
+    "meaning": "الحياة بعد الموت ."
+   }
+  ],
+  "benefits": [
+   "استحباب هذا الذكر عند النوم وعند اليقظة ، ليظل هذا الذكر حاملاً المرء على التيقظ ، للإقبال على مولاه يقظة ونوماً ، ويستقبل ليله ونهاره بذكر الله تعالى ، فلا يكون غافلاً عن ربه ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The tool listed only the crop of p. 988; the benefits, at the top of p. 989, were read on a zoom (p. 989, 0.04-0.31), which shows «حاملاً» with tanween. Zoomed p. 988, 0.84-0.90: the term is «أحيانا», with no tanween (the OCR read «أحياناً»)."
+  ]
+ },
+ "1448": {
+  "id": 1448,
+  "pages": [
+   991
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "يلتمسون",
+    "meaning": "يبحثون ."
+   },
+   {
+    "term": "أهل الذكر",
+    "meaning": "أصحاب الذكر ، والذكر يشمل الصلاة ، وقراءة القرآن ، والدعاء بخير الدارين ، وطلب العلم ، ونحو ذلك . وقال الحافظ في الفتح : الأشبه اختصاص ذلك بمجالس التسبيح والتكبير والتلاوة فحسب ."
+   },
+   {
+    "term": "تنادوا",
+    "meaning": "نادى بعضهم بعضاً ."
+   },
+   {
+    "term": "هلموا",
+    "meaning": "تعالوا ."
+   },
+   {
+    "term": "يحفونهم",
+    "meaning": "يطوفون ويدورون حولهم ."
+   },
+   {
+    "term": "يتعوذون",
+    "meaning": "يستجيرون ويحتمون ."
+   },
+   {
+    "term": "سيارة",
+    "meaning": "سياحين سائرين في الأرض ."
+   },
+   {
+    "term": "فضلاً",
+    "meaning": "أي زائدين على الحفظة ، فهم سيارة لا وظيفة لهم إلا قصد حلق الذكر ."
+   },
+   {
+    "term": "يتتبعون",
+    "meaning": "يبحثون ."
+   }
+  ],
+  "benefits": [
+   "فضل الذكر والذاكرين ، وفضل الاجتماع على ذلك ، وأن جليس الذاكرين يندرج معهم في جميع ما يتفضل عليهم ربهم إكراماً لهم وإن لم يشاركهم في أصل الذكر .",
+   "محبة الملائكة للذاكرين من بني آدم واعتناؤهم بهم .",
+   "أن السؤال قد يصدر ممن هو أعلم بالمسؤول عنه من المسؤول ، للتنويه بقدر المسؤول عنه ، وإعلان شرف منزلته ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "«وقال الحافظ في الفتح : …» follows the meaning of «أهل الذكر» and qualifies it; it is no word of the hadith, so it stays inside that meaning (the draft had made it a term). Zoomed p. 991, 0.53-0.58 («الحفظة») and 0.65-0.74 (the bullet before «أن السؤال»)."
+  ]
+ },
+ "1449": {
+  "id": 1449,
+  "pages": [
+   992
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "حفتهم",
+    "meaning": "أحاطت بهم ."
+   },
+   {
+    "term": "غشيتهم الرحمة",
+    "meaning": "نزلت عليهم آثارها من الفضل الإلهي ."
+   },
+   {
+    "term": "السكينة",
+    "meaning": "الطمأنينة وأصل السكينة الوقار ."
+   }
+  ],
+  "benefits": [
+   "فضل الذكر ، وبيان شرف الذاكرين عند الله تعالى ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": []
+ },
+ "1450": {
+  "id": 1450,
+  "pages": [
+   992
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "ثلاثة نفر",
+    "meaning": "ثلاثة رجال ."
+   },
+   {
+    "term": "فرجة",
+    "meaning": "مكاناً فارغاً ."
+   },
+   {
+    "term": "حلقة",
+    "meaning": "بإسكان اللام ، رجال جالسين مستديرين بين يديه ﷺ كالحلقة ، والحلقة كل مستدير خالي الوسط ."
+   },
+   {
+    "term": "فأدبر",
+    "meaning": "رجع وانصرف ."
+   },
+   {
+    "term": "أوى",
+    "meaning": "نزل في مكان الفرجة يستمع ذكر الله فأكرمه الله بفضيلة ذلك المجلس المبارك ."
+   },
+   {
+    "term": "فاستحيا",
+    "meaning": "أي امتنع من المزاحمة لما فيها من التضييق فجلس خلف الحلقة ."
+   },
+   {
+    "term": "فاستحيا الله منه",
+    "meaning": "المراد إكرام الله له وعدم إهانته ."
+   }
+  ],
+  "benefits": [
+   "استحباب الجلوس في مجالس العلم والجلوس في المكان الفارغ .",
+   "بيان فضيلة الحياء وعدم مضايقة الناس .",
+   "ذم الإعراض عن مجلس العلم بغير عذر ، وأن من أعرض عن ذلك فقد تعرض لسخط الله تعالى ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": []
+ },
+ "1451": {
+  "id": 1451,
+  "pages": [
+   993
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "تهمة لكم",
+    "meaning": "شكاً في صدقكم ."
+   },
+   {
+    "term": "يباهي",
+    "meaning": "يفاخر ."
+   }
+  ],
+  "benefits": [
+   "فضل مجالس الذكر ، وكرامة الذاكرين على الله تعالى ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The book prints «شكاً في صدقكم ، يباهي : يفاخر .» with a comma, not a full stop, before «يباهي», a word of the hadith followed by a colon: it is an item of its own, and the one before ends with « .» in place of the comma."
+  ]
+ },
+ "1452": {
+  "id": 1452,
+  "pages": [
+   994
+  ],
+  "see": null,
+  "meanings": [],
+  "benefits": [
+   "أن الاستكثار من هذا الذكر محبوب إلى الله تعالى ، وأنه ليس له حد لا يتجاوز عنه ، وحكمة تخصيص الصباح والمساء بالذكر ؛ ليكون البدء والختم بعمل ديني وطاعة فيكون كفارة لما يكون في باقي النهار ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The benefit ends with two dots on the scan («النهار ..»): a stray dot of the print, written as one full stop."
+  ]
+ },
+ "1453": {
+  "id": 1453,
+  "pages": [
+   995
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "ما لقيت",
+    "meaning": "أي شيء عظيم لقيته ."
+   },
+   {
+    "term": "أعوذ",
+    "meaning": "ألتجىء ."
+   },
+   {
+    "term": "كلمات الله",
+    "meaning": "كلام الله وأقضيته وشؤونه وقدرته .",
+    "in_text": "بِكَلِمَاتِ اللهِ"
+   },
+   {
+    "term": "التامات",
+    "meaning": "المنزهات عن كل نقص ."
+   }
+  ],
+  "benefits": [
+   "استحباب الاستعاذه بالله من سائر المؤذيات ، وحفظ الله لمن استعاذ به ."
+  ],
+  "shared_with": [],
+  "corrections": [
+   {
+    "part": "benefits.0",
+    "printed": "الاستعاذه",
+    "correction": "الاستعاذة",
+    "reason": "the masdar's final ة is printed as ه"
+   }
+  ],
+  "notes": [
+   "Zoomed on p. 995, 0.29–0.39: «ألتجىء» (hamza on the alif, dotless ى then ء), and «الاستعاذه» printed with ه.",
+   "The book prints «مالقيت» run together; written «ما لقيت» by the ما rule."
+  ]
+ },
+ "1454": {
+  "id": 1454,
+  "pages": [
+   995
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "بك أصبحنا",
+    "meaning": "بقدرتك دخلنا في الصباح ."
+   },
+   {
+    "term": "النشور",
+    "meaning": "الرجوع ."
+   }
+  ],
+  "benefits": [],
+  "shared_with": [],
+  "corrections": [],
+  "notes": []
+ },
+ "1455": {
+  "id": 1455,
+  "pages": [
+   996
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "فاطر",
+    "meaning": "خالق على غير مثال سبق ."
+   },
+   {
+    "term": "الغيب والشهادة",
+    "meaning": "ما غاب وما يشاهد فلا يغرب عن علمه شيء ."
+   },
+   {
+    "term": "مليكه",
+    "meaning": "مالكه ."
+   },
+   {
+    "term": "وشركه",
+    "meaning": "أي ما يدعو إليه من الإشراك بالله ."
+   }
+  ],
+  "benefits": [],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The commentary is only in the first crop (p. 996, 0.09–0.37): crops 2–6 run on through h. 1456–1458 (p. 996–997), so `next` cut this hadith's span too long; nothing of them is kept here.",
+   "The book prints «ماغاب» and «مايدعو» run together; written as two words by the ما rule."
+  ]
+ },
+ "1456": {
+  "id": 1456,
+  "pages": [
+   996
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "قال فيهن",
+    "meaning": "أي قال معهن ."
+   },
+   {
+    "term": "سوء الكبر",
+    "meaning": "المرض والهرم ."
+   }
+  ],
+  "benefits": [
+   "استحباب المواظبة على هذه الأذكار في الصباح والمساء وعند النوم واليقظة ، ليظل الإنسان حاضر الذهن مع حضرة ربه ، راجياً منه الحفظ والهداية والنجاة والسلامة من شر مؤذيات الدنيا والآخرة ، مقراً له بالربوبية ، معترفاً له بالألوهية ."
+  ],
+  "shared_with": [
+   1454,
+   1455
+  ],
+  "corrections": [],
+  "notes": []
+ },
+ "1457": {
+  "id": 1457,
+  "pages": [
+   997
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "المعوذتين",
+    "meaning": "قل أعوذ برب الفلق ، وقل أعوذ برب الناس ."
+   },
+   {
+    "term": "تكفيك",
+    "meaning": "أي من غيرها من الأذكار ، لتحصيل الثواب والوقاية من سائر المؤذيات ."
+   }
+  ],
+  "benefits": [
+   "استحباب قراءة سورة الإخلاص والمعوذتين في الصباح والمساء ، وقد كان النبي ﷺ يقرؤها إذا أخذ مضجعه ، ويمسح بها من جسمه جميع ما وصلت إليه يداه ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": []
+ },
+ "1458": {
+  "id": 1458,
+  "pages": [
+   997,
+   998
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "باسم الله",
+    "meaning": "أي أحتمي باسمه العزيز الذي يُحتمى به من كل سوء من جماد أو دابة أو جن أو شيطان أو حيوان عاقل أو غير عاقل ، فهو العليم بأحوال الكائنات ، القدير على تصريفها حيث يشاء فلا يقع منها شيء إلا بقدر أزلي ."
+   }
+  ],
+  "benefits": [
+   "تأكيد الإتيان بهذا الذكر ، ليتقي الإنسان بقدرة الله تعالى من جميع البأس والضرر .",
+   "الاعتماد على الله تعالى وحده في طلب النجاة والسلامة والعافية من جميع النوائب والمصائب والنوازل ، فإنه سبحانه هو الواقي والحافظ للإنسان ، وبقدرته يصرف كل أذى وبلاء ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The book prints «يُحتمى» with a damma on the ya; kept. The first benefit has no full stop before the next bullet; it ends with « .» as every item does."
+  ]
+ },
+ "1459": {
+  "id": 1459,
+  "pages": [
+   998
+  ],
+  "see": "انظر تخريج الحديث في باب آداب النوم رقم ١ / ١٤٤٧ .",
+  "meanings": [],
+  "benefits": [
+   "استحباب أن يقول المسلم هذه الكلمات قبل النوم ، تأسياً برسول الله ﷺ .",
+   "يندب أن يكون الإنسان المسلم مستحضراً للموت في كل حال ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The see sentence prints the number as a fraction, 1 over 1447 (hadith 1 of the chapter, no. 1447), written «١ / ١٤٤٧» as earlier entries do; the OCR ran «الحديثفي» and «آدابالنوم» together.",
+   "Zoomed on p. 998, 0.70–0.81: «تأسياً» has tanween (the OCR read «تأسي»); the OCR joined the two benefits, whose bullet follows ﷺ. The second benefit ends with a mark that looks like a comma (« حال ،»); written « .» as an item's end."
+  ]
+ },
+ "1460": {
+  "id": 1460,
+  "pages": [
+   999
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "أويتما إلى فراشكما",
+    "meaning": "اتجهتما إلى الفراش لإرادة النوم ."
+   },
+   {
+    "term": "مضاجعكما",
+    "meaning": "جمع مضجع وهو مكان الاضطجاع والرقود ، وجملة « أو أخذتما مضاجعكما » شك من الراوي ."
+   },
+   {
+    "term": "وفي رواية",
+    "meaning": "« التسبيح أربعاً وثلاثين » وفي رواية : « التكبير أربعاً وثلاثين » وفي رواية عند النسائي : « التحميد أربعاً وثلاثين » وفي رواية للطبراني والنسائي : « إحداهن أي التسبيح أو التحميد ، أو التكبير أربعاً وثلاثين » وهذه الزيادة ليجتمع من ثلاثتها مئة مرة ."
+   }
+  ],
+  "benefits": [
+   "الحث على ذكر الله تعالى بهذه الصيغ ، والمداومة على ذلك قبل النوم ، وفي حال الاضطجاع ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The OCR split «أويتما» as «أو يتما»; the scan prints one word.",
+   "Zoomed on p. 999, 0.29–0.41: a full stop follows «الراوي», then «وفي رواية :», a phrase of the hadith with a colon, so it starts an item of its own as the rules say; what follows is a paragraph on the narrations' wording rather than a gloss. Every «أربعاً» has tanween."
+  ]
+ },
+ "1461": {
+  "id": 1461,
+  "pages": [
+   999,
+   1000
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "بداخلة إزاره",
+    "meaning": "أي بالطرف الذي يلي الجسد منه ."
+   },
+   {
+    "term": "أمسكت نفسي",
+    "meaning": "كناية عن الموت ."
+   },
+   {
+    "term": "أرسلتها",
+    "meaning": "كناية عن الإبقاء في الدنيا ."
+   }
+  ],
+  "benefits": [
+   "استحباب نفض الفراش قبل الدخول فيه ، لتنظيفه مما وقع عليه من تراب أو أقذار أو حشرات مؤذية .",
+   "الحث على الدعاء الوارد في هذا الحديث ، لأن فيه التفويض التام لله والحصول على الهدوء النفسي والطمأنينة الفكرية مما قُدّر له ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "Zoomed on p. 1000, 0.10–0.20: «مما قُدّر له» with a damma on the qaf and a shadda on the dal (the OCR read «يما قدر»)."
+  ]
+ },
+ "1462": {
+  "id": 1462,
+  "pages": [
+   1000
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "بالمعوذات",
+    "meaning": "أي « قل هو الله أحد » والمعوذتين « قل أعوذ برب الفلق » و « قل أعوذ برب الناس » وأطلق على الثلاثة اسم المعوذات من باب التغليب ."
+   }
+  ],
+  "benefits": [
+   "يعلمنا النبي ﷺ في هذا الحديث بالقول والعمل ما نقوله ونفعله إذا أردنا النوم ، ولا ريب أن في ذلك اللجوء التام لله تعالى والنجاة من كل ضرر ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": []
+ },
+ "1463": {
+  "id": 1463,
+  "pages": [
+   1001
+  ],
+  "see": "انظر تخريج الحديث وشرحه في باب اليقين والتوكل رقم ٧ / ٨٠ .",
+  "meanings": [
+   {
+    "term": "أسلمت نفسي إليك",
+    "meaning": "جعلتها منقادة لحكمك ."
+   },
+   {
+    "term": "وجهت وجهي إليك",
+    "in_text": "ووَجَّهْتُ وَجْهِي إِلَيْكَ",
+    "meaning": "الوجه كناية عن الذات ، أي جعلت ذاتي ونفسي متجهة إليك وحدك ."
+   },
+   {
+    "term": "ألجأت ظهري إليك",
+    "meaning": "اعتمدت عليك في أموري كلها ."
+   },
+   {
+    "term": "رهبة ورغبة إليك",
+    "in_text": "رَغْبَةً ورَهْبَةً إِلَيْكَ",
+    "meaning": "أي خوفاً من عقابك وطمعاً في ثوابك ."
+   },
+   {
+    "term": "الفطرة",
+    "meaning": "دين التوحيد الخالي من أي شرك ."
+   }
+  ],
+  "benefits": [
+   "استحباب التوجه إلى النوم على طهارة ، والدعاء بهذا الدعاء ، الذي يظهر صدق العبودية والانقياد لله تعالى ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The see's number is printed as a stacked fraction, 7 over 80 (chapter 7, hadith 80); written «٧ / ٨٠» as elsewhere.",
+   "The benefits' heading is printed «أفاد الحديث : هنا :»; «هنا» belongs to the heading (as «وأفاد هنا»), so it is left out."
+  ]
+ },
+ "1464": {
+  "id": 1464,
+  "pages": [
+   1001
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "كفانا",
+    "in_text": "وَكَفَانَا",
+    "meaning": "من الكفاية ."
+   },
+   {
+    "term": "آوانا",
+    "meaning": "جعل لنا مسكناً نأوي إليه ."
+   },
+   {
+    "term": "لا كافي ولا مؤوي",
+    "in_text": "لاَ كَافِيَ لَهُ ولاَ مُؤْوِيَ",
+    "meaning": "أي لا راحم ولا عاطف عليه . وقيل : لا وطن له ولا سكن يأوي إليه ."
+   }
+  ],
+  "benefits": [
+   "استحباب الدعاء بهذا الدعاء قبل النوم ، وفيه تعداد العبد للنعم التي أنعم الله بها عليه ، والنظر إلى من جعلهم الله دونه في المظاهر الدنيوية ، ليعظم ما عنده ويزداد لله شكراً .",
+   "الكافي والمؤوي هو الله سبحانه ، فهو يكفي الناس رزقهم وييسر لهم المأوى ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "«وقيل : لا وطن له …» is a second explanation of «لا كافي ولا مؤوي», not a term: kept inside that meaning.",
+   "The book prints no full stop between the two benefits, only the bullet: the first ends with « .» per the item-end rule."
+  ]
+ },
+ "1465": {
+  "id": 1465,
+  "pages": [
+   1002
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "قني",
+    "meaning": "احفظني ."
+   }
+  ],
+  "benefits": [
+   "فضل هذا الدعاء ، وبيان خضوع النبي ﷺ لمولاه ، وأداؤه لحقه في دوام التذكر والإجلال .",
+   "تنبيه النبي ﷺ للأمة أن لا يأمنوا عذاب الله ، أو يتجاهلوا تقصيرهم نحوه ، أو يغفلوا عن الشيطان ووسوسته لهم بالشر ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The meaning is printed «قني . احفظني .»: the term is followed by a full stop instead of a colon; «قني» is the term, with no colon added.",
+   "The second crop shows only the next book's heading (كتاب الدعوات, باب فضل الدعاء): left out."
   ]
  }
 }

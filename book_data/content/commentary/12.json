@@ -1,4 +1,798 @@
 {
+ "1286": {
+  "id": 1286,
+  "pages": [
+   902
+  ],
+  "see": "تقدم تخريج الحديث برقم ٣ / ١٢٧٤ .",
+  "meanings": [
+   {
+    "term": "أفضل",
+    "meaning": "أكثر ثواباً ."
+   },
+   {
+    "term": "حج",
+    "meaning": "الحج القصد إلى معظم وهو شرعاً قصد بيت الله الحرام لأداء النسك ."
+   },
+   {
+    "term": "مبرور",
+    "meaning": "اسم مفعول من البر وهو الطاعة والمراد به الذي تخلص فيه النية ولم ترتكب فيه المعصية ."
+   }
+  ],
+  "benefits": [],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The cross-reference's number is printed as a fraction, ٣ over ١٢٧٤ (the OCR read «1»); written «٣ / ١٢٧٤» as earlier entries write such numbers.",
+   "The draft had «قصد» moved to the end of the last meaning (line order lost): it belongs after «شرعاً» in the meaning of «حج».",
+   "The book prints no benefits for this hadith."
+  ]
+ },
+ "1287": {
+  "id": 1287,
+  "pages": [
+   902
+  ],
+  "see": "انظر شرح الحديث في باب بر الوالدين رقم ١ / ٣١٥ .",
+  "meanings": [],
+  "benefits": [
+   "قال القرطبي : خص عليه الصلاة والسلام هذه الثلاثة بالذكر لأنها عنوان على ما سواها من الطاعات وأن من ضيع الصلاة المفروضة حتى خرج وقتها من غير عذر مع خفة مؤنتها وعظم فضلها فهو لما سواها أضيع ، ومن لم يبر والديه مع وفور حقهما عليه كان لغيرهما أقل براً ، ومن ترك جهاد الكفار مع شدة عداوتهم للدين كان لجهاد غيرهم من الفساق أترك ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "After the cross-reference (number printed as the fraction ١ over ٣١٥) the book prints one bulleted paragraph, «قال القرطبي : …», with no heading «أفاد الحديث». It is a bullet, so it is taken as the hadith's one benefit. The rules don't cover a bullet with no heading; h. 1047 kept an unbulleted unheaded paragraph after a cross-reference in `see` instead.",
+   "Zoomed: «عذر» (the OCR dropped it) is printed with the dotted middle letter faint, read as «عذر»; «حقهما» (the OCR's «حقها») shows the mim as in «لغيرهما» beside it; «لجهاد» (not «الجهاد») as printed.",
+   "The book prints no word meanings for this hadith."
+  ]
+ },
+ "1288": {
+  "id": 1288,
+  "pages": [
+   903
+  ],
+  "see": null,
+  "meanings": [],
+  "benefits": [
+   "يجب أن يحمل التفاضل بين الاعمال الواردة في الأحاديث بعد الإيمان بالله على اختلاف الاحوال واختلاف الازمان واختلاف الاشخاص ، فلربما كان الجهاد بالنسبة لشخص أو لزمان خاص أفضل من بر الوالدين ، ولربما كان العكس وهو الافضل أحياناً ، ولربما كان الجهاد أكثر ثواباً من الصلاة في حالات خاصة ، وبهذا يجمع بين الاحاديث التي ذكرت ترتيب الاعمال على نحو مختلف وقد كان الرسول ﷺ يجيب كل شخص بما هو أليق بحاله وأنفع لمعاشه ومعاده ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The book prints no word meanings for this hadith."
+  ]
+ },
+ "1289": {
+  "id": 1289,
+  "pages": [
+   903
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "لغدوة",
+    "meaning": "اسم المرة من الغدو وهو سير أول النهار ."
+   },
+   {
+    "term": "أو روحة",
+    "meaning": "اسم المرة من الرواح وهو السير آخر النهار من الزوال إلى الليل ."
+   },
+   {
+    "term": "سبيل الله",
+    "meaning": "نصر دين الله وإعلاء كلمته ."
+   }
+  ],
+  "benefits": [
+   "أن ما يعطاه المجاهد على جهاد ساعة من أول النهار أو ساعة من آخره من الثواب في الجنة خير له مما لو أعطي الدنيا كلها وما ذلك إلا لأن الدنيا دار فناء والآخرة دار بقاء ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The draft had joined «سبيل الله : …» to the meaning of «أو روحة» and lost its colon: split into its own item, as printed."
+  ]
+ },
+ "1290": {
+  "id": 1290,
+  "pages": [
+   904
+  ],
+  "see": "انظر الحديث في باب العزلة رقم ٢ / ٥٩٨ .",
+  "meanings": [],
+  "benefits": [
+   "فضل الجهاد في سبيل الله بالنفس والمال وقد سبق بيان المراد منه في هذا الباب ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The cross-reference is printed under «أفاد الحديث», after the bullet; «العزلة رقم» is printed run together («العزلةرقم»). The number is printed as a fraction, ٢ over ٥٩٨, written «٢ / ٥٩٨» as in the earlier entries; the bullet after it ends the sentence.",
+   "The benefit follows, introduced by «ويفيد هنا :»: taken as the heading, like «وأفاد هنا», and left out (as in h. 613)."
+  ]
+ },
+ "1291": {
+  "id": 1291,
+  "pages": [
+   904
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "رباط",
+    "meaning": "مصدر معناه ملازمة ثغور البلاد لدرء دخول العدو ."
+   },
+   {
+    "term": "سوط",
+    "meaning": "ما يضرب به من جلد أو غيره ."
+   },
+   {
+    "term": "والروحة والغدوة",
+    "meaning": "مر بيانها في الحديث ٤ / ١٢٨٩ .",
+    "in_text": "وَالرَّوْحَةُ يَرُوحُهَا الْعَبْدُ فِي سَبِيلِ اللهِ تَعالى أَوِ الْغَدْوَةُ"
+   }
+  ],
+  "benefits": [
+   "الحض على الرباط في سبيل الله تعالى والترغيب في الجهاد لإعلاء كلمة الله تعالى .",
+   "وأن قصر الزمان وضيق المكان في الآخرة خير من طول الزمان وسعة المكان في الدنيا ، وفي هذا تزهيد بالدنيا لفنائها وترغيب بالجهاد لعظيم ثوابه عند الله تعالى . قال القرطبي : إن الثواب الحاصل على مشية واحدة في الجهاد خير لصاحبها من الدنيا والآخرة وما فيها لو جمعت بحذافيرها ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The number in the last meaning is printed as a fraction, ٤ over ١٢٨٩, written «٤ / ١٢٨٩»; the OCR dropped it.",
+   "The OCR lost the bullet between the two benefits, before «وأن قصر الزمان».",
+   "The term «والروحة والغدوة» names two words of the hadith that aren't next to each other; in_text is the span from «والروحة» to «الغدوة»."
+  ]
+ },
+ "1292": {
+  "id": 1292,
+  "pages": [
+   905
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "أمن الفتان",
+    "meaning": "أي أمن من سؤال القبر وفتنة الملكان له ."
+   }
+  ],
+  "benefits": [
+   "أن ثواب عمل المرابط لا ينقطع بالموت ، وأن رزقه لا ينقطع أيضاً لأنه سيرزقه من الجنة كما ترزق الشهداء فهم عند ربهم يرزقون رزقاً الله أعلم به ، واستدل بعض العلماء بهذا الحديث أن المرابط في سبيل الله لا يسأل في قبره ، وإنما كان رباط يوم خيراً من صيام شهر وقيامه لأن نفع الرباط متعد إذ فيه حفظ الأديان والاوطان ونفع الصوم قاصر على صاحبه ."
+  ],
+  "shared_with": [],
+  "corrections": [
+   {
+    "part": "meanings.0.meaning",
+    "printed": "وفتنة الملكان",
+    "correction": "وفتنة الملكين",
+    "reason": "broken grammar: «الملكين» is genitive after «فتنة»"
+   }
+  ],
+  "notes": [
+   "Zoomed on p. 905, 0.20–0.39: «الملكان» is printed so."
+  ]
+ },
+ "1293": {
+  "id": 1293,
+  "pages": [
+   905
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "يختم على عمله",
+    "meaning": "ينقطع عمله بالموت فلا يزداد ثواباً ."
+   },
+   {
+    "term": "ينمي",
+    "meaning": "يبقى له ثواب عمله ورباطه ويزداد ."
+   }
+  ],
+  "benefits": [
+   "فضل الرباط في سبيل الله وما أعده الله له من دوام الأجر ووقاية سؤال القبر ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The crop stopped at «ينمي : يبقى»; the rest of the meanings and the benefit were read on a zoom of p. 905, 0.60–0.88."
+  ]
+ },
+ "1294": {
+  "id": 1294,
+  "pages": [
+   906
+  ],
+  "see": null,
+  "meanings": [],
+  "benefits": [
+   "قال البيهقي : القصد من هذا الحديث ونحوه بيان زيادة أجر المرابط على غيره ويختلف ذلك بحسب اختلاف حال الناس نية وإخلاصاً ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": []
+ },
+ "1295": {
+  "id": 1295,
+  "pages": [
+   906,
+   907
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "تضمن الله",
+    "meaning": "تكفل الله فضلاً منه وإحساناً ."
+   },
+   {
+    "term": "إيمان بي",
+    "meaning": "تصديق بوعدي ."
+   },
+   {
+    "term": "فهو",
+    "meaning": "أي الله تعالى ."
+   },
+   {
+    "term": "ضامن",
+    "meaning": "كفيل وملتزم ."
+   },
+   {
+    "term": "أشق",
+    "meaning": "أوقعهم في المشقة والعسر .",
+    "in_text": "يَشُقَّ"
+   },
+   {
+    "term": "سرية",
+    "meaning": "القطعة من الجيش يبلغ أقصاها أربع مائة رجل ."
+   },
+   {
+    "term": "سعة",
+    "meaning": "مالاً ."
+   },
+   {
+    "term": "فاحملهم",
+    "meaning": "فأجهزهم للحرب ."
+   },
+   {
+    "term": "لوددت",
+    "meaning": "تمنيت ."
+   }
+  ],
+  "benefits": [
+   "أن الإخلاص في الجهاد ينيل صاحبه إحدى الحسنيين إما الجنة أو الرجوع بالثواب الأخروي والغنيمة الدنيوية ، وأن الله يبقي الشهيد على هيئته التي قتل عليها ليكون معه شاهد فضيلته ببذل نفسه في طاعة ربه ، تفوح رائحة دمه مسكاً ينتشر في أهل المحشر إظهاراً لفضله .",
+   "وفي الحديث رحمة الرسول ﷺ بأصحابه وبيان عدم خروجه في كل سرية من السرايا .",
+   "المبالغة في بيان فضل الجهاد والقتال في سبيل الله تعالى ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The OCR lost the two bullets between the benefits and the ﷺ glyph after «الرسول».",
+   "The term «أشق» (read «أشتق» by the OCR) explains «يشق» of the hadith («لولا أن يشق على المسلمين»): in_text «يَشُقَّ».",
+   "Zoomed on p. 907, 0.13–0.19: between «والغنيمة» and «الدنيوية» the print has a small stray stroke, like an undotted «ب» («والغنيمـة ىالدنيوية»); taken as a print blemish and left out. Worth a look by the owner: if it is a «ب», the printed word is «بالدنيوية».",
+   "Zoomed on p. 907, 0.06–0.11: «فاحملهم» is printed without a hamza, «للحرب» with its lam."
+  ]
+ },
+ "1296": {
+  "id": 1296,
+  "pages": [
+   907
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "كلمه يدمي",
+    "meaning": "أي جرحه يسيل منه الدم .",
+    "in_text": "وكلمه يدمى"
+   }
+  ],
+  "benefits": [],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The draft ran on into the next hadith's first words («وعَنْ مُعَادٍ»): left out. The term's «يدمي» isn't the hadith's «يَدْمَى» (corrected from the print's «يَدْمِي» in content/hadith): `in_text` «كلمه يدمى». The book prints no benefits for this hadith."
+  ]
+ },
+ "1297": {
+  "id": 1297,
+  "pages": [
+   907
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "فواق ناقة",
+    "meaning": "أي قدر ما بين الحلبتين وهو كناية عن قليل الجهاد ."
+   },
+   {
+    "term": "نكب نكبة",
+    "meaning": "أصيب مصيبة ."
+   },
+   {
+    "term": "كأغزر",
+    "meaning": "أي تجيء أكثر مما كانت ."
+   },
+   {
+    "term": "الزعفران",
+    "meaning": "نبت أصفر اللون ."
+   }
+  ],
+  "benefits": [],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The draft joined «كأغزر» to the meaning before it (the OCR read its full stop as a colon) and had a Persian kaf in «نكب»: split and fixed on the crop. The second crop (p. 908, 0.07–0.09) shows only the page's top line. The book prints no benefits for this hadith."
+  ]
+ },
+ "1298": {
+  "id": 1298,
+  "pages": [
+   908
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "بشعب",
+    "meaning": "طريق في الجبل ."
+   },
+   {
+    "term": "عينة",
+    "meaning": "عين صغيرة عذبة : طيبة .",
+    "in_text": "عيينة"
+   },
+   {
+    "term": "اعتزلت الناس",
+    "meaning": "تركت الاختلاط بهم ."
+   },
+   {
+    "term": "مُقام",
+    "meaning": "قيام ."
+   }
+  ],
+  "benefits": [
+   "ما كان عليه الصحابة من الأدب مع رسول الله ﷺ فإن أحدهم كان لا يبيت في أمر حتى يعرض ذلك على النبي ﷺ .",
+   "وأن الجهاد أفضل من النافلة ، وحمل هذا جمهور العلماء على ما إذا هجم الكفار على بلاد المسلمين وخشي استيلاؤهم عليها ، وذلك لما في الجهاد من إنقاذ المسلمين . وهذا نفع متعد ونفع الصلاة قاصر على صاحبه .",
+   "وأما إذا لم ينته الأمر إلى هذه الضرورة فالصلاة أفضل العبادات البدنية عند جمهور العلماء ، وعلى كل ينبغي حمل الأفضلية على حالات خاصة وظروف خاصة .",
+   "زيادة الترغيب في الجهاد في سبيل الله تعالى ."
+  ],
+  "shared_with": [],
+  "corrections": [
+   {
+    "part": "meanings.1.term",
+    "printed": "عينة",
+    "correction": "عيينة",
+    "reason": "a ya dropped: the hadith's word is «عُيَيْنَةٌ», the diminutive the meaning «عين صغيرة» explains"
+   }
+  ],
+  "notes": [
+   "The term is printed «عينة» (zoomed on p. 908, 0.55–0.60): kept, with a correction to the hadith's «عيينة», and `in_text` «عيينة». The OCR read it «عيينة» and joined «اعتزلت الناس» to the meaning before it: split. «مُقام» is printed with a damma. The draft joined the four bullets into one benefit and dropped both ﷺ glyphs: split per bullet and the glyphs restored. The last benefit has no printed full stop (zoomed on p. 908, 0.76–0.86): « .» added as the item end."
+  ]
+ },
+ "1299": {
+  "id": 1299,
+  "pages": [
+   909
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "ما يعدل الجهاد",
+    "meaning": "أي ما يساويه في الثواب ؟ ."
+   },
+   {
+    "term": "مثل المجاهد",
+    "meaning": "أي صفته العظيمة ."
+   },
+   {
+    "term": "القانت",
+    "meaning": "المطيع القائم يقرأ آيات الله ."
+   },
+   {
+    "term": "لا يفتر",
+    "meaning": "لا يكف ."
+   },
+   {
+    "term": "القائم",
+    "meaning": "الذي يقوم الليل مصلياً ."
+   }
+  ],
+  "benefits": [
+   "تفضيل الجهاد على باقي العبادات ، وذلك حين يكون الجهاد متعيناً لحفظ الدين والدنيا ونشر الإسلام والدعوة إليه ، لما في ذلك من النفع العام ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The first meaning ends with the book's «؟» followed by its full stop («في الثواب ؟ .»). «الليل» is printed with the two lams fused, as this font does (zoomed on p. 909, 0.53–0.57). «لايفتر : لايكف» written as two words each, by the «لا» rule."
+  ]
+ },
+ "1300": {
+  "id": 1300,
+  "pages": [
+   909,
+   910
+  ],
+  "see": "وانظر الحديث في باب استحباب العزلة رقم ٥ / ٦٠١ .",
+  "meanings": [
+   {
+    "term": "معاش",
+    "meaning": "ما يعيش به الناس من الرزق ."
+   },
+   {
+    "term": "رجل",
+    "meaning": "أي معاش رجل ."
+   },
+   {
+    "term": "عنان فرسه",
+    "meaning": "لجامها ."
+   },
+   {
+    "term": "يطير",
+    "meaning": "أي يسرع ."
+   },
+   {
+    "term": "متنه",
+    "meaning": "ظهره ."
+   },
+   {
+    "term": "هيعة",
+    "meaning": "صوتاً يدعو للحرب ."
+   },
+   {
+    "term": "فزعة",
+    "meaning": "صيحة تدعو للحرب ."
+   },
+   {
+    "term": "يبتغي",
+    "meaning": "يطلب ."
+   },
+   {
+    "term": "مظانه",
+    "meaning": "أي المكان الذي يظن وجوده فيه وهو مكان المعركة ."
+   },
+   {
+    "term": "شعفة من هذه الشعف",
+    "meaning": "أي في أعلى جبل من هذه الجبال ."
+   },
+   {
+    "term": "اليقين",
+    "meaning": "الموت ."
+   }
+  ],
+  "benefits": [
+   "تفضيل الجهاد والموت في سبيل الله والاستعداد الدائم له .",
+   "الانقطاع للعبادة بعيداً عن الناس يؤدي حق الله تعالى وحق العباد وذلك عند فساد الناس ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The source note is at the foot of p. 909, the commentary on p. 910: pages [909, 910]. The OCR scrambled the meanings («يطير», «متنه», «هيعة», «فزعة», «اليقين» run together, «الجامها» for «لجامها»): rebuilt on the crop. The crop stopped a line short; the last benefit's end was read on a zoom of p. 910, 0.31–0.44: «… وذلك عند فساد الناس ، وانظر الحديث في باب استحباب العزلة رقم ٥/٦٠١ .». The cross-reference is moved to `see`, as earlier entries do (07.json), and the benefit ends with « .» where the book prints «،» before it. The number is printed as a fraction, ٥ over ٦٠١."
+  ]
+ },
+ "1301": {
+  "id": 1301,
+  "pages": [
+   910
+  ],
+  "see": null,
+  "meanings": [],
+  "benefits": [
+   "عظيم ما أعد الله للمجاهدين من جزيل الثواب ورفيع المقامات في الجنة ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The crop cut off the benefit's last words «في الجنة .»: read on a zoom of p. 910, 0.57–0.66. The book prints no word meanings for this hadith."
+  ]
+ },
+ "1302": {
+  "id": 1302,
+  "pages": [
+   911
+  ],
+  "see": null,
+  "meanings": [],
+  "benefits": [
+   "أن دخول الجنة بالإيمان والتفاضل فيها بالأعمال ، والحديث يدل على عظم رفعة المجاهد ، وفي الجنة درجات لا تحصى ومنازل لا تعد وللمجاهد مائة درجة منها ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": []
+ },
+ "1303": {
+  "id": 1303,
+  "pages": [
+   911
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "أبواب الجنة تحت ظلال السيوف",
+    "meaning": "أي أن الضارب بالسيف في سبيل الله يدخله الله الجنة بذلك ."
+   },
+   {
+    "term": "رث الهيئة",
+    "meaning": "بالي الثياب ."
+   },
+   {
+    "term": "جفن سيفه",
+    "meaning": "غلافه وغمده ."
+   }
+  ],
+  "benefits": [
+   "الحض على الجهاد والإخبار بالثواب عليه واستعمال السيوف واجتماعها حتى تكون كالمظلة فوق هام العدو ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": []
+ },
+ "1304": {
+  "id": 1304,
+  "pages": [
+   912
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "اغبرت",
+    "meaning": "أصلبها غبار ."
+   }
+  ],
+  "benefits": [
+   "البشارة للمجاهد بالنجاة من النار ، وإن همّ سبيل الله فعمل على كل طاعة فله البشرى بذلك ."
+  ],
+  "shared_with": [],
+  "corrections": [
+   {
+    "part": "meanings.0.meaning",
+    "printed": "أصلبها",
+    "correction": "أصابها",
+    "reason": "«أصلبها» isn't a word here: the meaning of «اغبرت» is that dust reached (أصاب) the feet"
+   }
+  ],
+  "notes": [
+   "This hadith's crops stopped at the source note; its commentary was read on a zoom of p. 912, 0.06–0.18.",
+   "«أصلبها» zoomed at 1600 dpi: the tall stroke after the sad joins the ba at the baseline, so it reads lam, as the OCR read it; corrected to «أصابها». If the join is only ink, the print is «أصابها» and the correction is moot.",
+   "«همّ» zoomed: printed with a shadda, «وإن همّ سبيل الله»; kept as printed."
+  ]
+ },
+ "1305": {
+  "id": 1305,
+  "pages": [
+   912
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "لا يلج",
+    "meaning": "لا يدخل ."
+   },
+   {
+    "term": "حتى يعود اللبن في الضرع",
+    "meaning": "الضرع للدابة كالثدي للمرأة والجملة كناية عن الاستحالة إذ من المستحيل أن يعود اللبن في الضرع أبداً ."
+   }
+  ],
+  "benefits": [
+   "البشارة بالنجاة من النار على التأبيد ، لمن اتصف بما ذكر الحديث وهذا لمن استقامت عقيدته وصحت نيته ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "Its crops ran on past its commentary, through h. 1306 and 1307 to h. 1308's source note (p. 913); only the commentary after its own source note on p. 912 is kept."
+  ]
+ },
+ "1306": {
+  "id": 1306,
+  "pages": [
+   912
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "خشية الله",
+    "meaning": "الخوف من جلاله وعظمته ."
+   }
+  ],
+  "benefits": [
+   "فضل البكاء من خشية الله والحراسة في سبيل الله لما فيها من صدق الإيمان وكمال المراقبة ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": []
+ },
+ "1307": {
+  "id": 1307,
+  "pages": [
+   913
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "جهز غازياً",
+    "meaning": "أعدّ للمجاهد ما يحتاج إليه من أدوات القتال ونفقاته ."
+   },
+   {
+    "term": "خلف",
+    "meaning": "كان له خليفة في رعاية أهله ونفقتهم ."
+   }
+  ],
+  "benefits": [
+   "أن من أعان غازياً في سلامة أو رعاية أهله كان له مثل أجر الغازي ، وأن من أعان مؤمناً على عمل خير كان له مثل أجره .",
+   "تكافل المسلمين بعضهم بعضاً بالتعاون والتناصر ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "Two benefits: the book prints a bullet before «تكافل المسلمين», which the OCR lost.",
+   "«في سلامة» zoomed (p. 913): printed «ســلامة» with a stretched sin and a stray dot above the stretch; kept as printed. It may stand for «لأمة» (armour), but the print isn't plainly wrong, so no correction.",
+   "The book prints a shadda on «أعدّ»."
+  ]
+ },
+ "1308": {
+  "id": 1308,
+  "pages": [
+   913
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "فسطاط",
+    "meaning": "بيت من الشعر يستظل به الغازي ."
+   },
+   {
+    "term": "منحة خادم",
+    "in_text": "وَمَنِيحَةُ خَادِمٍ",
+    "meaning": "منع الغازي خادماً ليخدمه ."
+   },
+   {
+    "term": "طروقة فحل",
+    "meaning": "أي منح الغازي ناقة بلغت سناً بطرقها به الفحل ، ليستعين بها في الجهاد ."
+   },
+   {
+    "term": "فحل",
+    "meaning": "جمل قوي ."
+   }
+  ],
+  "benefits": [
+   "الترغيب في إعانة الغزاة بما يتقوون به على القتال من أسباب الراحة والقوة والنفقة ."
+  ],
+  "shared_with": [],
+  "corrections": [
+   {
+    "part": "meanings.1.meaning",
+    "printed": "منع الغازي",
+    "correction": "منح الغازي",
+    "reason": "a dotted letter misprinted: «منحة» is explained by «منح», as in the next meaning («أي منح الغازي»); «منع» (to withhold) reverses the sense"
+   },
+   {
+    "part": "meanings.2.meaning",
+    "printed": "بطرقها",
+    "correction": "يطرقها",
+    "reason": "one dot printed under the first letter: «بطرقها» isn't a word here; the verb is «يطرقها»"
+   }
+  ],
+  "notes": [
+   "Zoomed on p. 913, 0.72–0.75: the print has «بطرقها» with one dot below (corrected to «يطرقها»); the first word of the second line is «منع» with a final ع, against «منح» later in the same line (corrected). The OCR's «فعل» is «فحل» on the scan; «سناً» kept (the font draws an initial س as a loop)."
+  ]
+ },
+ "1309": {
+  "id": 1309,
+  "pages": [
+   914
+  ],
+  "see": null,
+  "meanings": [],
+  "benefits": [
+   "تعاون المسلمين فيما بينهم في إعداد وسائل القتال .",
+   "جواز أمر الإمام من تجهز للغزو ثم منعه عذر أن يعطي جهازه لمن طلب الجهاد وليس عنده ما يجاهد به ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": []
+ },
+ "1310": {
+  "id": 1310,
+  "pages": [
+   914
+  ],
+  "see": null,
+  "meanings": [],
+  "benefits": [
+   "أنه إذا لم يكن هناك حاجة للنفير العام كان من الواجب أن ينفر بعض المسلمين للجهاد ، ويقيم في الأوطان بعضهم للانتاج وتقديم ما يحتاج إليه الوطن من السلاح وغيره ورعاية أمر المجاهدين والأجر بينهم سواء ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": []
+ },
+ "1311": {
+  "id": 1311,
+  "pages": [
+   915
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "رجل",
+    "meaning": "قيل هو أصرم بن عبد الأشهل وقد غير النبي اسمه وسماه زرعة ."
+   },
+   {
+    "term": "مقنع بالحديد",
+    "meaning": "مغطى بالسلاح ."
+   }
+  ],
+  "benefits": [
+   "أن الأعمال الصالحة لا يعتد بها إلا بعد الإسلام وأن الإسلام يجب ما كان قبله من الأعمال .",
+   "فضل الشهادة في سبيل الله وكبير أجرها عند الله تعالى ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": []
+ },
+ "1312": {
+  "id": 1312,
+  "pages": [
+   915
+  ],
+  "see": null,
+  "meanings": [],
+  "benefits": [
+   "فضل الشهادة والترغيب في الجهاد ، وفي هذا ما فيه من بواعث الحب للتضحية في سبيل الله ، وكيف ينال عز الدنيا وسعادة الآخرة بغير تضحية ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": []
+ },
+ "1313": {
+  "id": 1313,
+  "pages": [
+   916
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "إلا الدين",
+    "meaning": "فإنه لا يكفر عن الشهيد لأنه يتعين فيه حق العباد ."
+   }
+  ],
+  "benefits": [
+   "أن القتل في سبيل الله تعالى يكفر الذنوب ولكن بالشروط المذكورة في الحديث الذي بعد هذا إلا الدّين ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "Zoomed on p. 916, 0.09–0.21: the benefit's last word is printed «الدّين» with a shadda (kept); the term «إلا الدين» is printed bare. The crop on p. 915 shows only the matn's last line, so the commentary is on p. 916 alone."
+  ]
+ },
+ "1314": {
+  "id": 1314,
+  "pages": [
+   916
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "ارأيت",
+    "meaning": "أخبرني ."
+   },
+   {
+    "term": "خطاياي",
+    "meaning": "ذنوبي ."
+   },
+   {
+    "term": "محتسب",
+    "meaning": "طالب ثواب الله ."
+   },
+   {
+    "term": "كيف قلت",
+    "meaning": "استعاد سؤاله ليعيد جوابه مقيداً بما ياتي مبالغة في عظم أمر الدين ."
+   }
+  ],
+  "benefits": [
+   "أن للمجاهد فضيلة عظيمة وهي تكفير خطاياه كلها إلا حقوق الآدميين وأن هذا التكفير مشروط بما ذكر في الحديث من الصبر والاحتساب والإقبال على الجهاد وترك الفرار ، وأن الاعمال لا تنفع بغير إخلاص .",
+   "قال القرطبي : وكون الديون لا تكفر محمول على من امتنع من الأداء مع تمكنه منه ، وأما إذا قصد الوفاء ولم يجد له سبيلاً فالمرجو من كرم الله أن يرضي عنه خصومه كما جاء في بعض الاحاديث ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The book prints no full stop between «محتسب : طالب ثواب الله» and «كيف قلت :», which are the hadith's words: a new item starts there and the one before ends with « .».",
+   "The book prints a bullet before «قال القرطبي», so it is a benefit of its own.",
+   "Zoomed: the book prints «ارأيت» (no hamza on the first alif) and «ياتي» (no hamza)."
+  ]
+ },
  "1315": {
   "id": 1315,
   "pages": [
@@ -14,6 +808,1810 @@
   "notes": [
    "No word meanings printed.",
    "The crops ran past the next hadith's start: h. 1316 begins on p. 917 right after this benefit, so crops 2–4 (p. 917, 0.41–0.93, and p. 918, 0.08–0.11) show only h. 1316's matn, Riyad's own note on «القرن», and h. 1316's source note. None of it is h. 1315's; the commentary tool seems to have missed h. 1316's start on p. 917."
+  ]
+ },
+ "1316": {
+  "id": 1316,
+  "pages": [
+   918
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "لا يقدمن أحد منكم بشيء",
+    "meaning": "هذا نهي عن عمل أي شيء قبل أمر رسول الله ﷺ به وإذنه .",
+    "in_text": "لاَ يَقْدَمَنَّ أَحَدٌ مِنْكُمْ إِلَى شَيْءٍ"
+   },
+   {
+    "term": "حتى أكون دونه",
+    "meaning": "حتى أكون أنا أقرب منه إليه .",
+    "in_text": "حَتَّى أَكُونَ أَنَا دُونَهُ"
+   },
+   {
+    "term": "بخ . بخ",
+    "meaning": "كلمة تدل على المدح والرضا بالشيء وتكور للمبالغة ."
+   },
+   {
+    "term": "الجعبة",
+    "meaning": "كنانة النشاب وهي كيس من جلد ."
+   },
+   {
+    "term": "النشّاب",
+    "meaning": "النبل والواحدة نشّابة ."
+   }
+  ],
+  "benefits": [
+   "الترغيب في الجهاد واستثارة همم المقاتلين بذكر أوصاف الجنة .",
+   "ما يفعله الإيمان في عزائم المؤمنين من حب النضحية والإقدام على الشهادة واستعجال الموت حباً في الأجر والثواب ."
+  ],
+  "shared_with": [],
+  "corrections": [
+   {
+    "part": "meanings.2.term",
+    "printed": "بخ . بخ",
+    "correction": "بخ بخ",
+    "reason": "a stray full stop between the two words of the hadith's «بخ بخ»"
+   },
+   {
+    "part": "meanings.2.meaning",
+    "printed": "وتكور",
+    "correction": "وتكرر",
+    "reason": "«وتكور» doesn't fit: the word is repeated for emphasis («تكرر»)"
+   },
+   {
+    "part": "benefits.1",
+    "printed": "النضحية",
+    "correction": "التضحية",
+    "reason": "a dot misprinted: «النضحية» isn't a word"
+   }
+  ],
+  "notes": [
+   "The draft had put the meanings in the source note and «see»: the book prints «لغة الحديث» with these five items after the source note; «see» is null.",
+   "The p. 917 crop shows only the end of the matn.",
+   "The book's terms «لا يقدمن أحد منكم بشيء» and «حتى أكون دونه» differ from the hadith's text («لاَ يَقْدَمَنَّ أَحَدٌ مِنْكُمْ إِلَى شَيْءٍ», «حَتَّى أَكُونَ أَنَا دُونَهُ»): in_text gives the hadith's words.",
+   "Zoomed: «لايقدمن» is printed run together (written «لا يقدمن»); a single dot is printed between «بخ» and «بخ»; «وتكور» is printed with a waw; «النضحية» with one dot above; «همم»; the shadda on «النشّاب» and «نشّابة» is printed (the first «النشاب», in the meaning of «الجعبة», has none)."
+  ]
+ },
+ "1317": {
+  "id": 1317,
+  "pages": [
+   919
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "ناس",
+    "meaning": "جماعة من أهل نجد عليهم أبو براء بن ملاعب الأسنة ."
+   },
+   {
+    "term": "خالي حرام",
+    "meaning": "هو حرام بن ملحان وهو خال أنس ."
+   },
+   {
+    "term": "الصفة",
+    "meaning": "مصطبة مظللة في مؤخرة المسجد يأوي إليها الفقراء ."
+   },
+   {
+    "term": "فعرضوا لهم",
+    "meaning": "أي عرض لهم عدو الله عامر بن الطفيل واستصرخ عليهم قبائل من عصية وسليم ورعل فقتلوهم ."
+   },
+   {
+    "term": "رضينا عنك",
+    "meaning": "أي بما أمرتنا ."
+   },
+   {
+    "term": "ورضيت عنا",
+    "meaning": "بطاعتك والتوفيق لما يرضي الله ورسوله ."
+   },
+   {
+    "term": "أنفذه",
+    "meaning": "أي نفذ منه الرمح ."
+   }
+  ],
+  "benefits": [
+   "إقبال الصحابة على قراءة القرآن وطلب العلم واستجابتهم لرسول الله ﷺ فيما يأمرهم به ويرسلهم إليه مهما كلفهم ذلك من مخاطر ، ورضاهم بما كتب عليهم من القضاء والقدر ، وتكريم الله لهم بتسخير الوحي للإخبار عنهم .",
+   "جواز وضع الطعام والشراب في المسجد إذا كان يأوي إليه الفقراء ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The commentary is all on p. 919: the p. 918 crop shows only the end of the matn and the source note.",
+   "Zoomed: «مظللة», «في» (its dots are faint at one zoom, clear at another), «عامر»."
+  ]
+ },
+ "1318": {
+  "id": 1318,
+  "pages": [
+   920
+  ],
+  "see": "انظر شرح الحديث في باب المجاهدة رقم ١٥ / ١٠٩ .",
+  "meanings": [],
+  "benefits": [],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The book prints the number as a fraction, ١٥ over ١٠٩ (number in the chapter over number in the book), written «١٥ / ١٠٩» as in earlier entries. No meanings or benefits are printed here."
+  ]
+ },
+ "1319": {
+  "id": 1319,
+  "pages": [
+   920
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "رأيت",
+    "meaning": "أي في المنام ."
+   },
+   {
+    "term": "رجلين",
+    "meaning": "أي ملكين على صورة رجلين وهما جبريل وميكاليل ."
+   }
+  ],
+  "benefits": [
+   "بيان فضل الشهداء وعظيم ما أعد الله لهم في دار كرامته وأن رؤيا الأنبياء حق وأن الملائكة قادرون على التشكل بالأشكال البشرية ."
+  ],
+  "shared_with": [],
+  "corrections": [
+   {
+    "part": "meanings.1.meaning",
+    "printed": "وميكاليل",
+    "correction": "وميكائيل",
+    "reason": "the angel's name misspelled"
+   }
+  ],
+  "notes": [
+   "Zoomed: «وهماجبريل» is printed with no space (written «وهما جبريل»); «وميكاليل» is printed with a lam after the alif."
+  ]
+ },
+ "1320": {
+  "id": 1320,
+  "pages": [
+   921
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "الفردوس",
+    "meaning": "البستان الذي يجمع كل شيء والمراد به أنه محل مخصوص في الجنة وهو أوسط الجنة أو أعلاها كما جاء في البخاري ، ومعنى أوسط الجنة أي خيارها فيكون بمعنى أعلاها ."
+   }
+  ],
+  "benefits": [
+   "قال الخطابي : لما أقرها الرسول ﷺ على الاجتهاد في البكاء دل ذلك على جوازه ، وقيل : كان هذا قبل تحريم النوح على الميت .",
+   "أن الجنة جنان ومنازل وأن الشهداء في أعلاها ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The draft lost the ﷺ after «الرسول» and the bullet before «أن الجنة جنان»; the book prints no full stop before that bullet, so the first benefit ends with « .» by the convention.",
+   "The crop of p. 920 shows only the matn's last lines; the commentary is all on p. 921."
+  ]
+ },
+ "1321": {
+  "id": 1321,
+  "pages": [
+   921
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "مثل به",
+    "meaning": "شوهت معالم خلقته وذلك يوم أحد حينما استشهد ."
+   }
+  ],
+  "benefits": [
+   "تشريف الشهداء فملائكة الرحمن تغشاهم بأجنحتها تشريفاً وتكريماً ، وبيان فضل عبد الله أبي جابر رضي الله عنهما ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The last word was zoomed on (p. 921, 0.55–0.58): the bold face writes «هما» with the mim folded into the ha, as it does elsewhere, so it reads like «عنها»; the draft's «عنها» is taken as «عنهما» (Abdullah and his son Jabir). Worth a look if in doubt."
+  ]
+ },
+ "1322": {
+  "id": 1322,
+  "pages": [
+   921
+  ],
+  "see": "انظر شرح الحديث في باب الصدق رقم ٤ / ٥٧ .",
+  "meanings": [],
+  "benefits": [],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The draft's `see` lost the number, printed as a fraction, ٤ over ٥٧: written «٤ / ٥٧» as earlier entries do. No meanings or benefits are printed."
+  ]
+ },
+ "1323": {
+  "id": 1323,
+  "pages": [
+   922
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "طلب",
+    "meaning": "سأل ."
+   },
+   {
+    "term": "أعطيها",
+    "meaning": "أي أعطي ثوابها ."
+   }
+  ],
+  "benefits": [
+   "أن الإنسان يثاب على نيته وحسن قصده وإن لم يبلغ فعل ما أراده .",
+   "حث المسلمين على الشجاعة والفداء مع الصدق والإخلاص ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The draft joined the two benefits, losing the bullet before «حث»; the book prints no full stop before it, so the first ends with « .» by the convention.",
+   "The crop of p. 921 shows only the matn; the commentary is all on p. 922."
+  ]
+ },
+ "1324": {
+  "id": 1324,
+  "pages": [
+   922
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "مسُ القتل",
+    "meaning": "ألمه ."
+   },
+   {
+    "term": "القرصة",
+    "meaning": "عضة نحو النملة ، وأصل القرص الأخذ بأطراف الأصابع ."
+   }
+  ],
+  "benefits": [
+   "عناية الله تعالى بالشهيد حيث يخفف عنه آلامه فتزول سريعاً ولا يعقبها علة ولا سقم ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "Zoomed on p. 922, 0.42–0.445: the book prints a damma (no shadda) on «مسُ», kept; «ألمه» is printed with the mim folded under the lam, as the bold face does; «عضة نحو النملة» confirmed."
+  ]
+ },
+ "1325": {
+  "id": 1325,
+  "pages": [
+   922,
+   923
+  ],
+  "see": "وانظر الحديث في باب الصبر رقم ٢٩ / ٥٣ .",
+  "meanings": [
+   {
+    "term": "مالت الشمس",
+    "meaning": "زالت عن كبد السماء نحو الغروب ."
+   },
+   {
+    "term": "العافية",
+    "meaning": "السلامة من المحن ."
+   }
+  ],
+  "benefits": [
+   "استحباب بدء القتال بعد زاول الشمس تفاؤلاً بانتقال الحال من الكرب إلى الفرج .",
+   "النهي عن ملاقاة العدو لما فيه من الاعتماد على قوة النفس والرغبة في القتال والركون إلى القوة وذلك سبب الفشل .",
+   "وجوب التصبر عند لقاء العدو إذا لم يكن من لقائه بد والاستعانة عليه بالله فان النصر بيده يعطيه من يشاء ."
+  ],
+  "shared_with": [],
+  "corrections": [
+   {
+    "part": "benefits.0",
+    "printed": "بعد زاول الشمس",
+    "correction": "بعد زوال الشمس",
+    "reason": "letters transposed: «زاول» isn't the word; the sense is the sun's passing the meridian («مالت الشمس : زالت»)"
+   }
+  ],
+  "notes": [
+   "The cross-reference printed after the last benefit («وانظر الحديث في باب الصبر رقم ٢٩ / ٥٣ .») is moved to `see`, as earlier entries do; its number is printed as a fraction, ٢٩ over ٥٣.",
+   "The draft joined the three benefits (bullets lost; no full stops printed before them), dropped «سبب» from «وذلك سبب الفشل», and kept the kashida of «عنــــد» (written plain)."
+  ]
+ },
+ "1326": {
+  "id": 1326,
+  "pages": [
+   923
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "ثنتان",
+    "meaning": "دعوتان ."
+   },
+   {
+    "term": "النداء",
+    "meaning": "الأذان ."
+   },
+   {
+    "term": "البأس",
+    "meaning": "اشتداد الحرب ."
+   },
+   {
+    "term": "يلحم بعضهم بعضاً",
+    "meaning": "أي يقتربون ويلتصق لحم بعضهم ببعض ."
+   }
+  ],
+  "benefits": [
+   "استحباب الدعاء في هذين الوقتين لما لهما من فضيلة الإجابة ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": []
+ },
+ "1327": {
+  "id": 1327,
+  "pages": [
+   923
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "عضدي",
+    "meaning": "أي بك قوتي ، والعضد من المرفق إلى الكتف ."
+   },
+   {
+    "term": "أحول",
+    "meaning": "أقوى وأنتقل من مكان إلى مكان ومن حال إلى حال ."
+   },
+   {
+    "term": "أصول",
+    "meaning": "أي أثب على العدو وأنتصر عليه ."
+   }
+  ],
+  "benefits": [
+   "التوجيه إلى كمال الاعتماد على الله في أوقات الحروب والشدائد وهذا لا ينافي إعداد العدة وتعاطي الأسباب كاملة فإن ذلك بما هو مأمور به ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "Zoomed on «قوتي» (the OCR read «قوني»): two dots above, «قوتي». Zoomed on «بما هو مأمور به»: printed «بما» (one dot below), kept as printed."
+  ]
+ },
+ "1328": {
+  "id": 1328,
+  "pages": [
+   924
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "نجعلك",
+    "meaning": "أي نجعل حكمك وأمرك ."
+   },
+   {
+    "term": "نحورهم",
+    "meaning": "صدورهم ."
+   },
+   {
+    "term": "نعوذ",
+    "meaning": "نعتصم ."
+   }
+  ],
+  "benefits": [
+   "التحصن بأسماء الله تعالى واللوذ بها والالتجاء إليه فيما ينزل بالإنسان مما يشفق منه ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The book prints no full stop after «صدورهم» (end of a line, «نعوذ :» starts the next); «نعوذ» is the hadith's word, so it starts an item of its own and «صدورهم» ends with « .»."
+  ]
+ },
+ "1329": {
+  "id": 1329,
+  "pages": [
+   924
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "معقود",
+    "meaning": "مربوط ."
+   },
+   {
+    "term": "نواصيها",
+    "meaning": "جمع ناصية وهي الشعر المسترسل على الجبهة ."
+   }
+  ],
+  "benefits": [
+   "استحباب اقتناء الخيل وإعدادها والخير إنما يكون فيها إذا ما استعملت في الجهاد ، وقد كانت يومئذ من أعظم وسائل القتال وهي لم ينقطع نفعها حتى في إبّان تقدم وسائل القتال ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The tool gave this hadith the crop of h. 1330 (p. 924, 0.70–0.92) and the draft its text; this hadith's own commentary is on p. 924, about 0.50–0.68, transcribed from zooms of it. The pages were [924, 925] in the draft; the commentary is all on p. 924.",
+   "The book prints no full stop after «الجبهة» (end of the line, the benefits' heading follows); « .» added as every item ends.",
+   "«إبّان» keeps the printed shadda."
+  ]
+ },
+ "1330": {
+  "id": 1330,
+  "pages": [
+   924
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "الأجر",
+    "meaning": "أي الثواب المترتب على ربطها وهو خير آجل ."
+   },
+   {
+    "term": "والمغنم",
+    "meaning": "وهو المال الذي يكتسبه من مال الكفرة وهو خير عاجل ."
+   }
+  ],
+  "benefits": [],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The book prints a bullet before «الأجر» under «لغة الحديث» (left out, as bullets are).",
+   "The book prints no full stop before «والمغنم :»; it is the hadith's word, so it starts an item of its own and «آجل» ends with « .».",
+   "No benefits: the commentary ends with the meanings, and p. 925 starts with h. 1331."
+  ]
+ },
+ "1331": {
+  "id": 1331,
+  "pages": [
+   925
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "احتبس",
+    "meaning": "أي حبس وأعد فرساً للجهاد ."
+   },
+   {
+    "term": "بوعده",
+    "meaning": "أي الثواب المرتب على ذلك ."
+   },
+   {
+    "term": "وروثه في ميزانه",
+    "in_text": "وَرَوْثَهُ وَبَوْلَهُ فِي مِيزَانِهِ",
+    "meaning": "أي حسنات تكون في ميزانه يوم القيامة ."
+   }
+  ],
+  "benefits": [
+   "الترغيب في إعداد الخيل في سبيل الله وأن ما ينفقه الإنسان عليها يكون حسنات له ، وما يخرج منها يؤجر عليه ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "Zoomed on «الثواب المرتب»: printed «المرتب», not «المترتب» as in h. 1330."
+  ]
+ },
+ "1332": {
+  "id": 1332,
+  "pages": [
+   925
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "مخطومة",
+    "meaning": "أي مجعول في رأسها الخطام وهو الرسن وسمي بذلك لأنه يقع على خطم الدابة وهو مقدم الأنف ."
+   }
+  ],
+  "benefits": [
+   "الترغيب في التبرع بما يستعان به على القتال من فرس أو ناقة أو غير ذلك والله يضاعف على ذلك الأجر فالحسنة بسبعمائة ضعف ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The OCR moved «لأنه» and «الأنف .» from the meaning into the benefit; put back as printed. Zoomed on «الخطام» (p. 925): the dot over the خ is printed."
+  ]
+ },
+ "1333": {
+  "id": 1333,
+  "pages": [
+   926
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "ألا",
+    "meaning": "أداة تنبيه ."
+   },
+   {
+    "term": "إنْ",
+    "meaning": "حرف تأكيد والجملة تفيد الحصر ، والمعنى : أن أعظم أنواع القوة واكثرها نكاية بالعدو وأنفعها في الحرب إنما هي الرمي ."
+   }
+  ],
+  "benefits": [
+   "إيجاب إعداد القوة التي بها يرهب العدو ويصان الإسلام وتنشر الدعوة من كل أنواع السلاح وفي مقدمتها وسائل الرمي وهي تختلف من زمان إلى آخر .",
+   "التوجيه إلى استعمال أشد أنواع الأسلحة فتكاً بالعدو ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The term «إنْ» carries one mark over the ن; zoomed at 1600 dpi (p. 926), it is a small round blob, read as a sukun, though a blurred shadda can't be ruled out. Zoomed on «واكثرها»: printed with a bare alif. The first benefit ends at «آخر» with the bullet and no full stop."
+  ]
+ },
+ "1334": {
+  "id": 1334,
+  "pages": [
+   926
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "يكفيكم الله",
+    "meaning": "أي الحرب والقتال لانتصاركم على معظم الأعداء ."
+   },
+   {
+    "term": "فلا يعجز",
+    "meaning": "فلا يقعد ولا يضعف ."
+   },
+   {
+    "term": "أن يلهو",
+    "meaning": "أن يشغل وقت فراغه بالرمي بها تمرناً ."
+   }
+  ],
+  "benefits": [
+   "الندب إلى الرمي والتمرن عليه ولو في غير وقت الحاجة إليه .",
+   "دعوة الإسلام إلى الإعداد والاستعداد وحتى في أوقات السلم تحسباً لكل طارىء ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "Two bullets: the OCR joined the benefits. Zoomed on the term «يكفيكم» (p. 926): the first letter's dot below is printed small and round, the next ي's a little longer; read «يكفيكم» as in the hadith, the two dots run together as elsewhere in this print."
+  ]
+ },
+ "1335": {
+  "id": 1335,
+  "pages": [
+   926
+  ],
+  "see": null,
+  "meanings": [],
+  "benefits": [
+   "التشديد العظيم على من تعلم الرمي ثم نسيه بغير عذر ، وسبب ذلك أن الذي تعلم الرمي قد حصلت له أهلية الدفاع عن دين الله ونكاية العدو وتأهله لوظيفة الجهاد فإذا تركه فقد فرط في القيام بما تعين عليه ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": []
+ },
+ "1336": {
+  "id": 1336,
+  "pages": [
+   927
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "يحتسب",
+    "meaning": "يطلب الثواب ."
+   },
+   {
+    "term": "منبله",
+    "meaning": "أي الذي يرد النبل على الرامي وقيل : الذي يناول النبل إلى الرامي أو الذي يجهزه به ."
+   },
+   {
+    "term": "رغبة عنه",
+    "meaning": "إعراضاً عنه وزهداً فيه لا لعذر من مرض ونحوه ."
+   }
+  ],
+  "benefits": [
+   "الترغيب في إعداد العدة للقتال وأن الثواب حاصل لكل من شارك فيها ، وعلى المسلمين أن يهتموا ويعتنوا بما هو أهم في السلاح وألزم لنصرهم على عدوهم .",
+   "المؤاخذة على إهمال مزاولة أدوات الرمي والحرب بعد تعلمها رغبة عن الجهاد من غير عذر ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "Zoomed on «يهتموا» (the OCR read «يتموا»; the ه is printed in its medial form) and «وألزم» (hamza printed), p. 927. The first benefit ends at «عدوهم» with the bullet and no full stop."
+  ]
+ },
+ "1337": {
+  "id": 1337,
+  "pages": [
+   927
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "ينتضلون",
+    "meaning": "يترامون بالسهام للسبق ."
+   },
+   {
+    "term": "بنو إسماعيل",
+    "meaning": "هم العرب .",
+    "in_text": "بَنِي إِسْمَاعِيلَ"
+   }
+  ],
+  "benefits": [
+   "ما أفادته الأحاديث السابقة من الترغيب في الرمي لأجل التمرن عليه ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": []
+ },
+ "1338": {
+  "id": 1338,
+  "pages": [
+   928
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "عدل محررة",
+    "meaning": "أي مثل ثواب رقبة معتقة في سبيل الله ."
+   }
+  ],
+  "benefits": [
+   "فضل الرمي في سبيل الله وعظيم ثوابه ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": []
+ },
+ "1339": {
+  "id": 1339,
+  "pages": [
+   928
+  ],
+  "see": null,
+  "meanings": [],
+  "benefits": [],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The book prints only the source note after this hadith (p. 928, 0.34-0.45), then the next hadith: no meanings, no benefits. The tool's draft and crops gave it h. 1341's benefits and crops (p. 928, 0.76-0.93 and p. 929): the commentary-crop tool seems to have matched the wrong hadith here."
+  ]
+ },
+ "1340": {
+  "id": 1340,
+  "pages": [
+   928
+  ],
+  "see": "انظر شرح الحديث وتخريجه في باب الصوم رقم ٤ / ١٢١٩ . وإنما ذكر في باب الجهاد ، لعموم مدلول سبيل الله تعالى بما يشمل الجهاد وغيره من الطاعات .",
+  "meanings": [],
+  "benefits": [],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The number is printed as a fraction, ٤ over ١٢١٩, written «٤ / ١٢١٩» as in earlier entries. The sentence after it («وإنما ذكر في باب الجهاد …») is the book's explanation with no heading: kept in `see` after the cross-reference, as an earlier entry in 09.json does («انظر الحديث في باب بيان كثرة طرق الخير رقم ١٦ / ١٣٢ . وهو هنا يشير …»)."
+  ]
+ },
+ "1341": {
+  "id": 1341,
+  "pages": [
+   928,
+   929
+  ],
+  "see": null,
+  "meanings": [],
+  "benefits": [
+   "ما أفاده سابقه من فضل الصوم ، والمراد بالخندق كناية عن البعد عن النار ، ويمكن أن يحمل الحديثان على أن الصوم لغة مطلق الإمساك فيكون المراد حبس نفسه يوماً مجاهداً في سبيل الله تعالى ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The heading is «أفاد الحديث», so `shared_with` is empty; the benefit itself is printed as «ما أفاده سابقه …». Zoomed on p. 929, 0.09-0.17: «أفاده», «ويمكن», «يحمل» (the dots under an initial ي print as one blot in this font)."
+  ]
+ },
+ "1342": {
+  "id": 1342,
+  "pages": [
+   929
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "لم يغز",
+    "meaning": "لم يباشر القتال في سبيل الله ."
+   },
+   {
+    "term": "لم يحدث نفسه",
+    "meaning": "لم ينو الغزو ."
+   },
+   {
+    "term": "شعبة",
+    "meaning": "خصلة ."
+   }
+  ],
+  "benefits": [
+   "أن من لم يغز ولم يحدث نفسه به فقد أشبه المنافقين في تخلفهم عن الجهاد .",
+   "وقال القرطبي : أن من لم يتمكن من عمل الخير ينبغي له العزم على فعله إذا تمكن منه ليكون بدلاً من فعله ، فأما إذا خلا عنه ظاهراً وباطناً فذلك شأن المنافق الذي لا يعمل الخير ولا ينويه خصوصاً الجهاد الذي أعز الله به الإسلام وأظهره الله على الدين كله ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "Two benefits: the book prints a bullet after «عن الجهاد» and the second starts «وقال القرطبي». The draft's word order «أعز به الإسلام» and its trailing «الله» were OCR errors: the book prints «الذي أعز / الله به الإسلام» across a line break."
+  ]
+ },
+ "1343": {
+  "id": 1343,
+  "pages": [
+   929,
+   930
+  ],
+  "see": "انظر شرح الحديث في باب الإخلاص رقم ٣ / ٣ .",
+  "meanings": [],
+  "benefits": [
+   "أن من لم يستطع الخروج للجهاد تكفيه النية الصادقة على البذل والتضحية ليشارك المجاهدين في الأجر ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The cross-reference's number is printed as a fraction, ٣ over ٣, written «٣ / ٣». The benefits are headed «وافاد هنا». Zoomed on p. 930, 0.09-0.15: «يستطع» (the dots under an initial ي print as one blot)."
+  ]
+ },
+ "1344": {
+  "id": 1344,
+  "pages": [
+   930
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "أعرابياً",
+    "meaning": "الأعراب هم سكان البادية من العرب ."
+   },
+   {
+    "term": "للمغنم",
+    "meaning": "طلباً للغنيمة ."
+   },
+   {
+    "term": "ليرى مكانه",
+    "meaning": "أي مرتبته في الشجاعة ."
+   },
+   {
+    "term": "حمية",
+    "meaning": "أنفة ومحاماة عن عشيرته ."
+   },
+   {
+    "term": "كلمة الله",
+    "meaning": "كلمة التوحيد ."
+   }
+  ],
+  "benefits": [
+   "أن المثاب من قاتل الكفار إيماناً واحتساباً لغرض ديني لا المقاتل لغرض دنيوي أو غرض دنيّ ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The OCR's draft ran on into the next hadith's first words («قالَ رَسُولُ الله …»): left out.",
+   "Zoomed on «دنيّ» (p. 930): the book prints a shadda on its ya, kept.",
+   "The heading reads «أفاد الحديث» on the scan (the OCR's «أفاد التحديث» is a misread)."
+  ]
+ },
+ "1345": {
+  "id": 1345,
+  "pages": [
+   930,
+   931
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "غازية",
+    "meaning": "طائفة غازية ."
+   },
+   {
+    "term": "سرية",
+    "meaning": "قطعة من الجيش يبلغ أقصاها أربعمائة ."
+   },
+   {
+    "term": "تخفق",
+    "meaning": "من الإخفاق أي لم يحصل لهم مقصودهم ."
+   }
+  ],
+  "benefits": [
+   "أن الغزاة إذا سلموا وغنموا يكون أجرهم أقل من أجر من لم يسلم أو سلم ولم يغنم ، وفي هذا المعنى كان يقول الصحابة رضي الله عنهم : فمنا من مضى ولم ياكل من أجره شيئاً ومنا من أينعت له ثمرته فهو يجتنيها ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "Zoomed on «ياكل» (p. 931): printed without a hamza, kept as printed."
+  ]
+ },
+ "1346": {
+  "id": 1346,
+  "pages": [
+   931
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "السياحة",
+    "meaning": "مفارقة الوطن والذهاب في الأرض ."
+   }
+  ],
+  "benefits": [
+   "أن أفضل أنواع الضرب في الأرض إنما هو السعي فيها للجهاد في سبيل الله ، لما فيه من إعزاز الإسلام وإذلال الكفر ، ولعل الرسول ﷺ لم يأذن للرجل في السياحة لتعين الجهاد عليه أو أنه أرشده لما هو أفضل له .",
+   "ويفيد أيضاً أنه لا يجوز أن يؤثر الإنسان الراحة بالسياحة والأسفار لغير قصد مشروع ويترك الجهاد في سبيل الله تعالى والوطن بحاجة إليه سواء كان الجهاد بالنفس أو بالمال أو بالعلم والدعوة إلى الله تعالى فإنه جهاد وإعلاء لكلمة الله تعالى ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The OCR lost the second bullet (before «ويفيد أيضاً»): two benefits.",
+   "The draft ended with «القفلة», a word of the next hadith's matn: left out."
+  ]
+ },
+ "1347": {
+  "id": 1347,
+  "pages": [
+   931
+  ],
+  "see": null,
+  "meanings": [],
+  "benefits": [
+   "ما ذكره النووي رحمه الله تعالى من أن المجاهد يثاب ذاهباً وآيباً لأن في قفوله حظاً لأهله وراحة للنفس واستعداداً بالقوة للعود للجهاد ثانية ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "No word meanings: the book prints none. The gloss of «القفلة» above the source note is al-Nawawi's, part of the matn, not the commentary."
+  ]
+ },
+ "1348": {
+  "id": 1348,
+  "pages": [
+   932
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "تلقاه الناس",
+    "meaning": "أي استقبله المتخلفون أصحاب الأعذار والمنافقون ."
+   },
+   {
+    "term": "الصبيان",
+    "meaning": "الغلمان قبل البلوغ ."
+   },
+   {
+    "term": "ثنية الوداع",
+    "meaning": "مكان قرب المدينة سميت بذلك لأن المسافر كان عندها يودع ."
+   }
+  ],
+  "benefits": [
+   "مشروعية استقبال القادمين من حرب أو سفر ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": []
+ },
+ "1349": {
+  "id": 1349,
+  "pages": [
+   932
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "القارعة",
+    "meaning": "مصيبة أو داهية تقرعه ."
+   }
+  ],
+  "benefits": [
+   "التحذير من تعجيل العقوبة على ترك الجهاد أو ترك إعانة المجاهدين بالمال أو بمساعدتهم في رعاية أهلهم . وكل أمة ترغب عن الجهاد في سبيل الله تعالى ستحل عليها قارعة تزلزل أركانها ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The OCR put the term «القارعة» into the source note; restored from the scan."
+  ]
+ },
+ "1350": {
+  "id": 1350,
+  "pages": [
+   932,
+   933
+  ],
+  "see": null,
+  "meanings": [],
+  "benefits": [
+   "وجوب الجهاد بإنفاق المال في الحرب وبذل النفس حباً في النصر ورغبة في الشهادة ومقارعة الكفر بالحجة والبرهان ، ولا بد من كل هذا لنشر الاسلام وصون الأوطان وإزالة معالم الكفر والطغيان ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The tool's draft and crops were h. 1353's commentary (p. 933 bottom, p. 934 top) and ran on into chapter 235's heading. H. 1350's own commentary was read from zooms of p. 932 (0.49–1.00) and p. 933 (0.04–0.19): a source note, no word meanings, and one benefit that runs from the last line of p. 932 onto the first two lines of p. 933. The crop finder seems to have matched h. 1353's source note, which is the same as the one it printed for h. 1350, so the tool may need a look.",
+   "The source note the tool printed for h. 1350 is h. 1353's; the book's is «الحديث رواه أبو داود في الجهاد ( باب كراهية ترك الغزو ) .»."
+  ]
+ },
+ "1351": {
+  "id": 1351,
+  "pages": [
+   933
+  ],
+  "see": null,
+  "meanings": [],
+  "benefits": [
+   "استحباب تحين الفرص المناسبة للقتال وأفضلها في الصباح حين برودة الجو وهبوب نسماته ، أو بعد الزوال حتى يبرد الوقت ويسهل لبس السلاح وركوب الخيل والكر والفر ويكون مع ذلك النصر بالتأييد الإلهي ، وهذا من السياسة الحربية واختيار المصلحة المواتية ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The book prints the heading «لغة الحديث» but under it a bullet and a benefit, with no term and no colon, and no «أفاد الحديث» heading: a misprinted heading, the reverse of the h. 989 case in docs/transcription.md. It is filed as the one benefit, and the meanings are empty. The draft's trailing «ه .» is OCR noise; the book ends at «المواتية .»."
+  ]
+ },
+ "1352": {
+  "id": 1352,
+  "pages": [
+   933
+  ],
+  "see": "وقد تقدم شرح هذا الحديث في نفس الباب رقم ٤٠ / ١٣٢٥ وهذا جزء منه .",
+  "meanings": [],
+  "benefits": [],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The number is printed as a fraction, ٤٠ over ١٣٢٥ (the chapter's number over the book's); written «٤٠ / ١٣٢٥» as in earlier entries. The OCR dropped it. No word meanings or benefits are printed."
+  ]
+ },
+ "1353": {
+  "id": 1353,
+  "pages": [
+   933,
+   934
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "خدعة",
+    "meaning": "احتيال على العدو ."
+   }
+  ],
+  "benefits": [
+   "الأمر باستعمال الحيلة في هزيمة العدو مهما أمكن لأن العدو المقاتل للإسلام والمسلمين حلال الدم والمال ، وكفه عن العدوان واجب . قال المهلب : الخداع في الحرب جائز كيفما كان إلا بالأيمان والعهود .",
+   "واخيرا : ولا بد للناظر في أحاديث الجهاد من أن يرى حرص الإسلام على صون عزة المسلمين وحماية دينهم وأوطانهم وذلك بحملهم على الجهاد وترغيبهم في الاستشهاد ، وما حل بالمسلمين اليوم من ذل إلا بسبب خلودهم للراحة وترك الجهاد وبذل النفس والمال في سبيل الله تعالى ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The paragraph «واخيرا : …» is printed after the one bulleted benefit, as a paragraph of its own with its own label, so it is one more benefit with its label, like «فائدة :». The draft's doubled colon was OCR noise. «ولابد» is printed run together and written «ولا بد» by the «لا» rule."
+  ]
+ },
+ "1354": {
+  "id": 1354,
+  "pages": [
+   934
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "الشهداء",
+    "meaning": "جمع شهيد وسمي بذلك إما من الشهادة لأن الله ورسوله شهداء له بالجنة ، وإما من الشهود لأن ملائكة الرحمة يشهدونه فيقون روحه ، أو لأنه شهد وحضر المعركة وجاد بروحه فيها ."
+   },
+   {
+    "term": "خمسة",
+    "meaning": "أي خمسة أصناف وهذا لا ينافي الزائد عليه الوارد في أخبار أخرى إما لعدم اعتبار مفهوم العدد أو لأنه اعلم بالأقل فأخبر به ثم زيد في عددهم فأخبر به ثانياً ."
+   },
+   {
+    "term": "المطعون",
+    "meaning": "الذي أصابه مرض الطاعون الساري ومات به ."
+   },
+   {
+    "term": "المبطون",
+    "meaning": "الذي مات بمرض البطن ."
+   },
+   {
+    "term": "صاحب الهدم",
+    "meaning": "الذي مات تحت الهدم والأنقاض ."
+   }
+  ],
+  "benefits": [
+   "أن هؤلاء الأربعة أصناف من الناس الذين ماتوا بتلك الأسباب لهم عند الله في الآخرة منازل الشهداء إذا كانوا من المسلمين تفضلاً من الله تعالى على ما ابتلاهم به فصبروا ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "Zoomed on p. 934, 0.63–0.69: «فيقون روحه» is printed so (run together, written as two words); it reads as «يقون» (they guard), so it is kept with no correction, though «فيقبضون» may have been meant. Zoomed on 0.84–0.90: «تفضلاً» has the tanween."
+  ]
+ },
+ "1355": {
+  "id": 1355,
+  "pages": [
+   935
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "في سبيل الله",
+    "meaning": "أي في الجهاد بسبب غير القتل كأن سقط من فرسه أو مات حتف أنفه ، والحديث في باقي مفرداته وإرشاداته كسابقه ."
+   }
+  ],
+  "benefits": [],
+  "shared_with": [],
+  "corrections": [],
+  "notes": []
+ },
+ "1356": {
+  "id": 1356,
+  "pages": [
+   935
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "دون ماله",
+    "meaning": "قال القرطبي : « دون » في أصلها ظرف مكان بمعنى تحت . وتستعمل للتنبيه مجازاً ، ووجهه : أن الذي يقاتل عن ماله غالباً إنما يجعله خلفه أو تحته ثم يقاتل عليه ."
+   }
+  ],
+  "benefits": [],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "Misprinted heading: the book prints «أفاد الحديث :» followed by a word meaning (term «دون ماله» with a colon, no bullet), so it goes in meanings and benefits are empty.",
+   "Zoomed «وتستعمل للتنبيه مجازاً»: the print reads «للتنبيه» (al-Qurtubi's wording elsewhere is «للسببية»); kept as printed, not plainly a misprint."
+  ]
+ },
+ "1357": {
+  "id": 1357,
+  "pages": [
+   936
+  ],
+  "see": null,
+  "meanings": [],
+  "benefits": [
+   "جواز الدفاع عن هذه الأمور التي ذكرت في الحديثين وأن من قتل مظلوماً وهو يدافع عنها أو عن أحدها فإن له عند الله في الآخرة منازل الشهداء في الفضل والأجر .",
+   "قدّم ذكر المال لأن الطمع فيه أكثر وحتى لا يظن أن التفريط فيه مطلوب أو الاعتداء عليه مباح ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The OCR lost the bullet between the two benefits; split as printed."
+  ]
+ },
+ "1358": {
+  "id": 1358,
+  "pages": [
+   936
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "أرأيت",
+    "meaning": "أخبرني ."
+   },
+   {
+    "term": "أخذ مالي",
+    "meaning": "أي ظلماً بغير حق ."
+   }
+  ],
+  "benefits": [
+   "جواز القتال دفاعاً عن المال فإن قتل إذ ذاك كان شهيداً من حيث الآخرة فيغسل ويصلى عليه ، وإن قتل دفاعاً وهو لا يريد القتل إلا دفاعاً فلا إثم ، عليه وأما ذاك الصائل المعتدي على المال فهو إن قُتل كان في النار مخلداً إن استحل أخذ مال أخيه وإن لم يستحله عذب فيها ثم يخرج منها بفضل الله لأنه لا يخلد في النار من كان في قلبه مثقال ذرة من إيمان ."
+  ],
+  "shared_with": [],
+  "corrections": [
+   {
+    "part": "benefits.0",
+    "printed": "فلا إثم ، عليه وأما",
+    "correction": "فلا إثم عليه ، وأما",
+    "reason": "the comma is set a word early, splitting «إثم عليه»"
+   }
+  ],
+  "notes": [
+   "The print sets the comma between «إثم» and «عليه» (at the start of a line); kept as printed with a correction."
+  ]
+ },
+ "1359": {
+  "id": 1359,
+  "pages": [
+   937
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "من أعتق",
+    "meaning": "أي أيُّ فرد مسلم حرر نفساً من الرق ."
+   },
+   {
+    "term": "بكل عضو منه",
+    "meaning": "أي من المعتَق في سبيل الله ."
+   },
+   {
+    "term": "عضواً منه",
+    "meaning": "أي من المعتِق ."
+   },
+   {
+    "term": "حتى فرجه بفرجه",
+    "meaning": "أي يكون خلاص فرجه من النار بدل فرج المعتَق ."
+   }
+  ],
+  "benefits": [
+   "الحث على العتق إن وجد مسلمون أرقاء لما فيه من تحقيق العزة للمسلمين بإزالة ذل العبودية عنهم ، ولقد أكثر السلف الصالح من ذلك فقد ورد أن عبد الرحمن بن عوف رضي الله عنه أعتق ثلاثين ألف نسمة ، وعن عبد الله ابن عمر رضي الله عنها أنه أعتق ما يزيد عن ألف نسمة .",
+   "وفي تخليص الرقاب من الأمر نجاة من النار يوم القيامة ورفع للدرجات في الجنة ."
+  ],
+  "shared_with": [],
+  "corrections": [
+   {
+    "part": "benefits.0",
+    "printed": "رضي الله عنها أنه",
+    "correction": "رضي الله عنهما أنه",
+    "reason": "a letter dropped: the feminine «عنها» for Ibn Umar breaks the grammar; the formula for him is «رضي الله عنهما»"
+   },
+   {
+    "part": "benefits.1",
+    "printed": "من الأمر",
+    "correction": "من الأسر",
+    "reason": "«تخليص الرقاب من الأمر» makes no sense; freeing slaves is freeing them from bondage (الأسر)"
+   }
+  ],
+  "notes": [
+   "Zoomed the meanings: «أيُّ» carries a printed damma with shadda; «المعتَق» (fatha) in meanings 1 and 3 and «المعتِق» (kasra) in meaning 2, as printed.",
+   "The print runs «ذلالعبودية» together; written as two words.",
+   "The OCR lost the bullet before «وفي تخليص الرقاب»; split as printed."
+  ]
+ },
+ "1360": {
+  "id": 1360,
+  "pages": [
+   937,
+   938
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "أي الرقاب أفضل",
+    "meaning": "أي أكثرها ثواباً عند عتقها ."
+   },
+   {
+    "term": "أنفسها",
+    "meaning": "أحسنها من النفاسة وهو الجودة ."
+   },
+   {
+    "term": "عند أهلها",
+    "meaning": "مالكيها ."
+   }
+  ],
+  "benefits": [
+   "أن الإيمان أساس الأعمال الصالحة ومن أفضل الاعمال الجهاد لإعلاء كلمة الله عز وجل .",
+   "الحث على العتق وكلما كان المملوك أكثر نفعاً لمالكيه كان عتقه أفضل وأكثر ثواباً وكذا التبرع بأحب المال إلى صاحبه ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "Zoomed «عند أهلها : مالكيها»: the print shows a tooth before «ها», read «مالكيها».",
+   "The OCR lost the bullet between the benefits; split as printed.",
+   "The last benefit ends «صاحبه» with no full stop in the print (the chapter heading follows); « .» added as every item ends."
+  ]
+ },
+ "1361": {
+  "id": 1361,
+  "pages": [
+   939
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "المعرور",
+    "meaning": "هو تابعي ثقة أخرج له البخاري ومسلم ولأصحاب السنن الأربعة عاش مائة وعشرين سنة ."
+   },
+   {
+    "term": "حلة",
+    "meaning": "ثوب له ظهارة وبطانة من جنس واحد ."
+   },
+   {
+    "term": "غلامه",
+    "meaning": "مملوكه ."
+   },
+   {
+    "term": "عن ذلك",
+    "meaning": "عن سبب مساواته مع عبده في اللباس خلافاً لمألوف الناس من التفاوت بينها ."
+   },
+   {
+    "term": "سابّ",
+    "meaning": "أي شاتم ."
+   },
+   {
+    "term": "رجلاً",
+    "meaning": "هو بلال رضي الله عنه ."
+   },
+   {
+    "term": "عهدٌ",
+    "meaning": "زمن ."
+   },
+   {
+    "term": "عيّره",
+    "meaning": "نسب إليه القبح ، وورد أنه قال له يا ابن السوداء ."
+   },
+   {
+    "term": "فيك جاهلية",
+    "meaning": "أي خلق من أخلاق الجاهلية التي كانت تتفاخر بالآباء ."
+   },
+   {
+    "term": "هم",
+    "meaning": "أي الأرقاء ."
+   },
+   {
+    "term": "إخوانكم",
+    "meaning": "أي في الإنسانية أو الدين ."
+   },
+   {
+    "term": "خولكم",
+    "meaning": "خدمكم قال في الفتح : الخول الخدم ، سموا بذلك لانهم يتخولون الأمر أي يصلحونه ."
+   },
+   {
+    "term": "تحت أيديكم",
+    "meaning": "مجاز عن ملك التصرف بهم والقدرة عليهم ."
+   },
+   {
+    "term": "تكلفوهم",
+    "meaning": "تلزموهم بما فيه كلفه ."
+   },
+   {
+    "term": "ما يغلبهم",
+    "meaning": "ما يعجزون عنه أو يلحق مشقة لا تحتمل عادة لأمثالهم ."
+   },
+   {
+    "term": "فإن كلفتموهم",
+    "meaning": "أي ما يغلبهم ."
+   }
+  ],
+  "benefits": [
+   "الحث على الإحسان إلى المماليك ، ومن الإحسان إليهم أن يعاملهم مثل ما يعامل نفسه وعياله ويلبسهم مثل لباسه وذلك مستحب ومندوب ، وأما الواجب فهو أن يقدم لهم ما يسد حاجتهم من الطعام واللباس المعتاد لأمثالهم في ذلك البلد ويلحق بالعبيد في ذلك من هم في معناهم كالأجير والخادم .",
+   "الإشفاق على من كان تحت تصرفه وعدم تكليفه بما يوقعه في الحرج وما لا طاقة له عليه ، ويستحب مساعدة الخدم والأجراء فيما يقومون به من أعمال .",
+   "التحذير من التخلق بأخلاق الجاهلية كالعصبية والتفاخر بالأنساب .",
+   "تحقيق المساواة في الإسلام وأن الناس جميعاً إخوة ولا تفاضل بينهم إلا بالتقوى ."
+  ],
+  "shared_with": [],
+  "corrections": [
+   {
+    "part": "meanings.0.meaning",
+    "printed": "ومسلم ولأصحاب السنن",
+    "correction": "ومسلم وأصحاب السنن",
+    "reason": "a stray lam: «أخرج له البخاري ومسلم ولأصحاب السنن» breaks the grammar; the list of those who narrated from him needs «وأصحاب»"
+   }
+  ],
+  "notes": [
+   "Zoomed on «ولأصحاب» (p. 939, 0.125-0.158): the print clearly shows و + the hamzated lam-alif ligature + «صحاب», so «ولأصحاب» is kept with a correction.",
+   "The draft had «ساب» and «رجلاً» as one item; the book prints «سابّ : أي شاتم . رجلاً : هو بلال رضي الله عنه .», two items.",
+   "Marks zoomed on (p. 939, 0.22-0.25): «ساب» carries a round filled blot read as a shadda (the hadith's «سَابَّ»); «عهد» carries a mark shaped like the damma-tanween of «مُتَّفَقٌ» in the matn, written «عهدٌ»; «عيّره» has a clear shadda; «رجلاً» has tanween on the alif.",
+   "«بينها» (p. 939, 0.22-0.25): no meem is visible; kept as printed, not corrected, since the pronoun can refer to «الناس».",
+   "«الخول الخدم» (p. 939, 0.31-0.34): the dot of خ isn't visible on the «الخ» ligature (as in «والخادم» and the font's «الخ» elsewhere); read as «الخول الخدم», the Fath's gloss of «خولكم».",
+   "«المماليك», «بما», «فيما»: the font merges the medial meem («الماليك», «با», «فيا» in shape)."
+  ]
+ },
+ "1362": {
+  "id": 1362,
+  "pages": [
+   940
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "أو أكلة",
+    "meaning": "شك من الراوي في لفظه ﷺ ."
+   },
+   {
+    "term": "ولي علاجه",
+    "meaning": "قام بصنعه وتهيئته وقال في النهاية : أي عَمَلَه ."
+   }
+  ],
+  "benefits": [
+   "أن الأفضل أن يجلس من يأتيه بالطعام معه على المائدة لما فيه من التواضع وحسن المواساة .",
+   "ويستحب أن يطعم من يصنع الطعام من خادم وغيره شيئاً من أصله لا ما يفضل عنه ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The tool's crop (p. 939, 0.83-0.91) showed only the matn's last line; the commentary is at the top of p. 940 (0.04-0.22), read from zooms.",
+   "Zoomed on the last word (p. 940, 0.14-0.165): «عَمَلَه» with three fathas, not the draft's «حملة»; it is al-Nihaya's gloss «أي عمله».",
+   "The draft's colon after «بصنعه» isn't printed; the ﷺ glyph after «لفظه» was missing from the draft."
+  ]
+ },
+ "1363": {
+  "id": 1363,
+  "pages": [
+   940
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "العبد",
+    "meaning": "أي المملوك ذكراً كان أم أنثى ."
+   },
+   {
+    "term": "نصح لسيده",
+    "meaning": "أي لمالكه ونصحه له قيامه بخدمته قدر طاقته وحسب استطاعته وحفظه لماله ، والنصح هو الاخلاص والصدق في المشورة والعمل ."
+   },
+   {
+    "term": "أحسن عبادة الله",
+    "meaning": "جاء بها مستوفية للأركان والشروط والآداب ."
+   }
+  ],
+  "benefits": [],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "No benefits after this hadith: they are printed after h. 1366 («افادت الاحاديث الاربعة»)."
+  ]
+ },
+ "1364": {
+  "id": 1364,
+  "pages": [
+   940,
+   941
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "المصلح",
+    "meaning": "المحسن لعبادة ربه والقائم بنصح سيده ."
+   },
+   {
+    "term": "لولا الجهاد",
+    "meaning": "أي لولا فضل القيام بهذه الأعمال وأن الرق يمنع منها لأن الرقيق محبوس لخدمة سيده ."
+   },
+   {
+    "term": "وأنا مملوك",
+    "meaning": "أي لأنال الأجر مضاعفاً ."
+   }
+  ],
+  "benefits": [],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "No benefits after this hadith: they are printed after h. 1366."
+  ]
+ },
+ "1365": {
+  "id": 1365,
+  "pages": [
+   941
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "الذي عليه",
+    "meaning": "ما وجب عليه ."
+   },
+   {
+    "term": "الطاعة",
+    "meaning": "أي في غير معصية الله عز وجل ."
+   }
+  ],
+  "benefits": [],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "No benefits after this hadith: they are printed after h. 1366."
+  ]
+ },
+ "1366": {
+  "id": 1366,
+  "pages": [
+   941,
+   942
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "أهل الكتاب",
+    "meaning": "اليهود والنصارى ."
+   },
+   {
+    "term": "مواليه",
+    "meaning": "جمع مولى وهو المالك للعبد ."
+   },
+   {
+    "term": "أمة",
+    "meaning": "امرأة مملوكة ."
+   },
+   {
+    "term": "فأدبها",
+    "meaning": "ربّاها على الأخلاق الإسلامية ."
+   },
+   {
+    "term": "علمها",
+    "meaning": "أي ما تحتاج إليه في حياتها وأخراها ."
+   },
+   {
+    "term": "فتزوجها",
+    "meaning": "أي بالشروط المشروعة ومنها إعطاء المهر ."
+   }
+  ],
+  "benefits": [
+   "فضل العبد المملوك الصالح الناصح ومضاعفة أجره عند الله تعالى لتحمله ما يدخل عليه من المشقة في قيامه بعبادة ربه واشتغاله بخدمة سيده .",
+   "مواساة الضعفاء كالعبيد ومن في معناهم وتطييب خاطرهم وحثهم على الصبر على ما امتحنوا به وأن يحتسبوا ذلك عند ربهم تبارك وتعالى .",
+   "حث المسلمين على العناية بمن في أيديهم من المماليك وإحسان تربيتهم وتعليمهم ما ينفعهم وذلك بالتزوج ثم تحريرهم وتطييب خاطرهم وخاصة النساء منهم أو تزويجهن .",
+   "وأفاد حديث أبي هريرة رضي الله عنه فضل الجهاد والحج والحث على بر الوالدين وخاصة الأم .",
+   "وأفاد الحديث الرابع : حث أهل الكتاب على الدخول في الإسلام ليكون لهم فضل الإيمان بنبيهم وفضل الإيمان برسالة محمد ﷺ فيكون أجرهم مضاعفاً ."
+  ],
+  "shared_with": [
+   1363,
+   1364,
+   1365
+  ],
+  "corrections": [],
+  "notes": [
+   "The book leaves out the full stop before «مواليه : جمع مولى …» («اليهود والنصارى مواليه :»); «مواليه» is the hadith's word with a colon, so it starts an item of its own and «أهل الكتاب» ends with « .».",
+   "The heading «افادت الاحاديث الاربعة» covers h. 1363-1366, the four hadith of chapter 238, so shared_with is [1363, 1364, 1365].",
+   "Zoomed on p. 942 (0.15-0.18, 0.28-0.32): «بمن» and «المماليك» (the font merges the meem), «بنبيهم», «أجرهم»; the ﷺ glyph after «محمد»."
+  ]
+ },
+ "1367": {
+  "id": 1367,
+  "pages": [
+   942
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "الهرج",
+    "meaning": "قال في النهاية : أصله الكثرة في الشيء والاتساع ، وفسره النووي باختلاط الأمور وكثرة الفتن ونحوها من الإرجافات ."
+   },
+   {
+    "term": "كهجرة إليّ",
+    "meaning": "لها مثل ثواب من هاجر إلى مدينة النبي ﷺ حين كانت الهجرة إليها واجبة ."
+   }
+  ],
+  "benefits": [
+   "الحث على العبادة والإقبال على الله تعالى أيام الفتن واضطراب الأمور لأن الناس يغفلون في هذه الأحوال عنها إلا القليل .",
+   "الهجرة نوعان : هجرة ظاهرة وهي لغة : الانتقال من بلد إلى بلد ، وشرعاً : ما ذكر في معنى الهرج ، وهجرة معنوية : وهي ترك ما حرم الله عز وجل إلى فعل ما أمر به ، ولذا كان من فر بدينه من الفتن معتصماً بعبادة ربه عز وجل مهاجراً إلى الله تعالى ورسوله ﷺ .",
+   "الحث على التزام السنة والتمسك بشرع الله عز وجل تحصناً من الفتن وحفظاً من الفساد ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The draft and the crops `commentary.py next` gave for h. 1367 were h. 1369's (p. 944–945): h. 1367's commentary is all on p. 942, below its matn, and was transcribed from zooms of p. 942 (0.05–0.95). The tool's page range for this hadith looks wrong (the chapter 239 heading and h. 1367 start on p. 942, h. 1368 on p. 944)."
+  ]
+ },
+ "1368": {
+  "id": 1368,
+  "pages": [
+   944
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "رجلاً",
+    "meaning": "قيل هو زيد بن شعبة الكناني وأسلم فيما بعد ."
+   },
+   {
+    "term": "يتقاضاه",
+    "meaning": "يطلب منه أداء ما له عليه ."
+   },
+   {
+    "term": "فأغلظ",
+    "meaning": "قسى بمطالبته ."
+   },
+   {
+    "term": "فهمّ أصحابه به",
+    "meaning": "أي أراد أصحاب النبي ﷺ أن ينالوا منه جزاء غلظته .",
+    "in_text": "فَهَمَّ بِهِ أَصْحَابُهُ"
+   },
+   {
+    "term": "مقالاً",
+    "meaning": "سلطاناً في القول ."
+   },
+   {
+    "term": "أعطوه",
+    "meaning": "المخاطب بذلك أبو رافع مولى النبي ﷺ ."
+   },
+   {
+    "term": "سناً مثل سنه",
+    "meaning": "جملاً عمره مثل عمر جمله ."
+   },
+   {
+    "term": "أمثل",
+    "meaning": "أكبر في السن وأفضل ."
+   },
+   {
+    "term": "قضاءً",
+    "meaning": "وفاء للحق للذي عليه ."
+   }
+  ],
+  "benefits": [
+   "الحث على حسن المعاملة واللطف في القول ولو كان الإنسان صاحب حق ، ويجوز لمن له حق أن يقسو بطلبه ضمن حدود الشرع ولا يؤدب على ذلك .",
+   "يستحب لمن كان عليه دين أن يعطي الدائن زيادة على حقه عند وفائه لكن دون أن يشرط له ذلك وإلا كان ربا .",
+   "التنفير من الدين لأنه يوقع في ذل المطالبة ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "Zoomed on «زيد بن شعبة»: the print clearly has «شعبة». The man usually named in this story is زيد بن سَعنة (also given as شعنة), so «شعبة» may be a misprint; left uncorrected since the name has variant spellings and the book's intended form isn't certain. For the owner to check.",
+   "Zoomed: «فهمّ» and «قضاءً» carry the marks printed (a shadda; a tanween on the hamza)."
+  ]
+ },
+ "1369": {
+  "id": 1369,
+  "pages": [
+   944,
+   945
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "سمحاً",
+    "meaning": "سهلاً صفة مشبهة من سمح إذا جاد وأعطى عن كرم وسخاء ."
+   },
+   {
+    "term": "اقتضى",
+    "meaning": "طلب قضاء حقه ."
+   }
+  ],
+  "benefits": [
+   "استحباب المسامحة في البيع والشراء وذلك بأن يترك كل من البائع والمشتري ما يسبب ضجر الآخر وإزعاجه وأما مطلق المماكسة وهي المفاصلة فلا مانع منها ولعله من المسامحة أن يزيد المشتري في الثمن وأن يزيد البائع في السلعة .",
+   "الحث على الليونة في طلب قضاء الحقوق واستحباب التنازل عن شيء منها ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "Zoomed on «المماكسة وهي المفاصلة» (p. 945): the draft had dropped «المفاصلة» into the wrong meaning."
+  ]
+ },
+ "1370": {
+  "id": 1370,
+  "pages": [
+   945
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "سره",
+    "meaning": "أفرحه وهو بمعنى المضارع ."
+   },
+   {
+    "term": "ينجيه",
+    "meaning": "يخلصه ."
+   },
+   {
+    "term": "كرب",
+    "meaning": "جمع كربة وهي غم تضيق به النفس لشدته ."
+   },
+   {
+    "term": "فلينفس عن معسر",
+    "meaning": "أي يؤخر مطالبة من عليه دين حل أجله ولم يتيسر له وفاؤه ، أو يفرج عنه بأن يعطيه مالاً ليوفي دينه ."
+   },
+   {
+    "term": "يضع عنه",
+    "meaning": "يحط عنه الدين كلاً أو بعضاً ."
+   }
+  ],
+  "benefits": [],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The book gives no benefits for this hadith."
+  ]
+ },
+ "1371": {
+  "id": 1371,
+  "pages": [
+   945
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "كان رجل",
+    "meaning": "أي من الأمم السابقة ."
+   },
+   {
+    "term": "يداين",
+    "meaning": "يكثر من التعامل معهم بالدّين ."
+   },
+   {
+    "term": "فتاه",
+    "meaning": "أجيره .",
+    "in_text": "لِفَتَاهُ"
+   },
+   {
+    "term": "أتيت معسراً",
+    "meaning": "أي لمطالبته بما عليه ."
+   },
+   {
+    "term": "فتجاوز عنه",
+    "meaning": "تساهل معه ويدخل في ذلك حسن المطالبة والحط من الدين والتأخير في الأجل ."
+   },
+   {
+    "term": "أن يتجاوز عنا",
+    "meaning": "يعفو عن ذنوبنا لأن الجزاء من جنس العمل ."
+   },
+   {
+    "term": "فلقي الله",
+    "meaning": "كناية عن الموت ."
+   }
+  ],
+  "benefits": [],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The draft's `see` was the end of the source note, not a cross-reference: set to null. The commentary ends on p. 945 (its last line, «عن الموت .», is at the foot of p. 945).",
+   "The book gives no benefits for this hadith."
+  ]
+ },
+ "1372": {
+  "id": 1372,
+  "pages": [
+   946
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "حوسب",
+    "meaning": "إخبار عما سيكون يوم القيامة ."
+   },
+   {
+    "term": "يخالط الناس",
+    "meaning": "يعاملهم ويداينهم ."
+   },
+   {
+    "term": "موسراً",
+    "meaning": "غنياً من اليسار وهو الغنى ."
+   },
+   {
+    "term": "غلمانه",
+    "meaning": "عبيده أو أجراؤه جمع غلام ."
+   },
+   {
+    "term": "أحق بذلك",
+    "meaning": "أولى بالتجاوز والعفو ."
+   },
+   {
+    "term": "تجاوزوا عنه",
+    "meaning": "الخطاب للملائكة ."
+   }
+  ],
+  "benefits": [],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The book gives no benefits for this hadith."
+  ]
+ },
+ "1373": {
+  "id": 1373,
+  "pages": [
+   946,
+   947
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "أتي",
+    "meaning": "إخبار عن المستقبل ."
+   },
+   {
+    "term": "آتاه",
+    "meaning": "أعطاه ."
+   },
+   {
+    "term": "قال",
+    "meaning": "أي حذيفة ."
+   },
+   {
+    "term": "ولا يكتمون الله حديثاً",
+    "meaning": "أي لا يستطيعون أن يخفوا شيئاً عنه ."
+   },
+   {
+    "term": "أبايع",
+    "meaning": "أتعامل معهم بالبيع ."
+   },
+   {
+    "term": "خلقي",
+    "meaning": "الخلق مثلة في النفس يصدر عنها الفعل بسهولة ."
+   },
+   {
+    "term": "الجواز",
+    "meaning": "المسامحة ."
+   },
+   {
+    "term": "أتيسر",
+    "meaning": "أقبل ما فيه نقص قليل أو عيب يسير ."
+   },
+   {
+    "term": "أنظر",
+    "meaning": "أمهل ."
+   },
+   {
+    "term": "من في",
+    "meaning": "من فم ."
+   },
+   {
+    "term": "هكذا سمعناه",
+    "meaning": "أي الحديث عن حذيفة موقوفاً وهما رفعاه ، والموقوف في حكم المرفوع لأن مثله لا يقال بالرأي ."
+   }
+  ],
+  "benefits": [],
+  "shared_with": [],
+  "corrections": [
+   {
+    "part": "meanings.5.meaning",
+    "printed": "مثلة",
+    "correction": "ملكة",
+    "reason": "«مثلة» makes no sense here: the standard definition is «الخلق ملكة في النفس يصدر عنها الفعل بسهولة», and «ملكة» differs only in the dots and the joining of its middle letters"
+   }
+  ],
+  "notes": [
+   "Zoomed on «أتي» (ya dotted), «آتاه» (printed «آ تاه», the madda alif doesn't join), «مثلة» (clearly three dots: printed so, corrected to «ملكة»), «أنظر» (dot on the ta: ظ), and «أمهل .من في : من فم .»: the dot after «أمهل» is a full stop, so «من في» is an item of its own.",
+   "«وهما رفعاه»: the print's ha is squat and looks like «ومما»; «وهما» (Uqba and Abu Masud) is the reading."
+  ]
+ },
+ "1374": {
+  "id": 1374,
+  "pages": [
+   947
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "أظله الله",
+    "meaning": "حماه الله من حر الشمس التي تدنو من رؤوس العباد حتى يلجمهم العرق يوم القيامة ."
+   }
+  ],
+  "benefits": [
+   "الحث على التسامح مع المدين إما بتأخير أجل وفاء الدين وإما بإبرائه من الدين كلا أو بعضاً والإبراء أفضل إن كان لا يضيق على الدائن .",
+   "فضل الدائن المتسامح وما يناله من عظيم الأجر وينجيه من حسن العاقبة إذ يكون تجاوزه عن المدين طريق تجاوز الله تعالى عن ذنوبه ودخوله الجنة .",
+   "الجزاء من جنس العمل فكما أن الدائن خلص المدين من ضيق النفس في الدنيا ونفس عنه كربته بتسامحه معه وحماه من لفحات هم الدين وغمه كذلك يخلصه الله تعالى من كرب يوم القيامة ويحميه من لظى الشمس المحرقة فيها .",
+   "التسامح في التعامل حتى مع الموسرين .",
+   "الحث على مخالطة الناس والتعامل معهم إن كان ذلك يحصل لهم منفعة ويدفع عنهم مضرة .",
+   "فضل تيسير مصالح الناس ومد يد العون لهم ، وجواز التعامل بالدين ، وصحة تبرع الوكيل إذا كان باذن الموكل ."
+  ],
+  "shared_with": [
+   1370,
+   1371,
+   1372,
+   1373
+  ],
+  "corrections": [],
+  "notes": [
+   "Heading «افادت الاحاديث السابقة»: chapter 240 starts at h. 1368, and 1369 is the last with benefits of its own, so shared with 1370–1373.",
+   "Zoomed: «كلا» has no tanween (unlike «بعضاً»), «باذن» has no hamza, «الموسرين» (the print's sin looks like «المومرين»), «وينجيه» (the dot above is on the third letter's tooth: ن before ج).",
+   "«وينجيه من حسن العاقبة» reads oddly (perhaps «ويجنيه» was meant), but the dots are as printed and the intended word isn't certain, so it isn't corrected."
+  ]
+ },
+ "1375": {
+  "id": 1375,
+  "pages": [
+   947,
+   948
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "فوزن له فأرجح",
+    "meaning": "أي أمر أن يوزن له الثمن ذهباً أو فضة وأن يزاد له في وزنه على القدر الذي اتفق عليه ، وجاء أنه زاده قيراطاً وهو وزن معين من الذهب ."
+   }
+  ],
+  "benefits": [],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "Zoomed on «فأرجح»: the hamza on the alif is printed."
+  ]
+ },
+ "1376": {
+  "id": 1376,
+  "pages": [
+   948
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "بزاً",
+    "meaning": "ثياباً ."
+   },
+   {
+    "term": "هجر",
+    "meaning": "اسم بلد قريبة من البحرين ."
+   },
+   {
+    "term": "فساومنا",
+    "meaning": "أي سألنا عن ثمنها من المساومة ، قال في النهاية : المساومة هي المجادلة بين البائع والمشتري على السلعة وفصل ثمنها ."
+   },
+   {
+    "term": "سراويل",
+    "meaning": "يطلق على المفرد والجمع ، وهو لفظ أعجمي معرب وهو ما يلبس من الوسط وأسفل وله أكمام مثل البنطال ونحوه ."
+   },
+   {
+    "term": "زن وأرجح",
+    "meaning": "زن قدر الثمن المتفق عليه وزد شيئاً عليه ."
+   }
+  ],
+  "benefits": [
+   "جواز المفاصلة شريطة ألا يكون في ذلك ما يضجر البائع ، ويستحب للمشتري أن يتسامح مع البائع ويزيد له شيئاً على الثمن المتراضى عليه ، وكذلك يستحب للبائع أن يتنازل عن شيء من الثمن أو يزيد شيئاً في السلعة بعد الرضى بها .",
+   "بيان ما كان عليه النبي ﷺ من تسامح وحسن معاملة وكريم خلق ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The commentary ends on p. 948; the draft's «كتاب العلم» is the next book's heading, left out.",
+   "Zoomed: «وفصل ثمنها» (the OCR's «فمنها»), «المفاصلة» (no dot on the sad), «شيء» (the dots under it are the ya's, no tanween printed)."
   ]
  }
 }
