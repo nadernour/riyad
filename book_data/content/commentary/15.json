@@ -1,0 +1,315 @@
+{
+ "1398": {
+  "id": 1398,
+  "pages": [
+   962
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "صلاةً",
+    "meaning": "صلّى مرة واحدة بأي صيغة ."
+   },
+   {
+    "term": "بها",
+    "meaning": "أي بدلاً عنها أو بسببها ."
+   }
+  ],
+  "benefits": [
+   "فضل الصلاة على النبي ﷺ والحث عليها ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "Zoomed p. 962, 0.69–0.73: «صلاةً» is printed with tanween, and «صلى» with a shadda set after the word, written «صلّى».",
+   "The ﷺ glyph in the benefit was read «لا» by the OCR."
+  ]
+ },
+ "1399": {
+  "id": 1399,
+  "pages": [
+   963
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "أولى الناس بي",
+    "meaning": "أخصهم بي ، وأقربهم مني ، وأحقهم بشفاعتي ."
+   },
+   {
+    "term": "أكثرهم عليّ صلاة",
+    "meaning": "أي في الدنيا ."
+   }
+  ],
+  "benefits": [
+   "الحث على الإكثار من الصلاة على النبي ﷺ ، وعلو منزلة المكثر منها يوم القيامة ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The OCR joined the two meanings: the book prints a full stop after «بشفاعتي», then «أكثرهم عليّ صلاة :» on the next line. Zoomed (p. 963, 0.19–0.26): «عليّ» carries a shadda."
+  ]
+ },
+ "1400": {
+  "id": 1400,
+  "pages": [
+   963
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "معروضة عليّ",
+    "meaning": "أي يعرضها ملائكة موكلون بذلك ."
+   },
+   {
+    "term": "إن الله حرم على الأرض أن تأكل أجساد الأنبياء",
+    "meaning": "أي منعها من أن تبلي أجسادهم .",
+    "in_text": "إِنَّ اللهَ حَرَّمَ عَلَى الْأَرْضِ أَجْسَادَ الْأَنْبِيَاءِ"
+   }
+  ],
+  "benefits": [
+   "فضل يوم الجمعة ، وفضل الصلاة فيه على النبي ﷺ .",
+   "الحث على الإكثار من الأعمال الصالحة ، ومنها الصلاة على النبي ﷺ ، لأنها تعرض عليه ﷺ ، فيسر بها ويطلب من الله سبحانه مزيد الرضا عن فاعلها .",
+   "أجساد الأنبياء لا تفنى ، وهي على حالها حين يموتون ، وسيأتي أنه تعاد إليه ﷺ روحه حين تعرض عليه الصلاة والأعمال ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The OCR split the meanings wrongly: the book prints «إن الله حرم على الأرض أن تأكل أجساد الأنبياء :» as the second term, after the full stop following «بذلك»; the OCR dropped «حرم». It also dropped the bullets between the benefits, three ﷺ glyphs, and added the next hadith's first words («رَغمَ أَنفُ»), left out. «عليّ» in the first term carries a shadda (p. 963, 0.59–0.65).",
+   "The second term quotes the hadith with «أن تأكل», which Riyad's text («إِنَّ اللهَ حَرَّمَ عَلَى الْأَرْضِ أَجْسَادَ الْأَنْبِيَاءِ») doesn't have: in_text is the hadith's whole phrase."
+  ]
+ },
+ "1401": {
+  "id": 1401,
+  "pages": [
+   964
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "رغم أنف",
+    "meaning": "أي لصق بالتراب ، والجملة كناية عن الذل والحقارة والخسران ."
+   },
+   {
+    "term": "ذكرت عنده",
+    "meaning": "أي سمع ذكر اسمي ."
+   }
+  ],
+  "benefits": [
+   "ندب الصلاة على النبي ﷺ كلما ذكر كتابة أو صوتاً ، ويندب ذلك للذكر وغيره ، وذهب بعض العلماء إلى وجوب ذلك ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "Zoomed (p. 964, 0.15–0.175): «بالتراب» shows no dot under its first letter on the scan; written «بالتراب», the dot being lost. «للذكر» confirmed (p. 964, 0.24–0.27). The OCR's trailing «ا» is the next hadith's number, left out."
+  ]
+ },
+ "1402": {
+  "id": 1402,
+  "pages": [
+   964
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "لا تجعلوا قبري عيداً",
+    "meaning": "أي لا تجتمعوا لزيارتي كما تجتمعون في أيام العيد ."
+   },
+   {
+    "term": "تبلغني",
+    "meaning": "أي تعرض عليّ وتأتيني ثمرتها ."
+   }
+  ],
+  "benefits": [
+   "النهي عن فعل ما يخل بالأدب عند زيارته ﷺ من لهو وزينة مما رخص به في العيد ، لأن هذا ربما أدى إلى شيءِ من الوثنية كما حصل للأمم السابقة ، ومنه يعلم أن ما يفعله الجهلة من عوام المسلمين عند زيارتهم لقبور بعض الصالحين من بهرجة وزغردة وحركات تشبه الرقص ويرتفع عنها حجاب الحشمة ، إنما هو سوء أدب وجهل في الدين ، وإخلال في التوحيد وتشويه لنقاوة الإسلام وجماله وجوهره الأصيل .",
+   "تستحب الزيارة إلى مسجد النبي ﷺ والسلام على النبي ﷺ أمام قبره الشريف بأدب ، من غير إخلال أو مخالفة لسنته وهديه ﷺ .",
+   "الحث على الصلاة على النبي ﷺ حيثما ذكر فإن الصلاة عليه ﷺ تبلغه ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The OCR put the first benefit's first line in the meanings with an empty term, and dropped the bullet before «الحث». Zoomed (p. 964, 0.53–0.56): «شيءِ» has one stroke under the hamza (a kasra, not tanween), kept as printed. «عليّ» carries a shadda. «ما يخل» is printed with no space after «ما» (two words by the rule)."
+  ]
+ },
+ "1403": {
+  "id": 1403,
+  "pages": [
+   965
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "ردّ الله علي روحي",
+    "meaning": "أي التي تستلزم النطق غالباً ."
+   }
+  ],
+  "benefits": [
+   "أن النبي ﷺ حيٌ في قبره يرد السلام على كل من يسلم عليه ، ولا يخلو زمنٌ من مَنْ يُسلّم عليه ﷺ .",
+   "وحياة النبي ﷺ في قبره في حقيقتها الله أعلم بها ، وهي تختلف عن حياتنا .",
+   "الحث على الإكثار من الصلاة والسلام على النبي ﷺ حتى يحظى المسلم بشرف رد السلام من أكرم المرسلين صلوات الله وسلامه عليه ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "Zoomed (p. 965, 0.10–0.19): «ردّ» has a shadda, «علي» in the term none; «حيٌ» and «زمنٌ» each carry one tanween-damma mark (no shadda seen on «حي»); «مَنْ» a fatha and a sukun; «يُسلّم» a damma and a shadda. The OCR dropped the bullet before «وحياة»; the book prints «حتى» (OCR «حق»)."
+  ]
+ },
+ "1404": {
+  "id": 1404,
+  "pages": [
+   965
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "البخيل",
+    "meaning": "كامل البخل ، وأصل البخل : منع الشيء عن مستحقه ."
+   },
+   {
+    "term": "ذكرت عنده",
+    "meaning": "سمع ذكري ."
+   }
+  ],
+  "benefits": [
+   "أنه ﷺ يستحق الصلاة عليه كلما ذكر ، لما له على الأمة من فضل ، لأنه كان سبب سعادتهم في دنياهم وآخرتهم .",
+   "إنَّ ترك الصلاة على النبي ﷺ عنوان الشح ودليل خبث النفس وسوء الطوية ؛ لأنه ترك لما يعود عليه بالنفع العظيم ولا يكلفه فعله جهداً ولا ينقصه شيئاً ، ولما فيه من ترك امتثال أمر الله سبحانه تعالى ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The OCR joined the two meanings (the book prints a full stop after «مستحقه») and the two benefits (the bullet before «إنَّ»), and read «ﷺ» as «لا» in «أنه ﷺ يستحق», which reversed the sense. Zoomed (p. 965, 0.56–0.66): «إنَّ» has a shadda and a fatha. «ينقصه» and «يعود» each show one round dot under the first letter where a yaa's two dots are expected; the same blob appears under other yaas in this font, so read as «ينقصه» and «يعود». «سبحانه تعالى» is printed with no «و» between them; kept, as it isn't plainly a misprint."
+  ]
+ },
+ "1405": {
+  "id": 1405,
+  "pages": [
+   966
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "في صلاته",
+    "meaning": "الظاهر أنه عقب الانتهاء من الصلاة ."
+   },
+   {
+    "term": "عجل",
+    "meaning": "أي استعجل فلم يحمد الله تعالى ، أو لم يصلّ على نبيه ﷺ في دعائه ."
+   },
+   {
+    "term": "صلى أحدكم",
+    "meaning": "أي وأراد أن يدعو ."
+   },
+   {
+    "term": "الثناء عليه",
+    "meaning": "أي بذكر صفاته الذاتية وتنزيهه عما لا يليق به ."
+   }
+  ],
+  "benefits": [
+   "استحباب بدء الدعاء بحمد الله تعالى والثناء عليه ، ثم الصلاة على النبي ﷺ كما يستحب أن يختم دعاءه بذلك ، ولكن يجعل الحمد آخراً ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "Zoomed p. 966, 0.185–0.215: «يصل» has a small blotted mark set just after the lam, read as a shadda (as the jussive needs, and as «صلّى» on p. 962 in 15.json), written «يصلّ»."
+  ]
+ },
+ "1406": {
+  "id": 1406,
+  "pages": [
+   966
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "علمنا كيف نسلم عليك",
+    "meaning": "وقد علمهم ﷺ أن يقولوا في التشهد : السلام عليك أيها النبي ورحمة الله وبركاته ."
+   },
+   {
+    "term": "صلّ على محمد",
+    "meaning": "ارحمه رحمة مقرونة بتعظيم لائق بمقامه الذي لا يعلمه إلا أنت ."
+   },
+   {
+    "term": "آل محمد",
+    "meaning": "هم ذوو القربى من بني هاشم وبني عبد المطلب أو المراد كل من اتبع هديه ﷺ من الأمة ."
+   },
+   {
+    "term": "كما صليت",
+    "meaning": "كصلاتك ."
+   },
+   {
+    "term": "حميد مجيد",
+    "meaning": "صيغتا مبالغة من الحمد والمجد ، أي لأنك أهل الثناء ، والمجد والعظمة مستحقة لذاتك ."
+   },
+   {
+    "term": "بارك",
+    "meaning": "من البركة وهي الزيادة والنماء ."
+   }
+  ],
+  "benefits": [
+   "استحباب الصلاة على النبي ﷺ بالصيغة المذكورة وبها تحصل فضيلة الصلاة على النبي ﷺ ، وفضل الاتباع والاقتداء والتزام ما أمر به ﷺ ، ولا شك أن الاتباع خير من الابتداع ، وفي السنة غنية عن غيرَها ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "«حميد مجيد . صيغتا مبالغة …»: the book prints the hadith's words after a full stop with a full stop and no colon, glossed by what follows; an item of its own, with no colon added. The OCR had run it, and «بارك», into the meaning of «كما صليت».",
+   "Zoomed p. 966, 0.666–0.722: «صل» has a small blotted mark set after the lam, read as a shadda (as «يصلّ» in h. 1405), written «صلّ».",
+   "Zoomed p. 966, 0.839–0.896: «غيرها» is printed with a fatha-like stroke over the ra, kept as printed: «غيرَها»."
+  ]
+ },
+ "1407": {
+  "id": 1407,
+  "pages": [
+   967
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "بشير بن سعد",
+    "meaning": "هو ابن سعد بن ثعلبة ، وليس ابن سعد بن عبادة ."
+   },
+   {
+    "term": "حتى تمنينا",
+    "meaning": "أي لكثرة ما أطال سكوته شفقة عليه ، وسكوته ﷺ لاحتمال انتظار الوحي أو الاجتهاد ."
+   },
+   {
+    "term": "كما قد علمتم",
+    "meaning": "أي في التشهد ."
+   }
+  ],
+  "benefits": [
+   "مثل ما أفاد الذي قبله ، ومن مجموع الحديثين يتبين ؛ أنه يقرن الصلاة على النبي ﷺ مع الصلاة على إبراهيم عليه السلام وعلى آله .",
+   "على المسلم أن يسأل أهل العلم عما أشكل وخفي عليه من أحكام الدين ، ولا يبتدع بنفسه من غير علم ولا سؤال أهل العلم ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The crop (p. 967, 0.55–0.68) starts below the word meanings; they were read on a zoom of p. 967, 0.378–0.590. The OCR had «حق تمنينا» run into the meaning of «بشير بن سعد»: the book prints «… بن عبادة . حتى تمنينا : …».",
+   "The first benefit has no full stop: the bullet before «على المسلم» ends it. «لا حتمال» is printed with a gap after the ﷺ glyph, written as one word «لاحتمال»."
+  ]
+ },
+ "1408": {
+  "id": 1408,
+  "pages": [
+   968
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "أزواجه",
+    "meaning": "جمع زوج ، واللفظ يطلق على الأنثى كما يطلق على الذكر ، وأزواجه ﷺ إحدى عشرة ، توفي منهن اثنتان في حياته ، ومات عن تسع منهن ."
+   },
+   {
+    "term": "ذريته",
+    "meaning": "هي جميع أولاده وبناته ﷺ وذريتهن ، ولم يبق أحد من ذريته ﷺ بعد وفاته إلا فاطمة وذريتها رضي الله عنهم أجمعين ."
+   }
+  ],
+  "benefits": [
+   "بالإضافة إلى ما سبق : استحباب الصلاة والتبريك على أزواجه وذريته ﷺ ، ولا يكون ذلك إلا تبعاً ، ويكره إفراد أحد غير الأنبياء بالصلاة عليه ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The book heading «كتاب الأذكار» printed after the benefits is left out (the OCR had it inside the benefit)."
+  ]
+ }
+}

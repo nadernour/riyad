@@ -28,5 +28,862 @@
    "Benefits: the OCR had mixed the two bullets' lines; on p. 1277 the first ends at «وما تأخر» and the second runs «التأكيد على بشرية الرسول ﷺ وأنه كان ينتابه فتور …».",
    "«مايغشاه», «لايخلو», «ماقبلها», «ماتقدم» are printed with no visible space after the alif; written as two words (docs/transcription.md). Spaces the type lost after a non-joining letter were restored the same way: «والملة ومصالحها», «إن الرسول», «فيفزع إلى»."
   ]
+ },
+ "1872": {
+  "id": 1872,
+  "pages": [
+   1277
+  ],
+  "see": null,
+  "meanings": [],
+  "benefits": [
+   "الحض على الإكثار من الاستغفار أسوة برسول الله ﷺ .",
+   "لا قيمة للاستغفار إن لم يصاحبه إقلاع عن الذنب ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The first benefit has no full stop after ﷺ in the print: the next bullet ends it."
+  ]
+ },
+ "1873": {
+  "id": 1873,
+  "pages": [
+   1277
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "نفسي بيده",
+    "meaning": "روحي بقدرته ، وكان النبي ﷺ يكثر من هذا القسم تعظيماً لله وتأكيداً على عبوديته لله تعالى ."
+   }
+  ],
+  "benefits": [
+   "الحث على التوبة والإقلاع عن الذنب .",
+   "الاستغفار واللجوء إلى الله تعالى من شأن كل مسلم فليبادر إلى ذلك ، لأن ذلك صلة بين العبد وربه ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The first benefit has no full stop in the print: the next bullet ends it."
+  ]
+ },
+ "1874": {
+  "id": 1874,
+  "pages": [
+   1278
+  ],
+  "see": null,
+  "meanings": [],
+  "benefits": [
+   "زيادة خضوع النبي ﷺ ، وفي الحديث أن من أدب الدعاء أن يختم الداعي دعاءه بما يناسبه من أسماء الله تعالى فإذا سأل المغفرة والرحمة قال : إنك أنت التواب الرحيم . وإذا سأل جزاء دنيوياً أو أخروياً قال : إنك أنت الجواد الكريم ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The heading «أفاد الحديث» is printed with no colon. «يناسبه من» is printed with no space between the words."
+  ]
+ },
+ "1875": {
+  "id": 1875,
+  "pages": [
+   1278
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "لزم الاستغفار",
+    "meaning": "أي أكثر من الاستغفار وداوم عليه ."
+   },
+   {
+    "term": "من كل ضيق مخرجاً",
+    "meaning": "أي من كل شده سبيلاً للنجاة ، وذلك بأن يلطف به ويحميه ."
+   },
+   {
+    "term": "ومن كل هم فرجاً",
+    "meaning": "أي ومن كل حزن ما يزيل عنه سببه ويفتح له سبباً للنجاة والسرور ."
+   },
+   {
+    "term": "من حيث لا يحتسب",
+    "meaning": "يأتيه الفوز من حيث لا يتوقع ولا ينتظر فتكون المفاجأة سارة أكثر ."
+   }
+  ],
+  "benefits": [
+   "الاستغفار والمداومة عليه يعود على المستغفر النفع والفائدة في الدنيا والآخرة ."
+  ],
+  "shared_with": [],
+  "corrections": [
+   {
+    "part": "meanings.1.meaning",
+    "printed": "شده",
+    "correction": "شدة",
+    "reason": "the ta marbuta printed as «ه»: «شده» (zoomed) isn't the word meant"
+   },
+   {
+    "part": "benefits.0",
+    "printed": "المستغفر النفع",
+    "correction": "المستغفر بالنفع",
+    "reason": "the preposition dropped: «يعود على المستغفر بالنفع» is the grammar meant"
+   }
+  ],
+  "notes": [
+   "Zoomed on «شده» (p. 1278): printed with «ه». Zoomed on the benefit's «النفع»: the print shows a broken stroke before «لنفع», read as a damaged alif, with no «ب»; the correction supplies «بالنفع»."
+  ]
+ },
+ "1876": {
+  "id": 1876,
+  "pages": [
+   1278,
+   1279
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "ومعنى على شرط البخاري ومسلم",
+    "meaning": "أي توفرت في رجال سند الحديث الشروط التي يشترطها البخاري ومسلم .",
+    "in_text": "عَلى شَرْطِ البُخَارِيِّ ومُسلمٍ"
+   },
+   {
+    "term": "الحي",
+    "meaning": "صفة مشبهة من الحياة ، وهي صفة أزلية ذاتية تقتضي صحة اتصاف موصوفها بالصفات ."
+   },
+   {
+    "term": "القيوم",
+    "meaning": "الدائم القيام بتدبير خلقه وحفظه ."
+   },
+   {
+    "term": "فر من الزحف",
+    "meaning": "هرب من موطن الحرب ."
+   }
+  ],
+  "benefits": [
+   "فضل المداومة على هذا الاستغفار وخاصة بعد الوقوع في المعصية .",
+   "قال ابن علان : في معنى « غفرت ذنوبه وإن كان قد فرّ من الزحف » أي غفرت صغائر ذنوبه المتعلقة بحق ربه وإن كان قد اقترف ما هو من الكبائر .",
+   "لابد أن يصاحب الاستغفار إقلاع صادق عن الذنب والمعصية ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The sentence «ومعنى على شرط البخاري ومسلم : أي …» is printed at the end of the source note's paragraph (p. 1279), before «لغة الحديث»; it explains the grading words of the hadith's text, so it is kept as the first meaning, its label the term, as in 01.json's «ومعنى يكتب عند الله صديقاً».",
+   "The first two benefits have no full stop in the print: the next bullet ends each. Zoomed on «فرّ» (p. 1279): a shadda over the «ر»."
+  ]
+ },
+ "1877": {
+  "id": 1877,
+  "pages": [
+   1279,
+   1280
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "سيد الاستغفار",
+    "meaning": "قال ابن علان قال الطيبي : « لما كان هذا الدعاء جامعاً لمعاني التوبة كلها استعير له اسم السيد وهو في الأصل الرئيس الذي يُقصد في الحوائج ويرجع إليه في الأمور » ."
+   },
+   {
+    "term": "من شر ما صنعت",
+    "meaning": "أي من شر ما صنعته من الإثم والعذاب والبلاء المرتب على ذلك ."
+   },
+   {
+    "term": "موقناً",
+    "meaning": "مخلصاً من قلبه ."
+   }
+  ],
+  "benefits": [
+   "يشترط لقبول الاستغفار صحة النية والتوجه إلى الله تعالى والأدب معه .",
+   "قال ابن أبي جمرة : في هذا الحديث من بديع المعاني وحسن الألفاظ ما يحق له أن يسمى به سيد الاستغفار ، ففيه الإقرار لله وحده بالألوهية والاعتراف بأنه الخالق ، والإقرار بالعهد الذي أخذه عليه والرجاء بما وعد به ، والاستعاذة من شر ما جنى العبد على نفسه ، وإضافة النعماء إلى موجدها ، وإضافة الذنب إلى نفسه ، ورغبة في المغفرة ، واعترافه بأنه لا يقدر على ذلك إلا هو ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The meanings were left in the source note by the draft. The first benefit has no full stop in the print: the next bullet ends it."
+  ]
+ },
+ "1878": {
+  "id": 1878,
+  "pages": [
+   1280
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "انصرف من صلاته",
+    "meaning": "أي سلم وانصرف منها ."
+   },
+   {
+    "term": "أنت السلام",
+    "meaning": "أنت مصدر السلام والأمان من كل نقص ."
+   },
+   {
+    "term": "يا ذا الجلال",
+    "meaning": "يا صاحب العظمة المنزهة عن النقائص ."
+   },
+   {
+    "term": "والإكرام",
+    "meaning": "أوصاف الجمال من الكرم والعفو ."
+   }
+  ],
+  "benefits": [
+   "استحباب الاستغفار بعد الصلاة بهذه الصيغة الواردة في الحديث ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": []
+ },
+ "1879": {
+  "id": 1879,
+  "pages": [
+   1280,
+   1281
+  ],
+  "see": null,
+  "meanings": [],
+  "benefits": [
+   "استحباب الازدياد من الخير أواخر العمر امتثالاً لقوله تعالى ( فسبح بحمد ربك واستغفره إنه كان توابا ) واقتداء برسول الله ﷺ .",
+   "التوبة بعد الاستغفار تأكيد لمضمونه وإشارة إلى اعتبارها في حصول أثره ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "No word meanings printed. The first benefit has no full stop before the second bullet; « .» added as the item end. «امتثالاً» zoomed: tanween printed."
+  ]
+ },
+ "1880": {
+  "id": 1880,
+  "pages": [
+   1281
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "ما دعوتني",
+    "meaning": "( ما ) مصدرية ظرفية ، أي مدة دعائك ."
+   },
+   {
+    "term": "ورجوتني",
+    "meaning": "الواو حالية والمعنى أنك تدعوني راجياً ويجوز أن تكون عاطفة ، والرجاء : تأميل الخير وقرب وقوعه ."
+   },
+   {
+    "term": "ولا أبالي",
+    "meaning": "لا أكترث بذنوبك ولا أستكثرها وإن كثرت ، إذ لا يتعاظمني شيء ، ومعنى لا أبالي : أي لا يشتغل بالي به ."
+   }
+  ],
+  "benefits": [
+   "سعة رحمة الله تعالى قال سبحانه ( قل يا عبادي الذين أسرفوا على أنفسهم لا تقنطوا من رحمة الله إن الله يغفر الذنوب جميعاً إنه هو الغفور الرحيم ) .",
+   "الإيمان بالله شرط في مغفرة ما عدا الشرك لأنه الأصل الذي ينبني عليه قبول الطاعة وغفران المعصية .",
+   "الاستغفار الكامل الذي يُثمر المغفرة هو ما قارن عدم الإصرار لأنه حينئذ توبة نصوح أما مع الإصرار فمجرد دعاء ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The first two benefits have no full stop before the next bullet; « .» added as their item ends. «يُثمر» zoomed: the damma is printed."
+  ]
+ },
+ "1881": {
+  "id": 1881,
+  "pages": [
+   1282
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "رأيتكن أكثر أهل النار",
+    "meaning": "المراد أن الله تعالى أراهن له ليلة الإسراء ، وقد روي من حديث ابن عباس : « أريت النار فرأيت أكثر أهلها النساء » ."
+   },
+   {
+    "term": "تكفرن العشير",
+    "meaning": "تجحدن حق الزوج ."
+   },
+   {
+    "term": "لذي لب",
+    "meaning": "لصاحب عقل ."
+   },
+   {
+    "term": "شهادة امرأتين بشهادة رجل",
+    "meaning": "لأن المرأة بعيدة عن المعاملات المالية مشغولة بسواها ، وهي شديدة التأثر العاطفي ، ولا شك أن قلة الخبرة والتجربة والتأثر الانفعالي هو سبب نقصان عقلها الذي أخبر عنه النبي ﷺ ."
+   },
+   {
+    "term": "تمكث الأيام لا تصلي",
+    "meaning": "وفي رواية البخاري « أليس إذا حاضت لم تصل ولم تصم ؟ قلن : بلى قال : فذلك من نقصان دينها » . ومن المعلوم في الإسلام أن المرأة تقضي الصوم ولا تقضي الصلاة ."
+   }
+  ],
+  "benefits": [
+   "حض النساء على الصدقة والإكثار من الاستغفار ، لأن الصدقة والاستغفار يدفعان العذاب ويكفران الخطايا .",
+   "عظة النبي ﷺ للنساء يدل على اهتمام الإسلام بالمرأة .",
+   "جحود النعم واستعمال الكلام القبيح كاللعن والشتم حرام .",
+   "العقل يقبل الزيادة والنقصان وكذلك الدين والإيمان ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The first three benefits have no full stop before the next bullet; « .» added as their item ends."
+  ]
+ },
+ "1882": {
+  "id": 1882,
+  "pages": [
+   1284,
+   1285
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "لا يتغوطون",
+    "meaning": "من الأكل ."
+   },
+   {
+    "term": "لا يمتخطون",
+    "meaning": "لا يسيل شيء من أنوفهم ."
+   },
+   {
+    "term": "جشاء",
+    "meaning": "أي يخرج منهم بالتجشي وهو تنفس المعدة من غير رائحة كريهة ."
+   },
+   {
+    "term": "كرشح المسك",
+    "meaning": "أي يرشح من أجسامهم رشحاً طيب الرائحة كريح المسك ."
+   },
+   {
+    "term": "كما يلهمون النفس",
+    "meaning": "أي يأتون بالذكر من غير تكلف وذلك كتنفسهم في غير أي تكلف ، قال القرطبي : وجه التشبيه أن تنفس الإنسان لا كلفة عليه فيه ، ولا بد له منه فجعل تنفسهم تسبيحاً ، وسببه أن قلوبهم تنورت بمعرفة الرب ، وامتلأت بحبه ، ومن أحب شيئاً أكثر من ذكره ."
+   }
+  ],
+  "benefits": [
+   "بيان أحوال أهل الجنة وما أعد الله لهم فيها من النعيم المقيم والحياة الأبدية الكاملة .",
+   "طعام أهل الجنة في غاية اللطافة والاعتدال وليس لها فضلة تستقذر ، بل يتولد عنها أطيب ريح وأحسنه .",
+   "تلذذ أهل الجنة بذكر الله تعالى وجريانه على لسانهم كجريان النفس في أبدانهم ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": []
+ },
+ "1883": {
+  "id": 1883,
+  "pages": [
+   1285
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "أعددت",
+    "meaning": "هيأت ."
+   },
+   {
+    "term": "ولا خَطَرَ",
+    "meaning": "ولا مَرَّ ."
+   },
+   {
+    "term": "اقرؤوا إن شئتم",
+    "meaning": "أي اقرؤوا مصداق هذا الحديث القدسي في الآية رقم / ١٧ من سورة السجدة ."
+   },
+   {
+    "term": "نفسٌ",
+    "meaning": "نكرة في سياق النفي فتعم كل مسمى بها ."
+   },
+   {
+    "term": "من قرة أعين",
+    "meaning": "أي ما يسر العيون ."
+   }
+  ],
+  "benefits": [
+   "بيان كمال نعيم الجنة ، وأن أهلها يجدون من المسرات الخالية من أي كدر أو قلق ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "Zoomed on p. 1285, 0.49-0.59: the second meaning is «ولا مَرَّ» (the OCR read «ولا مرة»; the mark on the ra is a shadda with a fatha, no ta marbuta); the term is printed «ولا خَطَرَ» and «نفسٌ» with these marks; «فتعم» (the OCR read «فتتم»)."
+  ]
+ },
+ "1884": {
+  "id": 1884,
+  "pages": [
+   1286
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "زمرة",
+    "meaning": "جماعة ."
+   },
+   {
+    "term": "ليلة البدر",
+    "meaning": "أي ليلة السابع عشر ، والمراد تشبيههم بالقمر حين يصير بدراً في الإضاءة والإشراق ."
+   },
+   {
+    "term": "كوكب دري",
+    "meaning": "النجم الشديد الإضاءة ."
+   },
+   {
+    "term": "لا يتفلون",
+    "meaning": "لا يبصقون ."
+   },
+   {
+    "term": "مجامرهم",
+    "meaning": "جمع مجمرة ، وهي المبخرة سميت بذلك لوضع الجمر فيها ."
+   },
+   {
+    "term": "الألوة",
+    "meaning": "العود الذي يوضع في المجمرة فيتبخر به ."
+   },
+   {
+    "term": "رشحهم",
+    "meaning": "أي عرف ما يرشح من أبدانهم ."
+   },
+   {
+    "term": "مخ سوقها",
+    "in_text": "مُخُّ سُوقِهما",
+    "meaning": "المخ ما في داخل العظم ، والمراد به وصفها بالصفاء البالغ ، وسوقها : جمع ساق وهو من القدم إلى الركبة ."
+   }
+  ],
+  "benefits": [
+   "نفي جميع صفات النقص عن أهل الجنة .",
+   "قال القرطبي : نعيم أهل الجنة من أكل وشرب وكسوة وطيب ليس عن ألم من جوع أو ظمأ أو عري أو نتن وإنما هي لذات متتالية ونعم متوالية .",
+   "وقال النووي : مذهب أهل السنة أن تنعم أهل الجنة على هيئة تنعم أهل الدنيا إلا ما بينهما من التفاضل في اللذة ، ودل الكتاب والسنه على أنه نعيم لا انقطاع له .",
+   "لا تحاسد بين أهل الجنة ولا اختلاف لأن قلوبهم طهرت من ذميم الأخلاق ."
+  ],
+  "shared_with": [],
+  "corrections": [
+   {
+    "part": "benefits.2",
+    "printed": "والسنه",
+    "correction": "والسنة",
+    "reason": "the ta marbuta printed without its dots; the same sentence prints «السنة»"
+   }
+  ],
+  "notes": [
+   "The OCR lost three bullets: the benefits are four, as printed. Zoomed on p. 1286, 0.66-0.72: «أن تنعم أهل الجنة» (the OCR dropped «تنعم») and «والسنه» as printed."
+  ]
+ },
+ "1885": {
+  "id": 1885,
+  "pages": [
+   1287
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "ما أدنى ؟",
+    "meaning": "أي ما أزل ."
+   },
+   {
+    "term": "أخذوا أخذاتهم",
+    "meaning": "أي نالوا من النعيم ما أعد الله لهم ."
+   },
+   {
+    "term": "ربُ",
+    "meaning": "حذف حرف النداء إيجازاً مسارعة لذكر الرب ."
+   },
+   {
+    "term": "قال",
+    "meaning": "أي موسى ."
+   },
+   {
+    "term": "غرست كرامتهم بيدي",
+    "meaning": "أي بمحض قدرتي من غير توسط ملَك ولا غيره زيادة في كرامتهم ."
+   },
+   {
+    "term": "ختمت عليها",
+    "meaning": "لئلا يراها غيرهم زيادة في التكريم ."
+   }
+  ],
+  "benefits": [
+   "بيان كرم الله تعالى وسعة رحمته ، وبيان منزلة أهل الجنة حيث إن أدناهم منزلة يتنعم بأضعاف أضعاف ما يملكه أي ملك في الدنيا ."
+  ],
+  "shared_with": [],
+  "corrections": [
+   {
+    "part": "meanings.0.meaning",
+    "printed": "ما أزل",
+    "correction": "ما أنزل",
+    "reason": "the nun dropped: «ما أدنى» means «ما أنزل» (the lowest), «أزل» isn't the word meant"
+   }
+  ],
+  "notes": [
+   "Zoomed on p. 1287, 0.40-0.53: the first meaning is printed «أي ما أزل» (no tooth for a nun; the OCR read «أنزل»), corrected; the term «ربُ» has a damma on the ba; «ملَك» has a fatha on the lam. The OCR read «بيان كرم» with Persian letters."
+  ]
+ },
+ "1886": {
+  "id": 1886,
+  "pages": [
+   1288
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "حبواً",
+    "meaning": "زحفاً ."
+   },
+   {
+    "term": "نواجذه",
+    "meaning": "أنيابه أو آخر الأضراس ، والمراد أن النبي ﷺ ضحك غاية الضحك ، ومن المعلوم أن غالب ضحكه التبسم بحيث لا يبدو منه إلا المتبسم ، وإذا اقتضى المقام ضحك حتى تبدو النواجذ ."
+   }
+  ],
+  "benefits": [
+   "أن لأدنى أهل الجنة عشرة أمثال ما في الدنيا من النعيم ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": []
+ },
+ "1887": {
+  "id": 1887,
+  "pages": [
+   1288
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "الخيمة",
+    "meaning": "أصلها بيت مربع من بيوت الأعراب ."
+   },
+   {
+    "term": "مجوفة",
+    "meaning": "مفرغة من داخلها ، أي مثقوبة ."
+   },
+   {
+    "term": "لا يرى بعضهم بعضاً",
+    "meaning": "أي في تلك الخيمة لمزيد سعتها وكمال تباعد ما بين أهلها ."
+   }
+  ],
+  "benefits": [
+   "بيان عظم خلق الله في الجنة حيث يتمتع المؤمن بمظاهر باهرة من النعيم المقيم ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "Zoomed on «وكمال» (p. 1288, 0.79–0.81): the kaf–meem ligature, read «وكال» at first sight. The draft's tail «وعن أبي سعيد الخدري رضي الله» is the next hadith's first line (p. 1289), left out; the commentary ends on p. 1288."
+  ]
+ },
+ "1888": {
+  "id": 1888,
+  "pages": [
+   1289
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "الجواد",
+    "meaning": "بفتح الجيم وتخفيف الواو : الفرس ."
+   },
+   {
+    "term": "المضمَّر",
+    "meaning": "وصف للفرس إذا علفت حتى تسمن وتقوى ، ثم يقلل العلف بقدر القوت ويدخل بيتاً ويغشى بالجلال حتى يحمى فيعرق فإذا جف عرقه وخف لحمه قوي على الجري ."
+   },
+   {
+    "term": "ما يقطعها",
+    "meaning": "من كمال كبرها وشدة اتساعها ."
+   },
+   {
+    "term": "في ظلها",
+    "meaning": "أي تحت أغصانها ، وإلا فليس في الجنة شمس ولا حر . وقال الراغب : الظل أعم من الفيء ، فإنه يقال لظل الليل وظل الجنة وكل موضع لا تصل إليه الشمس ، ولا يقال الفيء إلا لما زالت عنه الشمس ، قال : ويعبر بالظل عن العز والنعمة والرفاهية والحراسة ، ويقال عن نضارة العيش : ظل ظليل ."
+   }
+  ],
+  "benefits": [
+   "بيان عظم أشجار الجنة مما يدل على قدرة الله تعالى وعظيم فضله على عباده بأن دعاهم إلى عبادته وطاعته في الدنيا ليعيشوا سعداء فيها ، ويثيبهم في أخراهم بالجنة يتنعمون بما فيها من نعيم وأشجار وظل ظليل ، فله الحمد والمنة والفضل ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "Zoomed on p. 1289, 0.37–0.47: «المضمَّر» carries a shadda and fatha; «حتى» is printed as the ligature the OCR read «حق» (twice); «اتساعها . في ظلها :» has its full stop, so «في ظلها» is an item of its own (the OCR had run it into «ما يقطعها»). The paragraph «وقال الراغب : …» is no term of the hadith: it is kept inside the meaning of «في ظلها», which it continues."
+  ]
+ },
+ "1889": {
+  "id": 1889,
+  "pages": [
+   1290
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "ليتراءون",
+    "meaning": "ينظرون ويشاهَدون ."
+   },
+   {
+    "term": "الغابر",
+    "meaning": "الذاهب في الأفق أي في السماء ."
+   }
+  ],
+  "benefits": [
+   "أن أهل الجنة متفاوتو المنازل بحسب درجاتهم في الفضل حتى إن أهل الدرجات العلى ليراهم من تحتهم كالنجوم ، قال تعالى ( هم درجات عند الله ) .",
+   "إن المؤمنين الصالحين يبلغون منازل الأنبياء بسبب إيمانهم وتصديقهم المرسلين ، نسأل الله تعالى أن نكون منهم ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The OCR joined two benefits: the second starts with its own bullet («• إن المؤمنين …»). The first ends «( هم درجات عند الله )» with no full stop printed; « .» added as every item ends. Zoomed on p. 1290, 0.16–0.18: «ويشاهَدون» carries a fatha on the ha (the stretch after it is kashida)."
+  ]
+ },
+ "1890": {
+  "id": 1890,
+  "pages": [
+   1290
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "لقاب قوس",
+    "meaning": "أي قدر ما بين المقبض والسية من القوس ، ولكل قوس قابان ."
+   }
+  ],
+  "benefits": [
+   "بيان فضل الجنة وأن الموضع الصغير فيها خير مما تطلع عليه الشمس أو تغرب في الدنيا ، وذلك لأن الجنة باقية خالدة بينما الدنيا فانية زائلة ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": []
+ },
+ "1891": {
+  "id": 1891,
+  "pages": [
+   1291
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "سوقاً",
+    "meaning": "السوق يذكر ويؤنث - وهو أفصح - مجتمع الناس لتبادل المنافع والمصالح بينهم ، وسوق الجنة : اجتماع أهلها في مكان ثم يأخذون ما يشتهون بلا شراء ."
+   },
+   {
+    "term": "ريح الشمال",
+    "meaning": "وهي التي تهب من دبر القبلة ، قال القاضي عياض : وخص الجنة بالشمال لأنها ريح المطر عند العرب ."
+   },
+   {
+    "term": "تحثو",
+    "meaning": "تنثر ."
+   }
+  ],
+  "benefits": [
+   "بيان زيادة حسن أهل الجنة ونعيمهم وازدياد المودة والمحبة المتبادلة بينهم ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The draft's «ريح .» after «تنثر .» isn't printed in the commentary: dropped. Zoomed on p. 1291, 0.16–0.21: a small speck above the mim of «من دبر» is no mark the word can take («منّ»), so it isn't kept."
+  ]
+ },
+ "1892": {
+  "id": 1892,
+  "pages": [
+   1291
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "ليتراءون",
+    "meaning": "ليشاهدون ."
+   }
+  ],
+  "benefits": [
+   "كما أفاد الحديث رقم ٨ / ١٨٨٩ فإن هذا الحديث بمعناه فانظره ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The number in the benefit is printed as a fraction (٨ over ١٨٨٩), written «٨ / ١٨٨٩» as in the `see` fields."
+  ]
+ },
+ "1893": {
+  "id": 1893,
+  "pages": [
+   1291,
+   1292
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "حتى انتهى",
+    "meaning": "أي فرغ من حديثه ."
+   },
+   {
+    "term": "ثم قرأ",
+    "meaning": "أي الآية رقم / ١٢ من سورة السجدة ."
+   },
+   {
+    "term": "تتجافى جنوبهم",
+    "meaning": "ترتفع وتتنحى للعبادة ."
+   },
+   {
+    "term": "عن المضاجع",
+    "meaning": "الفرش التي يضطجع عليها ."
+   },
+   {
+    "term": "قرة أعين",
+    "meaning": "من موجبات المسرة والفرح ."
+   }
+  ],
+  "benefits": [
+   "تبشير النبي ﷺ بالثواب لاستثارة الهمم على فعل الخيرات .",
+   "بيان فضل الجنة وعظيم نعيمها الذي لا يقارن بما في الدنيا ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "Zoomed on p. 1292, 0.08–0.12: the first term is printed with the font's «حتى» ligature, which looks like «حق»; it is «حتى انتهى».",
+   "The first benefit ends at the line's end with no full stop before the second bullet: « .» added as the item end."
+  ]
+ },
+ "1894": {
+  "id": 1894,
+  "pages": [
+   1292
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "فلا تسقموا",
+    "meaning": "فلا تمرضوا ."
+   },
+   {
+    "term": "أن تشبوا",
+    "meaning": "أي تظلوا شباباً ."
+   },
+   {
+    "term": "فلا تهرموا",
+    "meaning": "الهرم هو الحالة الحاصلة عند الكبر ( الشيخوخة ) وهو كالموت داء طبيعي لا دواء له ."
+   },
+   {
+    "term": "تنعموا",
+    "meaning": "أي تجدوا النعيم والسعادة ."
+   },
+   {
+    "term": "لا تبأسوا",
+    "meaning": "من البؤس وهو الضر والشقاء ."
+   }
+  ],
+  "benefits": [
+   "اختلاف نعيم الجنة عما في الدنيا من نعيم في أنه لا خوف فيه من لتبدل أو التحول أو الانقضاء أو المرض أو الهرم ، بينما نعيم الدنيا لا يدوم ويعتريه آلام وأسقام ."
+  ],
+  "shared_with": [],
+  "corrections": [
+   {
+    "part": "benefits.0",
+    "printed": "من لتبدل",
+    "correction": "من التبدل",
+    "reason": "the article's alif dropped: «لتبدل» doesn't fit «من … أو التحول أو الانقضاء»"
+   }
+  ],
+  "notes": [
+   "Zoomed on p. 1292, 0.61–0.66: «لتبدل» is printed so."
+  ]
+ },
+ "1895": {
+  "id": 1895,
+  "pages": [
+   1293
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "مقعد أحدكم",
+    "meaning": "منزلته في الجنة ."
+   },
+   {
+    "term": "أن يقول له",
+    "meaning": "أي الله سبحانه وتعالى ."
+   },
+   {
+    "term": "تمن",
+    "meaning": "من التمني قال في المصباح : تمنيت كذا ، قيل مأخوذ من المُنى وهو القدر ، لأن صاحبه يقدر حصوله ، والاسم منه المنية والأمنية ."
+   },
+   {
+    "term": "هل تمنيت",
+    "meaning": "أي هل استوفيت ما تتمناه ."
+   }
+  ],
+  "benefits": [
+   "بيان سعة كرم الله تعالى لأهل الجنة ومنحهم أضعاف ما يتمنونه فيها .",
+   "لا ينحصر نعيم الجنة على شيء معين بل يجد فيها المؤمن كل ما يتمناه وتشتهيه نفسه فضلا وجوداً وكرماً من عند الله تعالى ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The commentary is all on p. 1293; p. 1292's crop shows only the matn's end and the source note.",
+   "Zoomed on p. 1293, 0.09–0.15: «المُنى» is printed with a damma; «فضلا» has no tanween while «وجوداً» and «كرماً» have it.",
+   "The first benefit runs into the second's bullet with no full stop: « .» added as the item end."
+  ]
+ },
+ "1896": {
+  "id": 1896,
+  "pages": [
+   1293
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "لبيك ربنا وسعديك",
+    "meaning": "أي إجابة بعد إجابة ومساعدة بعد مساعدة وهما مثنيان للتكثير والتعدد ."
+   },
+   {
+    "term": "أحِلُّ",
+    "meaning": "أُنزل ."
+   },
+   {
+    "term": "فلا أسخط",
+    "meaning": "لا أغضب ."
+   }
+  ],
+  "benefits": [
+   "بيان فضل أهل الجنة في خطاب الله تعالى لهم وزيادة تفضله بالوعد الجميل لهم ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "Zoomed on p. 1293, 0.74–0.82: the benefit ends «الجميل لهم .»; the draft's «رَسُولِ» was the next hadith's, left out. Zoomed on p. 1293, 0.70–0.74: «أحِلُّ» is printed with a kasra and a shadda with damma, «أُنزل» with a damma on the hamza."
+  ]
+ },
+ "1897": {
+  "id": 1897,
+  "pages": [
+   1294
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "عياناً",
+    "meaning": "بكسر العين أي مُعاينة ، وصيغة المفاعلة للمبالغة في التجلي والظهور ."
+   },
+   {
+    "term": "لا تُضامون",
+    "meaning": "أي لا يصيبكم ضيم أي ضرر من زحام ونحوه حال رؤيته ."
+   }
+  ],
+  "benefits": [
+   "كما أفاد سابقه في باب فضل صلاة الفجر . وأفاد هنا : أن المؤمنين سيرون ربهم في الجنة ، ولكنها رؤية من غير كيف ولا انحصار ولا تشبيه ولا تمثيل ، قال تعالى ( وجوه يومئذ ناضرة إلى ربها ناظرة ) .",
+   "قال الإمام مالك رحمه الله تعالى : إنما لم يُرَ الله سبحانه وتعالى في الدنيا لأنه باقِ والباقي لا يرى بالفاني فإن كان في الآخرة ورزقوا أبصاراً باقية رأوا الباقي بالباقي ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "A bullet is printed before «قال الإمام مالك», so it is a benefit of its own; the verse before it has no full stop: « .» added as the item end.",
+   "Zoomed on p. 1294, 0.24–0.29 and 0.40–0.45: «مُعاينة» and «لاتُضامون» are printed with a damma, «يُرَ» with a damma and a fatha, and «باقِ» with a single kasra under the qaf."
+  ]
+ },
+ "1898": {
+  "id": 1898,
+  "pages": [
+   1294
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "تريدون",
+    "meaning": "بتقدير همزة الاستفهام أي أتريدون ."
+   },
+   {
+    "term": "فيكشف الحجاب",
+    "meaning": "وهو حجاب منه تعالى للعباد حتى لا يروه ، أما في الآخرة فيرفعه عنه ليروه ."
+   }
+  ],
+  "benefits": [
+   "كشف الحجاب عن أهل الجنة فيرون ربهم عز وجل ، وإثبات رؤية المؤمنين لله تعالى في الجنة ، أما الكفار فمحرومون منها قال تعالى : ( كلا إنهم عن ربهم يومئذ لمحجوبون ) .",
+   "قال ابن علان : ومناسبة ختم النووي بهذا الحديث لأن ما تضمنه من خاتمة الكرامة التي يمنحها الصالحون من مولاهم ، فناسب الختم بالختام فيكون فيه حسن الختام ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "commentary.py next placed this commentary on p. 1296 and gave a crop of p. 1295 (0.18–0.28), which shows only the end of al-Nawawi's closing verse; p. 1296 is the authors' closing (خاتمة), not this hadith's commentary. The commentary is at the bottom of p. 1294 (about 0.72–0.94), read from zooms of p. 1294 at 0.72–0.78, 0.78–0.83, 0.83–0.89 and 0.89–0.94. What follows the hadith on p. 1295 (al-Nawawi's closing: Yunus 10:9–10, the salat on the Prophet, his colophon, and a footnote on the verse) and p. 1296 (the authors' closing) is left out: it isn't this hadith's commentary.",
+   "The first benefit's verse has no full stop after it before the next bullet: « .» added as the item end.",
+   "«ابن عـــلان» is printed with a kashida, written plain."
+  ]
  }
 }

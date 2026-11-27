@@ -1,0 +1,79 @@
+{
+ "1269": {
+  "id": 1269,
+  "pages": [
+   892
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "يعتكف",
+    "meaning": "الاعتكاف لغة : اللبث والحبس ، وشرعاً : مكث مخصوص على وجه مخصوص ، أو اللبث في المسجد من شخص مخصوص بنية ."
+   }
+  ],
+  "benefits": [
+   "الندب إلى اعتكاف العشر الأواخر من شهر رمضان تأسيساً بفعل النبي ﷺ ، والحكمة فيه أنه سبب لجمع الخاطر وصفاء القلب والتفرغ للطاعة والتشبه بالملائكة والتعرض لوجدان ليلة القدر ."
+  ],
+  "shared_with": [],
+  "corrections": [
+   {
+    "part": "benefits.0",
+    "printed": "تأسيساً",
+    "correction": "تأسياً",
+    "reason": "the sense is following the Prophet's example (تأسياً بفعله); «تأسيساً» (founding) doesn't fit"
+   }
+  ],
+  "notes": [
+   "Zoomed on p. 892: the word before «بفعل النبي» is printed «تأسيساً», with two sin; corrected to «تأسياً»."
+  ]
+ },
+ "1270": {
+  "id": 1270,
+  "pages": [
+   892
+  ],
+  "see": null,
+  "meanings": [],
+  "benefits": [],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The book prints only the source note after this hadith: no word meanings and no benefits."
+  ]
+ },
+ "1271": {
+  "id": 1271,
+  "pages": [
+   892,
+   893
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "يعتكف في كل رمضان عشرة أيام",
+    "meaning": "كان ﷺ يعتكف العشر الأوسط طلباً لليلة القدر ثم علم أنها في العشر الأخير فصار يعكتف فيه ."
+   },
+   {
+    "term": "قبض",
+    "meaning": "توفي ."
+   },
+   {
+    "term": "عشرين يوماً",
+    "meaning": "وقد ضاعف النبي ﷺ مدة اعتكافه كما ضاعف مدارسته للقرآن مع جبريل زيادة في الاجتهاد والطاعة بعد أن أخبر بدنُو الأجل ."
+   }
+  ],
+  "benefits": [],
+  "shared_with": [],
+  "corrections": [
+   {
+    "part": "meanings.0.meaning",
+    "printed": "يعكتف",
+    "correction": "يعتكف",
+    "reason": "letters transposed: «يعكتف» isn't a word"
+   }
+  ],
+  "notes": [
+   "Zoomed on p. 893: «فصار يعكتف فيه» is printed so. The book heading «كتاب الحج» that follows the commentary is left out. No benefits are printed."
+  ]
+ }
+}

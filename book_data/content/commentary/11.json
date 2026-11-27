@@ -1,0 +1,425 @@
+{
+ "1272": {
+  "id": 1272,
+  "pages": [
+   893
+  ],
+  "see": "وقد تقدم شرح الحديث في أول كتاب الصلاة والصوم والزكاة .",
+  "meanings": [
+   {
+    "term": "وحج البيت",
+    "meaning": "أي من استطاع إليه سبيلا كما جاء مقيداً في أحاديث أخر ."
+   }
+  ],
+  "benefits": [
+   "أن الحج أحد أركان الإسلام الخمسة وهو معلوم من الدين بالضرورة ويكفر جاحده ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The cross-reference «وقد تقدم شرح الحديث في أول كتاب الصلاة والصوم والزكاة .» is printed as the benefits' second bullet: moved to `see`, as in earlier entries. It gives no number."
+  ]
+ },
+ "1273": {
+  "id": 1273,
+  "pages": [
+   894
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "فسكت",
+    "meaning": "أي سكت النبي ﷺ عن جوابه لأنه سؤال لا مبرر له ."
+   },
+   {
+    "term": "لوجبت",
+    "meaning": "أي لوجب الحج كل عام لصدور ذلك عن النبي ﷺ الذي لا ينطق عن الهوى إن هو إلا وحي يوحى ."
+   },
+   {
+    "term": "ذروني",
+    "meaning": "اتركوني ."
+   },
+   {
+    "term": "بكثرة سؤالهم",
+    "meaning": "أي من غير حاجة للسؤل ، بل لمجرد التعنت وبقصد الإيذاء ."
+   }
+  ],
+  "benefits": [
+   "أن هذا الدين قائم على التيسير ورفع الحرج ولذلك لا يكلف الإنسان فيه ما يرهقه ويشق عليه .",
+   "ترك السؤال عما لا يعني وعما يسوءه لو أبدي قال تعالى ( لا تسألوا عن أشياء إن تبد لكم تسؤكم ) .",
+   "الأوامر مقيدة بالاستطاعة دون النواهي فإنه ينبغي الكف عنها مطلقاً لأن درء المفاسد مقدم على جلب المصالح .",
+   "وجوب الحج مرة واحدة في العمر على المستطيع ."
+  ],
+  "shared_with": [],
+  "corrections": [
+   {
+    "part": "meanings.3.meaning",
+    "printed": "للسؤل",
+    "correction": "للسؤال",
+    "reason": "a letter dropped: «للسؤل» isn't a word; the print leaves a gap where the alif should be"
+   }
+  ],
+  "notes": [
+   "Zoomed on p. 894, 0.51–0.67: «للسؤ ل» is printed with a gap and no alif (a misprint, corrected); «وعما يسوءه» and «تسؤكم» confirmed. The verse in the second benefit has no full stop after its bracket; the next bullet ends it."
+  ]
+ },
+ "1274": {
+  "id": 1274,
+  "pages": [
+   895
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "أي العمل أفضل",
+    "meaning": "أي أكثر ثواباً ."
+   }
+  ],
+  "benefits": [
+   "بيان فضل الحج وأنه من أكثر الاعمال ثواباً عند الله تعالى بشرط الإخلاص فيه والبعد عن أي معصية ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": []
+ },
+ "1275": {
+  "id": 1275,
+  "pages": [
+   895,
+   896
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "فلم يرفث",
+    "meaning": "الرفث الجماع أو الفحش في القول أو خطاب المرأة فيما يتعلق بالجماع والتصريح بذكره ."
+   },
+   {
+    "term": "ولم يفسق",
+    "meaning": "الفسوق : هو الخروج عن الطاعة والمراد لم يأت بسيئة ولا معصية أو جدال أو سوء خلق ."
+   },
+   {
+    "term": "رجع",
+    "meaning": "عاد ."
+   }
+  ],
+  "benefits": [
+   "أن الحج مكفر الذنوب وماح للآثام المقترفة قبله ، والجمهور على أن هذا التكفير خاص بالصغائر دون الكبائر وخاص بالذنوب المتعلقة ، بحق الله تعالى .",
+   "ما ذكز من تكفير الذنوب مشروط بأن يكون الحج مبروراً والحج المبرور هو المقبول الذي لم يخالطه إثم والبعد عن كل ما من شأنه أن يثير الخصومات أو يهيج غريزة الشهوة .",
+   "وتكفر الذنوب الكبيرة مع التوبة بشروطها المعروفة ورد الحقوق إلى أصحابها ."
+  ],
+  "shared_with": [],
+  "corrections": [
+   {
+    "part": "benefits.1",
+    "printed": "ما ذكز من",
+    "correction": "ما ذكر من",
+    "reason": "a wrong dot: «ذكز» isn't a word"
+   }
+  ],
+  "notes": [
+   "The second meaning is printed «. ولم يفسق . الفسوق : هو الخروج …»: «ولم يفسق» is the hadith's phrase printed after a full stop with no colon and glossed by what follows, so it is an item of its own; the full stop printed after it, standing as its colon, isn't kept, and «الفسوق : …» stays inside its meaning. The draft had left «ولم يفسق .» at the end of the first meaning.",
+   "Zoomed on p. 895, 0.55–0.60: «ذكز» is printed with the dot of ز (a misprint, corrected); «يهيج» (the OCR's «هيج») and «إثم والبعد» confirmed. The «،» after «المتعلقة» is printed so.",
+   "The draft ran on through h. 1276 and 1277 (the tool missed their starts): their commentary, on the crops of this hadith, is transcribed in their own entries in this round."
+  ]
+ },
+ "1276": {
+  "id": 1276,
+  "pages": [
+   895,
+   896
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "العمرة",
+    "meaning": "لغة الزيارة وهي مأخوذة من الاعتمار ، وشرعاً : زيارة بيت الله الحرام على وجه مخصوص وهي فرض عند الشافعي كالحج وسنة مؤكدة عند الحنفية ."
+   },
+   {
+    "term": "كفارة",
+    "meaning": "أي سبب في المغفرة وستر الذنوب ."
+   }
+  ],
+  "benefits": [
+   "بيان فضل العمرة والحث عليها وأن الحج المبرور لا يقتصر ثوابه على تكفير الذنوب فحسب وإنما يتعدى ذلك إلى إدخال الجنة ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "Transcribed from the crops of h. 1275 (p. 895, 0.75–0.92 and p. 896, 0.10–0.20): `next` had run h. 1275's draft on through this hadith's commentary, and gave it no draft of its own."
+  ]
+ },
+ "1277": {
+  "id": 1277,
+  "pages": [
+   896
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "نوى الجهاد أفضل العمل",
+    "meaning": "أي نعتقد بذلك لمكانة الجهاد في الإسلام .",
+    "in_text": "نرى الجهاد أفضل العمل"
+   },
+   {
+    "term": "لكن أفضل الجهاد",
+    "meaning": "المراد أن أفضل الجهاد لكن معشر النساء حج مقبول لا معصية فيه ولا انحراف بعده ."
+   }
+  ],
+  "benefits": [
+   "التعبير عن الحج بالجهاد إشارة إلى عظيم فضله وثوابه وحض النساء عليه .",
+   "الحج للنساء أفضل من الجهاد ما لم يتعين بأمر الإسلام أو دخول العدو إلى البلد وتمكنهن من القتال وعدم الخوف عليهن ، وكذلك بالنسبة الرجال فأفضلية الحج مقيدة بعدم تعين القتال وإلا كان فراراً من الجهاد باسم العبادة ."
+  ],
+  "shared_with": [],
+  "corrections": [
+   {
+    "part": "meanings.0.term",
+    "printed": "نوى",
+    "correction": "نرى",
+    "reason": "a wrong letter: the hadith's word is «نرى» (we hold), and the meaning «نعتقد» explains it; «نوى» changes the sense"
+   },
+   {
+    "part": "benefits.1",
+    "printed": "بالنسبة الرجال",
+    "correction": "بالنسبة للرجال",
+    "reason": "a letter dropped: «بالنسبة الرجال» breaks the grammar"
+   }
+  ],
+  "notes": [
+   "Transcribed from the crops of h. 1275 (p. 896, 0.10–0.62): `next` had run h. 1275's draft on through this hadith's commentary, and gave it no draft of its own. The draft's last word «وعنها» is the next hadith's first word: left out.",
+   "Zoomed on p. 896, 0.37–0.55: the term is printed «نوى» (a misprint, corrected; in_text gives the hadith's «نرى»), and «بالنسبة الرجال» with no lam (corrected). «بأمر الإسلام» is printed so and kept."
+  ]
+ },
+ "1278": {
+  "id": 1278,
+  "pages": [
+   896
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "يعتق",
+    "meaning": "أي ينجي ويخلص من النار ."
+   }
+  ],
+  "benefits": [
+   "بيان فضل يوم عرفة وأن الله تعالى يعتق فيه أكثر من كل الايام ويتجلى الله على عباده ويفاخر بهم ملائكته فيغفر لهم ويرحمهم ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": []
+ },
+ "1279": {
+  "id": 1279,
+  "pages": [
+   897
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "تعدل",
+    "meaning": "تُماثل ."
+   },
+   {
+    "term": "تعدل حجة",
+    "meaning": "تقوم مقامها في الثواب لا أنها تعدلها في كل شيء فإنه لو كان عليه حجة فاعتمر في رمضان لا تجزئه عن الحجة ."
+   },
+   {
+    "term": "أو حجة معي",
+    "meaning": "أي حجة بصحبتي وهو شك من الراوي ."
+   }
+  ],
+  "benefits": [
+   "بيان فضل العمرة في رمضان وأن الصوم فيه لا ينافي زيارة الكعبة المشرفة وأداء مناسك العمْرة ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "Zoomed: «تُماثل» prints a damma on the ta; the benefit's last «العمْرة» prints a sukun on the mim (kept), while a stray dot in the line space above «وأداء» is not a mark of any letter and is left out. The book prints «الراوي.» with no space before the full stop."
+  ]
+ },
+ "1280": {
+  "id": 1280,
+  "pages": [
+   897
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "أدركت أبي",
+    "meaning": "أي وجب عليه الحج وهو على هذه الحال من الشيخوخة أو استغنى فملك الزاد والراحلة عندها ."
+   },
+   {
+    "term": "لا يثبت",
+    "meaning": "لا يستقر ."
+   },
+   {
+    "term": "الراحلة",
+    "meaning": "ما يركب من الدواب ليرحل عليه ."
+   }
+  ],
+  "benefits": [
+   "تأكيد أمر الحج حتى إنه لا يسقط عن المكلف إذا عجز عن مباشرته بنفسه بل ينيب عنه من يقوم به ويؤديه بالواسطة عنه .",
+   "مباشرة الحج بالنفس فيه فضل عظيم وثواب وفير .",
+   "بر الوالدين والاعتناء بها والقيام بمصالحها الدينية والدنيوية .",
+   "جواز الحج عن المتوفى ."
+  ],
+  "shared_with": [],
+  "corrections": [
+   {
+    "part": "benefits.2",
+    "printed": "والاعتناء بها",
+    "correction": "والاعتناء بهما",
+    "reason": "the pronoun refers to «الوالدين» and must be dual"
+   },
+   {
+    "part": "benefits.2",
+    "printed": "بمصالحها",
+    "correction": "بمصالحهما",
+    "reason": "the pronoun refers to «الوالدين» and must be dual"
+   }
+  ],
+  "notes": [
+   "The OCR joined the first two benefits and read «وفير» as «وغير»: the scan prints a bullet before «مباشرة الحج بالنفس». Zoomed: «بها» and «بمصالحها» are printed with «ها», the same shape as «مقامها» in h. 1279 (so corrected to the dual); «المتوفى» ends in alif maqsura. A small stray circle printed before «الحج» in the first meaning («عليه ْالحج») is no mark of a letter and is left out. «والراحلة» is stretched with kashida in print."
+  ]
+ },
+ "1281": {
+  "id": 1281,
+  "pages": [
+   898
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "لا يستطيع الحج ولا العمرة",
+    "meaning": "أي لا يستطيع مباشرتها بالمشي ."
+   },
+   {
+    "term": "الظْعَن",
+    "meaning": "بفتح العين الارتحال والسفر ."
+   },
+   {
+    "term": "واعتمر",
+    "meaning": "أي أدّ عنه العمرة ."
+   }
+  ],
+  "benefits": [
+   "جواز النيابة عن المعضوب وهو العاجز بسبب مرض لا يرجى برؤه أو شيخوخة في الحج والعمرة لكن يشترط فيمن يحج عن غيره أن يكون قد حج عن نفسه ، ولا فرق عند الجمهور في جواز النيابة في الحج عن الغير أن يكون الحج المنوب فيه فرضاً أو نفلاً ."
+  ],
+  "shared_with": [],
+  "corrections": [
+   {
+    "part": "meanings.0.meaning",
+    "printed": "مباشرتها",
+    "correction": "مباشرتهما",
+    "reason": "the pronoun refers to «الحج» and «العمرة» and must be dual"
+   }
+  ],
+  "notes": [
+   "The book leaves out the full stop between «والسفر» and «واعتمر :», but «واعتمر» is the hadith's word with a colon, so it starts an item of its own and «والسفر» ends with « .». Zoomed: «مباشرتها» is printed with «ها» (same shape as «مقامها» in h. 1279), so corrected to the dual; «الظْعَن» prints a sukun-shaped mark over the kashida after the za and a fatha on the ain, kept as printed though «بفتح العين» suggests a fatha-ain reading; «أدّ» prints a shadda; «نفلاً» prints tanween."
+  ]
+ },
+ "1282": {
+  "id": 1282,
+  "pages": [
+   898
+  ],
+  "see": null,
+  "meanings": [],
+  "benefits": [
+   "جواز إحجاج الصبي قبل البلوغ أو مباشرته النسك إذا كان مميزاً وذلك ليتمرن على العبادة فيألفها بعد البلوغ ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The book gives no word meanings for this hadith."
+  ]
+ },
+ "1283": {
+  "id": 1283,
+  "pages": [
+   898
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "الرّوحاء",
+    "meaning": "موضع معروف بينه وبين المدينة ستة وثلاثون ميلاً ."
+   }
+  ],
+  "benefits": [
+   "لا يجب الحج على الصغير لأنه ليس بمكلف ولو حجّ صحّ وكان تطوعاً .",
+   "يكتب للصبي ثواب ما يعمله من الحسنات ولا يكتب عليه معصية بالإجماع ، وكذا يكتب للولي ( الاصل ) مثل عمل الصبي ( الفرع ) من الصالحات دون إثم ما يفعله من السيئات ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The OCR joined the two benefits and read the closing bracket after «الاصل» as an opening one: the scan prints a bullet before «يكتب للصبي» and «( الاصل )». Zoomed: «الرّوحاء» prints a shadda; «حجّ» and «صحّ» print shaddas; «ميلاً» prints tanween fused with the lam-alif (a hook on the alif's top that «وثلاثون» lacks)."
+  ]
+ },
+ "1284": {
+  "id": 1284,
+  "pages": [
+   899
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "حج",
+    "meaning": "أي في عام حجة الوداع لان النبي ﷺ لم يحج غيرها ."
+   },
+   {
+    "term": "رحل",
+    "meaning": "كل ما يُعَدْ للرحيل من وعاء المتاع ومركب البعير ، والمراد أن النبي ﷺ حج على قتب البعير من غير محمل ."
+   },
+   {
+    "term": "وكانت",
+    "meaning": "أي الراحلة ."
+   },
+   {
+    "term": "زاملته",
+    "meaning": "الزاملة هي البعير الذي يحمل عليه الطعام والمتاع ، والمراد أن النبي ﷺ لم يكن معه زاملة لحمل طعامه ومتاعه بل كانت راحلته هي الراحلة والزاملة ."
+   }
+  ],
+  "benefits": [
+   "تواضع النبي ﷺ وتخففه من متاع الحياة الدنيا في ذهابه للحج وكان من دعائه وهو على هذه الحالة « اللهم اجعله حجاً لا رياء فيه ولا سمعة » ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The draft had joined «رحل : …» to the meaning of «حج» (the OCR lost the full stop after «غيرها»): split into its own item.",
+   "«يُعَدْ» zoomed: the book prints a damma on the ya', a fatha on the 'ayn and a sukun-like circle on the dal, no shadda; the marks are kept as printed.",
+   "The book prints «محمل» with its first letter's shape blurred («عمل»-like); read as «محمل» from context and the visible strokes."
+  ]
+ },
+ "1285": {
+  "id": 1285,
+  "pages": [
+   899
+  ],
+  "see": null,
+  "meanings": [
+   {
+    "term": "فتأثموا",
+    "meaning": "أي خافوا الوقوع في الإثم ."
+   },
+   {
+    "term": "في المواسم",
+    "meaning": "المراد أشهر الحج ."
+   },
+   {
+    "term": "فنزلت",
+    "meaning": "أي نزلت بسبب ذلك هذه الآية ( ليس عليكم جناح أن تبتغوا فضلاً من ربكم ) الآية رقم ١٩٨ من سورة البقرة ."
+   }
+  ],
+  "benefits": [
+   "أن التجارة في الحج لا تنافي صحته ، وإن كان الكمال خلو يد الحاج منها لأنها تشغل عن تمام التوجه إلى الله تعالى ."
+  ],
+  "shared_with": [],
+  "corrections": [],
+  "notes": [
+   "The commentary ends on p. 899; the draft's «كتاب الجهاد» at the end of the benefit is the next book's heading, left out, and pages set to [899].",
+   "Zoomed on «فتأثموا» (the OCR's «فتاهموا») and «فضلاً» (tanween on the alif, as printed)."
+  ]
+ }
+}
