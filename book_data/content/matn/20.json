@@ -72,6 +72,18 @@
     "حديث صحيح",
     "حَدِيثٌ حَسَنٌ صَحِيحٌ",
     "variant"
+   ],
+   [
+    "صَحِيحٌ",
+    "صَحِيحٌ غريب",
+    "riyad"
+   ]
+  ],
+  "misprint": [
+   [
+    "صَحِيحٌ",
+    "صَحِيحٌ غريب",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 526): al-Tirmidhi's grading «حسن صحيح غريب» for «حسن صحيح»; the hadith's source has al-Fahl's words: al-Tirmidhi (3467), by hadith-api's numbering; the print's are its own. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
    ]
   ]
  },
@@ -409,6 +421,11 @@
     "رجُلٍ » رواهُ",
     "رجُلٍ واحِدٍ » رواهُ",
     "riyad"
+   ],
+   [
+    "قَلْبُ رَجُلٍ واحِدٍ",
+    "قَلْبُ واحِدٍ",
+    "riyad"
    ]
   ],
   "misprint": [
@@ -421,6 +438,11 @@
     "رجُلٍ » رواهُ",
     "رجُلٍ واحِدٍ » رواهُ",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 529) has «واحدٍ».» here, as v1 does, and the print lacks it: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "قَلْبُ رَجُلٍ واحِدٍ",
+    "قَلْبُ واحِدٍ",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 529): «قلوبهم قلب واحد» for «قلب رجل واحد»; the hadith's source has al-Fahl's words: al-Bukhari (3257), by hadith-api's numbering; the print's are v1's and sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
    ]
   ]
  },

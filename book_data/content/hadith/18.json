@@ -309,13 +309,20 @@
       },
       {
        "role": "narration",
-       "text": " أَيْ: تَذِلُّ وَتَخْضَعُ ."
+       "text": " أَيْ: تَذِلُّ وَتَخْضَعُ لَهُ ."
       }
      ],
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "وَتَخْضَعُ",
+       "correction": "وَتَخْضَعُ لَهُ",
+       "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 423): adds «له» in the gloss; the source doesn't settle it, and v1 and sunnah.com have al-Fahl's words. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+      }
+     ],
      "notes": []
     },
     {
@@ -334,11 +341,11 @@
       },
       {
        "role": "prophet",
-       "text": "«لَقدْ سَأَلْتَ عنْ عَظِيمٍ، وإنَّهُ لَيَسِيرٌ عَلى منْ يَسَّرَهُ اللهُ تَعَالَى عَلَيْهِ: تَعْبُدُ اللهَ لاَ تُشْرِكُ بِهِ شَيْئاً ، وَتُقِيمُ الصَّلاَةَ ، وَتُؤْتِي الزَّكَاةَ ، وَتَصُومُ رَمَضَانَ ، وتَحُجُّ البَيْتَ إنِ اسْتَطَعْتَ إلَيْهِ سَبِيلاً» "
+       "text": "«لَقدْ سَأَلْتَ عنْ عَظِيمٍ، وإنَّهُ لَيَسِيرٌ عَلى منْ يَسَّرَهُ اللهُ تَعَالَى عَلَيْهِ: تَعْبُدُ اللهَ لاَ تُشْرِكُ بِهِ شَيْئاً ، وَتُقِيمُ الصَّلاَةَ ، وَتُؤْتِي الزَّكَاةَ ، وَتَصُومُ رَمَضَانَ ، وتَحُجُّ البَيْتَ» "
       },
       {
        "role": "speech",
-       "text": "ثُمَّ قَالَ: "
+       "text": "ثُمَّ قَالَ: "
       },
       {
        "role": "prophet",
@@ -392,7 +399,14 @@
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "البَيْتَ إنِ اسْتَطَعْتَ إلَيْهِ سَبِيلاً» ثُمَّ",
+       "correction": "البَيْتَ» ثُمَّ",
+       "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 423): drops «إن استطعت إليه سبيلا», al-Tirmidhi's wording; the hadith's source has al-Fahl's words: al-Tirmidhi (2629) and Ibn Majah (3974), by hadith-api's numbering; the print's are sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+      }
+     ],
      "notes": []
     },
     {
@@ -668,7 +682,7 @@
       },
       {
        "role": "speech",
-       "text": "فَقَالَ رَجُلٌ مِنْ بَنِي سَلِمَةَ: يَا رَسُولَ اللهِ ؛ حَبَسَهُ بُرْدَاهُ وَالنَّظَرُ فِي عِطْفَيْهِ ، فَقَالَ مُعَاذُ بْنُ جَبَلٍ رَضِيَ اللهُ عَنْهُ: بِئْسَ مَا قُلْتَ !! وَاللهِ يَا رَسُولَ اللهِ ؛ مَا عَلِمْنَا عَلَيْهِ إلاَّ خَيْراً، فَسكَتَ رسُولُ اللهِ ﷺ."
+       "text": "فَقَالَ رَجُلٌ مِنْ بَنِي سَلِمَةَ: يَا رَسُولَ اللهِ ؛ حَبَسَهُ بُرْدَاهُ وَالنَّظَرُ فِي عِطْفَيْهِ ، فَقَالَ لَهُ مُعَاذُ بْنُ جَبَلٍ رَضِيَ اللهُ عَنْهُ: بِئْسَ مَا قُلْتَ !! وَاللهِ يَا رَسُولَ اللهِ ؛ مَا عَلِمْنَا عَلَيْهِ إلاَّ خَيْراً، فَسكَتَ رسُولُ اللهِ ﷺ."
       },
       {
        "role": "narration",
@@ -686,7 +700,14 @@
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "فَقَالَ مُعَاذُ",
+       "correction": "فَقَالَ لَهُ مُعَاذُ",
+       "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 425): adds «له»; the hadith's source has al-Fahl's words: Muslim (7017), by hadith-api's numbering; the print's are sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+      }
+     ],
      "notes": []
     }
    ]
@@ -1224,7 +1245,7 @@
       },
       {
        "role": "prophet",
-       "text": "«قُلْتُ لَهُمَا : سُبْحَانَ اللهِ !! مَا هَذَا؟ قَالاَ لِي : انْطَلِقِ انْطَلِقْ.\nفَانْطَلَقْنَا ، فَأَتَيْنَا عَلَى رَجُلٍ مُسْتَلْقٍ لِقَفَاهُ ، وَإِذَا آخَرُ قَائِمٌ عَلَيْهِ بِكَلُّوبٍ مِنْ حَديدٍ ، وَإِذَا هُوَ يَأْتِي أَحَدَ شِقَّيْ وَجْهِهِ فَيُشَرْشِرُ شِدْقَهُ إِلَى قَفَاهُ ، ومِنْخَرَهُ إِلَى قَفَاهُ ، وَعَيْنَهُ إِلَى قَفَاهُ ، ثُمَّ يَتَحَوَّلُ إِلَى الْجَانِبِ الْآخَرِ ، فَيَفْعَلُ بِهِ مِثْلَ مَا فَعَلَ بالْجَانِبِ الْأوَّلِ ، فَمَا يَفْرُغُ مِنْ ذَلِكَ الْجَانِبِ حَتَّى يَصِحَّ ذَلِكَ الْجَانِبُ كَمَا كَانَ ، ثُمَّ يَعُودُ عَلَيْهِ فَيَفْعَلُ مِثْلَ مَا فَعَلَ فِي الْمرَّةِ الْأُوْلَى» "
+       "text": "«قُلْتُ لَهُمَا : سُبْحَانَ اللهِ !! مَا هَذَانِ؟ قَالاَ لِي : انْطَلِقِ انْطَلِقْ.\nفَانْطَلَقْنَا ، فَأَتَيْنَا عَلَى رَجُلٍ مُسْتَلْقٍ لِقَفَاهُ ، وَإِذَا آخَرُ قَائِمٌ عَلَيْهِ بِكَلُّوبٍ مِنْ حَديدٍ ، وَإِذَا هُوَ يَأْتِي أَحَدَ شِقَّيْ وَجْهِهِ فَيُشَرْشِرُ شِدْقَهُ إِلَى قَفَاهُ ، ومِنْخَرَهُ إِلَى قَفَاهُ ، وَعَيْنَهُ إِلَى قَفَاهُ ، ثُمَّ يَتَحَوَّلُ إِلَى الْجَانِبِ الْآخَرِ ، فَيَفْعَلُ بِهِ مِثْلَ مَا فَعَلَ بالْجَانِبِ الْأوَّلِ ، فَمَا يَفْرُغُ مِنْ ذَلِكَ الْجَانِبِ حَتَّى يَصِحَّ ذَلِكَ الْجَانِبُ كَمَا كَانَ ، ثُمَّ يَعُودُ عَلَيْهِ فَيَفْعَلُ مِثْلَ مَا فَعَلَ فِي الْمرَّةِ الْأُوْلَى» "
       },
       {
        "role": "speech",
@@ -1480,6 +1501,12 @@
        "printed": "خَازِنُ النَّارِ ، وَأَمَّا",
        "correction": "خَازِنُ جَهَنَّمَ ، وَأَمَّا",
        "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 430) has «جَهَنَّمَ،», as v1 does; the print's «النَّارِ» stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+      },
+      {
+       "part": "matn",
+       "printed": "مَا هَذَا؟ قَالاَ",
+       "correction": "مَا هَذَانِ؟ قَالاَ",
+       "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 430): «ما هذان» for «ما هذا», al-Bukhari's wording; the hadith's source has al-Fahl's words: al-Bukhari (7073), by hadith-api's numbering; the print's are v1's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
       }
      ],
      "notes": []
@@ -3207,7 +3234,7 @@
       },
       {
        "role": "prophet",
-       "text": "«لَا يَحِلُّ لِمُؤْمِنٍ أنْ يَهْجُرَ مُؤْمِناً فَوْقَ ثَلاَثٍ، فَإنْ مَرَّتْ بِهِ ثَلاَثٌ .. فَلْيَلْقَهُ ، وَلْيُسَلِّمْ عَلَيْهِ ، فَإِنْ رَدَّ عَلَيْهِ السَّلاَمَ .. فَقَدِ اشْتَرَكَا فِي الْأَجْرِ ، وَإِنْ لَمْ يَرُدَّ عَلَيْهِ .. فَقَدْ بَاءَ بِالْإِثْمِ ، وَخَرَجَ الْمُسَلِّمُ مِنَ الهِجْرَةِ»"
+       "text": "«لَا يَحِلُّ لِمُؤْمِنٍ أنْ يَهْجُرَ مُؤْمِناً فَوْقَ ثَلاَثٍ، فَإنْ مَرَّتْ بِهِ ثَلاَثٌ .. فَلْيَلْقَهُ ، فَلْيُسَلِّمْ عَلَيْهِ ، فَإِنْ رَدَّ عَلَيْهِ السَّلاَمَ .. فَقَدِ اشْتَرَكَا فِي الْأَجْرِ ، وَإِنْ لَمْ يَرُدَّ عَلَيْهِ .. فَقَدْ بَاءَ بِالْإِثْمِ ، وَخَرَجَ الْمُسَلِّمُ مِنَ الهِجْرَةِ»"
       },
       {
        "role": "narration",
@@ -3217,7 +3244,14 @@
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "فَلْيَلْقَهُ ، وَلْيُسَلِّمْ عَلَيْهِ",
+       "correction": "فَلْيَلْقَهُ ، فَلْيُسَلِّمْ عَلَيْهِ",
+       "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 448): «فليسلم» for «وليسلم»; the hadith's source has al-Fahl's words: Abu Dawud (4912), by hadith-api's numbering; the print's are sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+      }
+     ],
      "notes": []
     }
    ]
@@ -3339,7 +3373,7 @@
       },
       {
        "role": "prophet",
-       "text": "«عُذِّبتِ امْرَأةٌ فِي هِرَّةٍ حَبَسَتْها حَتَّى ماتَتْ، فَدَخلَتْ فِيهَا النَّارَ، لَا هِيَ أطْعمتْهَا وسقَتْها، إِذْ هِيَ حبَستْهَا وَلَا هِي تَرَكتْهَا تَأكُلُ مِنْ خَشَاشِ الْأَرْضِ»"
+       "text": "«عُذِّبتِ امْرَأةٌ فِي هِرَّةٍ سَجَنَتْها حَتَّى ماتَتْ، فَدَخلَتْ فِيهَا النَّارَ، لَا هِيَ أطْعمتْهَا وسقَتْها، إِذْ هِيَ حبَستْهَا وَلَا هِي تَرَكتْهَا تَأكُلُ مِنْ خَشَاشِ الْأَرْضِ»"
       },
       {
        "role": "narration",
@@ -3357,7 +3391,14 @@
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "هِرَّةٍ حَبَسَتْها حَتَّى",
+       "correction": "هِرَّةٍ سَجَنَتْها حَتَّى",
+       "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 449): «سجنتها» for «حبستها», Muslim's wording; the hadith's source has al-Fahl's words: Muslim (5852), by hadith-api's numbering; the print's are v1's and sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+      }
+     ],
      "notes": []
     },
     {
@@ -3768,7 +3809,7 @@
       },
       {
        "role": "speech",
-       "text": "كُنَّا مَعَ رسُولِ اللَّه ﷺ فِي سفَر، فَانْطَلَقَ لحَاجتِهِ، فَرأيْنَا حُمَّرةً معَهَا فَرْخَانِ، فَأَخذْنَا فَرْخيْها، فَجَاءتِ الحُمَّرةُ تُعَرِّشُ فجاءَ النَّبِيُّ ﷺ فقالَ: "
+       "text": "كُنَّا مَعَ رسُولِ اللَّه ﷺ فِي سفَر، فَانْطَلَقَ لحَاجتِهِ، فَرأيْنَا حُمَّرةً معَهَا فَرْخَانِ، فَأَخذْنَا فَرْخيْها، فَجَاءتِ الحُمَّرةُ فَجَعَلَتْ تُعَرِّشُ فجاءَ النَّبِيُّ ﷺ فقالَ: "
       },
       {
        "role": "prophet",
@@ -3806,7 +3847,14 @@
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "الحُمَّرةُ تُعَرِّشُ",
+       "correction": "الحُمَّرةُ فَجَعَلَتْ تُعَرِّشُ",
+       "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 451): adds «فجعلت»; the hadith's source has al-Fahl's words: Abu Dawud (5268, 2675), by hadith-api's numbering; the print's are v1's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+      }
+     ],
      "notes": [
       "v1's title «مطل الغنى الظلم» belongs to another hadith (v1's titles slip here)."
      ]
@@ -4359,7 +4407,7 @@
       },
       {
        "role": "prophet",
-       "text": "«ما لَكُمْ وَلمَجالِسِ الصُّعُداتِ؟» "
+       "text": "«ما لَكُمْ وَلمَجالِسِ الصُّعُداتِ؟ اجْتَنِبُوا مَجَالِسَ الصُّعُدَاتِ» "
       },
       {
        "role": "speech",
@@ -4385,7 +4433,14 @@
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "الصُّعُداتِ؟» فَقُلنا:",
+       "correction": "الصُّعُداتِ؟ اجْتَنِبُوا مَجَالِسَ الصُّعُدَاتِ» فَقُلنا:",
+       "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 456): adds «اجتنبوا مجالس الصعدات», Muslim's wording; the hadith's source has al-Fahl's words: Muslim (5647), by hadith-api's numbering; the print's are v1's and sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+      }
+     ],
      "notes": []
     },
     {
@@ -6447,13 +6502,20 @@
       },
       {
        "role": "narration",
-       "text": " رَوَاهُ الْبُخَارِيُّ.\n"
+       "text": " رَوَاهُ الْبُخَارِيُّ.\n«رَاثَ»: أبْطأَ، وهو بالثاءِ المثلثةِ.\n"
       }
      ],
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "رَوَاهُ الْبُخَارِيُّ.\n",
+       "correction": "رَوَاهُ الْبُخَارِيُّ.\n«رَاثَ»: أبْطأَ، وهو بالثاءِ المثلثةِ.\n",
+       "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 471): adds Nawawi's gloss «راث: أبطأ، وهو بالثاء المثلثة»; v1 has it; the source doesn't settle it, and v1 and sunnah.com have al-Fahl's words. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+      }
+     ],
      "notes": []
     },
     {
@@ -6526,7 +6588,7 @@
      "matn": [
       {
        "role": "narration",
-       "text": "وعَنْ أَبِي التيَّاحِ حَيَّانَ بنِ حُصَينٍ قَالَ: "
+       "text": "وعَنْ أَبِي الهَيَّاجِ حَيَّانَ بنِ حُصَينٍ قَالَ: "
       },
       {
        "role": "speech",
@@ -6540,7 +6602,14 @@
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "أَبِي التيَّاحِ حَيَّانَ",
+       "correction": "أَبِي الهَيَّاجِ حَيَّانَ",
+       "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 471): the name «أبي الهياج حيان بن حصين» for «أبي التياح»; v1 has al-Fahl's; the source names it so: muslim 2243-2244, nasai 2033 (hadith-api's numbering); the print's are v1's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+      }
+     ],
      "notes": []
     }
    ]
@@ -6652,7 +6721,7 @@
       },
       {
        "role": "prophet",
-       "text": "«الجرسُ مِنْ مزَامِير الشَّيْطَانِ»"
+       "text": "«الجرسُ مزَامِيرُ الشَّيْطَانِ»"
       },
       {
        "role": "narration",
@@ -6668,6 +6737,12 @@
        "printed": "رَوَاهُ أَبُو دَاوُدَ بِإِسْنادٍ صَحِيحٍ عَلى شَرْطِ مُسْلِمٍ.",
        "correction": "رَوَاهُ مُسْلِمٌ.",
        "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 472) has no «أَبُو دَاوُدَ بِإِسْنادٍ صَحِيحٍ عَلى شَرْطِ» here, and neither does v1: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+      },
+      {
+       "part": "matn",
+       "printed": "«الجرسُ مِنْ مزَامِير",
+       "correction": "«الجرسُ مزَامِيرُ",
+       "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 472): «الجرس مزامير الشيطان» for «الجرس من مزامير الشيطان», Muslim's wording; the source names it so: muslim 5548 (hadith-api's numbering); the print's are v1's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
       }
      ],
      "notes": []
@@ -7758,7 +7833,7 @@
       },
       {
        "role": "prophet",
-       "text": "« لَا تَقُولُوا للْمُنَافِقِ سَيِّداً ، فَإِنَّهُ إِنْ يَكُنْ سَيِّداً ، فَقَدْ أَسْخَطْتُمْ رَبَّكُمْ عزَّ وَجَلَّ »"
+       "text": "« لَا تَقُولُوا للْمُنَافِقِ سَيِّداً ، فَإِنَّهُ إِنْ يكُ سَيِّداً ، فَقَدْ أَسْخَطْتُمْ رَبَّكُمْ عزَّ وَجَلَّ »"
       },
       {
        "role": "narration",
@@ -7768,7 +7843,14 @@
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "إِنْ يَكُنْ سَيِّداً",
+       "correction": "إِنْ يكُ سَيِّداً",
+       "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 480): «إن يك سيدا» for «إن يكن»; the hadith's source has al-Fahl's words: Abu Dawud (4977), by hadith-api's numbering; the print's are sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+      }
+     ],
      "notes": []
     }
    ]
@@ -7991,7 +8073,7 @@
       },
       {
        "role": "prophet",
-       "text": "« قَالَ: أَصْبَحَ مِنْ عِبَادِي مُؤمِنٌ بِي، وَكَافِرٌ بِي ، فأَمَّا مَنْ قالَ مُطِرْنَا بِفَضْلِ اللَّهِ وَرَحْمتِهِ ، فَذلِكَ مُؤمِنٌ بِي كَافِرٌ بِالْكَوَاكِبِ ، وَأَمَّا مَنْ قالَ: مُطِرْنا بِنَوْءِ كَذا وَكذا ، فَذلكَ كَافِرٌ بِي مُؤمِنٌ بِالْكَوَاكِبِ»"
+       "text": "« قَالَ: أَصْبَحَ مِنْ عِبَادِي مُؤمِنٌ بِي، وَكَافِرٌ ، فأَمَّا مَنْ قالَ مُطِرْنَا بِفَضْلِ اللَّهِ وَرَحْمتِهِ ، فَذلِكَ مُؤمِنٌ بِي كَافِرٌ بِالْكَوَاكِبِ ، وَأَمَّا مَنْ قالَ: مُطِرْنا بِنَوْءِ كَذا وَكذا ، فَذلكَ كَافِرٌ بِي مُؤمِنٌ بِالْكَوَاكِبِ»"
       },
       {
        "role": "narration",
@@ -8009,7 +8091,14 @@
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "وَكَافِرٌ بِي ، فأَمَّا",
+       "correction": "وَكَافِرٌ ، فأَمَّا",
+       "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 481): drops the second «بي» in «وكافر بي», al-Bukhari's wording; the hadith's source has al-Fahl's words: Muslim (231), by hadith-api's numbering; the print's are sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+      }
+     ],
      "notes": []
     }
    ]
@@ -8530,7 +8619,7 @@
      "matn": [
       {
        "role": "narration",
-       "text": "وَعَنْ أَنَسٍ رَضِيَ اللَّه عَنْهُ أَنَّهم انْتَظَرُوا النَّبِيَّ ﷺ فَجاءَهُمْ قريباً مِنْ شَطْرِ اللَّيْلِ فصلَّى بِهِم ، يَعْنِي العِشَاءَ قَالَ: ثُمَّ خَطَبَنَا فَقَالَ: "
+       "text": "وَعَنْ أَنَسٍ رَضِيَ اللَّه عَنْهُ أَنَّهم انْتَظَرُوا النَّبِيَّ ﷺ فَجاءَهُمْ قريباً مِنْ شَطْرِ اللَّيْلِ فصلَّى بِهِم ، يَعْنِي العِشَاءَ ثُمَّ خَطَبَنَا فَقَالَ: "
       },
       {
        "role": "prophet",
@@ -8544,7 +8633,14 @@
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "العِشَاءَ قَالَ: ثُمَّ",
+       "correction": "العِشَاءَ ثُمَّ",
+       "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 485): drops «قال:»; the hadith's source has al-Fahl's words: al-Bukhari (601), by hadith-api's numbering; the print's are v1's and sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+      }
+     ],
      "notes": []
     }
    ]
@@ -9703,7 +9799,7 @@
       },
       {
        "role": "speech",
-       "text": "فَقَالَ لَهُ طَاوُوسٌ: ما « يَبِيعُ حَاضِرٌ لِبادٍ ؟ » قالَ: لاَ يكُونُ لَهُ سِمْساراً ."
+       "text": "فَقَالَ لَهُ طَاوُوسٌ: ما « لَا يَبِيعُ حَاضِرٌ لِبادٍ ؟ » قالَ: لاَ يكُونُ لَهُ سِمْساراً ."
       },
       {
        "role": "narration",
@@ -9713,7 +9809,14 @@
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "ما « يَبِيعُ",
+       "correction": "ما « لَا يَبِيعُ",
+       "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 493): «ما: لا يبيع حاضر لباد؟», with «لا»; the hadith's source has al-Fahl's words: al-Bukhari (2166), by hadith-api's numbering; the print's are its own. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+      }
+     ],
      "notes": []
     },
     {
@@ -9728,7 +9831,7 @@
       },
       {
        "role": "speech",
-       "text": "نَهَى رَسُولُ اللَّهِ ﷺ أَنْ يَبِيعَ حَاضِرٌ لِبَادٍ وَلا تَنَاجَشُوا ولَا يَبِعِ الرَّجُلُ عَلى بَيْع أَخيهِ ، ولَا يخطبْ عَلى خِطْبَةِ أَخِيهِ ، ولَا تسْألِ المرأةُ طلاقَ أخْتِهَا لِتَكْفَأ مَا فِي إِنَائِهَا ."
+       "text": "نَهَى رَسُولُ اللَّهِ ﷺ أَنْ يَبِيعَ حَاضِرٌ لِبَادٍ وَلا تَنَاجَشُوا ولَا يَبِيع الرَّجُلُ عَلى بَيْع أَخيهِ ، ولَا يخطبْ عَلى خِطْبَةِ أَخِيهِ ، ولَا تسْألِ المرأةُ طلاقَ أخْتِهَا لِتَكْفَأ مَا فِي إِنَائِهَا ."
       },
       {
        "role": "narration",
@@ -9746,7 +9849,14 @@
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "ولَا يَبِعِ الرَّجُلُ",
+       "correction": "ولَا يَبِيع الرَّجُلُ",
+       "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 493): «ولا يبيع الرجل» for «ولا يبع الرجل», al-Bukhari's wording; the hadith's source has al-Fahl's words: al-Bukhari (2148), by hadith-api's numbering; the print's are v1's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+      }
+     ],
      "notes": []
     },
     {

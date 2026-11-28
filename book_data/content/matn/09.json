@@ -155,6 +155,18 @@
     "فقال:",
     "فَقالَ:",
     "marks"
+   ],
+   [
+    "فَذَكَرَ لهُ ذلِكَ،",
+    "فَذَكَرَ ذلِكَ لهُ،",
+    "riyad"
+   ]
+  ],
+  "misprint": [
+   [
+    "فَذَكَرَ لهُ ذلِكَ،",
+    "فَذَكَرَ ذلِكَ لهُ،",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 298): word order: «فذكر ذلك له»; the hadith's source has al-Fahl's words: Muslim (1856) and al-Bukhari (5029), by hadith-api's numbering; the print's are v1's and sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
    ]
   ]
  },
@@ -844,7 +856,22 @@
    ]
   ]
  },
- "1032": {},
+ "1032": {
+  "fix": [
+   [
+    "ثُمَّ قَالَ: أَشْهدُ",
+    "ثُمَّ يقول: أَشْهدُ",
+    "riyad"
+   ]
+  ],
+  "misprint": [
+   [
+    "ثُمَّ قَالَ: أَشْهدُ",
+    "ثُمَّ يقول: أَشْهدُ",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 305): «ثم يقول:» for «ثم قال:», Muslim's wording; the hadith's source has al-Fahl's words: Muslim (553), by hadith-api's numbering; the print's are v1's and sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+   ]
+  ]
+ },
  "1033": {
   "fix": [
    [
@@ -1443,6 +1470,18 @@
     "في جمَاعَةٍ",
     "فِي جمَاعَةٍ",
     "marks"
+   ],
+   [
+    "ومَنْ شَهِدَ العِشَاءَ",
+    "ومَنْ صَلَّى العِشَاءَ",
+    "riyad"
+   ]
+  ],
+  "misprint": [
+   [
+    "ومَنْ شَهِدَ العِشَاءَ",
+    "ومَنْ صَلَّى العِشَاءَ",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 312): «ومن صلى العشاء» for «ومن شهد العشاء»; the hadith's source has al-Fahl's words: al-Tirmidhi (221), by hadith-api's numbering; the print's are v1's and sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
    ]
   ]
  },
@@ -1553,6 +1592,18 @@
     "فَيُكَمَّلُ",
     "فَيُكَمَّلَ",
     "variant"
+   ],
+   [
+    "فَرِيضَتِهِ شَيْئاً، قالَ",
+    "فَرِيضَتِهِ شَيْءٌ، قالَ",
+    "riyad"
+   ]
+  ],
+  "misprint": [
+   [
+    "فَرِيضَتِهِ شَيْئاً، قالَ",
+    "فَرِيضَتِهِ شَيْءٌ، قالَ",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 314): «فإن انتقص من فريضته شيء» for «شيئا», al-Tirmidhi's wording; the hadith's source has al-Fahl's words: al-Tirmidhi (414) and al-Nasa'i (467), by hadith-api's numbering; the print's are v1's and sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
    ]
   ]
  },
@@ -1878,6 +1929,18 @@
     "يَقْرَأُ في الرَّكْعَتيْنِ",
     "يَقْرَأُ فِي الرَّكْعَتيْنِ",
     "marks"
+   ],
+   [
+    "شَهْراً، يَقْرَأُ",
+    "شَهْراً، فَكَانَ يَقْرَأُ",
+    "riyad"
+   ]
+  ],
+  "misprint": [
+   [
+    "شَهْراً، يَقْرَأُ",
+    "شَهْراً، فَكَانَ يَقْرَأُ",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 320): adds «فكان»; the hadith's source has al-Fahl's words: al-Tirmidhi (418), by hadith-api's numbering; the print's are sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
    ]
   ]
  },
@@ -1935,6 +1998,18 @@
     "فَيُصَليِّ ركْعَتَيْنِ",
     "فَيُصَلِّي ركْعَتَيْنِ",
     "v1"
+   ],
+   [
+    "يَدْخُلُ بَيْتِي فَيُصَلِّي",
+    "يَدْخُلُ فَيُصَلِّي",
+    "riyad"
+   ]
+  ],
+  "misprint": [
+   [
+    "يَدْخُلُ بَيْتِي فَيُصَلِّي",
+    "يَدْخُلُ فَيُصَلِّي",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 321): drops «بيتي» in «ثم يدخل بيتي», Muslim's wording; the hadith's source has al-Fahl's words: Muslim (1699), by hadith-api's numbering; the print's are its own. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
    ]
   ]
  },
@@ -2322,6 +2397,11 @@
     "بِـــ«الوُجُوبِ»",
     "بِالْوَاجِبِ",
     "variant"
+   ],
+   [
+    "«غُسْلُ الْجُمُعَةِ",
+    "«غُسْلُ يَوْمِ الْجُمُعَةِ",
+    "riyad"
    ]
   ],
   "misprint": [
@@ -2329,6 +2409,11 @@
     "وعَنِ أَبِي سَعِيدٍ",
     "وَعَنْ أَبِي سَعِيدٍ",
     "The print sets a kasra on the nun of «عن» before the hamza of «أبي», which isn't a connecting alif: an impossible form."
+   ],
+   [
+    "«غُسْلُ الْجُمُعَةِ",
+    "«غُسْلُ يَوْمِ الْجُمُعَةِ",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 328): «غسل يوم الجمعة» for «غسل الجمعة»; the hadith's source has al-Fahl's words: al-Bukhari (882, 898, 2677), by hadith-api's numbering; the print's are sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
    ]
   ]
  },
@@ -2876,6 +2961,18 @@
     "اللهَ لاَ تُشْرِكُ",
     "اللهَ ولا تُشْرِكُ",
     "variant"
+   ],
+   [
+    "اللهَ ولا تُشْرِكُ",
+    "اللهَ لاَ تُشْرِكُ",
+    "riyad"
+   ]
+  ],
+  "misprint": [
+   [
+    "اللهَ ولا تُشْرِكُ",
+    "اللهَ لاَ تُشْرِكُ",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 340): «لا تشرك به» for «ولا تشرك به»; the hadith's source has al-Fahl's words: al-Bukhari (1405) and Muslim (107), by hadith-api's numbering; the print's are sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
    ]
   ]
  },
@@ -3016,6 +3113,18 @@
     "جِبْرِيلُ يَلْقَاهُ فِي",
     "يَلْقَاهُ جِبْرِيلُ فِي",
     "variant"
+   ],
+   [
+    "وَكَانَ يَلْقَاهُ جِبْرِيلُ فِي",
+    "وَكَانَ جِبْرِيلُ يَلْقَاهُ فِي",
+    "riyad"
+   ]
+  ],
+  "misprint": [
+   [
+    "وَكَانَ يَلْقَاهُ جِبْرِيلُ فِي",
+    "وَكَانَ جِبْرِيلُ يَلْقَاهُ فِي",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 344): word order: «وكان جبريل يلقاه»; the hadith's source has al-Fahl's words: al-Bukhari (3232), by hadith-api's numbering; the print's are its own; the hadith's source has al-Fahl's words: al-Bukhari (3232, 6, 3566) and al-Nasa'i (2097), by hadith-api's numbering; the print's are its own. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
    ]
   ]
  },

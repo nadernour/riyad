@@ -336,6 +336,18 @@
     "في مَرَضِهِ",
     "فِي مَرَضِهِ",
     "marks"
+   ],
+   [
+    "لِيَ الْحَمْدُ ولِيَ الْمُلْكُ،",
+    "لِيَ الْمُلْكُ ولِيَ الْحَمْدُ،",
+    "riyad"
+   ]
+  ],
+  "misprint": [
+   [
+    "لِيَ الْحَمْدُ ولِيَ الْمُلْكُ،",
+    "لِيَ الْمُلْكُ ولِيَ الْحَمْدُ،",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 276): word order: «لي الملك ولي الحمد», al-Tirmidhi's wording; the hadith's source has al-Fahl's words: al-Tirmidhi (3463) and Ibn Majah (3794), by hadith-api's numbering; the print's are its own. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
    ]
   ]
  },
@@ -398,6 +410,11 @@
     "بِالموتِ، وعِنْدَهُ قَدَحٌ",
     "بِالموتِ، عِنْدَهُ قَدَحٌ",
     "riyad"
+   ],
+   [
+    "الموْتِ وَسَكَراتِ المَوْتِ»",
+    "الموْتِ أَوْ سَكَرَاتِ المَوْتِ»",
+    "riyad"
    ]
   ],
   "misprint": [
@@ -405,6 +422,11 @@
     "بِالموتِ، وعِنْدَهُ قَدَحٌ",
     "بِالموتِ، عِنْدَهُ قَدَحٌ",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 276) has «عِنْدَهُ», as v1 does; the print's «وعِنْدَهُ» stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "الموْتِ وَسَكَراتِ المَوْتِ»",
+    "الموْتِ أَوْ سَكَرَاتِ المَوْتِ»",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 276): «أو سكرات الموت» for «وسكرات الموت», al-Tirmidhi's wording; the hadith's source has al-Fahl's words: al-Tirmidhi (980), by hadith-api's numbering; the print's are v1's and sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
    ]
   ]
  },
@@ -644,6 +666,18 @@
     "وقال: حَدِيثٌ",
     "وقالَ: حَدِيثٌ",
     "marks"
+   ],
+   [
+    "فَيَقُولُ: فَمَاذَا قالَ",
+    "فَيَقُولُ: مَاذَا قالَ",
+    "riyad"
+   ]
+  ],
+  "misprint": [
+   [
+    "فَيَقُولُ: فَمَاذَا قالَ",
+    "فَيَقُولُ: مَاذَا قالَ",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 278): «ماذا» for «فماذا»; the hadith's source has al-Fahl's words: al-Tirmidhi (1023), by hadith-api's numbering; the print's are v1's and sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
    ]
   ]
  },
@@ -739,6 +773,18 @@
     "كثيرةٌ في ِمشْهورةٌ، واللهُ أعْلمَ",
     "كثيرةٌ فِي الصَّحِيحِ مَشْهُورَةٌ، واللهُ أَعْلَمُ",
     "v1"
+   ],
+   [
+    "وَرَوَى بَعْضَهُ مُسْلِمٌ.",
+    "وَرَوَى مُسْلِمٌ بَعْضَهُ.",
+    "riyad"
+   ]
+  ],
+  "misprint": [
+   [
+    "وَرَوَى بَعْضَهُ مُسْلِمٌ.",
+    "وَرَوَى مُسْلِمٌ بَعْضَهُ.",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 279): word order: «وروى مسلم بعضه»; the source doesn't settle it, and v1 and sunnah.com have al-Fahl's words. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
    ]
   ]
  },
@@ -1136,6 +1182,18 @@
     "من أَجْرٍ",
     "مِنْ أَجْرٍ",
     "marks"
+   ],
+   [
+    "لهَا مِنْ أَجْرٍ",
+    "لهَا أَجْرٌ",
+    "riyad"
+   ]
+  ],
+  "misprint": [
+   [
+    "لهَا مِنْ أَجْرٍ",
+    "لهَا أَجْرٌ",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 284): drops «من» in «فهل لها من أجر»; the hadith's source has al-Fahl's words: al-Bukhari (1394) and Muslim (4220), by hadith-api's numbering; the print's are v1's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
    ]
   ]
  },

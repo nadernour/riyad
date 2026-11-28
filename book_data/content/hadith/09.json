@@ -209,7 +209,7 @@
       },
       {
        "role": "speech",
-       "text": "كَانَ رَجلٌ يَقْرَأُ (سُورةَ الكَهْفِ) وَعِنْدَهُ فَرَسٌ مَرْبُوطٌ بِشَطَنَيْنِ، فَتَغَشَّتْهُ سَحَابَةٌ فَجَعَلَتْ تَدْنُو، وجعلَ فَرَسُهُ ينْفِرُ مِنْها، فَلَمَّا أَصْبحَ.. أَتَى النَّبِيَّ ﷺ، فَذَكَرَ لهُ ذلِكَ، فَقالَ: "
+       "text": "كَانَ رَجلٌ يَقْرَأُ (سُورةَ الكَهْفِ) وَعِنْدَهُ فَرَسٌ مَرْبُوطٌ بِشَطَنَيْنِ، فَتَغَشَّتْهُ سَحَابَةٌ فَجَعَلَتْ تَدْنُو، وجعلَ فَرَسُهُ ينْفِرُ مِنْها، فَلَمَّا أَصْبحَ.. أَتَى النَّبِيَّ ﷺ، فَذَكَرَ ذلِكَ لهُ، فَقالَ: "
       },
       {
        "role": "prophet",
@@ -231,7 +231,14 @@
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "فَذَكَرَ لهُ ذلِكَ،",
+       "correction": "فَذَكَرَ ذلِكَ لهُ،",
+       "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 298): word order: «فذكر ذلك له»; the hadith's source has al-Fahl's words: Muslim (1856) and al-Bukhari (5029), by hadith-api's numbering; the print's are v1's and sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+      }
+     ],
      "notes": []
     },
     {
@@ -1444,7 +1451,7 @@
       },
       {
        "role": "prophet",
-       "text": "«مَا مِنْكُمْ مِنْ أَحَدٍ يتوضَّأُ فَيُبْلِغُ - أَو فَيُسْبِغُ - الوُضُوءَ ثُمَّ قَالَ: أَشْهدُ أَنْ لاَ إِلَهَ إِلاَّ اللهُ وحْدَهُ لاَ شَرِيكَ لهُ، وأَشْهَدُ أَنَّ مُحمَّداً عبْدُهُ وَرَسُولُهُ.. إِلاَّ فُتِحَتْ لَهُ أَبْوَابُ الجَنَّةِ الثَّمَانِيَةُ يَدْخُلُ مِنْ أَيِّهَا شَاءَ»"
+       "text": "«مَا مِنْكُمْ مِنْ أَحَدٍ يتوضَّأُ فَيُبْلِغُ - أَو فَيُسْبِغُ - الوُضُوءَ ثُمَّ يقول: أَشْهدُ أَنْ لاَ إِلَهَ إِلاَّ اللهُ وحْدَهُ لاَ شَرِيكَ لهُ، وأَشْهَدُ أَنَّ مُحمَّداً عبْدُهُ وَرَسُولُهُ.. إِلاَّ فُتِحَتْ لَهُ أَبْوَابُ الجَنَّةِ الثَّمَانِيَةُ يَدْخُلُ مِنْ أَيِّهَا شَاءَ»"
       },
       {
        "role": "narration",
@@ -1458,7 +1465,14 @@
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "ثُمَّ قَالَ: أَشْهدُ",
+       "correction": "ثُمَّ يقول: أَشْهدُ",
+       "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 305): «ثم يقول:» for «ثم قال:», Muslim's wording; the hadith's source has al-Fahl's words: Muslim (553), by hadith-api's numbering; the print's are v1's and sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+      }
+     ],
      "notes": []
     }
    ]
@@ -2654,7 +2668,7 @@
       },
       {
        "role": "prophet",
-       "text": "«مَنْ شَهِدَ العِشَاءَ فِي جَمَاعةٍ.. كانَ لَهُ قِيَامُ نِصْفِ لَيْلَةٍ، ومَنْ شَهِدَ العِشَاءَ والْفَجْرَ فِي جمَاعَةٍ.. كَانَ لَهُ كَقِيَامِ لَيْلَةٍ»"
+       "text": "«مَنْ شَهِدَ العِشَاءَ فِي جَمَاعةٍ.. كانَ لَهُ قِيَامُ نِصْفِ لَيْلَةٍ، ومَنْ صَلَّى العِشَاءَ والْفَجْرَ فِي جمَاعَةٍ.. كَانَ لَهُ كَقِيَامِ لَيْلَةٍ»"
       },
       {
        "role": "narration",
@@ -2664,7 +2678,14 @@
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "ومَنْ شَهِدَ العِشَاءَ",
+       "correction": "ومَنْ صَلَّى العِشَاءَ",
+       "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 312): «ومن صلى العشاء» for «ومن شهد العشاء»; the hadith's source has al-Fahl's words: al-Tirmidhi (221), by hadith-api's numbering; the print's are v1's and sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+      }
+     ],
      "notes": []
     },
     {
@@ -2942,7 +2963,7 @@
       },
       {
        "role": "prophet",
-       "text": "«إِنَّ أَوَّلَ ما يُحَاسَبُ بِهِ العَبْدُ يَوْمَ القِيَامَةِ مِنْ عَمَلِهِ صَلاَتُهُ، فَإِنْ صَلَحَتْ.. فَقَدْ أَفْلَحَ وَأَنْجَحَ، وإنْ فَسَدَتْ.. فَقَدْ خَابَ وخَسِرَ، فَإِنِ انْتَقَصَ مِنْ فَرِيضَتِهِ شَيْئاً، قالَ الرَّبُّ عَزَّ وجَلَّ: انْظُرُوا هَلْ لِعَبْدِي مِنْ تَطَوُّعٍ، فَيُكَمَّلَ بِهَا مَا انْتَقَصَ مِنَ الفَرِيضَةِ، ثُمَّ تَكُونُ سَائِرُ أَعْمَالِهِ عَلى هَذَا»"
+       "text": "«إِنَّ أَوَّلَ ما يُحَاسَبُ بِهِ العَبْدُ يَوْمَ القِيَامَةِ مِنْ عَمَلِهِ صَلاَتُهُ، فَإِنْ صَلَحَتْ.. فَقَدْ أَفْلَحَ وَأَنْجَحَ، وإنْ فَسَدَتْ.. فَقَدْ خَابَ وخَسِرَ، فَإِنِ انْتَقَصَ مِنْ فَرِيضَتِهِ شَيْءٌ، قالَ الرَّبُّ عَزَّ وجَلَّ: انْظُرُوا هَلْ لِعَبْدِي مِنْ تَطَوُّعٍ، فَيُكَمَّلَ بِهَا مَا انْتَقَصَ مِنَ الفَرِيضَةِ، ثُمَّ تَكُونُ سَائِرُ أَعْمَالِهِ عَلى هَذَا»"
       },
       {
        "role": "narration",
@@ -2952,7 +2973,14 @@
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "فَرِيضَتِهِ شَيْئاً، قالَ",
+       "correction": "فَرِيضَتِهِ شَيْءٌ، قالَ",
+       "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 314): «فإن انتقص من فريضته شيء» for «شيئا», al-Tirmidhi's wording; the hadith's source has al-Fahl's words: al-Tirmidhi (414) and al-Nasa'i (467), by hadith-api's numbering; the print's are v1's and sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+      }
+     ],
      "notes": []
     }
    ]
@@ -3803,7 +3831,7 @@
       },
       {
        "role": "speech",
-       "text": "رَمَقْتُ النَّبِيَّ ﷺ شَهْراً، يَقْرَأُ فِي الرَّكْعَتيْنِ قَبْلَ الْفَجْرِ: ﴿قُلْ يَا أَيُّهَا الكَافِرُونَ﴾ ، وَ ﴿قُلْ هُوَ اللَّهُ أَحَدٌ﴾"
+       "text": "رَمَقْتُ النَّبِيَّ ﷺ شَهْراً، فَكَانَ يَقْرَأُ فِي الرَّكْعَتيْنِ قَبْلَ الْفَجْرِ: ﴿قُلْ يَا أَيُّهَا الكَافِرُونَ﴾ ، وَ ﴿قُلْ هُوَ اللَّهُ أَحَدٌ﴾"
       },
       {
        "role": "narration",
@@ -3813,7 +3841,14 @@
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "شَهْراً، يَقْرَأُ",
+       "correction": "شَهْراً، فَكَانَ يَقْرَأُ",
+       "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 320): adds «فكان»; the hadith's source has al-Fahl's words: al-Tirmidhi (418), by hadith-api's numbering; the print's are sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+      }
+     ],
      "notes": []
     }
    ]
@@ -3975,7 +4010,7 @@
       },
       {
        "role": "speech",
-       "text": "كَانَ النَّبِيُّ ﷺ يُصَلِّي فِي بَيْتي قَبْلَ الظُّهْرِ أَرْبَعاً، ثُمَّ يَخْرُجُ، فَيُصَلِّي بِالنَّاسِ، ثُمَّ يَدْخُلُ فَيُصَلِّي رَكْعَتَيْنِ، وَكانَ يُصَلِّي بِالنَّاسِ المَغْرِبَ، ثُمَّ يَدْخُلُ بَيْتِي فَيُصَلِّي رَكْعَتَيْنِ، وَيُصَلِّي بِالنَّاسِ العِشَاءَ، وَيدْخُلُ بَيْتِي فَيُصَلِّي ركْعَتَيْنِ."
+       "text": "كَانَ النَّبِيُّ ﷺ يُصَلِّي فِي بَيْتي قَبْلَ الظُّهْرِ أَرْبَعاً، ثُمَّ يَخْرُجُ، فَيُصَلِّي بِالنَّاسِ، ثُمَّ يَدْخُلُ فَيُصَلِّي رَكْعَتَيْنِ، وَكانَ يُصَلِّي بِالنَّاسِ المَغْرِبَ، ثُمَّ يَدْخُلُ فَيُصَلِّي رَكْعَتَيْنِ، وَيُصَلِّي بِالنَّاسِ العِشَاءَ، وَيدْخُلُ بَيْتِي فَيُصَلِّي ركْعَتَيْنِ."
       },
       {
        "role": "narration",
@@ -3985,7 +4020,14 @@
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "يَدْخُلُ بَيْتِي فَيُصَلِّي",
+       "correction": "يَدْخُلُ فَيُصَلِّي",
+       "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 321): drops «بيتي» in «ثم يدخل بيتي», Muslim's wording; the hadith's source has al-Fahl's words: Muslim (1699), by hadith-api's numbering; the print's are its own. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+      }
+     ],
      "notes": []
     },
     {
@@ -5059,7 +5101,7 @@
       },
       {
        "role": "prophet",
-       "text": "«غُسْلُ الْجُمُعَةِ وَاجِبٌ عَلَى كُلِّ مُحْتَلِمٍ»"
+       "text": "«غُسْلُ يَوْمِ الْجُمُعَةِ وَاجِبٌ عَلَى كُلِّ مُحْتَلِمٍ»"
       },
       {
        "role": "narration",
@@ -5091,6 +5133,12 @@
        "printed": "وعَنِ أَبِي سَعِيدٍ",
        "correction": "وَعَنْ أَبِي سَعِيدٍ",
        "reason": "The print sets a kasra on the nun of «عن» before the hamza of «أبي», which isn't a connecting alif: an impossible form."
+      },
+      {
+       "part": "matn",
+       "printed": "«غُسْلُ الْجُمُعَةِ",
+       "correction": "«غُسْلُ يَوْمِ الْجُمُعَةِ",
+       "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 328): «غسل يوم الجمعة» for «غسل الجمعة»; the hadith's source has al-Fahl's words: al-Bukhari (882, 898, 2677), by hadith-api's numbering; the print's are sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
       }
      ],
      "notes": []
@@ -6863,7 +6911,7 @@
       },
       {
        "role": "prophet",
-       "text": "«تَعْبُدُ اللهَ ولا تُشْرِكُ بِهِ شَيْئاً، وتُقِيمُ الصَّلاَةَ، وَتُؤْتِي الزَّكَاةَ المَفْرُوضَةَ، وَتَصُومُ رَمَضَانَ»"
+       "text": "«تَعْبُدُ اللهَ لاَ تُشْرِكُ بِهِ شَيْئاً، وتُقِيمُ الصَّلاَةَ، وَتُؤْتِي الزَّكَاةَ المَفْرُوضَةَ، وَتَصُومُ رَمَضَانَ»"
       },
       {
        "role": "narration",
@@ -6889,7 +6937,14 @@
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "اللهَ ولا تُشْرِكُ",
+       "correction": "اللهَ لاَ تُشْرِكُ",
+       "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 340): «لا تشرك به» for «ولا تشرك به»; the hadith's source has al-Fahl's words: al-Bukhari (1405) and Muslim (107), by hadith-api's numbering; the print's are sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+      }
+     ],
      "notes": []
     },
     {
@@ -7217,7 +7272,7 @@
       },
       {
        "role": "speech",
-       "text": "كَانَ رَسُولُ اللهِ ﷺ أَجْوَدَ النَّاسِ، وَكَانَ أَجْوَدُ مَا يَكُونُ فِي رَمَضَانَ حِينَ يَلْقَاهُ جِبْرِيلُ، وَكَانَ يَلْقَاهُ جِبْرِيلُ فِي كُلِّ لَيْلَةٍ مِنْ رَمَضَانَ فَيُدَارِسُهُ القُرْآنَ، فَلَرَسُولُ اللهِ ﷺ حِينَ يَلْقَاهُ جِبْرِيلُ.. أَجْوَدُ بِالْخَيْرِ مِنَ الرِّيحِ المُرْسَلَةِ."
+       "text": "كَانَ رَسُولُ اللهِ ﷺ أَجْوَدَ النَّاسِ، وَكَانَ أَجْوَدُ مَا يَكُونُ فِي رَمَضَانَ حِينَ يَلْقَاهُ جِبْرِيلُ، وَكَانَ جِبْرِيلُ يَلْقَاهُ فِي كُلِّ لَيْلَةٍ مِنْ رَمَضَانَ فَيُدَارِسُهُ القُرْآنَ، فَلَرَسُولُ اللهِ ﷺ حِينَ يَلْقَاهُ جِبْرِيلُ.. أَجْوَدُ بِالْخَيْرِ مِنَ الرِّيحِ المُرْسَلَةِ."
       },
       {
        "role": "narration",
@@ -7227,7 +7282,14 @@
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "وَكَانَ يَلْقَاهُ جِبْرِيلُ فِي",
+       "correction": "وَكَانَ جِبْرِيلُ يَلْقَاهُ فِي",
+       "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 344): word order: «وكان جبريل يلقاه»; the hadith's source has al-Fahl's words: al-Bukhari (3232), by hadith-api's numbering; the print's are its own; the hadith's source has al-Fahl's words: al-Bukhari (3232, 6, 3566) and al-Nasa'i (2097), by hadith-api's numbering; the print's are its own. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+      }
+     ],
      "notes": []
     },
     {

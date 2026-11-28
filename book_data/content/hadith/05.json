@@ -131,7 +131,7 @@
       },
       {
        "role": "prophet",
-       "text": "«الحَمْدُ للهِ الَّذِي أَحْيَانَا مِنْ بَعْدِ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُورُ»"
+       "text": "«الحَمْدُ للهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُورُ»"
       },
       {
        "role": "narration",
@@ -141,7 +141,14 @@
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "أَحْيَانَا مِنْ بَعْدِ مَا أَمَاتَنَا",
+       "correction": "أَحْيَانَا بَعْدَ مَا أَمَاتَنَا",
+       "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 257): «بعد ما أماتنا» for «من بعد ما أماتنا», al-Bukhari's wording; the hadith's source has al-Fahl's words: al-Bukhari (6338, 6349), by hadith-api's numbering; the print's are its own. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+      }
+     ],
      "notes": []
     },
     {
@@ -644,7 +651,7 @@
       },
       {
        "role": "prophet",
-       "text": ": «اللَّهمَّ؛ اقْسِمْ لَنَا مِنْ خَشْيَتِكَ ما تحُولُ بِه بَيْنَنَا وبَينَ مَعْصِيتِكَ، ومنْ طَاعَتِكَ ما تُبَلِّغُنَا بِهِ جَنَّتَكَ، ومِنَ اليَقِينِ ما تُهَوِّنُ بِه عَلَيْنا مَصَائِبَ الدُّنيَا، اللَّهُمَّ؛ مَتِّعْنا بأسْمَاعِنَا، وأبْصَارنَا وَقُوّتِنا ما أحييْتَنَا، واجْعَلْهُ الوَارِثَ منَّا، وَاجْعَلْ ثَأْرَنَا عَلى مَنْ ظَلَمَنَا، وانْصُرْنا عَلى مَنْ عادَانَا، وَلا تَجْعلْ مُصِيبَتَنَا فِي دِينِنَا، وَلا تَجْعلِ الدُّنْيَا أكبَرَ همِّنا، ولَا مبْلغَ عِلْمِنَا، وَلا تُسَلِّطْ عَلَيْنَا مَنْ لَا يَرْحَمُنَا»."
+       "text": ": «اللَّهمَّ؛ اقْسِمْ لَنَا مِنْ خَشْيَتِكَ ما تحُولُ بِه بَيْنَنَا وبَينَ مَعَاصِيكَ، ومنْ طَاعَتِكَ ما تُبَلِّغُنَا بِهِ جَنَّتَكَ، ومِنَ اليَقِينِ ما تُهَوِّنُ بِه عَلَيْنا مَصَائِبَ الدُّنيَا، اللَّهُمَّ؛ مَتِّعْنا بأسْمَاعِنَا، وأبْصَارنَا وَقُوّتِنا ما أحييْتَنَا، واجْعَلْهُ الوَارِثَ منَّا، وَاجْعَلْ ثَأْرَنَا عَلى مَنْ ظَلَمَنَا، وانْصُرْنا عَلى مَنْ عادَانَا، وَلا تَجْعلْ مُصِيبَتَنَا فِي دِينِنَا، وَلا تَجْعلِ الدُّنْيَا أكبَرَ همِّنا، ولَا مبْلغَ عِلْمِنَا، وَلا تُسَلِّطْ عَلَيْنَا مَنْ لَا يَرْحَمُنَا»."
       },
       {
        "role": "narration",
@@ -654,7 +661,14 @@
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "وبَينَ مَعْصِيتِكَ، ومنْ",
+       "correction": "وبَينَ مَعَاصِيكَ، ومنْ",
+       "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 260): «معاصيك» for «معصيتك»; the hadith's source has al-Fahl's words: al-Tirmidhi (3535), by hadith-api's numbering; the print's are v1's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+      }
+     ],
      "notes": []
     },
     {

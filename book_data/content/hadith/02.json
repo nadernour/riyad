@@ -268,7 +268,7 @@
       },
       {
        "role": "speech",
-       "text": "أَتى عليَّ رسولُ اللهِ ﷺ وأَنا ألْعبُ مَعَ الْغِلْمانِ ، فسلَّمَ عَلَيْنَا ، فَبَعَثني فِي حاجةٍ ، فَأبْطأْتُ عَلى أُمِّي ، فَلَمَّا جِئتُ .. قالتْ : ما حَبَسَكَ ؟ فَقُلْتُ : بَعَثَني رسولُ اللهِ ﷺ لحَاجَةٍ ، قالتْ : ما حَاجتُهُ ؟ قلتُ : إِنَّهَا سرٌّ ، قالتْ: لَا تُخْبِرَنَّ بسِرِّ رَسُولِ اللهِ ﷺ أحداً ، قالَ أَنَسٌ : واللهِ ؛ لوْ حدَّثْتُ بِهِ أحَداً .. لحدَّثْتُكَ بِهِ يَا ثابِتُ ."
+       "text": "أَتى عليَّ رسولُ اللهِ ﷺ وأَنا ألْعبُ مَعَ الْغِلْمانِ ، فسلَّمَ عَلَيْنَا ، فَبَعَثني إِلَى حاجةٍ ، فَأبْطأْتُ عَلى أُمِّي ، فَلَمَّا جِئتُ .. قالتْ : ما حَبَسَكَ ؟ فَقُلْتُ : بَعَثَني رسولُ اللهِ ﷺ لحَاجَةٍ ، قالتْ : ما حَاجتُهُ ؟ قلتُ : إِنَّهَا سرٌّ ، قالتْ: لَا تُخْبِرَنَّ بسِرِّ رَسُولِ اللهِ ﷺ أحداً ، قالَ أَنَسٌ : واللهِ ؛ لوْ حدَّثْتُ بِهِ أحَداً .. لحدَّثْتُكَ بِهِ يَا ثابِتُ ."
       },
       {
        "role": "narration",
@@ -284,6 +284,12 @@
        "printed": "أَتى رسولُ",
        "correction": "أَتى عليَّ رسولُ",
        "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 221) has «عَلَيَّ» here, as v1 does, and the print lacks it: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+      },
+      {
+       "part": "matn",
+       "printed": "فَبَعَثني فِي حاجةٍ",
+       "correction": "فَبَعَثني إِلَى حاجةٍ",
+       "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 221): «إلى حاجة» for «في حاجة», Muslim's wording; the hadith's source has al-Fahl's words: Muslim (6378), by hadith-api's numbering; the print's are v1's and sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
       }
      ],
      "notes": []
@@ -1213,7 +1219,7 @@
       },
       {
        "role": "speech",
-       "text": "قلتُ : كُنْتَ بَيْنَ أَظْهُرِنَا ، فقُمْتَ فَأَبْطَأْتَ علَيْنَا ، فَخَشِينَا أَنْ تُقْتَطَعَ دُونَنا ، ففَزِعْنَا، فَكُنْتُ أَوَّلَ منْ فَزعَ ، فأَتَيْتُ هذَا الحائِطَ ، فَاحْتَفَزْتُ كَمَا يَحْتَفِزُ الثَّعلبُ ، وَهؤلاءِ النَّاسُ مِنْ وَرَائي ، قالَ "
+       "text": "قلتُ : كُنْتَ بَيْنَ أَظْهُرِنَا ، فقُمْتَ فَأَبْطَأْتَ علَيْنَا ، فَخَشِينَا أَنْ تُقْتَطَعَ دُونَنا ، ففَزِعْنَا، فَكُنْتُ أَوَّلَ منْ فَزعَ ، فأَتَيْتُ هذَا الحائِطَ ، فَاحْتَفَزْتُ كَمَا يَحْتَفِزُ الثَّعلبُ ، وَهؤلاءِ النَّاسُ وَرَائي ، فَقَالَ "
       },
       {
        "role": "prophet",
@@ -1251,7 +1257,20 @@
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "النَّاسُ مِنْ وَرَائي",
+       "correction": "النَّاسُ وَرَائي",
+       "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 228): drops «من» in «من ورائي»; the hadith's source has al-Fahl's words: Muslim (147), by hadith-api's numbering; the print's are its own. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+      },
+      {
+       "part": "matn",
+       "printed": "وَرَائي ، قالَ : « يَا",
+       "correction": "وَرَائي ، فَقَالَ : « يَا",
+       "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 228): «فقال» for «قال»; the hadith's source has al-Fahl's words: Muslim (147), by hadith-api's numbering; the print's are its own. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+      }
+     ],
      "notes": []
     },
     {
@@ -1266,7 +1285,7 @@
       },
       {
        "role": "speech",
-       "text": ": إِنَّ أَفْضَلَ مَا نُعِدُّ : شَهَادَةُ أَنْ لاَ إِلهَ إِلاَّ اللهُ ، وأَنَّ مُحمَّداً رسُولُ اللهِ ، إِنِّي قَدْ كُنْتُ عَلى ثَلاثَةِ أَطْباقٍ : لَقَدْ رَأَيْتُني وَمَا أَحَدٌ أَشَدَّ بُغْضاً لرَسُولِ اللهِ ﷺ مِنِّي ، وَلا أَحبَّ إِليَّ مِنْ أَنْ أَكُونَ قَدِ استمْكنْتُ مِنْهُ فقَتلْتُهُ ، فَلَوْ مِتُّ عَلى تِلْكَ الحالِ .. لَكُنْتُ مِنْ أَهْلِ النَّار ، فَلَمَّا جَعَلَ اللهُ الإِسْلامَ فِي قَلْبي أَتيْتُ النَّبِيَّ ﷺ فَقُلْتُ : ابْسُطْ يمينَكَ فَلأُبَايعْكَ ، فَبَسَطَ يمِينَهُ ، فَقَبَضْتُ يَدِي ، فَقالَ : "
+       "text": ": إِنَّ أَفْضَلَ مَا نُعِدُّ : شَهَادَةُ أَنْ لاَ إِلهَ إِلاَّ اللهُ ، وأَنَّ مُحمَّداً رسُولُ اللهِ ، إِنِّي قَدْ كُنْتُ عَلى أَطْباقٍ ثَلَاثٍ : لَقَدْ رَأَيْتُني وَمَا أَحَدٌ أَشَدَّ بُغْضاً لرَسُولِ اللهِ ﷺ مِنِّي ، وَلا أَحبَّ إِليَّ مِنْ أَنْ أَكُونَ قَدِ استمْكنْتُ مِنْهُ فقَتلْتُهُ ، فَلَوْ مِتُّ عَلى تِلْكَ الحالِ .. لَكُنْتُ مِنْ أَهْلِ النَّار ، فَلَمَّا جَعَلَ اللهُ الإِسْلامَ فِي قَلْبي أَتيْتُ النَّبِيَّ ﷺ فَقُلْتُ : ابْسُطْ يمينَكَ فَلأُبَايعْكَ ، فَبَسَطَ يمِينَهُ ، فَقَبَضْتُ يَدِي ، فَقالَ : "
       },
       {
        "role": "prophet",
@@ -1308,7 +1327,14 @@
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "عَلى ثَلاثَةِ أَطْباقٍ : لَقَدْ",
+       "correction": "عَلى أَطْباقٍ ثَلَاثٍ : لَقَدْ",
+       "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 228): «على أطباق ثلاث» for «على ثلاثة أطباق», Muslim's wording; the hadith's source has al-Fahl's words: Muslim (321), by hadith-api's numbering; the print's are its own. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+      }
+     ],
      "notes": []
     }
    ]

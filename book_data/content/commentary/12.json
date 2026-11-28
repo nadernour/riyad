@@ -692,11 +692,13 @@
   "see": null,
   "meanings": [],
   "benefits": [
-   "أنه إذا لم يكن هناك حاجة للنفير العام كان من الواجب أن ينفر بعض المسلمين للجهاد ، ويقيم في الأوطان بعضهم للانتاج وتقديم ما يحتاج إليه الوطن من السلاح وغيره ورعاية أمر المجاهدين والأجر بينهم سواء ."
+   "أنه إذا لم يكن هناك حاجة للنفير العام كان من الواجب أن ينفر بعض المسلمين للجهاد ، ويقيم في الأوطان بعضهم للانتاج وتقديم ما يحتاج إليه الوطن من السلاح وغيره ورعاية أسر المجاهدين والأجر بينهم سواء ."
   ],
   "shared_with": [],
   "corrections": [],
-  "notes": []
+  "notes": [
+   "«أسر» (benefits.0) is printed with the print's toothless «سـ», which the round read as «م» or «ص»; corrected by the sense, with no misprint recorded: «ورعاية أسر المجاهدين»: caring for the fighters' families; Tesseract reads «اسر» on p. 914 too (misreads.json)"
+  ]
  },
  "1311": {
   "id": 1311,
@@ -1913,28 +1915,17 @@
    }
   ],
   "benefits": [
-   "الحث على العتق إن وجد مسلمون أرقاء لما فيه من تحقيق العزة للمسلمين بإزالة ذل العبودية عنهم ، ولقد أكثر السلف الصالح من ذلك فقد ورد أن عبد الرحمن بن عوف رضي الله عنه أعتق ثلاثين ألف نسمة ، وعن عبد الله ابن عمر رضي الله عنها أنه أعتق ما يزيد عن ألف نسمة .",
-   "وفي تخليص الرقاب من الأمر نجاة من النار يوم القيامة ورفع للدرجات في الجنة ."
+   "الحث على العتق إن وجد مسلمون أرقاء لما فيه من تحقيق العزة للمسلمين بإزالة ذل العبودية عنهم ، ولقد أكثر السلف الصالح من ذلك فقد ورد أن عبد الرحمن بن عوف رضي الله عنه أعتق ثلاثين ألف نسمة ، وعن عبد الله ابن عمر رضي الله عنهما أنه أعتق ما يزيد عن ألف نسمة .",
+   "وفي تخليص الرقاب من الأسر نجاة من النار يوم القيامة ورفع للدرجات في الجنة ."
   ],
   "shared_with": [],
-  "corrections": [
-   {
-    "part": "benefits.0",
-    "printed": "رضي الله عنها أنه",
-    "correction": "رضي الله عنهما أنه",
-    "reason": "a letter dropped: the feminine «عنها» for Ibn Umar breaks the grammar; the formula for him is «رضي الله عنهما»"
-   },
-   {
-    "part": "benefits.1",
-    "printed": "من الأمر",
-    "correction": "من الأسر",
-    "reason": "«تخليص الرقاب من الأمر» makes no sense; freeing slaves is freeing them from bondage (الأسر)"
-   }
-  ],
+  "corrections": [],
   "notes": [
    "Zoomed the meanings: «أيُّ» carries a printed damma with shadda; «المعتَق» (fatha) in meanings 1 and 3 and «المعتِق» (kasra) in meaning 2, as printed.",
    "The print runs «ذلالعبودية» together; written as two words.",
-   "The OCR lost the bullet before «وفي تخليص الرقاب»; split as printed."
+   "The OCR lost the bullet before «وفي تخليص الرقاب»; split as printed.",
+   "«عنهما» (benefits.0) is the print's tight «هما» ligature, which the round read as «ها» and recorded as a misprint; written as the dual, with no correction (2026-11-28).",
+   "«من الأسر» is printed with this print's toothless «سـ»; the round read «من الأمر» and recorded a misprint (the owner's reading, 2026-11-28)."
   ]
  },
  "1360": {
@@ -2302,9 +2293,16 @@
    "التنفير من الدين لأنه يوقع في ذل المطالبة ."
   ],
   "shared_with": [],
-  "corrections": [],
+  "corrections": [
+   {
+    "part": "meanings.0.meaning",
+    "printed": "زيد بن شعبة",
+    "correction": "زيد بن سعنة",
+    "reason": "a name misspelled, two dots misplaced: the rabbi who asked the Prophet for his debt is «زيد بن سعنة» (al-Bayhaqi, Dala'il al-Nubuwwa, the account of his conversion: «أَنَا زَيْدُ بْنُ سَعْنَةَ»)"
+   }
+  ],
   "notes": [
-   "Zoomed on «زيد بن شعبة»: the print clearly has «شعبة». The man usually named in this story is زيد بن سَعنة (also given as شعنة), so «شعبة» may be a misprint; left uncorrected since the name has variant spellings and the book's intended form isn't certain. For the owner to check.",
+   "Zoomed on «زيد بن شعبة»: the print clearly has «شعبة». The man usually named in this story is زيد بن سَعنة (also given as شعنة), so «شعبة» may be a misprint; left uncorrected since the name has variant spellings and the book's intended form isn't certain. For the owner to check. Corrected on 2026-11-28 from al-Bayhaqi's Dala'il al-Nubuwwa, as the owner's rule for names asks.",
    "Zoomed: «فهمّ» and «قضاءً» carry the marks printed (a shadda; a tanween on the hamza)."
   ]
  },

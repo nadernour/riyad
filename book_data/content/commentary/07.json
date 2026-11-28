@@ -723,7 +723,9 @@
   ],
   "shared_with": [],
   "corrections": [],
-  "notes": []
+  "notes": [
+   "«بها» (benefits.0) is kept as printed, with «ها»: the owner disagreed with the dual «بهما» on the ligature review page (2026-11-28) (misreads.json)"
+  ]
  },
  "919": {
   "id": 919,
@@ -765,11 +767,18 @@
    "وفيه ما يدل على نعيم القبر وانتفاع الميت بالدعاء له ."
   ],
   "shared_with": [],
-  "corrections": [],
+  "corrections": [
+   {
+    "part": "meanings.0.meaning",
+    "printed": "إلى شيء يرتد",
+    "correction": "إلى شيء لا يرتد",
+    "reason": "a word dropped: «شخص» is staring with eyes that don't return, «لا يرتد إليه طرفه»; without «لا» the meaning says the opposite"
+   }
+  ],
   "notes": [
    "The print heads the word meanings «أفاد الحديث» instead of «لغة الحديث» (zoomed), then heads the benefits «أفاد الحديث» again; the first paragraph is word meanings, so it is filed as meanings.",
-   "Meaning 0 reads «ينظر إلى شيء يرتد إليه طرفه» (zoomed, no «لا»); the sense of شخوص suggests «لا يرتد», but the wording isn't plainly broken, so it is kept as printed with no correction. Worth a check by the owner.",
-   "«ضجّ» has a shadda on the print, kept."
+   "«ضجّ» has a shadda on the print, kept.",
+   "Zoomed: the print has «ينظر إلى شيء يرتد إليه طرفه», with no «لا»; corrected under the misprint test (2026-11-28): «إلى شيء يرتد» → «إلى شيء لا يرتد»."
   ]
  },
  "920": {
@@ -1118,7 +1127,7 @@
   "see": null,
   "meanings": [],
   "benefits": [
-   "أن الشفاعة خاصة بالمؤمنين دون الكافرين شريطة أن يكون الشفعاء من أهل الشفاعة ، وأن يكون المشفوع له من أهلها ، وقد تكون شفاعتهم مقبولة في نجاته من عذاب القبر أو عذاب الآخرة ، أو للتخفيف عنه من عذابها . والله أعلم ."
+   "أن الشفاعة خاصة بالمؤمنين دون الكافرين شريطة أن يكون الشفعاء من أهل الشفاعة ، وأن يكون المشفوع له من أهلها ، وقد تكون شفاعتهم مقبولة في نجاته من عذاب القبر أو عذاب الآخرة ، أو للتخفيف عنه من عذابهما . والله أعلم ."
   ],
   "shared_with": [
    932
@@ -1126,7 +1135,8 @@
   "corrections": [],
   "notes": [
    "The heading is printed «أفاد الحديث : مع سابقه :», i.e. the benefits are for this hadith with the one before it, as «أفاد الحديث والذي قبله»: shared_with [932]. «مع سابقه» is part of the heading and left out.",
-   "The book gives no word meanings for this hadith."
+   "The book gives no word meanings for this hadith.",
+   "«عذابهما» (benefits.0) is printed with the print's tight «هما» ligature, which the round read as «ها»; corrected by the sense, with no misprint recorded: «من عذابها» (the hereafter's) or «من عذابهما» (the grave's and the hereafter's): both read well; the owner chose the dual on the ligature review page (2026-11-28) (misreads.json)"
   ]
  },
  "934": {
@@ -1740,7 +1750,7 @@
    },
    {
     "term": "الولد",
-    "meaning": "يشمل الذكر والأنثى لأنه كل منها مولود ."
+    "meaning": "يشمل الذكر والأنثى لأنه كل منهما مولود ."
    }
   ],
   "benefits": [
@@ -1750,16 +1760,10 @@
    "تعليم المرأة ما ينفعها مشروع بشرط عدم الخلوة والبعد عن أسباب الفتنة ."
   ],
   "shared_with": [],
-  "corrections": [
-   {
-    "part": "meanings.2.meaning",
-    "printed": "كل منها مولود",
-    "correction": "كل منهما مولود",
-    "reason": "the pronoun refers to two (الذكر والأنثى), so the dual «منهما» is meant; the print has «منها»"
-   }
-  ],
+  "corrections": [],
   "notes": [
-   "The draft had put the meanings in `see` (the tool took them as part of the source note) and the four benefits in one; split here per the scan. The book prints a shadda on «عيّن». Zoomed on «كل منها مولود» (p. 716, 0.53–0.59): «منها» as printed."
+   "The draft had put the meanings in `see` (the tool took them as part of the source note) and the four benefits in one; split here per the scan. The book prints a shadda on «عيّن». Zoomed on «كل منها مولود» (p. 716, 0.53–0.59): «منها» as printed.",
+   "«منهما» (meanings.2.meaning) is the print's tight «هما» ligature, which the round read as «ها» and recorded as a misprint; written as the dual, with no correction (2026-11-28)."
   ]
  },
  "955": {

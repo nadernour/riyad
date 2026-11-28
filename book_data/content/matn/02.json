@@ -325,6 +325,11 @@
     "أَتى رسولُ",
     "أَتى عليَّ رسولُ",
     "riyad"
+   ],
+   [
+    "فَبَعَثني فِي حاجةٍ",
+    "فَبَعَثني إِلَى حاجةٍ",
+    "riyad"
    ]
   ],
   "misprint": [
@@ -332,6 +337,11 @@
     "أَتى رسولُ",
     "أَتى عليَّ رسولُ",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 221) has «عَلَيَّ» here, as v1 does, and the print lacks it: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "فَبَعَثني فِي حاجةٍ",
+    "فَبَعَثني إِلَى حاجةٍ",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 221): «إلى حاجة» for «في حاجة», Muslim's wording; the hadith's source has al-Fahl's words: Muslim (6378), by hadith-api's numbering; the print's are v1's and sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
    ]
   ]
  },
@@ -1191,6 +1201,28 @@
     "أَنْ لا إلهَ",
     "أَنْ لَا إلهَ",
     "marks"
+   ],
+   [
+    "النَّاسُ مِنْ وَرَائي",
+    "النَّاسُ وَرَائي",
+    "riyad"
+   ],
+   [
+    "وَرَائي ، قالَ : « يَا",
+    "وَرَائي ، فَقَالَ : « يَا",
+    "riyad"
+   ]
+  ],
+  "misprint": [
+   [
+    "النَّاسُ مِنْ وَرَائي",
+    "النَّاسُ وَرَائي",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 228): drops «من» in «من ورائي»; the hadith's source has al-Fahl's words: Muslim (147), by hadith-api's numbering; the print's are its own. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+   ],
+   [
+    "وَرَائي ، قالَ : « يَا",
+    "وَرَائي ، فَقَالَ : « يَا",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 228): «فقال» for «قال»; the hadith's source has al-Fahl's words: Muslim (147), by hadith-api's numbering; the print's are its own. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
    ]
   ]
  },
@@ -1320,6 +1352,18 @@
     "صبُّوهُ قليلاً قَليلاً",
     "صبُّوهُ قليلاً قَليلاً ، واللهُ سُبْحانَهُ أَعْلَمُ",
     "v1"
+   ],
+   [
+    "عَلى ثَلاثَةِ أَطْباقٍ : لَقَدْ",
+    "عَلى أَطْباقٍ ثَلَاثٍ : لَقَدْ",
+    "riyad"
+   ]
+  ],
+  "misprint": [
+   [
+    "عَلى ثَلاثَةِ أَطْباقٍ : لَقَدْ",
+    "عَلى أَطْباقٍ ثَلَاثٍ : لَقَدْ",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 228): «على أطباق ثلاث» for «على ثلاثة أطباق», Muslim's wording; the hadith's source has al-Fahl's words: Muslim (321), by hadith-api's numbering; the print's are its own. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
    ]
   ]
  },

@@ -260,7 +260,14 @@
   ],
   "benefits": [],
   "shared_with": [],
-  "corrections": [],
+  "corrections": [
+   {
+    "part": "meanings.0.term",
+    "printed": "إصبهان",
+    "correction": "أصبهان",
+    "reason": "al-Fahl's spelling, «أصبهان», which the hadith and its short title have too (the owner's decision, 2026-11-28)"
+   }
+  ],
   "notes": [
    "«بلدفي» is printed with no space: two words. «وهي» has an ink blot after the ya that looks like a ha; read as «وهي».",
    "The crops of p. 1236 were cut at the wrong heights (the h. 1814 crop showed h. 1816's matn); the commentary of h. 1813–1816 was read on whole-page zooms of p. 1236.",

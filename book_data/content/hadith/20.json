@@ -102,13 +102,20 @@
       },
       {
        "role": "narration",
-       "text": " رَوَاهُ أَبُو دَاوُدَ ، والتِّرْمِذِيُّ ، وقالَ: حَدِيثٌ حَسَنٌ صَحِيحٌ ."
+       "text": " رَوَاهُ أَبُو دَاوُدَ ، والتِّرْمِذِيُّ ، وقالَ: حَدِيثٌ حَسَنٌ صَحِيحٌ غريب ."
       }
      ],
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "صَحِيحٌ",
+       "correction": "صَحِيحٌ غريب",
+       "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 526): al-Tirmidhi's grading «حسن صحيح غريب» for «حسن صحيح»; the hadith's source has al-Fahl's words: al-Tirmidhi (3467), by hadith-api's numbering; the print's are its own. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+      }
+     ],
      "notes": []
     },
     {
@@ -421,7 +428,7 @@
       },
       {
        "role": "prophet",
-       "text": "آنيتُهُمْ فِيهَا الذَّهَبُ ، ورشْحُهُمْ المِسْكُ ، ولِكُلِّ واحِدٍ مِنْهُمْ زَوْجَتَانِ يُرَى مُخُّ سُوقِهما مِنْ وراءِ اللَّحْمِ مِنَ الْحُسْنِ ، لاَ اخْتِلاَفَ بينَهُمْ ، ولَا تَبَاغُضَ: قُلُوبهُمْ قَلْبُ رَجُلٍ واحِدٍ ، يُسَبِّحُونَ اللَّه بُكْرةً وَعَشِيّاً"
+       "text": "آنيتُهُمْ فِيهَا الذَّهَبُ ، ورشْحُهُمْ المِسْكُ ، ولِكُلِّ واحِدٍ مِنْهُمْ زَوْجَتَانِ يُرَى مُخُّ سُوقِهما مِنْ وراءِ اللَّحْمِ مِنَ الْحُسْنِ ، لاَ اخْتِلاَفَ بينَهُمْ ، ولَا تَبَاغُضَ: قُلُوبهُمْ قَلْبُ واحِدٍ ، يُسَبِّحُونَ اللَّه بُكْرةً وَعَشِيّاً"
       },
       {
        "role": "narration",
@@ -451,6 +458,12 @@
        "printed": "رجُلٍ » رواهُ",
        "correction": "رجُلٍ واحِدٍ » رواهُ",
        "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 529) has «واحدٍ».» here, as v1 does, and the print lacks it: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+      },
+      {
+       "part": "matn",
+       "printed": "قَلْبُ رَجُلٍ واحِدٍ",
+       "correction": "قَلْبُ واحِدٍ",
+       "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 529): «قلوبهم قلب واحد» for «قلب رجل واحد»; the hadith's source has al-Fahl's words: al-Bukhari (3257), by hadith-api's numbering; the print's are v1's and sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
       }
      ],
      "notes": []

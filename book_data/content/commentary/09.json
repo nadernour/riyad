@@ -38,19 +38,20 @@
     "meaning": "تجادلان ."
    },
    {
-    "term": "عن صاحبها",
-    "meaning": "أي التالي لسورة البقرة وآل عمران مع التدبر والعمل .",
-    "in_text": "عَنْ صاحِبِهِمَا"
+    "term": "عن صاحبهما",
+    "meaning": "أي التالي لسورة البقرة وآل عمران مع التدبر والعمل ."
    }
   ],
   "benefits": [
-   "فضل تلاوة القرآن ، وفضل تلاوة سورتي البقرة وآل عمران ، وأنها تجادلان عن التالي لهما العامل بها والتارك لما تنهيان عنه ."
+   "فضل تلاوة القرآن ، وفضل تلاوة سورتي البقرة وآل عمران ، وأنهما تجادلان عن التالي لهما العامل بهما والتارك لما تنهيان عنه ."
   ],
   "shared_with": [],
   "corrections": [],
   "notes": [
    "The term «تُحاجان» is printed with a damma on the ta.",
-   "The term «عن صاحبها» follows the print's matn; v2's hadith text reads «عَنْ صاحِبِهِمَا», given as in_text."
+   "«وأنهما» (benefits.0) is printed with the print's tight «هما» ligature, which the round read as «ها»; corrected by the sense, with no misprint recorded: «سورتي البقرة وآل عمران، وأنهما تجادلان»: the two suras, with a dual verb (misreads.json)",
+   "«بهما» (benefits.0) is printed with the print's tight «هما» ligature, which the round read as «ها»; corrected by the sense, with no misprint recorded: «التالي لهما العامل بهما»: the two suras (misreads.json)",
+   "«صاحبهما» (meanings.2.term) is printed with the print's tight «هما» ligature, which the round read as «ها»; corrected by the sense, with no misprint recorded: the term is the hadith's «عن صاحبهما»: the two suras plead for their reader (misreads.json)"
   ]
  },
  "993": {
@@ -632,52 +633,31 @@
   "meanings": [
    {
     "term": "يتعوذ من الجان وعين الإنسان",
-    "meaning": "أي كان النبي ﷺ يعتصم بالله من أذى الجان ، ومن أذى عين الإنسان الحاسدة ، وكان يصوغ دعاء الاستعاذة بنفسه فيقول : « اللهم إني أعوذ بك من الجان وعين الإنسان » إذ لم تكن المعوذتان قد نزلتا بعد حتى نزلت المعوذتان : وهما سورتا « الفلق » وسورة « الناس » وسميتا بالمعوذتين لأن كلاً منها تبدأ بقوله تعالى ( قل أعوذ ) ."
+    "meaning": "أي كان النبي ﷺ يعتصم بالله من أذى الجان ، ومن أذى عين الإنسان الحاسدة ، وكان يصوغ دعاء الاستعاذة بنفسه فيقول : « اللهم إني أعوذ بك من الجان وعين الإنسان » إذ لم تكن المعوذتان قد نزلتا بعد حتى نزلت المعوذتان : وهما سورتا « الفلق » وسورة « الناس » وسميتا بالمعوذتين لأن كلاً منهما تبدأ بقوله تعالى ( قل أعوذ ) ."
    },
    {
     "term": "أخذ بهما وترك ما سواهما",
-    "meaning": "أي أخذ بهما في التعوذ ، لعمومها لذلك وغيره ، وترك ما عداهما من التعاويذ ."
+    "meaning": "أي أخذ بهما في التعوذ ، لعمومهما لذلك وغيره ، وترك ما عداهما من التعاويذ ."
    }
   ],
   "benefits": [
-   "فضل سورة ( الفلق ) وسورة ( الناس ) ، وقد اختصتا باقتصار النبي ﷺ عليها في التعوذ لاشتمالها على الجوامع في المستعاذ به والمستعاذ منه .",
+   "فضل سورة ( الفلق ) وسورة ( الناس ) ، وقد اختصتا باقتصار النبي ﷺ عليهما في التعوذ لاشتمالهما على الجوامع في المستعاذ به والمستعاذ منه .",
    "الاعتصام بالدعاء من أذى الجان ، ومن عين الإنسان الحاقد الحسود ، لعظم ضررهما ، وأن المعوذتين هما أنسب وسيلة لذلك .",
    "إصابة العين واقعة ، ولذلك كان النبي ﷺ يتعوذ بالله منها ."
   ],
   "shared_with": [
    1014
   ],
-  "corrections": [
-   {
-    "part": "meanings.0.meaning",
-    "printed": "كلاً منها",
-    "correction": "كلاً منهما",
-    "reason": "the pronoun refers to the two suras (المعوذتين): the dual «منهما» is needed"
-   },
-   {
-    "part": "meanings.1.meaning",
-    "printed": "لعمومها",
-    "correction": "لعمومهما",
-    "reason": "the pronoun refers to the two suras, as «بهما» and «ما عداهما» around it do: the dual is needed"
-   },
-   {
-    "part": "benefits.0",
-    "printed": "عليها في التعوذ",
-    "correction": "عليهما في التعوذ",
-    "reason": "the pronoun refers to the two suras («اختصتا»): the dual is needed"
-   },
-   {
-    "part": "benefits.0",
-    "printed": "لاشتمالها",
-    "correction": "لاشتمالهما",
-    "reason": "the pronoun refers to the two suras («اختصتا»): the dual is needed"
-   }
-  ],
+  "corrections": [],
   "notes": [
    "The benefits' heading reads «أفاد الحديث والذي قبله»: shared_with is 1014. The OCR left «والذي قبله» as a first benefit; removed.",
    "The first meaning's « » around the du'a and the sura names are the book's; no comma after either closing «»», as printed. The mark on «كلاً» (zoomed, p. 756) reads as tanween on the alif.",
    "Zoomed on «منها», «لعمومها», «عليها», «لاشتمالها» (p. 756): each is printed without the م of the dual, while «بهما», «سواهما», «عداهما», «ضررهما» in the same commentary have it. Corrected as misprints; the owner may judge them the typesetter's habit instead.",
-   "The second term is printed «أخذ بهما وترك ما سواهما» (the OCR's «بها» corrected on the zoom)."
+   "The second term is printed «أخذ بهما وترك ما سواهما» (the OCR's «بها» corrected on the zoom).",
+   "«منهما» (meanings.0.meaning) is the print's tight «هما» ligature, which the round read as «ها» and recorded as a misprint; written as the dual, with no correction (2026-11-28).",
+   "«لعمومهما» (meanings.1.meaning) is the print's tight «هما» ligature, which the round read as «ها» and recorded as a misprint; written as the dual, with no correction (2026-11-28).",
+   "«عليهما» (benefits.0) is the print's tight «هما» ligature, which the round read as «ها» and recorded as a misprint; written as the dual, with no correction (2026-11-28).",
+   "«لاشتمالهما» (benefits.0) is the print's tight «هما» ligature, which the round read as «ها» and recorded as a misprint; written as the dual, with no correction (2026-11-28)."
   ]
  },
  "1016": {
@@ -893,17 +873,19 @@
    },
    {
     "term": "أبشر بنورين",
-    "meaning": "افرح بنورين ، لأن كلا منها يكون نوراً لصاحبه يوم القيامة يسعى أمامه ."
+    "meaning": "افرح بنورين ، لأن كلا منهما يكون نوراً لصاحبه يوم القيامة يسعى أمامه ."
    }
   ],
   "benefits": [
-   "فضل سورة الفاتحة وخواتيم سورة البقرة ، وأن من قرأهما بإخلاص أعطاه الله ما فيها من الهداية والمغفرة والسعادة في الدنيا والآخرة ."
+   "فضل سورة الفاتحة وخواتيم سورة البقرة ، وأن من قرأهما بإخلاص أعطاه الله ما فيهما من الهداية والمغفرة والسعادة في الدنيا والآخرة ."
   ],
   "shared_with": [],
   "corrections": [],
   "notes": [
    "The OCR left out the ﷺ glyph after «منه».",
-   "Zoomed: «كلا منها» is printed «منها» (same shape as «كل منها» in h. 1024), not «منهما»; left as printed, as the book uses it for two things in both places."
+   "Zoomed: «كلا منها» is printed «منها» (same shape as «كل منها» in h. 1024), not «منهما»; left as printed, as the book uses it for two things in both places.",
+   "«فيهما» (benefits.0) is printed with the print's tight «هما» ligature, which the round read as «ها»; corrected by the sense, with no misprint recorded: «من قرأهما … أعطاه الله ما فيهما»: the Fatiha and the end of al-Baqara (misreads.json)",
+   "«منهما» (meanings.1.meaning) is printed with the print's tight «هما» ligature, which the round read as «ها»; corrected by the sense, with no misprint recorded: «أبشر بنورين … لأن كلا منهما يكون نوراً»: each of the two lights (misreads.json)"
   ]
  },
  "1023": {
@@ -971,7 +953,7 @@
    },
    {
     "term": "من آثار الوضوء",
-    "meaning": "آثار الشيء بقيته وما يتخلف عنه ، والوضوء مشتق من الوضاءة وهي الحسن والنظافة ، والوُضوء بضم الواو : الفعل ، والوَضوء : بفتح الواو الماء الذي يتوضأ به ، والمعنيان مقبولان هنا ، لأن الغرة والتحجيل نشأا عن الغسل أو عن الماء فيجوز أن ينسبا إلى كلِ منها ."
+    "meaning": "آثار الشيء بقيته وما يتخلف عنه ، والوضوء مشتق من الوضاءة وهي الحسن والنظافة ، والوُضوء بضم الواو : الفعل ، والوَضوء : بفتح الواو الماء الذي يتوضأ به ، والمعنيان مقبولان هنا ، لأن الغرة والتحجيل نشأا عن الغسل أو عن الماء فيجوز أن ينسبا إلى كلِ منهما ."
    }
   ],
   "benefits": [
@@ -991,7 +973,8 @@
   "notes": [
    "The OCR joined «يدعون» to the meaning of «أمتي»; the book prints a full stop after «في هذا الحديث», so it is an item of its own. It also joined the three benefits, whose bullets it lost.",
    "The crop stopped a line short: the third benefit («استحباب المحافظة على الوضوء وسنته المشروعة .») was read on a zoom of p. 763, 0.20–0.46.",
-   "Zoomed: «الوُضوء» (damma on the waw) and «الوَضوء» (fatha), «نشأا» printed with two alifs (a spelling of the dual, kept), «كلِ» with a kasra under the lam, «الوضاءة» stretched with tatweel. «فى الوجه» is printed with a dotless final ya, kept as printed. «سيما» is printed in « » between dashes."
+   "Zoomed: «الوُضوء» (damma on the waw) and «الوَضوء» (fatha), «نشأا» printed with two alifs (a spelling of the dual, kept), «كلِ» with a kasra under the lam, «الوضاءة» stretched with tatweel. «فى الوجه» is printed with a dotless final ya, kept as printed. «سيما» is printed in « » between dashes.",
+   "«منهما» (meanings.4.meaning) is printed with the print's tight «هما» ligature, which the round read as «ها»; corrected by the sense, with no misprint recorded: «نشأا عن الغسل أو عن الماء فيجوز أن ينسبا إلى كل منهما»: the washing and the water (misreads.json)"
   ]
  },
  "1025": {
@@ -1259,21 +1242,15 @@
    "الترغيب في الأذان ، لأنه من شعائر الإسلام وسنة من سننه ، وثواب المؤذن عظيم جداً عند الله تعالى .",
    "الترغيب في الصفوف الأولى للصلاة ، لأن أصحابها يبادرون إلى الصلاة في أول الوقت ، ولأن ملائكة الرحمة تدعو للإمام ثم لمن في الصف الأول أولاً ، ثم لمن في الصف الثاني وهكذا .",
    "فضل صلاة الجماعة وفضل التبكير إليها .",
-   "الحث على حضور صلاتي العشاء والصبح جماعة في المسجد ، لأنها أدل الصلوات على الصدق مع الله ، وهما أثقل الصلوات على المنافقين وأهل الضلالة ."
+   "الحث على حضور صلاتي العشاء والصبح جماعة في المسجد ، لأنهما أدل الصلوات على الصدق مع الله ، وهما أثقل الصلوات على المنافقين وأهل الضلالة ."
   ],
   "shared_with": [],
-  "corrections": [
-   {
-    "part": "benefits.3",
-    "printed": "لأنها أدل",
-    "correction": "لأنهما أدل",
-    "reason": "the pronoun refers to the two prayers, as «وهما» right after it does: «لأنها» doesn't agree"
-   }
-  ],
+  "corrections": [],
   "notes": [
    "The OCR had put the whole «لغة الحديث» paragraph into the source note, leaving the meanings empty; they were transcribed from the crop.",
    "The book prints no full stop after «تعالى», «وهكذا» and «إليها»: the bullets end those benefits.",
-   "«لأنها أدل» confirmed on a zoom of p. 768, 0.23–0.32."
+   "«لأنها أدل» confirmed on a zoom of p. 768, 0.23–0.32.",
+   "«لأنهما» (benefits.3) is the print's tight «هما» ligature, which the round read as «ها» and recorded as a misprint; written as the dual, with no correction (2026-11-28)."
   ]
  },
  "1034": {
@@ -1769,12 +1746,13 @@
   ],
   "benefits": [
    "ثبوت رؤية الله للمؤمنين من غير كيف ولا انحصار رؤية تليق بكماله سبحانه وتعالى ، أما الكفار فهم عن ربهم يومئذ لمحجوبون .",
-   "أن المحافظة على هاتين الصلاتين - الصبح والعصر - يرجى بها نيل رؤية الله ، وهي أعظم لذائذ الجنة ."
+   "أن المحافظة على هاتين الصلاتين - الصبح والعصر - يرجى بهما نيل رؤية الله ، وهي أعظم لذائذ الجنة ."
   ],
   "shared_with": [],
   "corrections": [],
   "notes": [
-   "Zoomed on «لمحجوبون» (p. 777): printed with the lam of emphasis, not «المحجوبون». Zoomed on «سمي بذلك لمبادرة»: as printed."
+   "Zoomed on «لمحجوبون» (p. 777): printed with the lam of emphasis, not «المحجوبون». Zoomed on «سمي بذلك لمبادرة»: as printed.",
+   "«بهما» (benefits.1) is printed with the print's tight «هما» ligature, which the round read as «ها»; corrected by the sense, with no misprint recorded: «يرجى بها» (by keeping up the prayers) or «يرجى بهما» (by the two prayers): both read well; the owner chose the dual on the ligature review page (2026-11-28) (misreads.json)"
   ]
  },
  "1052": {
@@ -1857,16 +1835,10 @@
    "أن قصد المسجد لأداء الصلاة فيه يكفر بكل خطوة معصية من الصغائر المتعلقة بحق الله تعالى ويرفع بكل حرف درجة في الجنة عند الله ، والله واسع الفضل كريم العطاء . أما الكبائر من الذنوب وحقوق الناس ، فيحتاج تكفيرها إلى التوبة بشروطها المعروفة ."
   ],
   "shared_with": [],
-  "corrections": [
-   {
-    "part": "benefits.0",
-    "printed": "ويرفع بكل حرف درجة",
-    "correction": "ويرفع بكل خطوة درجة",
-    "reason": "«حرف» makes no sense here: the hadith and the sentence speak of steps (خطوة), a step erasing a sin and the other raising a degree"
-   }
-  ],
+  "corrections": [],
   "notes": [
-   "Zoomed on «وخَطْوة» (p. 778): printed with a fatha on the kha and a sukun on the ta. Zoomed on the term «تحطهُ»: a damma is printed over the final ha. Zoomed on «حرف»: plainly printed so; corrected to «خطوة» (see corrections)."
+   "Zoomed on «وخَطْوة» (p. 778): printed with a fatha on the kha and a sukun on the ta. Zoomed on the term «تحطهُ»: a damma is printed over the final ha. Zoomed on «حرف»: plainly printed so; corrected to «خطوة» (see corrections).",
+   "«ويرفع بكل حرف درجة» is as printed. The sentence speaks of steps (خطوة); the round corrected it, but «حرف» isn't a slip of type for «خطوة», so under the test (2026-11-28) the print stays."
   ]
  },
  "1055": {
@@ -2301,9 +2273,17 @@
    "أبلغ التأكيد والحث على المحافظة على الجماعة وتحمل المشاق في تحصيلها ما أمكن ، وأن الاعتبار في ترك الجماعة دائماً إنما هو من أخلاق المنافقين ، وإن توافق الناس على تركها فهو ضلال موجب للإثم ، وبعد عن مقتضى السنة التي كان عليها رسول الله ﷺ ."
   ],
   "shared_with": [],
-  "corrections": [],
+  "corrections": [
+   {
+    "part": "benefits.0",
+    "printed": "وأن الاعتبار في",
+    "correction": "وأن الاعتياد في",
+    "reason": "a dot misprinted: «الاعتبار في ترك الجماعة» makes no sense; habitually leaving the congregation («الاعتياد») is the hypocrites' trait"
+   }
+  ],
   "notes": [
-   "«سنّ»: the shadda is printed (zoomed). «يهادى»: zoomed; the print shows the يه ligature with the ya's dots not inked, read as «يهادى». The OCR had put the first line of the benefits («أبلغ التأكيد … المشاق») at the end of the last meaning. «الاعتبار» is printed so (zoomed: ب and final ر); the sense suggests «الاعتياد», but it isn't plainly a misprint, so no correction is added."
+   "«سنّ»: the shadda is printed (zoomed). «يهادى»: zoomed; the print shows the يه ligature with the ya's dots not inked, read as «يهادى». The OCR had put the first line of the benefits («أبلغ التأكيد … المشاق») at the end of the last meaning. «الاعتبار» is printed so (zoomed: ب and final ر).",
+   "Corrected under the misprint test (2026-11-28): «وأن الاعتبار في» → «وأن الاعتياد في»."
   ]
  },
  "1070": {
@@ -3195,7 +3175,7 @@
   ],
   "benefits": [
    "تأكيد سنة ركعتي الفجر ، ويدل على ذلك فعل النبي ﷺ وقول .",
-   "التنبيه على أهمية ركعتي الفجر ، والتأكيد على المحافظة عليها ، وأن أداءهما باخلاص خير من الدنيا وما فيها من متاع .",
+   "التنبيه على أهمية ركعتي الفجر ، والتأكيد على المحافظة عليهما ، وأن أداءهما باخلاص خير من الدنيا وما فيها من متاع .",
    "قال ابن علان : إن من ترك الصلاة لغير عذر شرعي ، كألبيع والشراء ، فعليه أن يأتي بها زائدة عما كان يصليها في أول الوقت من القراءة والتسبيح والدعاء والطمأنينة والخشوع ما بقي من الوقت .",
    "تحسين سنة الصبح بالإتيان بالسنة والهيئات وتجميلها بالآداب والتطوعات إذا كان في الوقت متسع ."
   ],
@@ -3228,7 +3208,8 @@
    "Zoomed p. 803: «صليتها لصليتها» (in this scan ت's two dots merge into one, as in «أصبحت» on the line above; the OCR read «لصلينها»), «دخلت وفي وقت» as printed, and «وقول» at the end of the first benefit's line, with no ه and no full stop printed; the item's « .» is added by the convention.",
    "Zoomed p. 804: «كألبيع» (hamza on the alif) and «باخلاص» (no hamza) as printed.",
    "The OCR moved «أذانه» from the term «وتابع أذانه» into the meaning before it, and joined the four benefits; both fixed on the scan.",
-   "shared_with: «افادت الأحاديث الأربعة المتقدمة» covers this hadith and the three before it in the chapter (1100–1102, which starts at 1100)."
+   "shared_with: «افادت الأحاديث الأربعة المتقدمة» covers this hadith and the three before it in the chapter (1100–1102, which starts at 1100).",
+   "«عليهما» (benefits.1) is printed with the print's tight «هما» ligature, which the round read as «ها»; corrected by the sense, with no misprint recorded: «ركعتي الفجر، والتأكيد على المحافظة عليهما، وأن أداءهما»: the two rak'as (misreads.json)"
   ]
  },
  "1104": {
@@ -3240,7 +3221,7 @@
   "meanings": [
    {
     "term": "ركعتين خفيفتين",
-    "meaning": "وذلك بتخفيف أركانها بالاقتصار على المجزىء من هذه الأركان ."
+    "meaning": "وذلك بتخفيف أركانهما بالاقتصار على المجزىء من هذه الأركان ."
    },
    {
     "term": "بأم القرآن",
@@ -3270,7 +3251,8 @@
    "The tool's third crop (p. 805, 0.07–0.08) is the blank top of the next page: the commentary ends on p. 804, so pages is [804].",
    "Zoomed «المجزىء» (p. 804, 0.71–0.75): a hamza after the final ya, not a full stop as the OCR read it; the sentence runs on «… على المجزىء من هذه الأركان .».",
    "Zoomed «لصلاة» (p. 804, 0.85–0.88): the lam is faint but joins the sad.",
-   "The OCR joined the two benefits; the bullet before «مبادرة» splits them."
+   "The OCR joined the two benefits; the bullet before «مبادرة» splits them.",
+   "«أركانهما» (meanings.0.meaning) is printed with the print's tight «هما» ligature, which the round read as «ها»; corrected by the sense, with no misprint recorded: the term is «ركعتين خفيفتين»: the pillars of the two rak'as (misreads.json)"
   ]
  },
  "1105": {
@@ -3407,12 +3389,13 @@
    }
   ],
   "benefits": [
-   "استحباب الفصل بين سنة ركعتي الفجر وفرض صلاة الصبح ، للفصل بينها ، وسبب تخصيص اليمين لشرفها ."
+   "استحباب الفصل بين سنة ركعتي الفجر وفرض صلاة الصبح ، للفصل بينهما ، وسبب تخصيص اليمين لشرفها ."
   ],
   "shared_with": [],
   "corrections": [],
   "notes": [
-   "The benefit reads «استحباب الفصل … للفصل بينها» as printed (zoomed on p. 807, 0.62–0.67); the sense suggests «استحباب الاضطجاع … للفصل بينهما», but it isn't plainly a misprint, so it is left uncorrected."
+   "The benefit reads «استحباب الفصل … للفصل بينها» as printed (zoomed on p. 807, 0.62–0.67); the sense suggests «استحباب الاضطجاع … للفصل بينهما», but it isn't plainly a misprint, so it is left uncorrected.",
+   "«بينهما» (benefits.0) is printed with the print's tight «هما» ligature, which the round read as «ها»; corrected by the sense, with no misprint recorded: «الفصل بين سنة ركعتي الفجر وفرض صلاة الصبح، للفصل بينهما»: the two prayers (misreads.json)"
   ]
  },
  "1111": {
@@ -4220,7 +4203,7 @@
    }
   ],
   "benefits": [
-   "فضل صلاة ركعتين فما فوقها بعد الوضوء أو الغسل أو التيمم ، وأن المداومة على ذلك سبب في تحصيل الثواب الجزيل في الجنة .",
+   "فضل صلاة ركعتين فما فوقهما بعد الوضوء أو الغسل أو التيمم ، وأن المداومة على ذلك سبب في تحصيل الثواب الجزيل في الجنة .",
    "جواز الإكثار من العبادة في وقت جوازها وعدم التقيد بما حدده الشرع .",
    "تفوت ركعتا سنة الوضوء بطول الفصل ، ويشهد لذلك قول النووي في زيادة الروضة ومنه « ركعتان عقب الوضوء » ، وهذا ما عليه الفقيهان الرملي وابن حجر الهيتمي ."
   ],
@@ -4228,7 +4211,8 @@
   "corrections": [],
   "notes": [
    "Zoomed on «بأرجى»: printed with a dotless final ى.",
-   "Benefits 0 and 1 end at a bullet with no printed full stop; « .» added as every item ends."
+   "Benefits 0 and 1 end at a bullet with no printed full stop; « .» added as every item ends.",
+   "«فوقهما» (benefits.0) is printed with the print's tight «هما» ligature, which the round read as «ها»; corrected by the sense, with no misprint recorded: «فما فوقها» (above the prayer) or «فما فوقهما» (above the two rak'as): both read well; the owner chose the dual on the ligature review page (2026-11-28) (misreads.json)"
   ]
  },
  "1148": {
@@ -4645,7 +4629,7 @@
   "meanings": [
    {
     "term": "عزور",
-    "meaning": "امم موضع قريب من مكة .",
+    "meaning": "اسم موضع قريب من مكة .",
     "in_text": "عزوراء"
    },
    {
@@ -4677,12 +4661,6 @@
   "shared_with": [],
   "corrections": [
    {
-    "part": "meanings.0.meaning",
-    "printed": "امم موضع",
-    "correction": "اسم موضع",
-    "reason": "a letter misprinted: «امم» isn't a word here; the meaning is «اسم موضع»"
-   },
-   {
     "part": "benefits.0",
     "printed": "ونشرع خارج",
     "correction": "وتشرع خارج",
@@ -4690,7 +4668,8 @@
    }
   ],
   "notes": [
-   "Zoomed on p. 831: «امم» (meanings.0) is printed with two meems, and «ونشرع» (benefits.0) with one dot above, so both are kept as printed with corrections."
+   "Zoomed on p. 831: «امم» (meanings.0) is printed with two meems, and «ونشرع» (benefits.0) with one dot above, so both are kept as printed with corrections.",
+   "«اسم» (meanings.0.meaning) is printed with the print's toothless «سـ»; the round read «امم» and recorded a misprint. Written as printed, with no correction (2026-11-28)."
   ]
  },
  "1161": {
@@ -5731,7 +5710,7 @@
    },
    {
     "term": "أيْ",
-    "meaning": "مبتدأ خبره ليلة القدر والجملة في محل نصب مفعول به لعلمت ، ولم تنصب أي بعلمت لأنها امم استفهام وهو يتصدر الجملة ولا يعمل ما قبله فيه ."
+    "meaning": "مبتدأ خبره ليلة القدر والجملة في محل نصب مفعول به لعلمت ، ولم تنصب أي بعلمت لأنها اسم استفهام وهو يتصدر الجملة ولا يعمل ما قبله فيه ."
    },
    {
     "term": "عفو",
@@ -5744,18 +5723,12 @@
    "ذكر العلماء أن من أمارات ليلة القدر انشراح الصدر وشعور المسلم بالطمأنينة القلبية مع الله تعالى . وهناك أمارات أخرى كاعتدال الليلة وليس فيها ما يفزع ."
   ],
   "shared_with": [],
-  "corrections": [
-   {
-    "part": "meanings.1.meaning",
-    "printed": "امم استفهام",
-    "correction": "اسم استفهام",
-    "reason": "a letter misprinted: «امم» isn't a word; «أي» is an interrogative noun (اسم استفهام)"
-   }
-  ],
+  "corrections": [],
   "notes": [
    "The OCR joined «أرأيت : أخبرني . أي : مبتدأ …» into one meaning; the book starts a new item at «أي :» after the full stop.",
    "meanings.1.term: zoomed: the book prints a sukun-like mark (a loop with a stroke above, unlike the damma of the heading «الحديثُ») on «أي»; written «أيْ» as printed, though the grammar the meaning gives wants «أيُّ».",
-   "meanings.1.meaning: zoomed: «امم» is printed with two mims; corrected to «اسم»."
+   "meanings.1.meaning: zoomed: «امم» is printed with two mims; corrected to «اسم».",
+   "«اسم» (meanings.1.meaning) is printed with the print's toothless «سـ»; the round read «امم» and recorded a misprint. Written as printed, with no correction (2026-11-28)."
   ]
  },
  "1197": {
@@ -6064,7 +6037,7 @@
    }
   ],
   "benefits": [
-   "مشروعية الأمور المذكورة فيها والحث على التزامها وإليك بيان أحكامها ١ - السواك : وقد مر الكلام عنه مفصلاً . ٢ - المضمضة والاستنشاق والمبالغة فيها ، وكل منها مطلوب في الوضوء والغسل والتنظيف عند الحاجة . ٣ - غسل عقد الأصابع : أي المبالغة في غسلها حتى يزيل ما يجتمع في غضونها من الأوساخ ويلحق بها معاطف البدن التي تتجمع فيها الأوساخ كمعاطف الأذن وقعر الصماخ وغيره ، فيندب تعهدها بالغسل تنظيفاً لها . ٤ - الاستنجاء : وهو واجب عند إرادة الصلاة وكذلك إذا خاف تفشي النجاسة وتجاوزها لغير محلها ، والأفضل أن يفعل عقب التبرز أو التبول ويحصل بإزالة أثر النجاسة بالماء وبغيره من كل قالع طاهر كالحجر والورق ، وإن كان استعمال الماء أفضل ، وأفضل منه أن يزيل النجاسة بغير الماء ثم يغسل محلها بالماء ، وشرط الاقتصار على غير الماء أن لا تجف النجاسة قبل إزالتها ولا تنتقل عن محلها الذي استقرت عليه عند الخروج وأن لا تجاوز . ٥ - الختان : وهو سنة قديمة ، ففي البخاري قال رسول الله ﷺ : « إختتن إبراهيم خليل الرحمن بعد ما أتت عليه ثمانون سنة واختتن بالقدوم » . ومذهب الجمهور أنه واجب ، ويرى الشافعية استحبابه يوم السابع . ٦ - إزالة شعر العانة والإبط : وتحصل السنة بحلقهما أو نتفهما والافضل أن لا يؤخر ذلك عن وقت الحاجة ويكره كراهة شديدة تأخيره عن أربعين يوماً . ٧ - تقليم الأظافر : ويفعل ذلك كلما طالت عن اللحم ، لأنها تجتمع تحتها الأوساخ فتسبب التقزز والاستقذار وربما منعت وصول الماء إلى ما يجب غسله في الطهارة لأن ما تحتها يجب غسله في الوضوء والغسل . ٨ - قص الشارب : وهو سنة ، والمراد قص ما طال منه حتى تظهر حمرة الشفة العليا واختار بعضهم حلقه كلياً ، والحكمة من قصة أو حلقه واضحة وهي النظافة مع إظهار الجمال . ٩ - إطلاق اللحية : وهو سنة عند الشافعية وواجب عند غيرهم والسنة أن يأخذ من طولها ما زاد على قبضة اليد ومن عرضها ما خرج عن السمت ، ويكره تركها شعثة مسترسلة إظهاراً للزهد وقلة المبالاة بنفسه . ١٠ - حث الإسلام على النظافة والبعد عن كل ما يسبب النفرة والتقزز . ١١ - الإسلام دين الفطرة تتقبله النفوس السوية وتقبل عليه ."
+   "مشروعية الأمور المذكورة فيها والحث على التزامها وإليك بيان أحكامها ١ - السواك : وقد مر الكلام عنه مفصلاً . ٢ - المضمضة والاستنشاق والمبالغة فيهما ، وكل منهما مطلوب في الوضوء والغسل والتنظيف عند الحاجة . ٣ - غسل عقد الأصابع : أي المبالغة في غسلها حتى يزيل ما يجتمع في غضونها من الأوساخ ويلحق بها معاطف البدن التي تتجمع فيها الأوساخ كمعاطف الأذن وقعر الصماخ وغيره ، فيندب تعهدها بالغسل تنظيفاً لها . ٤ - الاستنجاء : وهو واجب عند إرادة الصلاة وكذلك إذا خاف تفشي النجاسة وتجاوزها لغير محلها ، والأفضل أن يفعل عقب التبرز أو التبول ويحصل بإزالة أثر النجاسة بالماء وبغيره من كل قالع طاهر كالحجر والورق ، وإن كان استعمال الماء أفضل ، وأفضل منه أن يزيل النجاسة بغير الماء ثم يغسل محلها بالماء ، وشرط الاقتصار على غير الماء أن لا تجف النجاسة قبل إزالتها ولا تنتقل عن محلها الذي استقرت عليه عند الخروج وأن لا تجاوز . ٥ - الختان : وهو سنة قديمة ، ففي البخاري قال رسول الله ﷺ : « إختتن إبراهيم خليل الرحمن بعد ما أتت عليه ثمانون سنة واختتن بالقدوم » . ومذهب الجمهور أنه واجب ، ويرى الشافعية استحبابه يوم السابع . ٦ - إزالة شعر العانة والإبط : وتحصل السنة بحلقهما أو نتفهما والافضل أن لا يؤخر ذلك عن وقت الحاجة ويكره كراهة شديدة تأخيره عن أربعين يوماً . ٧ - تقليم الأظافر : ويفعل ذلك كلما طالت عن اللحم ، لأنها تجتمع تحتها الأوساخ فتسبب التقزز والاستقذار وربما منعت وصول الماء إلى ما يجب غسله في الطهارة لأن ما تحتها يجب غسله في الوضوء والغسل . ٨ - قص الشارب : وهو سنة ، والمراد قص ما طال منه حتى تظهر حمرة الشفة العليا واختار بعضهم حلقه كلياً ، والحكمة من قصة أو حلقه واضحة وهي النظافة مع إظهار الجمال . ٩ - إطلاق اللحية : وهو سنة عند الشافعية وواجب عند غيرهم والسنة أن يأخذ من طولها ما زاد على قبضة اليد ومن عرضها ما خرج عن السمت ، ويكره تركها شعثة مسترسلة إظهاراً للزهد وقلة المبالاة بنفسه . ١٠ - حث الإسلام على النظافة والبعد عن كل ما يسبب النفرة والتقزز . ١١ - الإسلام دين الفطرة تتقبله النفوس السوية وتقبل عليه ."
   ],
   "shared_with": [
    1205
@@ -6081,7 +6054,9 @@
    "The benefit is one bullet followed by a list numbered ١–١١ on lines of their own, after «وإليك بيان أحكامها» (no colon printed). As in 06.json and 07.json, the list is kept inside that one benefit with its numbers and dashes (written «-»).",
    "Item ٥ continues in a paragraph of its own («ومذهب الجمهور …»), kept inside it.",
    "The heading is printed «افادت الاحاديث» with no number or «المتقدمة»; h. 1205 (no benefits of its own) is the only hadith since h. 1204, which has its own, so shared_with is [1205].",
-   "«والمبالغة فيها» shows no space after the ة, which doesn't join, so it is written as two words (as with «ما»/«لا»)."
+   "«والمبالغة فيها» shows no space after the ة, which doesn't join, so it is written as two words (as with «ما»/«لا»).",
+   "«فيهما» (benefits.0) is printed with the print's tight «هما» ligature, which the round read as «ها»; corrected by the sense, with no misprint recorded: «المضمضة والاستنشاق والمبالغة فيهما»: rinsing the mouth and the nose (misreads.json)",
+   "«منهما» (benefits.0) is printed with the print's tight «هما» ligature, which the round read as «ها»; corrected by the sense, with no misprint recorded: «وكل منهما مطلوب»: rinsing the mouth and the nose (misreads.json)"
   ]
  },
  "1207": {
@@ -6305,24 +6280,18 @@
    },
    {
     "term": "إلى رجل من أهل الجنة",
-    "meaning": "هذه بشارة من النبي ﷺ لهذا الأعرابي بالجنة قال البرماوي : فيه أن المبشر بالجنة أكثر من العشرة كما ورد النص في الحسن والحسين وأمها وجدتها وأزواج النبي ﷺ ، فتحمل بشارة العشرة على أنهم بشروا دفعة واحدة ، أو بلفظ بشره بالجنة ، أو العدد لا ينفي الزائد ."
+    "meaning": "هذه بشارة من النبي ﷺ لهذا الأعرابي بالجنة قال البرماوي : فيه أن المبشر بالجنة أكثر من العشرة كما ورد النص في الحسن والحسين وأمهما وجدتهما وأزواج النبي ﷺ ، فتحمل بشارة العشرة على أنهم بشروا دفعة واحدة ، أو بلفظ بشره بالجنة ، أو العدد لا ينفي الزائد ."
    }
   ],
   "benefits": [
    "أن النبي ﷺ كان يكتفي من الأعراب الحديثي العهد بالإسلام بفعل الواجبات . قال الطبراني : هذا الحديث ونحوه خوطب به أعراب حديثو عهد بالإسلام فاكتفى منهم بفعل الواجبات في ذلك الحال لئلا يثقل عليهم ذلك فيملوا حتى إذا انشرحت صدورهم للفهم والحرص على تحصيل ثواب المندوبات ، وجبت عليهم ."
   ],
   "shared_with": [],
-  "corrections": [
-   {
-    "part": "meanings.2.meaning",
-    "printed": "وأمها وجدتها",
-    "correction": "وأمهما وجدتهما",
-    "reason": "the pronouns refer to al-Hasan and al-Husayn, so they must be dual; zoomed on p. 861, 0.79–0.85: the print has «وأمها وجدتها»"
-   }
-  ],
+  "corrections": [],
   "notes": [
    "The listed crops didn't cover the meanings: h1213-1 (p. 861, 0.79–0.92) showed only from «قال البرماوي», and h1213-2 (labelled p. 862, 0.09–0.25) showed the benefits. The meanings' first lines were read from a zoom of p. 861, 0.72–0.88.",
-   "The draft read «من الذي ما» for «من النبي ﷺ», «ما كان» for «ﷺ كان», «ينقل» for «يثقل» (zoomed: «يثقل»), and dropped the second ﷺ. «الطبراني» checked on a zoom of p. 862."
+   "The draft read «من الذي ما» for «من النبي ﷺ», «ما كان» for «ﷺ كان», «ينقل» for «يثقل» (zoomed: «يثقل»), and dropped the second ﷺ. «الطبراني» checked on a zoom of p. 862.",
+   "«وأمهما», «وجدتهما» (meanings.2.meaning) is the print's tight «هما» ligature, which the round read as «ها» and recorded as a misprint; written as the dual, with no correction (2026-11-28)."
   ]
  },
  "1214": {
@@ -6731,7 +6700,7 @@
    {
     "term": "وكان أجود الناس أكثر الناس",
     "in_text": "أَجْوَدَ النَّاسِ",
-    "meaning": "جوداً ، والجود لغة : الكرم وشرعاً : إعطاء ما ينبغي لمن ينبغي وهو أعم من الصدقة والأفضل في « أجود » الرفع امم كان ."
+    "meaning": "جوداً ، والجود لغة : الكرم وشرعاً : إعطاء ما ينبغي لمن ينبغي وهو أعم من الصدقة والأفضل في « أجود » الرفع اسم كان ."
    },
    {
     "term": "فيدارسه القرآن",
@@ -6748,12 +6717,6 @@
   "shared_with": [],
   "corrections": [
    {
-    "part": "meanings.0.meaning",
-    "printed": "امم كان",
-    "correction": "اسم كان",
-    "reason": "a misprinted letter: «امم» isn't a word; «أجود» is the subject (اسم) of كان"
-   },
-   {
     "part": "meanings.1.meaning",
     "printed": "والمداسة",
     "correction": "والمدارسة",
@@ -6768,7 +6731,8 @@
   ],
   "notes": [
    "The first item's colon is printed after «أكثر الناس» («وكان أجود الناس أكثر الناس : جوداً ، …»), though «أكثر الناس جوداً» is plainly the gloss of «وكان أجود الناس»; per the rules the term is the words before the colon, as printed. Its in_text is «أَجْوَدَ النَّاسِ», the words of v2's hadith it explains (v2's text has no «وكان» before them).",
-   "Zoomed p. 870: «امم كان» (m printed for s), «والمدا سة» (no r printed between the alif and the s), «اللقه» (one letter group with q's dots, no alif or hamza), «بغنى» (b, not y) and «في « أجود »» (the book quotes «أجود»)."
+   "Zoomed p. 870: «امم كان» (m printed for s), «والمدا سة» (no r printed between the alif and the s), «اللقه» (one letter group with q's dots, no alif or hamza), «بغنى» (b, not y) and «في « أجود »» (the book quotes «أجود»).",
+   "«اسم» (meanings.0.meaning) is printed with the print's toothless «سـ»; the round read «امم» and recorded a misprint. Written as printed, with no correction (2026-11-28)."
   ]
  },
  "1224": {
@@ -7023,22 +6987,16 @@
    }
   ],
   "benefits": [
-   "يندب أن يتخذ مؤذنان لصلاة الصبح يؤذن كل واحد منها بأذان .",
+   "يندب أن يتخذ مؤذنان لصلاة الصبح يؤذن كل واحد منهما بأذان .",
    "ندب الاذان للصبح قبل دخول وقته ليستعد للصلاة .",
    "المستحب تأخير الأكل وغيره ما لم يخش طلوع الفجر الصادق . لما رواه البخاري ومسلم « لا يزال الناس بخير ما عجلوا الفطر » زاد الامام أحمد « وأخروا السحور » ولأنه أقرب إلى التقوّي على العبادة فإن خشي طلوع الفجر لم يسن له التأخير بل تركه أفضل ."
   ],
   "shared_with": [],
-  "corrections": [
-   {
-    "part": "benefits.0",
-    "printed": "واحد منها",
-    "correction": "واحد منهما",
-    "reason": "broken grammar: the pronoun refers to the two muezzins, so the dual «منهما» is meant"
-   }
-  ],
+  "corrections": [],
   "notes": [
    "The book prints no full stop after «في باب التراجم» before «يرقى : يصعد»; «يرقى» is the hadith's word, so it starts an item of its own and the item before ends with « .».",
-   "Zoomed on «منها»: the scan prints «منها», not «منهما»; and «التقوّي» with a shadda on the waw."
+   "Zoomed on «منها»: the scan prints «منها», not «منهما»; and «التقوّي» with a shadda on the waw.",
+   "«منهما» (benefits.0) is the print's tight «هما» ligature, which the round read as «ها» and recorded as a misprint; written as the dual, with no correction (2026-11-28)."
   ]
  },
  "1233": {

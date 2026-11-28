@@ -550,19 +550,11 @@
       },
       {
        "role": "prophet",
-       "text": "«يا معْشَرَ المُهَاجِرِينَ والأنصارِ، إِنَّ مِنْ إخوَانِكُمْ قَوْماً ليْسَ لهُمْ مَالٌ وَلا عشِيرَةٌ، فَلْيَضُمَّ أَحَدُكُمْ إِليْهِ الرَّجُلَيْنِ أَوِ الثَّلاثَةَ، فمَا لأحدِنَا مِنْ ظَهْرٍ يحْمِلُهُ إلاَّ عُقْبَةُ أَحَدِهِمْ» "
+       "text": "«يا معْشَرَ المُهَاجِرِينَ والأنصارِ، إِنَّ مِنْ إخوَانِكُمْ قَوْماً ليْسَ لهُمْ مَالٌ وَلا عشِيرَةٌ، فَلْيَضُمَّ أَحَدُكُمْ إِليْهِ الرَّجُلَيْنِ أَوِ الثَّلاثَةَ، فمَا لأحدِنَا مِنْ ظَهْرٍ يحْمِلُهُ إلاَّ عُقْبَةٌ كَعُقْبَةٍ» "
       },
       {
        "role": "narration",
-       "text": "يَعْنِي:"
-      },
-      {
-       "role": "prophet",
-       "text": " كَعُقْبَةِ"
-      },
-      {
-       "role": "narration",
-       "text": " أَحَدِهِمْ. قالَ: فَضَممْتُ إليَّ اثْنَيْنِ أَوْ ثَلاثَةً ، ما لِي إلاَّ عُقْبَةُ كَعُقْبَةِ أَحَدِهِمْ مِنْ جَمَلِي. رَوَاهُ أَبُو دَاوُودَ."
+       "text": "يَعْنِي: أَحَدِهِمْ. قالَ: فَضَممْتُ إليَّ اثْنَيْنِ أَوْ ثَلاثَةً ، ما لِي إلاَّ عُقْبَةُ كَعُقْبَةِ أَحَدِهِمْ مِنْ جَمَلِي. رَوَاهُ أَبُو دَاوُودَ."
       }
      ],
      "meanings": [],
@@ -574,6 +566,12 @@
        "printed": "إلاَّ عُقْبَةُ أَحَدِهِمْ مِنْ",
        "correction": "إلاَّ عُقْبَةُ كَعُقْبَةِ أَحَدِهِمْ مِنْ",
        "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 291) has «كَعقبة» here, as v1 does, and the print lacks it: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+      },
+      {
+       "part": "matn",
+       "printed": "عُقْبَةُ أَحَدِهِمْ» يَعْنِي: كَعُقْبَةِ أَحَدِهِمْ.",
+       "correction": "عُقْبَةٌ كَعُقْبَةٍ» يَعْنِي: أَحَدِهِمْ.",
+       "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 291): «إلا عقبة كعقبة» يعني أحدهم», Abu Dawud's wording; the hadith's source has al-Fahl's words: Abu Dawud (2534), by hadith-api's numbering; the print's are its own. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
       }
      ],
      "notes": []

@@ -447,13 +447,20 @@
       },
       {
        "role": "narration",
-       "text": " قالَ التِّرْمِذِيُّ: حَدِيثٌ حَسَنٌ."
+       "text": " قالَ التِّرْمِذِيُّ: هَذَا حَدِيثٌ حَسَنٌ."
       }
      ],
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "التِّرْمِذِيُّ: حَدِيثٌ",
+       "correction": "التِّرْمِذِيُّ: هَذَا حَدِيثٌ",
+       "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 266): adds «هذا» before «حديث حسن»; the hadith's source has al-Fahl's words: al-Tirmidhi (2707), by hadith-api's numbering; the print's are v1's and sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+      }
+     ],
      "notes": []
     }
    ]
@@ -921,7 +928,7 @@
       },
       {
        "role": "prophet",
-       "text": "«ثُمَّ صَعِدَ بِي جِبْريلُ إِلَى السّماءِ الدُّنيا، فَاسْتَفْتَحَ، فقيلَ: منْ هٰذَا؟ قالَ: جِبْريلُ، قِيلَ: وَمَنْ مَعَكَ؟ قالَ: مُحمَّدٌ. ثُمَّ صَعِدَ إِلَى السَّماءِ الثَّانِيَةِ فَاسْتَفْتَحَ، قِيلَ: مَنْ هٰذَا؟ قالَ: جِبْرِيلُ، قِيلَ: ومَنْ مَعَكَ؟ قالَ: مُحَمَّدٌ، وإِلَى الثَّالِثَةِ والرَّابِعَةِ وسَائِرِهِنَّ، وَيُقالُ فِي بابِ كُلِّ سماءٍ: مَنْ هٰذَا؟ فَيقُولُ: جِبْرِيلُ.»"
+       "text": "«ثُمَّ صَعِدَ بِي جِبْريلُ إِلَى السّماءِ الدُّنيا، فَاسْتَفْتَحَ، فقيلَ: منْ هٰذَا؟ قالَ: جِبْريلُ، قِيلَ: وَمَنْ مَعَكَ؟ قالَ: مُحمَّدٌ. ثُمَّ صَعِدَ إِلَى السَّماءِ الثَّانِيَةِ فَاسْتَفْتَحَ، قِيلَ: مَنْ هٰذَا؟ قالَ: جِبْرِيلُ، قِيلَ: ومَنْ مَعَكَ؟ قالَ: مُحَمَّدٌ، وَالثَّالِثَةِ والرَّابِعَةِ وسَائِرِهِنَّ، وَيُقالُ فِي بابِ كُلِّ سماءٍ: مَنْ هٰذَا؟ فَيقُولُ: جِبْرِيلُ.»"
       },
       {
        "role": "narration",
@@ -937,6 +944,12 @@
        "printed": "الإسْراءِ قالَ",
        "correction": "الإسْراءِ قالَ: قالَ",
        "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 269) has «قَالَ:» here, as v1 does, and the print lacks it: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+      },
+      {
+       "part": "matn",
+       "printed": "مُحَمَّدٌ، وإِلَى الثَّالِثَةِ والرَّابِعَةِ",
+       "correction": "مُحَمَّدٌ، وَالثَّالِثَةِ والرَّابِعَةِ",
+       "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 269): «والثالثة» for «وإلى الثالثة»; the source doesn't settle it, and v1 and sunnah.com have al-Fahl's words. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
       }
      ],
      "notes": []
@@ -1480,7 +1493,7 @@
       },
       {
        "role": "prophet",
-       "text": "«لَا تَحْقِرَنَّ مِنَ المعْرُوفِ شَيْئاً وَلَو أنْ تَلْقَى أخاكَ بِوَجْهٍ طليقٍ»"
+       "text": "«لَا تَحْقِرَنَّ مِنَ المعْرُوفِ شَيْئاً وَلَو أنْ تَلْقَى أخاكَ بِوَجْهٍ طَلْقٍ»"
       },
       {
        "role": "narration",
@@ -1490,7 +1503,14 @@
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "بِوَجْهٍ طليقٍ» رَوَاهُ",
+       "correction": "بِوَجْهٍ طَلْقٍ» رَوَاهُ",
+       "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 272): «بوجه طلق» for «بوجه طليق», Muslim's wording; the hadith's source has al-Fahl's words: Muslim (6690), by hadith-api's numbering; the print's are v1's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+      }
+     ],
      "notes": []
     },
     {

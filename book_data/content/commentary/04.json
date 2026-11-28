@@ -582,9 +582,9 @@
     "meaning": "قل لنا كلمة أو تكلم كلمة ."
    },
    {
-    "term": "مرية",
+    "term": "سرية",
     "in_text": "سريَّةً",
-    "meaning": "قطعة من الجيش يرسلها الإمام إلى العدو ، وسميت مرية لأنها تكون سراة الجيش أي خلاصته ، وقيل لأنها تسير ليلاً ."
+    "meaning": "قطعة من الجيش يرسلها الإمام إلى العدو ، وسميت سرية لأنها تكون سراة الجيش أي خلاصته ، وقيل لأنها تسير ليلاً ."
    },
    {
     "term": "فتنازعا",
@@ -633,18 +633,6 @@
   "shared_with": [],
   "corrections": [
    {
-    "part": "meanings.5.term",
-    "printed": "مرية",
-    "correction": "سرية",
-    "reason": "a misprint: the hadith's word is «سرية», and the meaning («قطعة من الجيش … سراة الجيش») explains «سرية»; «مرية» isn't the word"
-   },
-   {
-    "part": "meanings.5.meaning",
-    "printed": "وسميت مرية",
-    "correction": "وسميت سرية",
-    "reason": "the same misprint as in the term: the name is derived from «سراة», so it is «سرية»"
-   },
-   {
     "part": "meanings.13.meaning",
     "printed": "هي الحال في",
     "correction": "هي الخال في",
@@ -660,7 +648,9 @@
   "notes": [
    "Zoomed on «يحب الإنفراد» and «يحب أن يرى» (both «يحب», no dot in the ح), «مرية» (printed with م, twice: corrected), «الحال» (no dot over the ح: corrected), «يؤخر» (dot over the خ: corrected) and «منهيٌ» (a tanween damma over the ي, kept).",
    "«ليبر كن» is printed with a gap inside the word: written as one word «ليبركن».",
-   "The benefits run on in one paragraph after the first: the bullets split them into four."
+   "The benefits run on in one paragraph after the first: the bullets split them into four.",
+   "«سرية» (meanings.5.term) is printed with the print's toothless «سـ»; the round read «مرية» and recorded a misprint. Written as printed, with no correction (2026-11-28).",
+   "«سرية» (meanings.5.meaning) is printed with the print's toothless «سـ»; the round read «مرية» and recorded a misprint. Written as printed, with no correction (2026-11-28)."
   ]
  },
  "799": {

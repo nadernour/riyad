@@ -101,6 +101,11 @@
     "اللهُ أَنْ",
     "اللهُ تَعَالَى أَنْ",
     "riyad"
+   ],
+   [
+    "عَلَى إِبْرَاهِيمَ،",
+    "عَلَى آلِ إِبْرَاهِيمَ،",
+    "riyad"
    ]
   ],
   "misprint": [
@@ -108,6 +113,11 @@
     "اللهُ أَنْ",
     "اللهُ تَعَالَى أَنْ",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 389) has «تَعَالَى» here, as v1 does, and the print lacks it: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "عَلَى إِبْرَاهِيمَ،",
+    "عَلَى آلِ إِبْرَاهِيمَ،",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 389): «كما صليت على آل إبراهيم»; the hadith's source has al-Fahl's words: Muslim (907), by hadith-api's numbering; the print's are v1's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
    ]
   ]
  },
@@ -117,6 +127,28 @@
     "قَالَوا",
     "قَالُوا",
     "v1"
+   ],
+   [
+    "صَلَّيْتَ عَلَى إِبْرَاهِيمَ، وَبَارِكْ",
+    "صَلَّيْتَ عَلَى آلِ إِبْرَاهِيمَ، وَبَارِكْ",
+    "riyad"
+   ],
+   [
+    "بَارَكْتَ عَلَى إِبْرَاهِيمَ، إِنَّكَ",
+    "بَارَكْتَ عَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ",
+    "riyad"
+   ]
+  ],
+  "misprint": [
+   [
+    "صَلَّيْتَ عَلَى إِبْرَاهِيمَ، وَبَارِكْ",
+    "صَلَّيْتَ عَلَى آلِ إِبْرَاهِيمَ، وَبَارِكْ",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 389): «كما صليت على آل إبراهيم»; the hadith's source has al-Fahl's words: Muslim (911), by hadith-api's numbering; the print's are v1's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+   ],
+   [
+    "بَارَكْتَ عَلَى إِبْرَاهِيمَ، إِنَّكَ",
+    "بَارَكْتَ عَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 389): «كما باركت على آل إبراهيم»; the hadith's source has al-Fahl's words: Muslim (911), by hadith-api's numbering; the print's are v1's and sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
    ]
   ]
  }

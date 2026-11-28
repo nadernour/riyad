@@ -42,16 +42,10 @@
    "النهي عن إيذاء الناس ، وأن أفضل المسلمين من لم يصدر منه أي إيذاء ."
   ],
   "shared_with": [],
-  "corrections": [
-   {
-    "part": "meanings.1.meaning",
-    "printed": "الأمر عنها",
-    "correction": "الأمر عنهما",
-    "reason": "broken grammar: the pronoun refers to the two, «اللسان واليد»"
-   }
-  ],
+  "corrections": [],
   "notes": [
-   "Zoomed p. 1035: the meaning of «سلم» is «أمِن» with a kasra under the mim (the draft had «أمين»); «عنها» is printed with no mim."
+   "Zoomed p. 1035: the meaning of «سلم» is «أمِن» with a kasra under the mim (the draft had «أمين»); «عنها» is printed with no mim.",
+   "«عنها» (meanings.1.meaning) is kept as printed, with «ها»: the owner disagreed with the dual «عنهما» on the ligature review page (2026-11-28) (misreads.json)"
   ]
  },
  "1514": {
@@ -68,7 +62,7 @@
    },
    {
     "term": "ما بين لحييه",
-    "meaning": "اللحيان هما العظمان اللذان تنبت عليها الأسنان علواً وسفلاً ، وما بين لحييه هو اللسان ، وأبرزه في صورة التمثيل ، ليكون التأكيد بليغاً ."
+    "meaning": "اللحيان هما العظمان اللذان تنبت عليهما الأسنان علواً وسفلاً ، وما بين لحييه هو اللسان ، وأبرزه في صورة التمثيل ، ليكون التأكيد بليغاً ."
    },
    {
     "term": "ما بين رجليه",
@@ -79,16 +73,10 @@
    "حفظ اللسان والفرج من الوقوع في الحرام ، سبيلٌ لدخول الجنة والنجاة من النار ."
   ],
   "shared_with": [],
-  "corrections": [
-   {
-    "part": "meanings.1.meaning",
-    "printed": "تنبت عليها",
-    "correction": "تنبت عليهما",
-    "reason": "broken grammar: the pronoun refers to the two bones, «العظمان»"
-   }
-  ],
+  "corrections": [],
   "notes": [
-   "Zoomed p. 1035: «عليها» is printed with no mim; «وسفلاً» has tanween. Zoomed p. 1036: «سبيلٌ» carries the tanween mark."
+   "Zoomed p. 1035: «عليها» is printed with no mim; «وسفلاً» has tanween. Zoomed p. 1036: «سبيلٌ» carries the tanween mark.",
+   "«عليهما» (meanings.1.meaning) is the print's tight «هما» ligature, which the round read as «ها» and recorded as a misprint; written as the dual, with no correction (2026-11-28)."
   ]
  },
  "1515": {
@@ -461,7 +449,7 @@
     "part": "meanings.1.meaning",
     "printed": "بنت حي بن",
     "correction": "بنت حيي بن",
-    "reason": "a name misspelled: Safiyya's father is Huyayy ibn Akhtab («حيي»)"
+    "reason": "a name misspelled: Safiyya's father is Huyayy, «صفية بنت حيي بن أخطب» as the book prints it elsewhere, and «صفية بنت حيى» in Bukhari and Muslim (.cache/hadith-api)"
    },
    {
     "part": "benefits.0",
@@ -4663,14 +4651,15 @@
   "meanings": [],
   "benefits": [
    "أن الطعن في النسب الثابت شرعاً والنياحة على الميت كل منهما من الكبائر التي قد تخرج مقترفها عن الإسلام ، وتكون سبب خلوده في النار .",
-   "التحذير من هاتين الخصلتين اللتين كثيراً ما يقع فيها المسلمون دون اكتراث ولا ارعواء ."
+   "التحذير من هاتين الخصلتين اللتين كثيراً ما يقع فيهما المسلمون دون اكتراث ولا ارعواء ."
   ],
   "shared_with": [],
   "corrections": [],
   "notes": [
    "The tool's crop of p. 1142 (0.84–0.93) showed only the last line «ولا ارعواء .»; the commentary was read on a zoom of 0.57–0.86.",
    "The number in «see» is printed as a fraction, ١ over ١٥٨٠ (the hadith's place in that chapter over its number), with no full stop after it; written «١ / ١٥٨٠ .» as in the other cross-references.",
-   "The benefits' heading is «أفاد الحديث هنا», after the cross-reference; no word meanings are printed."
+   "The benefits' heading is «أفاد الحديث هنا», after the cross-reference; no word meanings are printed.",
+   "«فيهما» (benefits.1) is printed with the print's tight «هما» ligature, which the round read as «ها»; corrected by the sense, with no misprint recorded: «هاتين الخصلتين اللتين كثيراً ما يقع فيهما»: the two traits (misreads.json)"
   ]
  },
  "1670": {
@@ -5070,7 +5059,14 @@
    "إذا اقتضت الحاجة إلى التصوير في التعليم أو تشخيص المرض فإن في الأمر سعة ، ولكن بشرط ألا تتخذ هدفاً وغاية في ذاتها ، فإن الضرورات تبيح المحظورات ، والضرورة تقدر بقدرها ، فما جاوزها إلى حد المباهاة والمتعة بالتصوير فذلك حرام ."
   ],
   "shared_with": [],
-  "corrections": [],
+  "corrections": [
+   {
+    "part": "meanings.0.term",
+    "printed": "هذه الصورة",
+    "correction": "هذه الصور",
+    "reason": "the hadith has al-Fahl's words here (rule 8), so the term quoting it follows them (the owner's decision, 2026-11-28)"
+   }
+  ],
   "notes": []
  },
  "1681": {
@@ -5848,12 +5844,6 @@
   ],
   "corrections": [
    {
-    "part": "meanings.0.meaning",
-    "printed": "لا أعلمها",
-    "correction": "لا أعلمهما",
-    "reason": "the term «لا أراهما» is dual (the two plants), so its gloss should be dual too: a letter dropped"
-   },
-   {
     "part": "benefits.0",
     "printed": "الكراهه",
     "correction": "الكراهة",
@@ -5870,7 +5860,10 @@
    "Zoomed on p. 1164 at 0.085-0.152: the gloss is printed «لا أعلمها» (singular) for the dual «لا أراهما».",
    "Zoomed on p. 1164 at 0.243-0.331: «المجىء» is printed with a dotless ya before the hamza, «الكراهه» with a final ha, and «أكلا» opens the third line of the first benefit (the OCR had moved it into the last meaning).",
    "Zoomed on p. 1164 at 0.364-0.456: «مدمته» is printed with two dots above (ta), corrected to «مدمنه»; «تآ لف» is printed with a gap and joined as «تآلف».",
-   "The heading «أفادت الأحاديث الأربعة السابقة» covers h. 1703-1706, the four hadith of chapter 311."
+   "The heading «أفادت الأحاديث الأربعة السابقة» covers h. 1703-1706, the four hadith of chapter 311.",
+   "«أعلمها» (meanings.0.meaning) is kept as printed, with «ها»: the owner disagreed with the dual «أعلمهما» on the ligature review page (2026-11-28) (misreads.json)",
+   "«ريحها» (meanings.3.meaning) is kept as printed, with «ها»: the owner disagreed with the dual «ريحهما» on the ligature review page (2026-11-28) (misreads.json)",
+   "«فليمتها» (meanings.3.term) is kept as printed, with «ها»: the owner disagreed with the dual «فليمتهما» on the ligature review page (2026-11-28) (misreads.json)"
   ]
  },
  "1707": {
@@ -6417,7 +6410,8 @@
   "meanings": [
    {
     "term": "إن يكن سيداً",
-    "meaning": "أي مرتفع القدر على من سواه ."
+    "meaning": "أي مرتفع القدر على من سواه .",
+    "in_text": "إِنْ يكُ سَيِّداً"
    },
    {
     "term": "أسخطم",
@@ -6437,6 +6431,12 @@
     "printed": "أسخطم",
     "correction": "أسخطتم",
     "reason": "a letter dropped: the hadith's word is «أسخطتم», and the meaning «أغضبتم» glosses it"
+   },
+   {
+    "part": "meanings.0.term",
+    "printed": "إن يكن سيداً",
+    "correction": "إن يك سيداً",
+    "reason": "the hadith now has al-Fahl's words here, which its source backs (rule 8, as the owner revised it on 2026-11-28), so the term quoting it follows them"
    }
   ],
   "notes": [
