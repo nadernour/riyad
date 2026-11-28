@@ -1,6 +1,6 @@
 {
  "old_id": 20,
- "title": null,
+ "title": "كتاب الاستغفار",
  "chapters": [
   {
    "number": 371,
@@ -350,13 +350,13 @@
     }
    ],
    "notes": [
-    "The print has no كتاب heading over chapters 371–372 (p. 1275): «باب الاستغفار» follows chapter 370 in «كتاب المنثورات والملح». v1 (and sunnah.com) make a «كتاب الاستغفار» of them, another edition's division; v1 also titles chapter 371 «باب الأمر بالاستغفار وفضله», which the print doesn't have."
+    "The print has no كتاب heading over chapters 371–372 (p. 1275), and al-Risala's edition neither; al-Fahl's edition, v1 and sunnah.com head them «كتاب الاستغفار», so they are book 20 (rule 8, as the owner revised it on 2026-11-28; `editions`). al-Fahl's edition and v1 also title chapter 371 «باب الأمر بالاستغفار وفضله»; the print's «باب الاستغفار», which al-Risala's has, stays: a tie."
    ]
   },
   {
    "number": 372,
    "old_id": 366,
-   "title": "باب بيان ما أعد الله للمؤمنين في الجنة",
+   "title": "باب بيان ما أعد الله تعالى للمؤمنين في الجنة",
    "hadith": [
     {
      "id": 1882,
@@ -927,7 +927,23 @@
      ],
      "notes": []
     }
+   ],
+   "corrections": [
+    {
+     "part": "title",
+     "printed": "باب بيان ما أعد الله للمؤمنين في الجنة",
+     "correction": "باب بيان ما أعد الله تعالى للمؤمنين في الجنة",
+     "reason": "al-Fahl's edition, v1 and al-Risala's edition have «تعالى». Where the print's heading and al-Fahl's differ, the editions of Riyad al-Salihin decide by majority (the print, v1, al-Risala's and al-Fahl's, and sunnah.com's for the books), a tie keeping the print (rule 8, as the owner revised it on 2026-11-28)."
+    }
    ]
+  }
+ ],
+ "corrections": [
+  {
+   "part": "title",
+   "printed": "",
+   "correction": "كتاب الاستغفار",
+   "reason": "al-Fahl's edition, v1 and sunnah.com head these chapters «كتاب الاستغفار»; al-Risala's edition has no heading here, as the print has none. Where the print's heading and al-Fahl's differ, the editions of Riyad al-Salihin decide by majority (the print, v1, al-Risala's and al-Fahl's, and sunnah.com's for the books), a tie keeping the print (rule 8, as the owner revised it on 2026-11-28)."
   }
  ]
 }

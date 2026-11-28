@@ -2,9 +2,8 @@
 
 Usage: python tools/build_db.py
 
-The app reads only this database. It holds the books, chapters and hadith of content/hadith/, in the
-print's books: v1's book 20 has no كتاب heading in the print, so its chapters go on in the book
-before, and the first book has no title (content/titles.json). Each
+The app reads only this database. It holds the books, chapters and hadith of content/hadith/; a book
+with no title (content/titles.json; none now) would go on in the book before. Each
 hadith's text as pieces with their speaker roles (the text is kept only there: a second copy of it
 whole would add a third to the file), and a copy simplified for search (arabic.simplify,
 whose test cases in ../database/simplify.json the app's own simplify must pass too), indexed with
@@ -136,8 +135,8 @@ def main() -> None:
     ids, from_v1, book_id = [], 0, 0
     for f in sorted((CONTENT / "hadith").glob("*.json")):
         book = json.loads(f.read_text(encoding="utf-8"))
-        # The files follow v1's books. Where the print has no كتاب heading, the chapters go on in
-        # the book before (content/titles.json): v1's book 20. The first book has none either.
+        # The files follow v1's books. A book with no title goes on in the book before (none now: book 20,
+        # which the print gives no كتاب heading, has the editions' «كتاب الاستغفار», content/titles.json).
         if book["title"] is not None or book_id == 0:
             book_id += 1
             db.execute("INSERT INTO books VALUES (?, ?)", (book_id, book["title"]))

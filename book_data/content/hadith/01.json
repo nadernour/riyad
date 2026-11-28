@@ -5,7 +5,7 @@
   {
    "number": 1,
    "old_id": 1,
-   "title": "باب الإخلاص وإحضار النية في جميع الأعمال والأقوال البارزة والخفية",
+   "title": "باب الإخلاص وإحضار النية في جميع الأعمال والأقوال والأحوال البارزة والخفية",
    "hadith": [
     {
      "id": 1,
@@ -443,6 +443,14 @@
       }
      ],
      "notes": []
+    }
+   ],
+   "corrections": [
+    {
+     "part": "title",
+     "printed": "باب الإخلاص وإحضار النية في جميع الأعمال والأقوال البارزة والخفية",
+     "correction": "باب الإخلاص وإحضار النية في جميع الأعمال والأقوال والأحوال البارزة والخفية",
+     "reason": "al-Fahl's edition and al-Risala's edition have «والأحوال». Where the print's heading and al-Fahl's differ, the editions of Riyad al-Salihin decide by majority (the print, v1, al-Risala's and al-Fahl's, and sunnah.com's for the books), a tie keeping the print (rule 8, as the owner revised it on 2026-11-28)."
     }
    ],
    "notes": [
@@ -1076,7 +1084,7 @@
      "id": 26,
      "old_id": 26,
      "page": 58,
-     "title": "مَا يَكُنْ مِنْ خَيْرٍ فَلَنْ أدَّخِرَهُ عَنْكُمْ",
+     "title": "مَا يَكُنْ عِنْدي مِنْ خَيْرٍ فَلَنْ أدَّخِرَهُ عَنْكُمْ",
      "matn": [
       {
        "role": "narration",
@@ -3551,13 +3559,13 @@
   {
    "number": 10,
    "old_id": 9,
-   "title": "باب المبادرة إلى الخيرات وحث من توجه لخير على الإقبال عليه بالجد من غير تردد",
+   "title": "باب في المبادرة إلى الخيرات وحث من توجه لخير على الإقبال عليه بالجد من غير تردد",
    "hadith": [
     {
      "id": 87,
      "old_id": 87,
      "page": 122,
-     "title": "بادِروا بالأعْمالِ الصَّالِحةِ، فستكونُ فِتَنٌ كقطَعِ اللَّيلِ",
+     "title": "بادِروا بالأعْمالِ فتنًا كقطَعِ اللَّيلِ",
      "matn": [
       {
        "role": "narration",
@@ -3879,6 +3887,14 @@
      "shared_with": null,
      "corrections": [],
      "notes": []
+    }
+   ],
+   "corrections": [
+    {
+     "part": "title",
+     "printed": "باب المبادرة إلى الخيرات وحث من توجه لخير على الإقبال عليه بالجد من غير تردد",
+     "correction": "باب في المبادرة إلى الخيرات وحث من توجه لخير على الإقبال عليه بالجد من غير تردد",
+     "reason": "al-Fahl's edition and al-Risala's edition have «في». Where the print's heading and al-Fahl's differ, the editions of Riyad al-Salihin decide by majority (the print, v1, al-Risala's and al-Fahl's, and sunnah.com's for the books), a tie keeping the print (rule 8, as the owner revised it on 2026-11-28)."
     }
    ]
   },
@@ -4671,7 +4687,7 @@
   {
    "number": 13,
    "old_id": 12,
-   "title": "باب بيان كثرة طرق الخير",
+   "title": "باب في بيان كثرة طرق الخير",
    "hadith": [
     {
      "id": 117,
@@ -5660,6 +5676,14 @@
      "shared_with": null,
      "corrections": [],
      "notes": []
+    }
+   ],
+   "corrections": [
+    {
+     "part": "title",
+     "printed": "باب بيان كثرة طرق الخير",
+     "correction": "باب في بيان كثرة طرق الخير",
+     "reason": "al-Fahl's edition and al-Risala's edition have «في». Where the print's heading and al-Fahl's differ, the editions of Riyad al-Salihin decide by majority (the print, v1, al-Risala's and al-Fahl's, and sunnah.com's for the books), a tie keeping the print (rule 8, as the owner revised it on 2026-11-28)."
     }
    ]
   },
@@ -6846,7 +6870,7 @@
   {
    "number": 17,
    "old_id": 16,
-   "title": "باب وجوب الانقياد لحكم الله تعالى وما يقوله من دعي إلى ذلك وأمر بمعروف أو نهي عن منكر",
+   "title": "باب في وجوب الانقياد لحكم الله تعالى وما يقوله من دعي إلى ذلك وأمر بمعروف أو نهي عن منكر",
    "hadith": [
     {
      "id": 169,
@@ -6903,6 +6927,14 @@
       }
      ],
      "notes": []
+    }
+   ],
+   "corrections": [
+    {
+     "part": "title",
+     "printed": "باب وجوب الانقياد لحكم الله تعالى وما يقوله من دعي إلى ذلك وأمر بمعروف أو نهي عن منكر",
+     "correction": "باب في وجوب الانقياد لحكم الله تعالى وما يقوله من دعي إلى ذلك وأمر بمعروف أو نهي عن منكر",
+     "reason": "al-Fahl's edition and al-Risala's edition have «في». Where the print's heading and al-Fahl's differ, the editions of Riyad al-Salihin decide by majority (the print, v1, al-Risala's and al-Fahl's, and sunnah.com's for the books), a tie keeping the print (rule 8, as the owner revised it on 2026-11-28)."
     }
    ]
   },
@@ -7174,7 +7206,7 @@
   {
    "number": 20,
    "old_id": 19,
-   "title": "باب الدلالة على خير والدعاء إلى هدى أو ضلالة",
+   "title": "باب في الدلالة على خير والدعاء إلى هدى أو ضلالة",
    "hadith": [
     {
      "id": 175,
@@ -7395,6 +7427,14 @@
       }
      ],
      "notes": []
+    }
+   ],
+   "corrections": [
+    {
+     "part": "title",
+     "printed": "باب الدلالة على خير والدعاء إلى هدى أو ضلالة",
+     "correction": "باب في الدلالة على خير والدعاء إلى هدى أو ضلالة",
+     "reason": "al-Fahl's edition, v1 and al-Risala's edition have «في». Where the print's heading and al-Fahl's differ, the editions of Riyad al-Salihin decide by majority (the print, v1, al-Risala's and al-Fahl's, and sunnah.com's for the books), a tie keeping the print (rule 8, as the owner revised it on 2026-11-28)."
     }
    ]
   },
@@ -13876,7 +13916,7 @@
   {
    "number": 42,
    "old_id": 41,
-   "title": "باب بر أصدقاء الأب والأم والأقارب والزوجة وسائر من يندب إكرامه",
+   "title": "باب فضل بر أصدقاء الأب والأم والأقارب والزوجة وسائر من يندب إكرامه",
    "hadith": [
     {
      "id": 343,
@@ -14116,6 +14156,14 @@
      "shared_with": null,
      "corrections": [],
      "notes": []
+    }
+   ],
+   "corrections": [
+    {
+     "part": "title",
+     "printed": "باب بر أصدقاء الأب والأم والأقارب والزوجة وسائر من يندب إكرامه",
+     "correction": "باب فضل بر أصدقاء الأب والأم والأقارب والزوجة وسائر من يندب إكرامه",
+     "reason": "al-Fahl's edition, v1 and al-Risala's edition have «فضل». Where the print's heading and al-Fahl's differ, the editions of Riyad al-Salihin decide by majority (the print, v1, al-Risala's and al-Fahl's, and sunnah.com's for the books), a tie keeping the print (rule 8, as the owner revised it on 2026-11-28)."
     }
    ]
   },
@@ -24427,7 +24475,7 @@
      "id": 601,
      "old_id": 599,
      "page": 511,
-     "title": "من خير معاش الناس رجل ممسك",
+     "title": "مِنْ خَير مَعَاشِ النَّاسِ لهم رَجُلٌ مُمْسِكٌ",
      "matn": [
       {
        "role": "narration",

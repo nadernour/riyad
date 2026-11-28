@@ -1,6 +1,6 @@
 {
  "old_id": 3,
- "title": "كتاب آداب الطعام",
+ "title": "كتاب أدب الطعام",
  "chapters": [
   {
    "number": 100,
@@ -1190,7 +1190,7 @@
   {
    "number": 112,
    "old_id": 110,
-   "title": "باب كراهة الشرب من فم القربة ونحوها وبيان أنه كراهة تنزيه لا كراهة تحريم",
+   "title": "باب كراهة الشرب من فم القربة ونحوها وبيان أنه كراهة تنزيه لا تحريم",
    "hadith": [
     {
      "id": 762,
@@ -1266,6 +1266,14 @@
      "shared_with": null,
      "corrections": [],
      "notes": []
+    }
+   ],
+   "corrections": [
+    {
+     "part": "title",
+     "printed": "باب كراهة الشرب من فم القربة ونحوها وبيان أنه كراهة تنزيه لا كراهة تحريم",
+     "correction": "باب كراهة الشرب من فم القربة ونحوها وبيان أنه كراهة تنزيه لا تحريم",
+     "reason": "al-Fahl's edition and al-Risala's edition have no «كراهة». Where the print's heading and al-Fahl's differ, the editions of Riyad al-Salihin decide by majority (the print, v1, al-Risala's and al-Fahl's, and sunnah.com's for the books), a tie keeping the print (rule 8, as the owner revised it on 2026-11-28)."
     }
    ]
   },
@@ -1765,8 +1773,8 @@
   {
    "part": "title",
    "printed": "كتاب آدب الطعام",
-   "correction": "كتاب آداب الطعام",
-   "reason": "«آدب» is no word; its madda shows the plural «آداب» was meant (v1 has «أدب»)."
+   "correction": "كتاب أدب الطعام",
+   "reason": "The print's «كتاب آدب الطعام» is a misprint. al-Fahl's edition, v1, al-Risala's edition and sunnah.com have «أدب». Where the print's heading and al-Fahl's differ, the editions of Riyad al-Salihin decide by majority (the print, v1, al-Risala's and al-Fahl's, and sunnah.com's for the books), a tie keeping the print (rule 8, as the owner revised it on 2026-11-28)."
   }
  ]
 }

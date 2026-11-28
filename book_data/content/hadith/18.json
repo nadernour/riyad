@@ -6713,7 +6713,7 @@
      "id": 1693,
      "old_id": 1688,
      "page": 1157,
-     "title": "الجرسُ مِنْ مزَامِير الشَّيْطَانِ",
+     "title": "الجرسُ مزَامِيرُ الشَّيْطَانِ",
      "matn": [
       {
        "role": "narration",
@@ -7722,7 +7722,7 @@
   {
    "number": 319,
    "old_id": 313,
-   "title": "باب كراهة أن يسأل الإنسان بوجه الله غير الجنة وكراهة منع من سأل بالله تعالى وتشفع به",
+   "title": "باب كراهة أن يسأل الإنسان بوجه الله عز وجل غير الجنة وكراهة منع من سأل بالله تعالى وتشفع به",
    "hadith": [
     {
      "id": 1724,
@@ -7774,12 +7774,20 @@
      "corrections": [],
      "notes": []
     }
+   ],
+   "corrections": [
+    {
+     "part": "title",
+     "printed": "باب كراهة أن يسأل الإنسان بوجه الله غير الجنة وكراهة منع من سأل بالله تعالى وتشفع به",
+     "correction": "باب كراهة أن يسأل الإنسان بوجه الله عز وجل غير الجنة وكراهة منع من سأل بالله تعالى وتشفع به",
+     "reason": "al-Fahl's edition, v1 and al-Risala's edition have «عز وجل». Where the print's heading and al-Fahl's differ, the editions of Riyad al-Salihin decide by majority (the print, v1, al-Risala's and al-Fahl's, and sunnah.com's for the books), a tie keeping the print (rule 8, as the owner revised it on 2026-11-28)."
+    }
    ]
   },
   {
    "number": 320,
    "old_id": 314,
-   "title": "باب تحريم قول شاهنشاه للسلطان وغيره لأن معناه ملك الملوك ولا يوصف بذلك غير الله سبحانه وتعالى",
+   "title": "باب تحريم قوله شاهنشاه للسلطان وغيره لأن معناه ملك الملوك ولا يوصف بذلك غير الله سبحانه وتعالى",
    "hadith": [
     {
      "id": 1726,
@@ -7813,6 +7821,14 @@
      "shared_with": null,
      "corrections": [],
      "notes": []
+    }
+   ],
+   "corrections": [
+    {
+     "part": "title",
+     "printed": "باب تحريم قول شاهنشاه للسلطان وغيره لأن معناه ملك الملوك ولا يوصف بذلك غير الله سبحانه وتعالى",
+     "correction": "باب تحريم قوله شاهنشاه للسلطان وغيره لأن معناه ملك الملوك ولا يوصف بذلك غير الله سبحانه وتعالى",
+     "reason": "al-Fahl's edition, v1 and al-Risala's edition have «قوله» for «قول». Where the print's heading and al-Fahl's differ, the editions of Riyad al-Salihin decide by majority (the print, v1, al-Risala's and al-Fahl's, and sunnah.com's for the books), a tie keeping the print (rule 8, as the owner revised it on 2026-11-28)."
     }
    ]
   },
@@ -8318,7 +8334,7 @@
   {
    "number": 329,
    "old_id": 323,
-   "title": "باب كراهة قول خبثت نفسي",
+   "title": "باب كراهة قوله خبثت نفسي",
    "hadith": [
     {
      "id": 1741,
@@ -8352,6 +8368,14 @@
      "shared_with": null,
      "corrections": [],
      "notes": []
+    }
+   ],
+   "corrections": [
+    {
+     "part": "title",
+     "printed": "باب كراهة قول خبثت نفسي",
+     "correction": "باب كراهة قوله خبثت نفسي",
+     "reason": "al-Fahl's edition, v1 and al-Risala's edition have «قوله» for «قول». Where the print's heading and al-Fahl's differ, the editions of Riyad al-Salihin decide by majority (the print, v1, al-Risala's and al-Fahl's, and sunnah.com's for the books), a tie keeping the print (rule 8, as the owner revised it on 2026-11-28)."
     }
    ]
   },
@@ -8688,7 +8712,7 @@
   {
    "number": 336,
    "old_id": 330,
-   "title": "باب تحريم صوم المرأة وزوجها حاضر إلا بإذنه",
+   "title": "باب تحريم صوم المرأة تطوعا وزوجها حاضر إلا بإذنه",
    "hadith": [
     {
      "id": 1752,
@@ -8716,8 +8740,16 @@
      "notes": []
     }
    ],
+   "corrections": [
+    {
+     "part": "title",
+     "printed": "باب تحريم صوم المرأة وزوجها حاضر إلا بإذنه",
+     "correction": "باب تحريم صوم المرأة تطوعا وزوجها حاضر إلا بإذنه",
+     "reason": "al-Fahl's edition, v1 and al-Risala's edition have «تطوعا». Where the print's heading and al-Fahl's differ, the editions of Riyad al-Salihin decide by majority (the print, v1, al-Risala's and al-Fahl's, and sunnah.com's for the books), a tie keeping the print (rule 8, as the owner revised it on 2026-11-28)."
+    }
+   ],
    "notes": [
-    "The print has no «تطوعا» (the OCR text neither); v1 has «صوم المرأة تطوعا». The book's heading is kept."
+    "The print has no «تطوعا» (the OCR text neither); al-Fahl's edition, al-Risala's and v1 have «صوم المرأة تطوعا», so the title does (rule 8, as the owner revised it on 2026-11-28; `editions`)."
    ]
   },
   {
@@ -9030,7 +9062,7 @@
   {
    "number": 345,
    "old_id": 339,
-   "title": "باب كراهة تخصيص يوم الجمعة بصيام أو ليلته بصلاة",
+   "title": "باب كراهة تخصيص يوم الجمعة بصيام أو ليلته بصلاة من بين الليالي",
    "hadith": [
     {
      "id": 1762,
@@ -9177,6 +9209,14 @@
       }
      ],
      "notes": []
+    }
+   ],
+   "corrections": [
+    {
+     "part": "title",
+     "printed": "باب كراهة تخصيص يوم الجمعة بصيام أو ليلته بصلاة",
+     "correction": "باب كراهة تخصيص يوم الجمعة بصيام أو ليلته بصلاة من بين الليالي",
+     "reason": "al-Fahl's edition and al-Risala's edition have «من بين الليالي». Where the print's heading and al-Fahl's differ, the editions of Riyad al-Salihin decide by majority (the print, v1, al-Risala's and al-Fahl's, and sunnah.com's for the books), a tie keeping the print (rule 8, as the owner revised it on 2026-11-28)."
     }
    ]
   },
@@ -10945,7 +10985,7 @@
   {
    "number": 368,
    "old_id": 362,
-   "title": "باب التحذير من ارتكاب ما نهى الله عز وجل أو رسوله ﷺ",
+   "title": "باب التحذير من ارتكاب ما نهى الله عز وجل أو رسوله ﷺ عنه",
    "hadith": [
     {
      "id": 1808,
@@ -10971,6 +11011,14 @@
      "shared_with": null,
      "corrections": [],
      "notes": []
+    }
+   ],
+   "corrections": [
+    {
+     "part": "title",
+     "printed": "باب التحذير من ارتكاب ما نهى الله عز وجل أو رسوله ﷺ",
+     "correction": "باب التحذير من ارتكاب ما نهى الله عز وجل أو رسوله ﷺ عنه",
+     "reason": "al-Fahl's edition and al-Risala's edition have «عنه». Where the print's heading and al-Fahl's differ, the editions of Riyad al-Salihin decide by majority (the print, v1, al-Risala's and al-Fahl's, and sunnah.com's for the books), a tie keeping the print (rule 8, as the owner revised it on 2026-11-28)."
     }
    ]
   },

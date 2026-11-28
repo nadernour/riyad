@@ -992,7 +992,7 @@
   {
    "number": 173,
    "old_id": 170,
-   "title": "باب ما يدعو إذا خاف ناسا أو غيرهم",
+   "title": "باب ما يدعو به إذا خاف ناسا أو غيرهم",
    "hadith": [
     {
      "id": 981,
@@ -1022,6 +1022,14 @@
      "shared_with": null,
      "corrections": [],
      "notes": []
+    }
+   ],
+   "corrections": [
+    {
+     "part": "title",
+     "printed": "باب ما يدعو إذا خاف ناسا أو غيرهم",
+     "correction": "باب ما يدعو به إذا خاف ناسا أو غيرهم",
+     "reason": "al-Fahl's edition, v1 and al-Risala's edition have «به». Where the print's heading and al-Fahl's differ, the editions of Riyad al-Salihin decide by majority (the print, v1, al-Risala's and al-Fahl's, and sunnah.com's for the books), a tie keeping the print (rule 8, as the owner revised it on 2026-11-28)."
     }
    ]
   },

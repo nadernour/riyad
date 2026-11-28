@@ -1175,7 +1175,7 @@
   {
    "number": 124,
    "old_id": 122,
-   "title": "باب النهي عن افتراش جلود النمور",
+   "title": "باب النهي عن افتراش جلود النمور والركوب عليها",
    "hadith": [
     {
      "id": 811,
@@ -1232,14 +1232,22 @@
      "notes": []
     }
    ],
+   "corrections": [
+    {
+     "part": "title",
+     "printed": "باب النهي عن افتراش جلود النمور",
+     "correction": "باب النهي عن افتراش جلود النمور والركوب عليها",
+     "reason": "al-Fahl's edition, v1 and al-Risala's edition have «والركوب عليها». Where the print's heading and al-Fahl's differ, the editions of Riyad al-Salihin decide by majority (the print, v1, al-Risala's and al-Fahl's, and sunnah.com's for the books), a tie keeping the print (rule 8, as the owner revised it on 2026-11-28)."
+    }
+   ],
    "notes": [
-    "The print ends the heading at «جلود النمور»; v1 adds «والركوب عليها». The book's heading is kept, as rule 1 does for the matn."
+    "The print ends the heading at «جلود النمور»; al-Fahl's edition, al-Risala's and v1 go on «والركوب عليها», so the title does too (rule 8, as the owner revised it on 2026-11-28; `editions`)."
    ]
   },
   {
    "number": 125,
    "old_id": 123,
-   "title": "باب ما يقول إذا لبس ثوبا جديدا",
+   "title": "باب ما يقول إذا لبس ثوبا جديدا أو نعلا أو نحوه",
    "hadith": [
     {
      "id": 813,
@@ -1278,8 +1286,16 @@
      "notes": []
     }
    ],
+   "corrections": [
+    {
+     "part": "title",
+     "printed": "باب ما يقول إذا لبس ثوبا جديدا",
+     "correction": "باب ما يقول إذا لبس ثوبا جديدا أو نعلا أو نحوه",
+     "reason": "al-Fahl's edition, v1 and al-Risala's edition have «أو نعلا أو نحوه». Where the print's heading and al-Fahl's differ, the editions of Riyad al-Salihin decide by majority (the print, v1, al-Risala's and al-Fahl's, and sunnah.com's for the books), a tie keeping the print (rule 8, as the owner revised it on 2026-11-28)."
+    }
+   ],
    "notes": [
-    "The print ends the heading at «ثوبا جديدا» (the OCR text too); v1 adds «أو نعلا أو نحوه». The book's heading is kept."
+    "The print ends the heading at «ثوبا جديدا» (the OCR text too); al-Fahl's edition, al-Risala's and v1 go on «أو نعلا أو نحوه», so the title does too (rule 8, as the owner revised it on 2026-11-28; `editions`)."
    ]
   }
  ]
