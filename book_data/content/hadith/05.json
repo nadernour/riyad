@@ -388,7 +388,7 @@
   {
    "number": 129,
    "old_id": 126,
-   "title": "باب آداب المجلس والجليس",
+   "title": "باب في آداب المجلس والجليس",
    "hadith": [
     {
      "id": 825,
@@ -760,6 +760,14 @@
       }
      ],
      "notes": []
+    }
+   ],
+   "corrections": [
+    {
+     "part": "title",
+     "printed": "باب آداب المجلس والجليس",
+     "correction": "باب في آداب المجلس والجليس",
+     "reason": "al-Fahl's edition, v1 and al-Risala's edition have «في». Where the print's heading and al-Fahl's differ, the editions of Riyad al-Salihin decide by majority (the print, v1, al-Risala's and al-Fahl's, and sunnah.com's for the books), a tie keeping the print (rule 8, as the owner revised it on 2026-11-28)."
     }
    ]
   },

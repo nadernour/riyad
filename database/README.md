@@ -6,7 +6,7 @@
 
 | | |
 |---|---|
-| Books and chapters | The book's 19 books (كتاب) and their 367 chapters (باب), with the titles as the book prints its headings (checked on the scan, 2026-11-17). |
+| Books and chapters | 20 books (كتاب) and their 367 chapters (باب), with the titles as the book prints its headings (checked on the scan, 2026-11-17), except where the other editions of Riyad al-Salihin outvote the print (rule 8, 2026-11-28): 18 chapters' titles, book 3's and book 20's, which the print doesn't head. |
 | Hadith | All 1,898, with the book's numbers, their short titles and the page where each starts. |
 | Hadith text | All 1,898 checked against the printed book, twice (content step 4). |
 | Speaker roles | The Prophet's words (`prophet`) checked against al-Fahl's edition of Riyad al-Salihin (2026-11-17). `narration` and `speech` aren't kept apart consistently (v1 puts the Companion's account in either), so show them alike. |
@@ -16,7 +16,7 @@ Each new build replaces the file, and the `info` table says which build it is. B
 
 ## Tables
 
-`PRAGMA user_version` is the schema version, now 3. It rises whenever the tables change. Version 2 (2026-10-25) dropped `hadith.old_id` and the `v1_ids` table, because v1 users' saved data isn't carried over. Version 3 (2026-11-17) follows the print's books: 19, not v1's 20, and `books.title` can be NULL (no book has a NULL title now).
+`PRAGMA user_version` is the schema version, now 3. It rises whenever the tables change. Version 2 (2026-10-25) dropped `hadith.old_id` and the `v1_ids` table, because v1 users' saved data isn't carried over. Version 3 (2026-11-17) followed the print's books: 19, not v1's 20, and `books.title` can be NULL (no book has a NULL title now). Since 2026-11-28 there are 20 again, the schema unchanged: the print heads no book over chapters 371–372, but al-Fahl's edition, v1 and sunnah.com head them «كتاب الاستغفار», and the editions decide (rule 8).
 
 **`info`**: `key` and `value` (text):
 
@@ -31,8 +31,8 @@ Each new build replaces the file, and the `info` table says which build it is. B
 
 | Column | |
 |---|---|
-| `id` | 1–19, in the book's order |
-| `title` | The book's title as printed, e.g. «كتاب الأدب». Book 1 is «المقدمات»: the book prints no كتاب heading over its first 83 chapters (الإخلاص, التوبة, …), so it has sunnah.com's name for them (the owner's choice, 2026-11-17). Never NULL now, though the column allows it. |
+| `id` | 1–20, in the book's order |
+| `title` | The book's title as printed, e.g. «كتاب الأدب», or the editions' where they outvote the print (book 3's «كتاب أدب الطعام», book 20's «كتاب الاستغفار»). Book 1 is «المقدمات»: the book prints no كتاب heading over its first 83 chapters (الإخلاص, التوبة, …), so it has sunnah.com's name for them (the owner's choice, 2026-11-17). Never NULL now, though the column allows it. |
 
 **`chapters`**
 

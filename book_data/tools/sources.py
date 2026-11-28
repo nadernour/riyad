@@ -141,23 +141,27 @@ def v1_hadiths() -> dict[int, dict]:
 
 
 FAHL_DIR = CACHE / "fahl"
-FAHL_URL = "https://shamela.ws/book/2348/{}"
 FAHL_PAGES = 2107
+# Another edition of Riyad al-Salihin on al-Maktaba al-Shamila, a witness for the chapter headings, which
+# sunnah.com's data doesn't have (docs/matn.md, rule 8): name -> (Shamela book, pages, what it is). Shamela's
+# al-Albani edition (book 512) has only the hadith he graded, so it isn't one.
+EDITIONS = {
+    "risala": (12014, 810, "Shu'ayb al-Arna'ut's edition (Mu'assasat al-Risala, 3rd ed., 1998)"),
+}
 
 
-def fahl_pages() -> list[str]:
-    """al-Fahl's critical edition of Riyad al-Salihin (Dar Ibn Kathir, 2007), as al-Maktaba
-    al-Shamila serves it (book 2348): the HTML of each of its 2,107 pages; index 0 is page 1.
-    Downloaded once, a page a second, into .cache/fahl/."""
+def shamela_pages(book: int, pages: int, folder: pathlib.Path, what: str) -> list[str]:
+    """The HTML of each page of a book as al-Maktaba al-Shamila serves it; index 0 is page 1.
+    Downloaded once, a page a second, into `folder`."""
     import time
-    FAHL_DIR.mkdir(parents=True, exist_ok=True)
+    folder.mkdir(parents=True, exist_ok=True)
     out = []
-    for n in range(1, FAHL_PAGES + 1):
-        path = FAHL_DIR / f"{n:04}.html"
+    for n in range(1, pages + 1):
+        path = folder / f"{n:04}.html"
         if not path.exists():
-            if n == 1 or not (FAHL_DIR / f"{n - 1:04}.html").exists():
-                print(f"Downloading al-Fahl's edition from shamela.ws to {FAHL_DIR.relative_to(ROOT)}")
-            request = urllib.request.Request(FAHL_URL.format(n), headers={"User-Agent": "Mozilla/5.0"})
+            if n == 1 or not (folder / f"{n - 1:04}.html").exists():
+                print(f"Downloading {what} from shamela.ws to {folder.relative_to(ROOT)}")
+            request = urllib.request.Request(f"https://shamela.ws/book/{book}/{n}", headers={"User-Agent": "Mozilla/5.0"})
             for attempt in range(5):
                 try:
                     with urllib.request.urlopen(request, timeout=60) as response:
@@ -170,3 +174,16 @@ def fahl_pages() -> list[str]:
             time.sleep(1)
         out.append(path.read_text(encoding="utf-8"))
     return out
+
+
+def fahl_pages() -> list[str]:
+    """al-Fahl's critical edition of Riyad al-Salihin (Dar Ibn Kathir, 2007), as al-Maktaba
+    al-Shamila serves it (book 2348): the HTML of each of its 2,107 pages; index 0 is page 1.
+    Downloaded once, a page a second, into .cache/fahl/."""
+    return shamela_pages(2348, FAHL_PAGES, FAHL_DIR, "al-Fahl's edition")
+
+
+def edition_pages(name: str) -> list[str]:
+    """Another edition of Riyad al-Salihin on al-Maktaba al-Shamila (EDITIONS), page by page, cached in .cache/editions/NAME/."""
+    book, pages, what = EDITIONS[name]
+    return shamela_pages(book, pages, CACHE / "editions" / name, what)

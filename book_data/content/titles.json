@@ -2,7 +2,7 @@
  "books": {
   "1": "المقدمات",
   "2": "كتاب الأدب",
-  "3": "كتاب آداب الطعام",
+  "3": "كتاب أدب الطعام",
   "4": "كتاب اللباس",
   "5": "كتاب آداب النوم",
   "6": "كتاب السلام",
@@ -392,13 +392,13 @@
  },
  "notes": {
   "1": "The print gives chapters 1–83 no كتاب heading; book 1's title «المقدمات» is sunnah.com's, the owner's choice (2026-11-17), so the app's book list has a name for them.",
-  "124": "The print ends the heading at «جلود النمور»; v1 adds «والركوب عليها». The book's heading is kept, as rule 1 does for the matn.",
-  "125": "The print ends the heading at «ثوبا جديدا» (the OCR text too); v1 adds «أو نعلا أو نحوه». The book's heading is kept.",
+  "124": "The print ends the heading at «جلود النمور»; al-Fahl's edition, al-Risala's and v1 go on «والركوب عليها», so the title does too (rule 8, as the owner revised it on 2026-11-28; `editions`).",
+  "125": "The print ends the heading at «ثوبا جديدا» (the OCR text too); al-Fahl's edition, al-Risala's and v1 go on «أو نعلا أو نحوه», so the title does too (rule 8, as the owner revised it on 2026-11-28; `editions`).",
   "127": "v1 titles book 5 «كتاب آداب النوم والاضطجاع والقعود والمجلس والجليس والرؤيا», which is this chapter's heading; the print's book heading over it is «كتاب آداب النوم» (p. 644). v1 also gives the chapter a title of its own, «باب ما يقوله عند النوم», which the print doesn't have.",
   "134": "«ونحوهما», not «ونحوها» as the OCR text reads it: the print sets «هما» as a tight ligature that reads like «ها» (the owner's reading of chapters 148, 197 and 281, 2026-11-17), and Riyad al-Salihin itself (al-Fahl's edition) has «ونحوهما».",
   "297": "«وغيرهما», not «وغيرها» as the OCR text reads it: the print sets «هما» as a tight ligature that reads like «ها» (the owner's reading of chapters 148, 197 and 281, 2026-11-17), and Riyad al-Salihin itself (al-Fahl's edition) has «وغيرهما».",
-  "336": "The print has no «تطوعا» (the OCR text neither); v1 has «صوم المرأة تطوعا». The book's heading is kept.",
-  "371": "The print has no كتاب heading over chapters 371–372 (p. 1275): «باب الاستغفار» follows chapter 370 in «كتاب المنثورات والملح». v1 (and sunnah.com) make a «كتاب الاستغفار» of them, another edition's division; v1 also titles chapter 371 «باب الأمر بالاستغفار وفضله», which the print doesn't have."
+  "336": "The print has no «تطوعا» (the OCR text neither); al-Fahl's edition, al-Risala's and v1 have «صوم المرأة تطوعا», so the title does (rule 8, as the owner revised it on 2026-11-28; `editions`).",
+  "371": "The print has no كتاب heading over chapters 371–372 (p. 1275), and al-Risala's edition neither; al-Fahl's edition, v1 and sunnah.com head them «كتاب الاستغفار», so they are book 20 (rule 8, as the owner revised it on 2026-11-28; `editions`). al-Fahl's edition and v1 also title chapter 371 «باب الأمر بالاستغفار وفضله»; the print's «باب الاستغفار», which al-Risala's has, stays: a tie."
  },
  "misprints": {
   "119": [
@@ -413,8 +413,105 @@
   ],
   "book 3": [
    "كتاب آدب الطعام",
-   "كتاب آداب الطعام",
-   "«آدب» is no word; its madda shows the plural «آداب» was meant (v1 has «أدب»)."
+   "كتاب أدب الطعام",
+   "The print's «كتاب آدب الطعام» is a misprint. al-Fahl's edition, v1, al-Risala's edition and sunnah.com have «أدب». Where the print's heading and al-Fahl's differ, the editions of Riyad al-Salihin decide by majority (the print, v1, al-Risala's and al-Fahl's, and sunnah.com's for the books), a tie keeping the print (rule 8, as the owner revised it on 2026-11-28)."
+  ]
+ },
+ "editions": {
+  "1": [
+   "باب الإخلاص وإحضار النية في جميع الأعمال والأقوال البارزة والخفية",
+   "باب الإخلاص وإحضار النية في جميع الأعمال والأقوال والأحوال البارزة والخفية",
+   "al-Fahl's edition and al-Risala's edition have «والأحوال». Where the print's heading and al-Fahl's differ, the editions of Riyad al-Salihin decide by majority (the print, v1, al-Risala's and al-Fahl's, and sunnah.com's for the books), a tie keeping the print (rule 8, as the owner revised it on 2026-11-28)."
+  ],
+  "10": [
+   "باب المبادرة إلى الخيرات وحث من توجه لخير على الإقبال عليه بالجد من غير تردد",
+   "باب في المبادرة إلى الخيرات وحث من توجه لخير على الإقبال عليه بالجد من غير تردد",
+   "al-Fahl's edition and al-Risala's edition have «في». Where the print's heading and al-Fahl's differ, the editions of Riyad al-Salihin decide by majority (the print, v1, al-Risala's and al-Fahl's, and sunnah.com's for the books), a tie keeping the print (rule 8, as the owner revised it on 2026-11-28)."
+  ],
+  "13": [
+   "باب بيان كثرة طرق الخير",
+   "باب في بيان كثرة طرق الخير",
+   "al-Fahl's edition and al-Risala's edition have «في». Where the print's heading and al-Fahl's differ, the editions of Riyad al-Salihin decide by majority (the print, v1, al-Risala's and al-Fahl's, and sunnah.com's for the books), a tie keeping the print (rule 8, as the owner revised it on 2026-11-28)."
+  ],
+  "17": [
+   "باب وجوب الانقياد لحكم الله تعالى وما يقوله من دعي إلى ذلك وأمر بمعروف أو نهي عن منكر",
+   "باب في وجوب الانقياد لحكم الله تعالى وما يقوله من دعي إلى ذلك وأمر بمعروف أو نهي عن منكر",
+   "al-Fahl's edition and al-Risala's edition have «في». Where the print's heading and al-Fahl's differ, the editions of Riyad al-Salihin decide by majority (the print, v1, al-Risala's and al-Fahl's, and sunnah.com's for the books), a tie keeping the print (rule 8, as the owner revised it on 2026-11-28)."
+  ],
+  "20": [
+   "باب الدلالة على خير والدعاء إلى هدى أو ضلالة",
+   "باب في الدلالة على خير والدعاء إلى هدى أو ضلالة",
+   "al-Fahl's edition, v1 and al-Risala's edition have «في». Where the print's heading and al-Fahl's differ, the editions of Riyad al-Salihin decide by majority (the print, v1, al-Risala's and al-Fahl's, and sunnah.com's for the books), a tie keeping the print (rule 8, as the owner revised it on 2026-11-28)."
+  ],
+  "42": [
+   "باب بر أصدقاء الأب والأم والأقارب والزوجة وسائر من يندب إكرامه",
+   "باب فضل بر أصدقاء الأب والأم والأقارب والزوجة وسائر من يندب إكرامه",
+   "al-Fahl's edition, v1 and al-Risala's edition have «فضل». Where the print's heading and al-Fahl's differ, the editions of Riyad al-Salihin decide by majority (the print, v1, al-Risala's and al-Fahl's, and sunnah.com's for the books), a tie keeping the print (rule 8, as the owner revised it on 2026-11-28)."
+  ],
+  "112": [
+   "باب كراهة الشرب من فم القربة ونحوها وبيان أنه كراهة تنزيه لا كراهة تحريم",
+   "باب كراهة الشرب من فم القربة ونحوها وبيان أنه كراهة تنزيه لا تحريم",
+   "al-Fahl's edition and al-Risala's edition have no «كراهة». Where the print's heading and al-Fahl's differ, the editions of Riyad al-Salihin decide by majority (the print, v1, al-Risala's and al-Fahl's, and sunnah.com's for the books), a tie keeping the print (rule 8, as the owner revised it on 2026-11-28)."
+  ],
+  "124": [
+   "باب النهي عن افتراش جلود النمور",
+   "باب النهي عن افتراش جلود النمور والركوب عليها",
+   "al-Fahl's edition, v1 and al-Risala's edition have «والركوب عليها». Where the print's heading and al-Fahl's differ, the editions of Riyad al-Salihin decide by majority (the print, v1, al-Risala's and al-Fahl's, and sunnah.com's for the books), a tie keeping the print (rule 8, as the owner revised it on 2026-11-28)."
+  ],
+  "125": [
+   "باب ما يقول إذا لبس ثوبا جديدا",
+   "باب ما يقول إذا لبس ثوبا جديدا أو نعلا أو نحوه",
+   "al-Fahl's edition, v1 and al-Risala's edition have «أو نعلا أو نحوه». Where the print's heading and al-Fahl's differ, the editions of Riyad al-Salihin decide by majority (the print, v1, al-Risala's and al-Fahl's, and sunnah.com's for the books), a tie keeping the print (rule 8, as the owner revised it on 2026-11-28)."
+  ],
+  "129": [
+   "باب آداب المجلس والجليس",
+   "باب في آداب المجلس والجليس",
+   "al-Fahl's edition, v1 and al-Risala's edition have «في». Where the print's heading and al-Fahl's differ, the editions of Riyad al-Salihin decide by majority (the print, v1, al-Risala's and al-Fahl's, and sunnah.com's for the books), a tie keeping the print (rule 8, as the owner revised it on 2026-11-28)."
+  ],
+  "173": [
+   "باب ما يدعو إذا خاف ناسا أو غيرهم",
+   "باب ما يدعو به إذا خاف ناسا أو غيرهم",
+   "al-Fahl's edition, v1 and al-Risala's edition have «به». Where the print's heading and al-Fahl's differ, the editions of Riyad al-Salihin decide by majority (the print, v1, al-Risala's and al-Fahl's, and sunnah.com's for the books), a tie keeping the print (rule 8, as the owner revised it on 2026-11-28)."
+  ],
+  "319": [
+   "باب كراهة أن يسأل الإنسان بوجه الله غير الجنة وكراهة منع من سأل بالله تعالى وتشفع به",
+   "باب كراهة أن يسأل الإنسان بوجه الله عز وجل غير الجنة وكراهة منع من سأل بالله تعالى وتشفع به",
+   "al-Fahl's edition, v1 and al-Risala's edition have «عز وجل». Where the print's heading and al-Fahl's differ, the editions of Riyad al-Salihin decide by majority (the print, v1, al-Risala's and al-Fahl's, and sunnah.com's for the books), a tie keeping the print (rule 8, as the owner revised it on 2026-11-28)."
+  ],
+  "320": [
+   "باب تحريم قول شاهنشاه للسلطان وغيره لأن معناه ملك الملوك ولا يوصف بذلك غير الله سبحانه وتعالى",
+   "باب تحريم قوله شاهنشاه للسلطان وغيره لأن معناه ملك الملوك ولا يوصف بذلك غير الله سبحانه وتعالى",
+   "al-Fahl's edition, v1 and al-Risala's edition have «قوله» for «قول». Where the print's heading and al-Fahl's differ, the editions of Riyad al-Salihin decide by majority (the print, v1, al-Risala's and al-Fahl's, and sunnah.com's for the books), a tie keeping the print (rule 8, as the owner revised it on 2026-11-28)."
+  ],
+  "329": [
+   "باب كراهة قول خبثت نفسي",
+   "باب كراهة قوله خبثت نفسي",
+   "al-Fahl's edition, v1 and al-Risala's edition have «قوله» for «قول». Where the print's heading and al-Fahl's differ, the editions of Riyad al-Salihin decide by majority (the print, v1, al-Risala's and al-Fahl's, and sunnah.com's for the books), a tie keeping the print (rule 8, as the owner revised it on 2026-11-28)."
+  ],
+  "336": [
+   "باب تحريم صوم المرأة وزوجها حاضر إلا بإذنه",
+   "باب تحريم صوم المرأة تطوعا وزوجها حاضر إلا بإذنه",
+   "al-Fahl's edition, v1 and al-Risala's edition have «تطوعا». Where the print's heading and al-Fahl's differ, the editions of Riyad al-Salihin decide by majority (the print, v1, al-Risala's and al-Fahl's, and sunnah.com's for the books), a tie keeping the print (rule 8, as the owner revised it on 2026-11-28)."
+  ],
+  "345": [
+   "باب كراهة تخصيص يوم الجمعة بصيام أو ليلته بصلاة",
+   "باب كراهة تخصيص يوم الجمعة بصيام أو ليلته بصلاة من بين الليالي",
+   "al-Fahl's edition and al-Risala's edition have «من بين الليالي». Where the print's heading and al-Fahl's differ, the editions of Riyad al-Salihin decide by majority (the print, v1, al-Risala's and al-Fahl's, and sunnah.com's for the books), a tie keeping the print (rule 8, as the owner revised it on 2026-11-28)."
+  ],
+  "368": [
+   "باب التحذير من ارتكاب ما نهى الله عز وجل أو رسوله ﷺ",
+   "باب التحذير من ارتكاب ما نهى الله عز وجل أو رسوله ﷺ عنه",
+   "al-Fahl's edition and al-Risala's edition have «عنه». Where the print's heading and al-Fahl's differ, the editions of Riyad al-Salihin decide by majority (the print, v1, al-Risala's and al-Fahl's, and sunnah.com's for the books), a tie keeping the print (rule 8, as the owner revised it on 2026-11-28)."
+  ],
+  "372": [
+   "باب بيان ما أعد الله للمؤمنين في الجنة",
+   "باب بيان ما أعد الله تعالى للمؤمنين في الجنة",
+   "al-Fahl's edition, v1 and al-Risala's edition have «تعالى». Where the print's heading and al-Fahl's differ, the editions of Riyad al-Salihin decide by majority (the print, v1, al-Risala's and al-Fahl's, and sunnah.com's for the books), a tie keeping the print (rule 8, as the owner revised it on 2026-11-28)."
+  ],
+  "book 20": [
+   "",
+   "كتاب الاستغفار",
+   "al-Fahl's edition, v1 and sunnah.com head these chapters «كتاب الاستغفار»; al-Risala's edition has no heading here, as the print has none. Where the print's heading and al-Fahl's differ, the editions of Riyad al-Salihin decide by majority (the print, v1, al-Risala's and al-Fahl's, and sunnah.com's for the books), a tie keeping the print (rule 8, as the owner revised it on 2026-11-28)."
   ]
  }
 }

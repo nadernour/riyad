@@ -29,6 +29,7 @@ The app shows only the book's text. v1's additions to the commentary (extra word
 - **Machine-OCR text of the same PDF**, one page per `PAGE_SEPARATOR`, so text page *n* is PDF page *n*. It is a second, independent reading. For the commentary it is close to the print, but it misreads the ﷺ glyph and digits, and its tashkeel on the matn is unreliable. [aljam3.com](https://aljam3.com/6507/17722/1) shows each page with this text.
 - **sunnah.com's Riyad al-Salihin**, through [hadith-json](https://github.com/AhmedBaset/hadith-json), is a check on the letters only. It has almost no tashkeel, and that dataset's numbering doesn't follow the book's.
 - **Riyad al-Salihin itself, in Maher al-Fahl's critical edition** (Dar Ibn Kathir, Damascus, 2007), as [al-Maktaba al-Shamila](https://shamela.ws/book/2348) serves it: 2,107 web pages, downloaded once into `.cache/fahl/` (`sources.fahl_pages`, a page a second). It vocalizes less than the print, and numbers 1,896 hadith, since it doesn't number the book's two cross-references (h. 153, 172). It is one witness of what the print leaves in dispute, beside v1, sunnah.com and the collections, since its web text has slips of its own (`tools/riyad.py`; rule 8 in [docs/matn.md](docs/matn.md)).
+- **Riyad al-Salihin in Shu'ayb al-Arna'ut's edition** (Mu'assasat al-Risala, 3rd ed., 1998), as [al-Maktaba al-Shamila](https://shamela.ws/book/12014) serves it: 810 web pages, downloaded once into `.cache/editions/risala/` (`sources.edition_pages`). A witness for the book and chapter titles, which sunnah.com's data doesn't have (`tools/titles.py weigh`; rule 8 in [docs/matn.md](docs/matn.md)).
 - **Hadith collections with tashkeel** ([hadith-api](https://github.com/fawazahmed0/hadith-api): the six books and the Muwatta) check the hadith text's tashkeel wherever the wording matches.
 - **Tesseract** reads the pages again, keeping each word's position. It reads the vocalized matn poorly, but it finds where each matn is printed, so it can be cropped from the scan.
 
@@ -111,6 +112,7 @@ tools/                 the Python scripts (setup below)
 .cache/aljam3/nuzhat.txt  the OCR text of the scans
 .cache/sunnah/, .cache/hadith-api/   sunnah.com's Riyad al-Salihin and the collections, downloaded by the tools
 .cache/fahl/              al-Fahl's edition of Riyad al-Salihin (Shamela's pages), and tools/riyad.py's comparisons
+.cache/editions/risala/   al-Arna'ut's edition of Riyad al-Salihin (Shamela's pages), a witness for the titles
 .cache/ocr/               Tesseract and its reading of the pages
 ```
 
@@ -156,6 +158,8 @@ The first `compare` takes a while, because Tesseract reads the 1,278 hadith page
 .venv/bin/python tools/roles.py show ID ...          # a hadith's pieces with their roles
 .venv/bin/python tools/titles.py compare             # step 4's titles: each chapter's title against its heading in the OCR text
 .venv/bin/python tools/titles.py next                # the next headings to read, cropped from the scan into one image
+.venv/bin/python tools/titles.py weigh               # rule 8 for the titles: where the print's heading and al-Fahl's differ, the editions' votes
+.venv/bin/python tools/titles.py weigh --record      # ...and the titles they give, kept in content/titles.json ("editions")
 .venv/bin/python tools/commentary.py draft ID ...     # step 5: a hadith's commentary as the OCR text has it, split into meanings and benefits
 .venv/bin/python tools/commentary.py next            # the next round's hadith (up to 6, or 4 pages): drafts in content/commentary/inbox.json, crops of the scan
 .venv/bin/python tools/commentary.py done            # check the inbox and file it in content/commentary/NN.json
