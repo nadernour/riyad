@@ -555,6 +555,9 @@
    1045
   ],
   "see": "وانظر شرح الحديث في باب الرجاء رقم ٧ / ٤١٨ .",
+  "see_ids": [
+   418
+  ],
   "meanings": [
    {
     "term": "حرم على النار",
@@ -566,7 +569,14 @@
    "إن العمل الصالح لا ينفع منه إلا ما أريد به وجه الله تعالى وأداء عبوديته والتقرب به إليه ."
   ],
   "shared_with": [],
-  "corrections": [],
+  "corrections": [
+   {
+    "part": "see",
+    "printed": "٧ / ٤١٨",
+    "correction": "٦ / ٤١٨",
+    "reason": "a digit slipped: h. 418 is the 6th of its chapter, as the book prints above it, not the 7th"
+   }
+  ],
   "notes": [
    "The crops' labels were swapped (the p. 1044 crop showed p. 1045's text and the other way round); read on zooms of p. 1044, 0.40–1.00 and p. 1045, 0.00–0.60. The OCR lost the bullet before «إن العمل الصالح»: two benefits, the first ending with « .» where the book prints only the bullet. The cross-reference printed after the last benefit («، وانظر شرح الحديث في باب الرجاء رقم …») is moved to `see`, as earlier entries do, and the benefit ends with « .»; its number is printed as a fraction, ٧ over ٤١٨. «ماقاله» is printed with no space after «ما»: written «ما قاله», by the rule for words after «ما»."
   ]
@@ -577,6 +587,9 @@
    1045
   ],
   "see": "انظر شرح الحديث وتخريجه في باب التوبة رقم ٩ / ٢١ .",
+  "see_ids": [
+   21
+  ],
   "meanings": [
    {
     "term": "حبسه برداه",
@@ -954,7 +967,7 @@
   "pages": [
    1056
   ],
-  "see": "وقد تقدم الحديث في باب الوفاء بالعهد رقم ٦٨٦ .",
+  "see": null,
   "meanings": [
    {
     "term": "أربع",
@@ -978,7 +991,7 @@
   "notes": [
    "The heading is printed «أفاد الحديث : هنا :»; «هنا» belongs to the heading (as in «وأفاد هنا»), so it is left out with it.",
    "The book prints no full stop after «المنافقين»: the next bullet ends that benefit, so it ends with « .».",
-   "The cross-reference is printed run together («وقدتقدم الحديث فيباب الوفاء بالعهد رقم٦٨٦ .»); written with the lost spaces."
+   "see: the print has a cross-reference here, printed run together and written with the lost spaces: «وقد تقدم الحديث في باب الوفاء بالعهد رقم ٦٨٦ .». «رقم ٦٨٦» is h. 686, in باب حفظ السر; the chapter named, باب الوفاء بالعهد, has this hadith as h. 690, four apart. Left out, as the owner decided (2026-11-28): a cross-reference whose numbers name another hadith, by more than a slip, is removed."
   ]
  },
  "1545": {
@@ -1900,6 +1913,9 @@
    1082
   ],
   "see": "الحديث تقدم تخريجه في الباب السابق رقم ١ / ١٥٧٢ .",
+  "see_ids": [
+   1572
+  ],
   "meanings": [],
   "benefits": [
    "التحذير من سوء الظن ، لما فيه من الاتهام الكاذب للمسلمين .",
@@ -1919,6 +1935,9 @@
    1083
   ],
   "see": "انظر شرح الحديث وتخريجه في ( باب النهي عن التجسس ) رقم ١ / ١٥٧٢ .",
+  "see_ids": [
+   1572
+  ],
   "meanings": [],
   "benefits": [
    "فظاعة التحقير للمسلم ، وأنه يغرق الفاعل في الشر ، حتى إنه لشدته فيه ما يكفي من تلبس به عن غيره ."
@@ -1935,6 +1954,9 @@
    1084
   ],
   "see": "وقد تقدم شرح الحديث في باب تحريم الكبر والإعجاب رقم ١ / ٦١٢ .",
+  "see_ids": [
+   612
+  ],
   "meanings": [],
   "benefits": [
    "الكبر المذموم من كبائر الذنوب ، وقليله يحرم من دخول الجنة ، وضابطه أنه احتقار الناس وعدم الانصياع للحق ."
@@ -2080,6 +2102,9 @@
    1087
   ],
   "see": "تقدم الحديث في الباب ٢٧١ رقم ١ / ١٥٧٢ .",
+  "see_ids": [
+   1572
+  ],
   "meanings": [
    {
     "term": "لا تناجشوا",
@@ -2162,6 +2187,9 @@
    1089
   ],
   "see": "تقدم تخريج الحديث وشرحه في باب تحريم الكذب رقم ٢ / ١٥٤٤ .",
+  "see_ids": [
+   1544
+  ],
   "meanings": [
    {
     "term": "منافقاً",
@@ -2596,7 +2624,7 @@
    },
    {
     "term": "عبد الله بن دينار",
-    "meaning": "تابعي جليل ، مولى ابن عمر ، ثقة ، من أوساط التابعين مات سنة ١٢٧ه ."
+    "meaning": "تابعي جليل ، مولى ابن عمر ، ثقة ، من أوساط التابعين مات سنة ١٢٧هـ ."
    },
    {
     "term": "استأخرا شيئاً",
@@ -3124,6 +3152,9 @@
    1113
   ],
   "see": "تقدم تخريج الحديث وشرحه في ( باب ذم ذي الوجهين ) رقم ٢ / ١٥٤٢ .",
+  "see_ids": [
+   1542
+  ],
   "meanings": [],
   "benefits": [
    "التحذير من التملق والكذب أمام الحكام لأن ذلك من خصال النفاق ."
@@ -3864,12 +3895,12 @@
   "meanings": [
    {
     "term": "حميد بن عبد الرحمن بن عوف",
-    "meaning": "تابعي كبير ثقة مات سنة ١٠٥ ه .",
+    "meaning": "تابعي كبير ثقة مات سنة ١٠٥ هـ .",
     "in_text": "حميد بن عبد الرحمن"
    },
    {
     "term": "عام حج",
-    "meaning": "سنة ٥١ ه ."
+    "meaning": "سنة ٥١ هـ ."
    },
    {
     "term": "على المنبر",
@@ -4648,6 +4679,9 @@
    1142
   ],
   "see": "انظر تخريج الحديث وشرحه في ( باب تحريم الطعن في الأنساب الثابتة ) رقم ١ / ١٥٨٠ .",
+  "see_ids": [
+   1580
+  ],
   "meanings": [],
   "benefits": [
    "أن الطعن في النسب الثابت شرعاً والنياحة على الميت كل منهما من الكبائر التي قد تخرج مقترفها عن الإسلام ، وتكون سبب خلوده في النار .",
@@ -4860,6 +4894,9 @@
    1147
   ],
   "see": "انظر تخريج الحديث وشرحه في باب الوعظ والاقتصاد رقم ٣ / ٧٠١ .",
+  "see_ids": [
+   701
+  ],
   "meanings": [
    {
     "term": "يأتون الكهان",
@@ -5499,7 +5536,7 @@
    },
    {
     "term": "أبو المحاسن الروياني",
-    "meaning": "عبد الواحد بن اسماعيل ابن أحمد من الأئمة الفضلاء ، تفقه على مذهب الشافعي ، ولد في ذي الحجة سنة ٤١٥ه وتوفي شهيداً بطبرستان في محرم سنة ٦٣٠ ه ، والروياني نسبة إلى رويان وهي مدنية بنواحي طبرستان ."
+    "meaning": "عبد الواحد بن اسماعيل ابن أحمد من الأئمة الفضلاء ، تفقه على مذهب الشافعي ، ولد في ذي الحجة سنة ٤١٥هـ وتوفي شهيداً بطبرستان في محرم سنة ٦٣٠ هـ ، والروياني نسبة إلى رويان وهي مدنية بنواحي طبرستان ."
    },
    {
     "term": "مداسه",
@@ -6153,6 +6190,9 @@
    1170
   ],
   "see": "وانظره في باب النهي عن طلب الإمارة رقم ١ / ٦٧٤ .",
+  "see_ids": [
+   674
+  ],
   "meanings": [
    {
     "term": "وإذا حلفت على يمين",
@@ -8077,6 +8117,9 @@
    1210
   ],
   "see": "تقدم تخريج الحديث في باب تحريم العقوق رقم ٥ / ٣٤٢ .",
+  "see_ids": [
+   342
+  ],
   "meanings": [
    {
     "term": "وأن تعتصموا",
@@ -8511,6 +8554,9 @@
    1220
   ],
   "see": "تقدم تخريج الحديث في باب تحريم أموال اليتم رقم ١ / ١٦١٥ .",
+  "see_ids": [
+   1616
+  ],
   "meanings": [
    {
     "term": "الموبقات",
@@ -8540,6 +8586,12 @@
     "printed": "اليتم",
     "correction": "اليتيم",
     "reason": "a letter dropped: the chapter is «باب تحريم أموال اليتيم», as the benefit itself prints it"
+   },
+   {
+    "part": "see",
+    "printed": "١ / ١٦١٥",
+    "correction": "١ / ١٦١٦",
+    "reason": "a digit slipped: h. 1615 is in another chapter; the chapter named has this hadith as its 1st, h. 1616, as the book prints above it"
    }
   ],
   "notes": [

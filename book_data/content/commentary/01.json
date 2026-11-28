@@ -5924,7 +5924,7 @@
    {
     "term": "الأكلة والشربة",
     "meaning": "اسم مرة من الأكل والشرب .",
-    "in_text": "الأكلة"
+    "in_text": "الأكلة … الشربة"
    },
    {
     "term": "الغدوة",
@@ -5941,7 +5941,7 @@
   "shared_with": [],
   "corrections": [],
   "notes": [
-   "The term «الأكلة والشربة» explains two words that aren't adjacent in the hadith («الأكلة … الشربة»); in_text takes the first, «الأكلة», since one field can hold only one stretch of the text.",
+   "The term «الأكلة والشربة» explains two words that aren't adjacent in the hadith («الأكلة … الشربة»); in_text gives both stretches, so the app links both words (the owner's answer, 2026-11-28).",
    "The book prints «الغدوة : اسم لما يؤكل أول النهار ، العشوة : اسم لما يؤكل آخر النهار .» with a comma, not a full stop, before «العشوة»; «العشوة» is a word of the hadith's text (the author's gloss «وهي الغدوة أو العشوة»), so a new item starts there and the one before ends with « .»."
   ]
  },
@@ -7761,7 +7761,7 @@
    },
    {
     "term": "عبيد الله بن زياد",
-    "meaning": "بن أبيه وال فاتح من الشجعان ، جبار ، خطيب ، ولد بالبصرة وكان مع والده زياد لما مات بالعراق ، ولاه معاوية خراسان سنة ٥٣ ه ، وولاه البصرة سنة ٥٥ ه ، وأقرَّه يزيد بن معاوية على إمارته سنة ٦٠ ه ."
+    "meaning": "بن أبيه وال فاتح من الشجعان ، جبار ، خطيب ، ولد بالبصرة وكان مع والده زياد لما مات بالعراق ، ولاه معاوية خراسان سنة ٥٣ هـ ، وولاه البصرة سنة ٥٥ هـ ، وأقرَّه يزيد بن معاوية على إمارته سنة ٦٠ هـ ."
    },
    {
     "term": "الرعاء",
@@ -8000,6 +8000,7 @@
   "benefits": [
    "أن من اجتمعت فيه هذه الصفات صار في النفاق الذي هو الكفر ولا ينفعه دعوى الإسلام ، وقيل : خرج عن كمال الإسلام ، وهذا هو الأرجح ، فإن من فعل هذه المعاصي ولم يعتقد حلها كان عاصياً لا كافراً ، وسمي منافقاً على التشبيه بهم ، لأن هذد الصفات أكثر ما تظهر من المنافقين ."
   ],
+  "shared_with": [],
   "corrections": [
    {
     "part": "benefits.0",
@@ -8008,7 +8009,6 @@
     "reason": "a misprinted letter: «هذد» isn't a word"
    }
   ],
-  "shared_with": [],
   "notes": [
    "The draft dropped «القول ،» (meanings.3) and «وسمي» (benefits.0), which the tool had put in the source note; restored from the crop, and the benefit's last line put back in its printed order.",
    "The term «وإن زعم» quotes the other narration «وإن صام وصلى وزعم أنه مسلم», whose text has «وزعَمَ»: `in_text` points to it.",
@@ -9713,6 +9713,9 @@
    258
   ],
   "see": "وقد تقدم شرح الحديث في باب تعظيم حرمات المسلمين رقم ١٢ / ٢٣٥ .",
+  "see_ids": [
+   235
+  ],
   "meanings": [],
   "benefits": [],
   "shared_with": [],
@@ -10369,7 +10372,7 @@
   "meanings": [
    {
     "term": "مالك بن أنس",
-    "meaning": "بن أبي عامر بن عمرو الأصبحي أبو عبد الله الفقيه المدني ، إمام دار الهجرة ، ومن أتباع التابعين ، توفي سنة ١٧٩ ه وله من العمر ٩٠ سنة ."
+    "meaning": "بن أبي عامر بن عمرو الأصبحي أبو عبد الله الفقيه المدني ، إمام دار الهجرة ، ومن أتباع التابعين ، توفي سنة ١٧٩ هـ وله من العمر ٩٠ سنة ."
    }
   ],
   "benefits": [],
@@ -11405,6 +11408,9 @@
    299
   ],
   "see": "تقدم تخريجه وشرحه في الباب / ٣٥ رقم الحديث ٣ / ٢٨٥ .",
+  "see_ids": [
+   285
+  ],
   "meanings": [],
   "benefits": [
    "المسؤولية في الإسلام دينية يحاسب على التقصير فيها يوم القيامة ، كما أنها دنيوية تطالب بها الرعيه من كانت تحت رعايته وتحاسبه أمام القضاء على تقصيره .",
@@ -11576,7 +11582,7 @@
   "pages": [
    302
   ],
-  "see": "تقدم الحديث في باب كثرة طرق الخير رقم ٥ / ١٢١ .",
+  "see": null,
   "meanings": [],
   "benefits": [
    "استحباب تبادل الهدية بين الجيران مهما قلت ولو فرسناً . والفرسن : عظم فيه قليل من اللحم ."
@@ -11584,9 +11590,9 @@
   "shared_with": [],
   "corrections": [],
   "notes": [
-   "The see's number is printed as a fraction, ٥ over ١٢١ (the hadith's number in its chapter over its number in the book); written «٥ / ١٢١» as in h. 01's «٣ / ٢٨٥». The OCR dropped it.",
    "The benefits are headed «وأفاد هنا :». The gloss «والفرسن : عظم فيه قليل من اللحم .» is printed inside the benefit's paragraph, with no heading of its own: kept inside the benefit.",
-   "Zoomed on «فيه قليل» (p. 302, 0.24–0.27): the print is worn and shows no dots under the yāʾs of either word; read as «فيه» and «قليل», a loss of ink rather than a misprint."
+   "Zoomed on «فيه قليل» (p. 302, 0.24–0.27): the print is worn and shows no dots under the yāʾs of either word; read as «فيه» and «قليل», a loss of ink rather than a misprint.",
+   "see: the print has a cross-reference here, «تقدم الحديث في باب كثرة طرق الخير رقم ٥ / ١٢١ .» (the number a fraction, ٥ over ١٢١; the OCR dropped it). «٥ / ١٢١» names h. 121, another hadith of the chapter named («لا تحقرن من المعروف شيئا»); this hadith is the chapter's 8th, h. 124, so both numbers would have to change. Left out, as the owner decided (2026-11-28): a cross-reference whose numbers name another hadith, by more than a slip, is removed."
   ]
  },
  "309": {
@@ -11913,6 +11919,9 @@
    310
   ],
   "see": "وانظر شرح الحديث كاملاً مع إفاداته في باب الإنفاق مما يحب . الباب / ٣٧ الحديث ١ / ٢٩٩ .",
+  "see_ids": [
+   299
+  ],
   "meanings": [
    {
     "term": "البر",
@@ -12933,6 +12942,9 @@
    336
   ],
   "see": "وقد سبق شرح هذا الحديث بتمامه في باب الصبر رقم ٢٦ / ٥٠ .",
+  "see_ids": [
+   50
+  ],
   "meanings": [],
   "benefits": [],
   "shared_with": [],
@@ -13525,6 +13537,9 @@
    350
   ],
   "see": "انظر تخريج الحديث وشرحه في الباب السابق رقم : ٢ / ٣٦٢ .",
+  "see_ids": [
+   362
+  ],
   "meanings": [],
   "benefits": [],
   "shared_with": [],
@@ -14246,6 +14261,9 @@
    370
   ],
   "see": "انظر شرح الحديث وتخريجه في باب كثرة طرق الخير رقم ٢٣ / ١٣٩ .",
+  "see_ids": [
+   139
+  ],
   "meanings": [],
   "benefits": [],
   "shared_with": [],
@@ -15521,6 +15539,9 @@
    403
   ],
   "see": "انظره في الباب المذكور رقم : ٦ / ٤٠٢ .",
+  "see_ids": [
+   402
+  ],
   "meanings": [],
   "benefits": [
    "بيان حال الصحابة رضوان الله عليهم من التأثر بالموعظة وبكائهم خشية من الله تعالى ، والحث على الاقتداء بهم في هذا ."
@@ -15572,6 +15593,9 @@
    404
   ],
   "see": "تقدم الحديث في باب فضل الحب في الله رقم ٢ / ٣٧٧ .",
+  "see_ids": [
+   377
+  ],
   "meanings": [],
   "benefits": [
    "فضيلة من خلا مع الله عز وجل يعبده ويذكره فبكى من خشيته ورجاءً لثوابه ، وأن هذا الخوف والبكاء في الدنيا يجعله في أمن وسرور يوم القيامة ."
@@ -15646,6 +15670,9 @@
    405
   ],
   "see": "انظر الحديث في الباب المذكور برقم ١ / ٣٦١ .",
+  "see_ids": [
+   361
+  ],
   "meanings": [],
   "benefits": [
    "البكاء على انقطاع الخير الذي يؤذن بنقص الحال .",
@@ -15724,10 +15751,21 @@
    407
   ],
   "see": "انظر الحديث في الباب المذكور رقم : ٢ / ١٧٢ والأفضل الرجوع إليه في باب المحافظة على السنُّة رقم ٢ / ١٥٨ .",
+  "see_ids": [
+   172,
+   158
+  ],
   "meanings": [],
   "benefits": [],
   "shared_with": [],
-  "corrections": [],
+  "corrections": [
+   {
+    "part": "see",
+    "printed": "٢ / ١٧٢",
+    "correction": "٣ / ١٧٢",
+    "reason": "a digit slipped: h. 172 is the 3rd of its chapter, as the book prints above it, not the 2nd"
+   }
+  ],
   "notes": [
    "The two numbers are printed as fractions (٢ over ١٧٢, ٢ over ١٥٨); written «٢ / ١٧٢» as in the earlier cross-references. Zoomed on «السنُّة»: the shadda and damma are printed on the nun. No meanings or benefits are printed: the hadith is only sent back to its earlier places."
   ]
@@ -15824,6 +15862,9 @@
    412
   ],
   "see": "وقد تقدم شرح الحديث في باب التقوى برقم ٢ / ٧٠ .",
+  "see_ids": [
+   70
+  ],
   "meanings": [
    {
     "term": "خضرة حلوة",
@@ -16336,7 +16377,7 @@
   "meanings": [
    {
     "term": "جويرية",
-    "meaning": "بضم الجيم وفتح الواو ، أم المؤمنين بنت الحارث الخزاعية ، سباها النبي ﷺ يوم المريسيع ، وهي غزوة بني المصطلق في السنة الخامسة من الهجرة ، فأسلمت وتزوجها ، ولما بلغ الناس زواج النبي ﷺ بها قالوا : أصهار رسول الله ﷺ فأرسلوا ما كان في أيديهم من سبي بني المصطلق ، فلقد أعتق بسببها مائة منهم ، توفيت سنة ٥٦ ه ."
+    "meaning": "بضم الجيم وفتح الواو ، أم المؤمنين بنت الحارث الخزاعية ، سباها النبي ﷺ يوم المريسيع ، وهي غزوة بني المصطلق في السنة الخامسة من الهجرة ، فأسلمت وتزوجها ، ولما بلغ الناس زواج النبي ﷺ بها قالوا : أصهار رسول الله ﷺ فأرسلوا ما كان في أيديهم من سبي بني المصطلق ، فلقد أعتق بسببها مائة منهم ، توفيت سنة ٥٦ هـ ."
    },
    {
     "term": "وسلاحه",
@@ -16578,11 +16619,11 @@
    },
    {
     "term": "النضر بن شميل",
-    "meaning": "بن خرشة بن يزيد المازني التميمي ، أحد الأعلام بمعرفة أيام العرب ورواية الحديث وفقه اللغة ، توفي بمرو سنة ٢٠٣ ه ."
+    "meaning": "بن خرشة بن يزيد المازني التميمي ، أحد الأعلام بمعرفة أيام العرب ورواية الحديث وفقه اللغة ، توفي بمرو سنة ٢٠٣ هـ ."
    },
    {
     "term": "الهروي",
-    "meaning": "أحمد بن محمد بن عبد الرحمن الباشاني أبو عبيد الهروي ، باحث من أهل هراة في خراسان ، له كتاب الغريبين ، غريب القرآن وغريب الحديث ، توفي سنة ٤٠١ ه ."
+    "meaning": "أحمد بن محمد بن عبد الرحمن الباشاني أبو عبيد الهروي ، باحث من أهل هراة في خراسان ، له كتاب الغريبين ، غريب القرآن وغريب الحديث ، توفي سنة ٤٠١ هـ ."
    },
    {
     "term": "كالجُوالق",
@@ -16756,6 +16797,9 @@
    430
   ],
   "see": "وانظر شرح الحديث فى باب فضل الضعفة رقم : ٧ / ٢٦٠ .",
+  "see_ids": [
+   260
+  ],
   "meanings": [],
   "benefits": [],
   "shared_with": [],
@@ -16777,7 +16821,7 @@
    },
    {
     "term": "لبيد",
-    "meaning": "هو لبيد بن ربيعة ابن مالك العامري أحد الشعراء الفرسان الأشراف في الجاهلية من أهل عالية نجد ، أدرك الإسلام ووفد على النبي ﷺ ، ويعد من الصحابة ومن المؤلفة قلوبهم ، ترك الشعر بعد إسلامه ، سكن الكوفة وعاش عمراً طويلاً ، توفي سنة ٤١ ه ، وقال : ما كنت لأقول شعراً بعد إذ علمني الله البقرة وآل عمران ."
+    "meaning": "هو لبيد بن ربيعة ابن مالك العامري أحد الشعراء الفرسان الأشراف في الجاهلية من أهل عالية نجد ، أدرك الإسلام ووفد على النبي ﷺ ، ويعد من الصحابة ومن المؤلفة قلوبهم ، ترك الشعر بعد إسلامه ، سكن الكوفة وعاش عمراً طويلاً ، توفي سنة ٤١ هـ ، وقال : ما كنت لأقول شعراً بعد إذ علمني الله البقرة وآل عمران ."
    },
    {
     "term": "ما خلا الله",
@@ -17253,6 +17297,9 @@
    444
   ],
   "see": "وقد تقدم شرحه في الباب السابق رقم الحديث ١٣ / ٤٦٩ .",
+  "see_ids": [
+   469
+  ],
   "meanings": [],
   "benefits": [],
   "shared_with": [],
@@ -17343,7 +17390,7 @@
    },
    {
     "term": "الذين يلونهم",
-    "meaning": "قرن التابعين ، ثم قرن أتباع التابعين ، وآخر قرن التابعين في حدود سنة ٢٢٠ه ."
+    "meaning": "قرن التابعين ، ثم قرن أتباع التابعين ، وآخر قرن التابعين في حدود سنة ٢٢٠هـ ."
    },
    {
     "term": "يخونون",
@@ -17972,6 +18019,9 @@
    463
   ],
   "see": "وقد تقدم شرح الحديث في في باب النفقة على العيال رقم : ٨ / ٢٩٨ .",
+  "see_ids": [
+   298
+  ],
   "meanings": [
    {
     "term": "بمن تعول",
@@ -18117,12 +18167,16 @@
    465
   ],
   "see": "وانظر الحديث رقم ( ٦ ) من هذا الباب .",
+  "see_ids": [
+   527
+  ],
   "meanings": [],
   "benefits": [],
   "shared_with": [],
   "corrections": [],
   "notes": [
-   "The book prints no word meanings and no benefits for this hadith: after its source note, which ends with the cross-reference kept in `see` (printed «(٦)» with no spaces inside the brackets), h. 532 follows directly (p. 465). The draft and the crops ran on through h. 532's and h. 533's matn and commentary (p. 465, 0.55 to p. 466, 0.23): all of it left out here, it belongs to those hadith, which are still to be transcribed. The tool's draft for them may be cut wrongly, since the OCR text of h. 531 took them in."
+   "The book prints no word meanings and no benefits for this hadith: after its source note, which ends with the cross-reference kept in `see` (printed «(٦)» with no spaces inside the brackets), h. 532 follows directly (p. 465). The draft and the crops ran on through h. 532's and h. 533's matn and commentary (p. 465, 0.55 to p. 466, 0.23): all of it left out here, it belongs to those hadith, which are still to be transcribed. The tool's draft for them may be cut wrongly, since the OCR text of h. 531 took them in.",
+   "see_ids: «رقم ( ٦ ) من هذا الباب» is the chapter's 6th hadith, h. 527."
   ]
  },
  "532": {
@@ -18511,6 +18565,9 @@
    473
   ],
   "see": "تقدم شرح الحديث في باب الخوف رقم ١٠ / ٤٠٦ .",
+  "see_ids": [
+   406
+  ],
   "meanings": [
    {
     "term": "اتقوا",
@@ -18647,6 +18704,9 @@
    475
   ],
   "see": "انظر الحديث في الباب المذكور رقم ٢٢ / ١٣٨ وقد رواه البخاري في آخر الهبة من صحيحه ( باب فضل المنيحة ) .",
+  "see_ids": [
+   138
+  ],
   "meanings": [
    {
     "term": "أربعون خصلة",
@@ -18673,6 +18733,9 @@
    476
   ],
   "see": "وانظر شرحه كاملاً في باب فضل الجوع رقم ٢١ / ٥١٠ .",
+  "see_ids": [
+   510
+  ],
   "meanings": [
    {
     "term": "تبذل الفضل",
@@ -18699,7 +18762,14 @@
    "الحض على الكسب والعمل والإنفاق ، والتنفير من المسألة ."
   ],
   "shared_with": [],
-  "corrections": [],
+  "corrections": [
+   {
+    "part": "see",
+    "printed": "٢١ / ٥١٠",
+    "correction": "٢٠ / ٥١٠",
+    "reason": "a digit slipped: h. 510 is the 20th of its chapter, as the book prints above it, not the 21th"
+   }
+  ],
   "notes": [
    "The cross-reference is printed on its own line after the benefits; it is moved to `see`, as in h. 322's entry. Its number is printed as a fraction, ٢١ over ٥١٠, written «٢١ / ٥١٠». The OCR joined «كفاف : ما تكف به الحاجة .» and «بمن تعول : …»: split at the printed full stop. «ودابـــة» is stretched: written plain."
   ]
@@ -19054,6 +19124,9 @@
    484
   ],
   "see": "وقد تقدم شرح الحديث فانظره في باب تحريم الظلم رقم ١ / ٢٠٥ .",
+  "see_ids": [
+   205
+  ],
   "meanings": [],
   "benefits": [],
   "shared_with": [],
@@ -19318,6 +19391,9 @@
    491
   ],
   "see": "تقدم تخريجه في باب فضل الكرم والجود رقم : ١ / ٥٤٤ .",
+  "see_ids": [
+   544
+  ],
   "meanings": [
    {
     "term": "لا حسد",
@@ -19449,6 +19525,9 @@
    495
   ],
   "see": "تقدم شرح الحديث وتخريجه في باب الزهد رقم ١٥ / ٤٧١ .",
+  "see_ids": [
+   471
+  ],
   "meanings": [],
   "benefits": [],
   "shared_with": [],
@@ -20531,6 +20610,9 @@
    518
   ],
   "see": "وقد مر الحديث في باب استحباب العزلة رقم ٤ / ٦٠٠ .",
+  "see_ids": [
+   600
+  ],
   "meanings": [],
   "benefits": [],
   "shared_with": [],
@@ -20662,12 +20744,22 @@
    521
   ],
   "see": "انظر شرح الحديث في باب المحافظة على السُّنة رقم ٥ / ١٦٠ .",
+  "see_ids": [
+   160
+  ],
   "meanings": [],
   "benefits": [
    "قبح الكبر وعاقبة من اتصف به ."
   ],
   "shared_with": [],
-  "corrections": [],
+  "corrections": [
+   {
+    "part": "see",
+    "printed": "٥ / ١٦٠",
+    "correction": "٤ / ١٦٠",
+    "reason": "a digit slipped: h. 160 is the 4th of its chapter, as the book prints above it, not the 5th"
+   }
+  ],
   "notes": [
    "The number is printed as a fraction, ٥ over ١٦٠, written «٥ / ١٦٠» as in the earlier entries.",
    "The benefit follows the cross-reference in the same paragraph, introduced by «ويفيد هنا» (printed run together, «ويفيدهنا»): taken as the heading, like «وأفاد هنا», and left out."
@@ -20679,6 +20771,9 @@
    521
   ],
   "see": "انظر تخريجة وشرحه في باب ضعفة المسلمين رقم ١ / ٢٥٤ .",
+  "see_ids": [
+   254
+  ],
   "meanings": [
    {
     "term": "والجواظ",
@@ -21630,6 +21725,9 @@
    539
   ],
   "see": "راجع شرح الحديث وتخريجه في باب صلة الأرحام رقم ٧ / ٣٢٠ .",
+  "see_ids": [
+   320
+  ],
   "meanings": [],
   "benefits": [],
   "shared_with": [],
@@ -21796,6 +21894,9 @@
    543
   ],
   "see": "انظر الحديث وتخريجه وشرحه في باب حق الزوج على امرأته رقم ٣ / ٢٨٥ .",
+  "see_ids": [
+   285
+  ],
   "meanings": [],
   "benefits": [],
   "shared_with": [],
@@ -21976,6 +22077,9 @@
    547
   ],
   "see": "انظر تخريج وشرحه في باب فضل الحب في الله تعالى رقم ٢ / ٣٧٧ .",
+  "see_ids": [
+   377
+  ],
   "meanings": [],
   "benefits": [],
   "shared_with": [],

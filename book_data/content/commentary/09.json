@@ -170,6 +170,10 @@
    742
   ],
   "see": "انظر شرح الحديث وتخريجه في باب الكرم والجود رقم ١ / ٥٤٤ وفي باب فضل الغني الشاكر رقم ٢ / ٥٧٢ .",
+  "see_ids": [
+   544,
+   572
+  ],
   "meanings": [],
   "benefits": [
    "وقد أفاد هنا : تمني حفظ القرآن والمداومة على تلاوته مع التدبر والتفكر ، وامتثال أوامره ونواهيه في كل وقت يتهيا ، أو فرصة تسنح ."
@@ -447,6 +451,9 @@
    747
   ],
   "see": "انظر تخريج الحديث وشرحه في باب فضل البكاء من خشية الله رقم ١ / ٤٤٧ .",
+  "see_ids": [
+   447
+  ],
   "meanings": [],
   "benefits": [
    "استحباب طلب التلاوة من حسن الصوت ، والاستماع إليه مع التدبر .",
@@ -1127,6 +1134,9 @@
    766
   ],
   "see": "وقد تقدم شرحه في باب بيان كثرة طرق الخير رقم ١٥ / ١٣١ .",
+  "see_ids": [
+   131
+  ],
   "meanings": [
    {
     "term": "إسباغ الوضوء",
@@ -1628,6 +1638,9 @@
    775
   ],
   "see": "انظر الحديث في باب بيان كثرة طرق الخير رقم ١٦ / ١٣٢ . وهو هنا يشير إلى حسن خاتمة من حافظ على الصلاة ، وخصّ الصبح والعصر لمزيد الاهتمام بهما ، لأن الأولى وقت محبب للنوم ، والثانية وقت محبب للعمل والمزيد من الربح في التجارة .",
+  "see_ids": [
+   132
+  ],
   "meanings": [],
   "benefits": [],
   "shared_with": [],
@@ -1963,6 +1976,10 @@
    781
   ],
   "see": "وقد تقدم في باب بيان طرق الخير رقم ١٥ / ١٣١ وفي باب فضل الوضوء رقم ٧ / ١٠٣٠ .",
+  "see_ids": [
+   131,
+   1030
+  ],
   "meanings": [
    {
     "term": "إسباغ الوضوء",
@@ -2385,6 +2402,9 @@
    789
   ],
   "see": "انظر شرح الحديث وتخريجه في باب بر الوالدين رقم ١ / ٣١٤ .",
+  "see_ids": [
+   314
+  ],
   "meanings": [],
   "benefits": [
    "حرمة إخراج الصلاة عن وقتها ، قال الامام الشافعي : إن من ترك الصلاة كسلاً حتى أخرجها عن وقت الضرورة يقتل حداً إن لم يتب ."
@@ -2436,6 +2456,9 @@
    790
   ],
   "see": "انظر شرح الحديث وتخريجه في باب إجراء الأحكام على الظاهر رقم ١ / ٣٩١ .",
+  "see_ids": [
+   391
+  ],
   "meanings": [
    {
     "term": "الناس",
@@ -2468,6 +2491,9 @@
    791
   ],
   "see": "وانظر الحديث في باب تحريم الظلم رقم ٥ / ٢١٠ .",
+  "see_ids": [
+   210
+  ],
   "meanings": [
    {
     "term": "أهل الكتاب",
@@ -2501,7 +2527,14 @@
   ],
   "benefits": [],
   "shared_with": [],
-  "corrections": [],
+  "corrections": [
+   {
+    "part": "see",
+    "printed": "٥ / ٢١٠",
+    "correction": "٦ / ٢١٠",
+    "reason": "a digit slipped: h. 210 is the 6th of its chapter, as the book prints above it, not the 5th"
+   }
+  ],
   "notes": [
    "The draft's `see` was the end of the source note; the hadith has a source note, and the cross-reference is the sentence printed after the last meaning, moved to `see` as earlier entries do. Its number is printed as a fraction, ٥ over ٢١٠.",
    "The crop stopped a line short (at «وشديد»); the last line was read on a zoom of p. 791, 0.50–0.62: «خطرها . وانظر الحديث في باب تحريم الظلم رقم ٥ / ٢١٠ .». The next hadith (1078) follows; there are no benefits.",
@@ -2650,12 +2683,22 @@
    794
   ],
   "see": "انظر شرح الحديث وتخريجه في باب فضل الأذان رقم ١ / ١٠٣٤ .",
+  "see_ids": [
+   1033
+  ],
   "meanings": [],
   "benefits": [
    "بيان فضل الصف الأول لقربه من الإمام حيث يسمع المصلي أقوال الإمام ويشاهد أحواله فيهتدي بهديه وتعمه الرحمة قبل غيره ."
   ],
   "shared_with": [],
-  "corrections": [],
+  "corrections": [
+   {
+    "part": "see",
+    "printed": "١ / ١٠٣٤",
+    "correction": "١ / ١٠٣٣",
+    "reason": "a digit slipped: h. 1034 is another hadith of the chapter named; the chapter named has this hadith as its 1st, h. 1033, as the book prints above it"
+   }
+  ],
   "notes": [
    "`see`: the number is printed as a fraction, «١» over «١٠٣٤» (chapter number over book number), with no full stop after it; written «١ / ١٠٣٤ .» as the other cross-references are. The page has no footnote, so the «١» isn't a footnote mark."
   ]
@@ -3439,10 +3482,20 @@
    808
   ],
   "see": "انظر شرح الحديث وتخريجه في باب فضل السنن الراتبة رقم ٢ / ١٠٩٩ .",
+  "see_ids": [
+   1098
+  ],
   "meanings": [],
   "benefits": [],
   "shared_with": [],
-  "corrections": [],
+  "corrections": [
+   {
+    "part": "see",
+    "printed": "٢ / ١٠٩٩",
+    "correction": "٢ / ١٠٩٨",
+    "reason": "a digit slipped: h. 1099 is another hadith of the chapter named; the chapter named has this hadith as its 2nd, h. 1098, as the book prints above it"
+   }
+  ],
   "notes": [
    "Only a cross-reference; the number is printed as a fraction ٢ over ١٠٩٩, written «٢ / ١٠٩٩» as in earlier entries."
   ]
@@ -3689,6 +3742,9 @@
    814
   ],
   "see": "انظر شرح الحديث وتخريجه برقم ٢ / ١٠٩٨ .",
+  "see_ids": [
+   1098
+  ],
   "meanings": [],
   "benefits": [],
   "shared_with": [],
@@ -3812,11 +3868,11 @@
   "meanings": [
    {
     "term": "نافع بن جبير",
-    "meaning": "بن مطعم ، وهو شريف ومفتٍ في قومه ، توفي سنة ٩٩ ه ، وقد خرّج عنه أصحاب كتب الحديث الستة ."
+    "meaning": "بن مطعم ، وهو شريف ومفتٍ في قومه ، توفي سنة ٩٩ هـ ، وقد خرّج عنه أصحاب كتب الحديث الستة ."
    },
    {
     "term": "السائب بن يزيد بن أخت نمر",
-    "meaning": "الكندي الصحابي ، ولد في السنة الثانية من الهجرة ، وحجّ به أبوه مع رسول الله ﷺ وعمره سبع سنين ، روى له عن رسول الله ﷺ معاوية بن أبي سفيان ، توفي سنة ٩١ ه .",
+    "meaning": "الكندي الصحابي ، ولد في السنة الثانية من الهجرة ، وحجّ به أبوه مع رسول الله ﷺ وعمره سبع سنين ، روى له عن رسول الله ﷺ معاوية بن أبي سفيان ، توفي سنة ٩١ هـ .",
     "in_text": "السَّائِبِ ابْنِ أُخْتِ نَمِرٍ"
    },
    {
@@ -4678,6 +4734,9 @@
    832
   ],
   "see": "انظر تخريج الحديث في باب المجاهدة رقم ٥ / ٩٨ .",
+  "see_ids": [
+   98
+  ],
   "meanings": [
    {
     "term": "يقوم",
@@ -4701,7 +4760,14 @@
    "قيام الليل خير دليل على شكر العبد لربه سبحانه وتعالى ، لما فيه من مجاهدة النفس وحملها على ما تكره وترك ما تلذ به ."
   ],
   "shared_with": [],
-  "corrections": [],
+  "corrections": [
+   {
+    "part": "see",
+    "printed": "٥ / ٩٨",
+    "correction": "٤ / ٩٨",
+    "reason": "a digit slipped: h. 98 is the 4th of its chapter, as the book prints above it, not the 5th"
+   }
+  ],
   "notes": [
    "The book prints the number in «see» as a fraction, ٥ over ٩٨; written «٥ / ٩٨» as in earlier entries.",
    "The crop stopped a line short; the benefits' last line («مجاهدة النفس … تلذ به .») was read on a zoom of p. 832, 0.76–1.00."
@@ -4972,6 +5038,9 @@
    836
   ],
   "see": "انظر تخريج الحديث في باب تخفيف ركعتي الفجر رقم ٣ / ١١٠٧ .",
+  "see_ids": [
+   1106
+  ],
   "meanings": [],
   "benefits": [
    "أن الأفضل في صلاة قيام الليل أن تكون ركعتين ركعتين .",
@@ -4979,7 +5048,14 @@
    "التهجد يحصل بالوتر وأي نفل يفعل بعد النوم ."
   ],
   "shared_with": [],
-  "corrections": [],
+  "corrections": [
+   {
+    "part": "see",
+    "printed": "٣ / ١١٠٧",
+    "correction": "٣ / ١١٠٦",
+    "reason": "a digit slipped: h. 1107 is another hadith of the chapter named; the chapter named has this hadith as its 3rd, h. 1106, as the book prints above it"
+   }
+  ],
   "notes": [
    "The heading is printed «أفاد الحديث : هنا :»; «هنا» is part of the heading and left out.",
    "The hadith number in the cross-reference is printed as a fraction, ٣ over ١١٠٧, written «٣ / ١١٠٧» as in the other entries.",
@@ -5337,6 +5413,9 @@
    842
   ],
   "see": "وانظره في باب المحافظة على الأعمال رقم ٢ / ١٥٤ .",
+  "see_ids": [
+   154
+  ],
   "meanings": [
    {
     "term": "حزبه",
@@ -6066,6 +6145,9 @@
    857
   ],
   "see": "وقد تقدم شرح الحديث في باب الأمر بالمحافظة على الصلوات المكتوبات رقم ٢ / ١٠٧٥ .",
+  "see_ids": [
+   1075
+  ],
   "meanings": [
    {
     "term": "بني",
@@ -6148,6 +6230,9 @@
    859
   ],
   "see": "وقد تقدم شرح الحديث في باب المحافظة على الصلوات المكتوبة فليراجع .",
+  "see_ids": [
+   1077
+  ],
   "meanings": [
    {
     "term": "بعث معاذاً",
@@ -6171,7 +6256,8 @@
    "The cross-reference «وقد تقدم شرح الحديث في باب المحافظة على الصلوات المكتوبة فليراجع .» is printed as a second bullet of the benefits: moved to `see`, as in earlier entries. It gives no number.",
    "«والياً على بعض منها» is as printed (zoomed on p. 858, 0.86–0.95): «منها» refers to Yemen, named in the hadith; not corrected.",
    "Zoomed on «لكافر» (p. 859, 0.185–0.215): the book prints «لـكافر» with one lam, a small mark between the lam and the kaf and a sukun-like mark on the ra; read «لكافر», which is grammatical, and the marks, which fit no reading, are not kept. «للكافر» may have been meant, but «لكافر» isn't plainly wrong, so no correction.",
-   "Zoomed on «تومىء» (p. 859, 0.08–0.118): printed «تومىء» with the hamza after a dotless ya, and «لانها» with no hamza; both kept as printed. Zoomed on «والتمسك» (p. 859, 0.215–0.255): as printed, stretched with tatweel and written plain. «مستحقها أصناف» is printed with no space: two words. The OCR read «اقتصر عليهم» as «علهم»: corrected to the print."
+   "Zoomed on «تومىء» (p. 859, 0.08–0.118): printed «تومىء» with the hamza after a dotless ya, and «لانها» with no hamza; both kept as printed. Zoomed on «والتمسك» (p. 859, 0.215–0.255): as printed, stretched with tatweel and written plain. «مستحقها أصناف» is printed with no space: two words. The OCR read «اقتصر عليهم» as «علهم»: corrected to the print.",
+   "see_ids: the sentence names only the chapter, باب الأمر بالمحافظة على الصلوات المكتوبات; this hadith is h. 1077 there."
   ]
  },
  "1210": {
@@ -6300,6 +6386,9 @@
    862
   ],
   "see": "تقدم شرح الحديث في باب النصيحة ٢ / ١٨٣ .",
+  "see_ids": [
+   184
+  ],
   "meanings": [
    {
     "term": "بايعت",
@@ -6316,7 +6405,14 @@
    "اقتصر في الحديث على الصلاة والزكاة لاشتهارهما من أركان الإسلام وقد روي الحديث بألفاظ تفيد العموم وتشمل أركان الإسلام . ففي البخاري « بايعت النبي ﷺ على السمع والطاعة ، فلقنني : فيما استطعت والنصح لكل مسلم » ."
   ],
   "shared_with": [],
-  "corrections": [],
+  "corrections": [
+   {
+    "part": "see",
+    "printed": "٢ / ١٨٣",
+    "correction": "٢ / ١٨٤",
+    "reason": "a digit slipped: h. 183 is another hadith of the chapter named; the chapter named has this hadith as its 2nd, h. 184, as the book prints above it"
+   }
+  ],
   "notes": [
    "The cross-reference is printed as the last bullet of the benefits («• تقدم شرح الحديث في باب النصيحة» with the number printed as a fraction ٢ over ١٨٣): it is put in `see`, written «٢ / ١٨٣» as other entries write such fractions, and not kept among the benefits.",
    "«شرعاً»: zoomed on p. 862, 0.40–0.49; the ش is printed with a broken extra tooth (the OCR read «شبرعاً») but no dot under it, so it is read as «شرعاً».",
@@ -7249,6 +7345,7 @@
    "أن من المستحب للصائم أن يفطر على رطبات وتراً فإذا لم يجد فعلى تمرات فإن لم يجد أفطر على الماء ، ومراعاة هذا الترتيب . والحكمة من الإفطار على الرطب أو التمر أنه يزيل فضلات المعدة وهو غذاء جيد فيه أكثر العناصر الغذائية التي يحتاجها الجسم .",
    "التزام سنة النبي ﷺ ."
   ],
+  "shared_with": [],
   "corrections": [
    {
     "part": "meanings.0.meaning",
@@ -7257,7 +7354,6 @@
     "reason": "a dot misprinted: the ripe date is defined as the fruit before it becomes تمر (dry dates), not before it bears fruit"
    }
   ],
-  "shared_with": [],
   "notes": [
    "Zoomed (p. 879): «يثمر» is printed with three dots; «حَسوة» has a fatha on the ح, kept.",
    "The benefits' bullet before «التزام» was lost by the OCR: two benefits; the first ends at «الجسم» with « .» added as the bullet's dot."
@@ -7270,6 +7366,9 @@
    880
   ],
   "see": "وقد تقدم شرح الحديث في أول باب الصوم رقم ١ / ١٢١٦ .",
+  "see_ids": [
+   1216
+  ],
   "meanings": [
    {
     "term": "لا يرفث",

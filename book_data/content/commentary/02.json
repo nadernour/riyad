@@ -56,6 +56,9 @@
    562
   ],
   "see": "انظر تخريج الحديث في باب الدلالة على كثرة طرق الخير رقم ٩ / ١٢٥ .",
+  "see_ids": [
+   125
+  ],
   "meanings": [
    {
     "term": "فأفضلها",
@@ -287,10 +290,20 @@
    568
   ],
   "see": "تقدم شرح الحديث وتخريجه في باب الأمر بأداء الامانة رقم ١ / ٢٠٠ .",
+  "see_ids": [
+   201
+  ],
   "meanings": [],
   "benefits": [],
   "shared_with": [],
-  "corrections": [],
+  "corrections": [
+   {
+    "part": "see",
+    "printed": "١ / ٢٠٠",
+    "correction": "١ / ٢٠١",
+    "reason": "a digit slipped: h. 200 is in another chapter; the chapter named has this hadith as its 1st, h. 201, as the book prints above it"
+   }
+  ],
   "notes": []
  },
  "690": {
@@ -427,6 +440,9 @@
    571
   ],
   "see": "الحديث تقدم في باب بيان طرق الخير ٦ / ١٢٢ .",
+  "see_ids": [
+   122
+  ],
   "meanings": [],
   "benefits": [
    "أن الأمر بالمعروف والنهي عن المنكر ، وإلانة الكلام للمخاطب في غير مأثم صدقة .",
@@ -515,6 +531,9 @@
    573
   ],
   "see": "وانظر شرحه أيضاً في باب تحريم الظلم رقم ٣ / ٢٠٦ .",
+  "see_ids": [
+   207
+  ],
   "meanings": [
    {
     "term": "استنصت الناس",
@@ -533,7 +552,14 @@
    "النهي عن الأسباب المؤدية إلى التقاطع والتقاتل من التحاسد والتناجش والتباغض والتدابر ."
   ],
   "shared_with": [],
-  "corrections": [],
+  "corrections": [
+   {
+    "part": "see",
+    "printed": "٣ / ٢٠٦",
+    "correction": "٣ / ٢٠٧",
+    "reason": "a digit slipped: h. 206 is another hadith of the chapter named; the chapter named has this hadith as its 3rd, h. 207, as the book prints above it"
+   }
+  ],
   "notes": [
    "The cross-reference «وانظر شرحه أيضاً …» is printed as the benefits' second bullet; it sends the reader to the hadith's earlier place, so it is `see`, as in h. 552, and not a benefit. Its number is printed as a fraction, ٣ over ٢٠٦, written «٣ / ٢٠٦» as in earlier entries. The OCR ran on into the next chapter's heading (باب ٩١), its verse and the verse's commentary: left out. «ترجعـــوا» in the term is stretched: written plain."
   ]
@@ -653,12 +679,22 @@
    576
   ],
   "see": "وانظر شرح الحديث بتمامه في باب الأمر بالمحافظة على السنة رقم ٢ / ١٥٧ .",
+  "see_ids": [
+   158
+  ],
   "meanings": [],
   "benefits": [
    "أن أحسن المواعظ ما كان جزلاً جامعاً بليغاً نافعاً ."
   ],
   "shared_with": [],
-  "corrections": [],
+  "corrections": [
+   {
+    "part": "see",
+    "printed": "٢ / ١٥٧",
+    "correction": "٢ / ١٥٨",
+    "reason": "a digit slipped: h. 157 is another hadith of the chapter named; the chapter named has this hadith as its 2nd, h. 158, as the book prints above it"
+   }
+  ],
   "notes": [
    "The cross-reference is printed after the benefit, in a paragraph of its own; its number is printed as a fraction (٢ over ١٥٧), written «٢ / ١٥٧» as in the other entries."
   ]
@@ -1029,6 +1065,9 @@
    590
   ],
   "see": "انظر الحديث في باب إكرام أهل بيت رسول الله رقم ١ / ٣٤٧ .",
+  "see_ids": [
+   347
+  ],
   "meanings": [],
   "benefits": [
    "استحباب وصية الأهل والأصحاب بما فيه بر ومعروف ومحافظة على أوامر الدين ، وذلك عند الفراق لسفر أو في مرض موت ."

@@ -5,6 +5,9 @@
    902
   ],
   "see": "تقدم تخريج الحديث برقم ٣ / ١٢٧٤ .",
+  "see_ids": [
+   1274
+  ],
   "meanings": [
    {
     "term": "أفضل",
@@ -34,12 +37,22 @@
    902
   ],
   "see": "انظر شرح الحديث في باب بر الوالدين رقم ١ / ٣١٥ .",
+  "see_ids": [
+   314
+  ],
   "meanings": [],
   "benefits": [
    "قال القرطبي : خص عليه الصلاة والسلام هذه الثلاثة بالذكر لأنها عنوان على ما سواها من الطاعات وأن من ضيع الصلاة المفروضة حتى خرج وقتها من غير عذر مع خفة مؤنتها وعظم فضلها فهو لما سواها أضيع ، ومن لم يبر والديه مع وفور حقهما عليه كان لغيرهما أقل براً ، ومن ترك جهاد الكفار مع شدة عداوتهم للدين كان لجهاد غيرهم من الفساق أترك ."
   ],
   "shared_with": [],
-  "corrections": [],
+  "corrections": [
+   {
+    "part": "see",
+    "printed": "١ / ٣١٥",
+    "correction": "١ / ٣١٤",
+    "reason": "a digit slipped: h. 315 is another hadith of the chapter named; the chapter named has this hadith as its 1st, h. 314, as the book prints above it"
+   }
+  ],
   "notes": [
    "After the cross-reference (number printed as the fraction ١ over ٣١٥) the book prints one bulleted paragraph, «قال القرطبي : …», with no heading «أفاد الحديث». It is a bullet, so it is taken as the hadith's one benefit. The rules don't cover a bullet with no heading; h. 1047 kept an unbulleted unheaded paragraph after a cross-reference in `see` instead.",
    "Zoomed: «عذر» (the OCR dropped it) is printed with the dotted middle letter faint, read as «عذر»; «حقهما» (the OCR's «حقها») shows the mim as in «لغيرهما» beside it; «لجهاد» (not «الجهاد») as printed.",
@@ -97,6 +110,9 @@
    904
   ],
   "see": "انظر الحديث في باب العزلة رقم ٢ / ٥٩٨ .",
+  "see_ids": [
+   598
+  ],
   "meanings": [],
   "benefits": [
    "فضل الجهاد في سبيل الله بالنفس والمال وقد سبق بيان المراد منه في هذا الباب ."
@@ -407,6 +423,9 @@
    910
   ],
   "see": "وانظر الحديث في باب استحباب العزلة رقم ٥ / ٦٠١ .",
+  "see_ids": [
+   601
+  ],
   "meanings": [
    {
     "term": "معاش",
@@ -927,6 +946,9 @@
    920
   ],
   "see": "انظر شرح الحديث في باب المجاهدة رقم ١٥ / ١٠٩ .",
+  "see_ids": [
+   109
+  ],
   "meanings": [],
   "benefits": [],
   "shared_with": [],
@@ -1017,6 +1039,9 @@
    921
   ],
   "see": "انظر شرح الحديث في باب الصدق رقم ٤ / ٥٧ .",
+  "see_ids": [
+   57
+  ],
   "meanings": [],
   "benefits": [],
   "shared_with": [],
@@ -1084,6 +1109,9 @@
    923
   ],
   "see": "وانظر الحديث في باب الصبر رقم ٢٩ / ٥٣ .",
+  "see_ids": [
+   53
+  ],
   "meanings": [
    {
     "term": "مالت الشمس",
@@ -1468,6 +1496,9 @@
    928
   ],
   "see": "انظر شرح الحديث وتخريجه في باب الصوم رقم ٤ / ١٢١٩ . وإنما ذكر في باب الجهاد ، لعموم مدلول سبيل الله تعالى بما يشمل الجهاد وغيره من الطاعات .",
+  "see_ids": [
+   1219
+  ],
   "meanings": [],
   "benefits": [],
   "shared_with": [],
@@ -1529,7 +1560,7 @@
    929,
    930
   ],
-  "see": "انظر شرح الحديث في باب الإخلاص رقم ٣ / ٣ .",
+  "see": null,
   "meanings": [],
   "benefits": [
    "أن من لم يستطع الخروج للجهاد تكفيه النية الصادقة على البذل والتضحية ليشارك المجاهدين في الأجر ."
@@ -1537,7 +1568,8 @@
   "shared_with": [],
   "corrections": [],
   "notes": [
-   "The cross-reference's number is printed as a fraction, ٣ over ٣, written «٣ / ٣». The benefits are headed «وافاد هنا». Zoomed on p. 930, 0.09-0.15: «يستطع» (the dots under an initial ي print as one blot)."
+   "The benefits are headed «وافاد هنا». Zoomed on p. 930, 0.09-0.15: «يستطع» (the dots under an initial ي print as one blot).",
+   "see: the print has a cross-reference here, «انظر شرح الحديث في باب الإخلاص رقم ٣ / ٣ .» (the number a fraction, ٣ over ٣). «٣ / ٣» names h. 3, Aisha's «لا هجرة بعد الفتح»; this hadith, Jabir's, is the 4th of باب الإخلاص, h. 4, so both numbers would have to change. Left out, as the owner decided (2026-11-28): a cross-reference whose numbers name another hadith, by more than a slip, is removed."
   ]
  },
  "1344": {
@@ -1736,6 +1768,9 @@
    933
   ],
   "see": "وقد تقدم شرح هذا الحديث في نفس الباب رقم ٤٠ / ١٣٢٥ وهذا جزء منه .",
+  "see_ids": [
+   1325
+  ],
   "meanings": [],
   "benefits": [],
   "shared_with": [],

@@ -5,6 +5,9 @@
    893
   ],
   "see": "وقد تقدم شرح الحديث في أول كتاب الصلاة والصوم والزكاة .",
+  "see_ids": [
+   1075
+  ],
   "meanings": [
    {
     "term": "وحج البيت",
@@ -17,7 +20,8 @@
   "shared_with": [],
   "corrections": [],
   "notes": [
-   "The cross-reference «وقد تقدم شرح الحديث في أول كتاب الصلاة والصوم والزكاة .» is printed as the benefits' second bullet: moved to `see`, as in earlier entries. It gives no number."
+   "The cross-reference «وقد تقدم شرح الحديث في أول كتاب الصلاة والصوم والزكاة .» is printed as the benefits' second bullet: moved to `see`, as in earlier entries. It gives no number.",
+   "see_ids: the sentence names only «أول كتاب الصلاة والصوم والزكاة»; the same hadith is h. 1075 (h. 1207 names it «٢ / ١٠٧٥»)."
   ]
  },
  "1273": {

@@ -775,6 +775,9 @@
    613
   ],
   "see": "انظره في باب المواساة والإيثار رقم ٢ / ٥٦٥ .",
+  "see_ids": [
+   565
+  ],
   "meanings": [],
   "benefits": [],
   "shared_with": [],
@@ -789,6 +792,9 @@
    614
   ],
   "see": "انظره في باب المواساة والإيثار رقم ٢ / ٥٦٥ .",
+  "see_ids": [
+   565
+  ],
   "meanings": [],
   "benefits": [
    "استحباب الاجتماع على الطعام وعدم الأكل منفرداً .",
@@ -914,7 +920,7 @@
   "pages": [
    616
   ],
-  "see": "انظر شرح الحديث في باب التنافس في أمور الآخرة رقم ٤ / ٥٦٨ .",
+  "see": null,
   "meanings": [],
   "benefits": [
    "جواز استئذان صاحب الحق بتقديم غيره عليه إن كان له إدلال عليه ، وعلم أنه لا يتأذى من هذا الاستئذان ، ولذلك استأذن النبي ﷺ ابن عمه هنا ، ولم يستأذن الأعرابي في الحديث السابق لحداثة عهده بالاسلام ."
@@ -922,7 +928,8 @@
   "shared_with": [],
   "corrections": [],
   "notes": [
-   "The see's number is printed as a fraction (٤ over ٥٦٨), written «٤ / ٥٦٨» as in earlier entries; the OCR had dropped it. The ﷺ glyph after «النبي» was left out by the OCR."
+   "The ﷺ glyph after «النبي» was left out by the OCR.",
+   "see: the print has a cross-reference here, «انظر شرح الحديث في باب التنافس في أمور الآخرة رقم ٤ / ٥٦٨ .» (the number a fraction, ٤ over ٥٦٨; the OCR dropped it). «٤ / ٥٦٨» names h. 568, in another chapter; the chapter named, باب التنافس في أمور الآخرة, has this hadith as its 1st, h. 569, so both numbers would have to change. Left out, as the owner decided (2026-11-28): a cross-reference whose numbers name another hadith, by more than a slip, is removed."
   ]
  },
  "762": {
