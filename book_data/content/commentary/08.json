@@ -749,12 +749,12 @@
    }
   ],
   "benefits": [
-   "استحباب الذكر عند الصعود ، توحيداً لله تعالى وشكراً له على إعزازه ، واعترافاً له بفضله ، وتجديد العهد على الطاعة والعبادة والتوبة ."
+   "بالإضافة الى ما سبق : استحباب الذكر عند الصعود ، توحيداً لله تعالى وشكراً له على إعزازه ، واعترافاً له بفضله ، وتجديد العهد على الطاعة والعبادة والتوبة ."
   ],
   "shared_with": [],
   "corrections": [],
   "notes": [
-   "The benefits' heading reads «أفاد الحديث : بالإضافة الى ما سبق :» (printed «ماسبق»); «بالإضافة الى ما سبق» is left out as part of the heading, like «وأفاد هنا». It refers to the benefits of the hadith before, not a «أفاد الحديثان» heading, so shared_with stays empty.",
+   "The benefits' heading reads «أفاد الحديث : بالإضافة الى ما سبق :» (printed «ماسبق»); «بالإضافة الى ما سبق :» starts the first benefit, as in the other entries that print it (made consistent on 2026-11-27). It refers to the benefits of the hadith before, not a «أفاد الحديثان» heading, so shared_with stays empty.",
    "Zoomed on p. 732, 0.30–0.44: the meanings read «عبده : النبي ﷺ . هزم : خذل .» (the OCR had joined them as «هوم : خذل»), and the benefit «توحيداً لله»."
   ]
  },

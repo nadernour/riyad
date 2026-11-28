@@ -124,7 +124,7 @@
   "pages": [
    961
   ],
-  "see": "انظر تخريج الحديث وشرحه في باب بيان كثرة طرق الخير رقم ١٤٠ .",
+  "see": "انظر تخريج الحديث وشرحه في باب بيان كثرة طرق الخير رقم ٢٤ / ١٤٠ .",
   "meanings": [],
   "benefits": [
    "فضل حمد الله تعالى وعظيم أجره ، والحث عليه مهما قلّ المحمود عليه أم كثر .",
@@ -133,10 +133,10 @@
   "shared_with": [],
   "corrections": [],
   "notes": [
-   "The number in `see` is printed as a fraction, ٢٤ over ١٤٠ (the hadith's number in its chapter over its number in the book); only «رقم ١٤٠» is kept, as the sentence reads.",
    "The benefits' heading is «أفاد الحديث هنا :»: the draft's benefit «هنا .» was the heading's word and is dropped.",
    "The commentary ends on p. 961; the draft's «كتاب الصلاة على رَسُول الله من الله» is the next book's heading at the top of p. 962 (zoomed) and is left out, so `pages` is [961].",
-   "«قلّ» is printed with a shadda (zoomed p. 961, 0.57–0.72)."
+   "«قلّ» is printed with a shadda (zoomed p. 961, 0.57–0.72).",
+   "The number is printed as a fraction; written «٢٤ / ١٤٠», the hadith's number in its chapter over its number in the book, as the other cross-references are (made consistent on 2026-11-27)."
   ]
  }
 }

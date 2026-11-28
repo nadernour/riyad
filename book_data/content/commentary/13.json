@@ -62,7 +62,7 @@
   "pages": [
    951
   ],
-  "see": "تقدم في باب الأمر بالمحافظة على السنة رقم ١٦٣ .",
+  "see": "تقدم في باب الأمر بالمحافظة على السنة رقم ٧ / ١٦٣ .",
   "meanings": [
    {
     "term": "غيث",
@@ -105,9 +105,9 @@
   "corrections": [],
   "notes": [
    "The benefits' heading is printed «أفاد الحديث : هنا :» (benefits for this place, the hadith being a repeat of h. 163); the OCR took «هنا» as a benefit: dropped as part of the heading.",
-   "The source note's number is printed as a fraction, ٧ over ١٦٣ (the hadith's number in its chapter over its number in the book, as the book prints hadith numbers); `see` keeps only «١٦٣», as the draft had it.",
    "The book sets «ما دام» and «لا نبات» as one word («مادام», «لانبات»); written as two words, per the doc's treatment of «ماحرم» as a run-together.",
-   "Checked against the audit on the scan (p. 951): the term is printed «الكلأ», with a hamza on the alif, like the «الكلأ» of the next meaning; the round had read it «الكلاً»."
+   "Checked against the audit on the scan (p. 951): the term is printed «الكلأ», with a hamza on the alif, like the «الكلأ» of the next meaning; the round had read it «الكلاً».",
+   "The number is printed as a fraction; written «٧ / ١٦٣», the hadith's number in its chapter over its number in the book, as the other cross-references are (made consistent on 2026-11-27)."
   ]
  },
  "1380": {
