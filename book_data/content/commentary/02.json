@@ -979,8 +979,7 @@
    },
    {
     "term": "أطباق ثلاث",
-    "meaning": "أحوال ثلاث .",
-    "in_text": "ثَلاثَةِ أَطْباقٍ"
+    "meaning": "أحوال ثلاث ."
    },
    {
     "term": "استمكنت",
@@ -1020,7 +1019,8 @@
   "corrections": [],
   "notes": [
    "Benefit 1: «… وعفوه . إن الكافر …» is joined by a small full stop, not a bullet (zoomed on p. 588, 0.68–0.77), so it stays one benefit; the book prints «إن», kept.",
-   "The bullets before «تطييب», «حرمة», «استحباب الوصية» and «استحباب المكث» have no full stop before them on the scan: the bullet ends the item before."
+   "The bullets before «تطييب», «حرمة», «استحباب الوصية» and «استحباب المكث» have no full stop before them on the scan: the bullet ends the item before.",
+   "meanings.1: the term is the reading al-Fahl's edition has, which the hadith takes now (rule 8, 2026-11-28), so it needs no in_text"
   ]
  },
  "712": {
@@ -1235,11 +1235,14 @@
   "meanings": [],
   "benefits": [
    "ندب الذهاب إلى صلاة العيد في طريق والرجوع منها في طريق آخر ، تأسياً برسول الله ﷺ ، قال تعالى : ( لقد كان لكم في رسول الله أسوة حسنة ) .",
-   "ذكر النووي رحمه الله تعالى : أن الحكمة من تغيير الطريق هو تكثير العبادة ، وقيل : ليشهد له الطريقان يوم القيامة ، أو لإشاعة ذكر الله فيها ، أو لتصدقه على فقرائها ، أو غيظ المنافقين أو الحذر منهم ، أو التفاؤل بتغير الحال ، أو التعرض للرحمة ."
+   "ذكر النووي رحمه الله تعالى : أن الحكمة من تغيير الطريق هو تكثير العبادة ، وقيل : ليشهد له الطريقان يوم القيامة ، أو لإشاعة ذكر الله فيهما ، أو لتصدقه على فقرائها ، أو غيظ المنافقين أو الحذر منهم ، أو التفاؤل بتغير الحال ، أو التعرض للرحمة ."
   ],
   "shared_with": [],
   "corrections": [],
-  "notes": []
+  "notes": [
+   "«فيهما» (benefits.1) is printed with the print's tight «هما» ligature, which the round read as «ها»; corrected by the sense, with no misprint recorded: «ليشهد له الطريقان … أو لإشاعة ذكر الله فيهما»: the two roads (misreads.json)",
+   "«فقرائها» (benefits.1) is kept as printed, with «ها»: the owner disagreed with the dual «فقرائهما» on the ligature review page (2026-11-28) (misreads.json)"
+  ]
  },
  "720": {
   "id": 720,

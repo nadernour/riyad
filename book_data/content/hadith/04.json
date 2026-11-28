@@ -137,7 +137,7 @@
      "matn": [
       {
        "role": "narration",
-       "text": "وَعَنْ أَبِي رِمْثةَ رِفاعَةَ التَّمِيمِيِّ رَضِيَ اللهُ عَنْهُ قالَ: "
+       "text": "وَعَنْ أَبِي رِمْثةَ رِفاعَةَ التَّيْمِيِّ رَضِيَ اللهُ عَنْهُ قالَ: "
       },
       {
        "role": "speech",
@@ -151,7 +151,14 @@
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "رِفاعَةَ التَّمِيمِيِّ رَضِيَ",
+       "correction": "رِفاعَةَ التَّيْمِيِّ رَضِيَ",
+       "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 248): the name «رفاعة التيمي» for «رفاعة التميمي»; sunnah.com has al-Fahl's; the source names it so: tirmidhi 2834 (hadith-api's numbering); the print's are v1's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+      }
+     ],
      "notes": []
     },
     {

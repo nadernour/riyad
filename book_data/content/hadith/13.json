@@ -98,11 +98,11 @@
      "matn": [
       {
        "role": "narration",
-       "text": "وَعَنْ سَهْلِ بْنِ سَعْدٍ رَضِيَ اللهُ عَنْهُ: أنَّ النَّبِيَّ ﷺ قَالَ لِعَلِيٍّ رَضِيَ اللهُ عَنْهُ: "
+       "text": "وَعَنْ سَهْلِ بْنِ سَعْدٍ رَضِيَ اللهُ عَنْهُ: أنَّ رسولَ اللهِ ﷺ قَالَ لِعَلِيٍّ رَضِيَ اللهُ عَنْهُ: "
       },
       {
        "role": "prophet",
-       "text": "«فَوَاللهِ ؛ لأَنْ يَهْدِيَ اللهُ بِكَ رَجُلاً وَاحِداً .. خَيْرٌ لَكَ مِنْ حُمْرِ النَّعَمِ»"
+       "text": "«فَوَاللهِ ؛ لأَنْ يَهْدِيَ اللهُ بِكَ رَجُلاً وَاحِداً .. خَيْرٌ لَكَ مِنْ أَنْ يَكُونَ لَكَ حُمْرُ النَّعَمِ»"
       },
       {
        "role": "narration",
@@ -112,7 +112,20 @@
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "أنَّ النَّبِيَّ ﷺ",
+       "correction": "أنَّ رسولَ اللهِ ﷺ",
+       "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 382): «رسول الله» for «النبي»; the hadith's source has al-Fahl's words: al-Bukhari (3715), by hadith-api's numbering; the print's are v1's and sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+      },
+      {
+       "part": "matn",
+       "printed": "مِنْ حُمْرِ النَّعَمِ",
+       "correction": "مِنْ أَنْ يَكُونَ لَكَ حُمْرُ النَّعَمِ",
+       "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 382): «خير لك من أن يكون لك حمر النعم», al-Bukhari's wording; the hadith's source has al-Fahl's words: al-Bukhari (3715, 4226) and Muslim (6223), by hadith-api's numbering; the print's are v1's and sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+      }
+     ],
      "notes": []
     },
     {

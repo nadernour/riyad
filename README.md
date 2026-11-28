@@ -7,9 +7,9 @@ A free, offline app for reading Imam al-Nawawi's *Riyad al-Salihin* (رياض ا
 - **v1** (branch `master`, tag `v1.0.0`) is the Android app on [Google Play](https://play.google.com/store/apps/details?id=com.nad.riyadalsalheen), written in Kotlin with Jetpack Compose. Its text came from the database of an abandoned app, [com.zad.riyadhsalheen](https://play.google.com/store/apps/details?id=com.zad.riyadhsalheen). The audit showed that its commentary is an edited version of the book's (see [book_data/docs/audit.md](book_data/docs/audit.md)).
 - **v2** (this branch, `v2`) is under way: the hadith text has been checked against the printed book (content step 4, done), the commentary is transcribed (step 5, done; its follow-ups are under way), and the app can be started on a first build of its database (`database/`). It has two goals:
   1. Replace the text with one checked against the printed book.
-  2. Rebuild the app in React Native with Expo, so that the same app runs on Android and iPhone.
+  2. Rebuild the app on the checked content, in Kotlin for Android as v1 is, with the fixes and new features below. The iPhone app is dropped for now (the owner's decision, 2026-11-28).
 
-The plan is below. Until the Expo app replaces it, the v1 code stays in `v1/`.
+The plan is below. Until v2's app replaces it, v1's code stays in `v1/`.
 
 ## What the app shows
 
@@ -59,16 +59,14 @@ The content is checked in [book_data/](book_data/README.md), on the owner's Debi
 
 ## The v2 app
 
-- **React Native with Expo, in TypeScript:** one codebase for Android and iPhone. Expo's cloud build service (EAS) builds and submits the iPhone app without a Mac.
-- **expo-sqlite** for the bundled database and its full-text search.
+- **Kotlin with Jetpack Compose, for Android only,** as v1 is (the owner's decision, 2026-11-28). The iPhone app, and the plan for React Native with Expo that was made for it, are dropped for now.
+- **Android's own SQLite** reads the bundled database. It has no FTS5, so search doesn't use the database's FTS5 index ([database/README.md](database/README.md), "Search").
 - **Arabic only, right to left,** with Amiri for the hadith text and Cairo for the interface, as in v1.
-- **Room for tashkeel:** iOS clips the marks when the line height is too tight.
-
-**Why not Kotlin Multiplatform?** It would keep about half of v1's code. But building and testing the iPhone app needs a Mac, and the owner works on Linux. Also, on iOS it draws its own text instead of using the phone's, which matters in an app that is all text.
+- **Room for tashkeel:** the marks above and below a line are clipped when the line height is too tight.
 
 ### The database
 
-The app reads all its text from `database/riyad.db`, which [database/README.md](database/README.md) describes: its tables, the common queries, how search must simplify the query, and how to bundle it with Expo. It holds every hadith with its text as the content now stands, so the app can be built while the content is finished. Each new build replaces the file. The word meanings, benefits and narrators have their tables already, empty until content steps 5 and 6.
+The app reads all its text from `database/riyad.db`, which [database/README.md](database/README.md) describes: its tables, the common queries, how search must simplify the query, and how to bundle it in the app. It holds every hadith with its text as the content now stands, so the app can be built while the content is finished. Each new build replaces the file. The word meanings, benefits and narrators have their tables already, empty until content steps 5 and 6.
 
 **User data** (bookmarks, last hadith read, settings) is stored apart from the database, so content updates never touch it.
 
@@ -76,11 +74,9 @@ The app reads all its text from `database/riyad.db`, which [database/README.md](
 
 v2 replaces v1 on the same Google Play listing, so v1's users get it as an update, and the listing keeps its installs and ratings:
 
-- **Same package and key:** package `com.nad.riyadalsalheen` and a `versionCode` above v1's. It is signed with v1's key, `v1/riyad_keystore.jks`, whose passwords are in `v1/local.properties` (not in git). EAS is given this keystore.
+- **Same package and key:** package `com.nad.riyadalsalheen` and a `versionCode` above v1's. It is signed with v1's key, `v1/riyad_keystore.jks`, whose passwords are in `v1/local.properties` (not in git).
 - **v1's saved data isn't carried over** (the owner's decision, 2026-10-25: no backward compatibility). v1's bookmarks, last hadith read and settings stay behind, so users who update start afresh: the release notes say so.
 - **Careful release:** internal testers first, then a staged rollout. v1 stays on `master` (tag `v1.0.0`) to roll back to.
-
-On iPhone, this needs an Apple Developer account ($99 a year), and the app goes through TestFlight before the App Store.
 
 ## Plan
 
@@ -93,7 +89,8 @@ The order is: make the content clean, then build the app, then ship. The app is 
 - [x] Content step 2: convert the v1 database (`book_data/content/hadith/`)
 - [x] Content step 3: number the hadith as printed ([book_data/docs/numbering.md](book_data/docs/numbering.md))
 - [x] Content step 4: check the hadith text ([book_data/docs/matn.md](book_data/docs/matn.md); done on 2026-11-17. The review rounds checked all 1,898 hadith against the scan by 2026-11-13, and a second reading of every hadith checked their work and changed 174 ([book_data/docs/matn-review.md](book_data/docs/matn-review.md)). The book and chapter titles were read on the scan. The owner ruled that Riyad al-Salihin itself (al-Fahl's critical edition) settles what the print leaves in dispute, and that where the print stands alone against al-Fahl and v1 or sunnah.com it gives way: 239 hadith changed. Every short title is now a phrase of its hadith, and the speaker roles were checked against al-Fahl's «»)
-- [x] Transcribe the commentary (content step 5; [book_data/docs/transcription.md](book_data/docs/transcription.md); done on 2026-11-27. After the pilot on the audit's 33 hadith (2026-11-18: one word misread in 1,800), 391 rounds transcribed all 1,898 hadith: 5,227 word meanings and 3,591 benefits, with 390 misprints recorded. Three follow-ups come before the database gets the commentary: the print's «هما» ligature, which the rounds read as «ها»; the test for correcting a misprint by its sense; and the database's tables for cross-references, shared benefits and term links (transcription.md, "The result"))
+- [x] Transcribe the commentary (content step 5; [book_data/docs/transcription.md](book_data/docs/transcription.md); done on 2026-11-27. After the pilot on the audit's 33 hadith (2026-11-18: one word misread in 1,800), 391 rounds transcribed all 1,898 hadith: 5,227 word meanings and 3,591 benefits, with 390 misprints recorded. Follow-ups, decided by the owner on 2026-11-28, come before the database gets the commentary: the print's «هما» ligature and toothless «سـ», which the rounds misread; the test for correcting a misprint by its sense; names corrected only from a named source; and the database's tables for cross-references, shared benefits and term links (transcription.md, "The result"). The first four are done, and the owner reviewed them on two review pages (2026-11-28); the database's tables are left)
+- [ ] Rule 8 revised (2026-11-28): wherever the print's words and al-Fahl's differ, the hadith's source decides (the collections), else the editions of Riyad al-Salihin by majority (the print, v1, sunnah.com, al-Fahl), a tie keeping the print; `tools/riyad.py weigh` applies it ([book_data/docs/matn.md](book_data/docs/matn.md), rule 8). The hadith text is done (2026-11-28): of the 264 fixes that morning's wider rule had applied, 129 stay (128 on the evidence, and h. 1814 as the owner chose) and 135 went back to the print; the 28 al-Fahl readings raised as slips keep the print's words. The owner reviewed the result (https://claude.ai/artifact/TUgL6AnFpLMN46StUgDNST) and agreed, once the source was confirmed to have al-Fahl's words where it outweighs the print, v1 and sunnah.com together. The chapter titles are left
 - [ ] Transcribe the narrator biographies and link them to the hadith (content step 6)
 - [ ] Owner review of the questions the checks couldn't settle (content step 7)
 
@@ -101,8 +98,8 @@ The app:
 
 - [x] Move the content pipeline into `book_data/`, so the repository's root is the app's (2026-10-25)
 - [x] Write the build script that turns the content into the app's database, `book_data/tools/build_db.py`: a first build for the app to start on (2026-10-25). The commentary and narrators come with content steps 5 and 6.
-- [ ] Build the Expo app with v1's features, the fixes, tap-a-word and tap-a-narrator
-- [ ] Release v2 on Android and iPhone, once the content is done. It isn't released with v1's commentary, which is an edited version of the book's (the owner's decision, 2026-10-16).
+- [ ] Build the v2 app in Kotlin, with v1's features, the fixes, tap-a-word and tap-a-narrator
+- [ ] Release v2 on Google Play, once the content is done. It isn't released with v1's commentary, which is an edited version of the book's (the owner's decision, 2026-10-16).
 
 ## Repository layout
 
@@ -113,7 +110,7 @@ v1/          the v1 Android app (Kotlin, Jetpack Compose), kept for reference un
 CLAUDE.md    what a Claude Code session working here needs to know (book_data/CLAUDE.md for the content)
 ```
 
-The Expo app (TypeScript) goes at the root, next to these. Once v2 is released, `v1/` is deleted; it stays on `master` and the `v1.0.0` tag.
+v2's app carries on v1's code (the owner's decision, 2026-11-28), once the content is done: until then, `v1/` isn't changed. v1 itself stays on `master` and the `v1.0.0` tag.
 
 ## Building v1
 

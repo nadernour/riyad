@@ -430,9 +430,8 @@
     "meaning": "أي عرف ما يرشح من أبدانهم ."
    },
    {
-    "term": "مخ سوقها",
-    "in_text": "مُخُّ سُوقِهما",
-    "meaning": "المخ ما في داخل العظم ، والمراد به وصفها بالصفاء البالغ ، وسوقها : جمع ساق وهو من القدم إلى الركبة ."
+    "term": "مخ سوقهما",
+    "meaning": "المخ ما في داخل العظم ، والمراد به وصفها بالصفاء البالغ ، وسوقهما : جمع ساق وهو من القدم إلى الركبة ."
    }
   ],
   "benefits": [
@@ -451,7 +450,10 @@
    }
   ],
   "notes": [
-   "The OCR lost three bullets: the benefits are four, as printed. Zoomed on p. 1286, 0.66-0.72: «أن تنعم أهل الجنة» (the OCR dropped «تنعم») and «والسنه» as printed."
+   "The OCR lost three bullets: the benefits are four, as printed. Zoomed on p. 1286, 0.66-0.72: «أن تنعم أهل الجنة» (the OCR dropped «تنعم») and «والسنه» as printed.",
+   "«سوقهما» (meanings.7.term) is printed with the print's tight «هما» ligature, which the round read as «ها»; corrected by the sense, with no misprint recorded: the term is the hadith's «مخ سوقهما»: the two wives (misreads.json)",
+   "«وسوقهما» (meanings.7.meaning) is printed with the print's tight «هما» ligature, which the round read as «ها»; corrected by the sense, with no misprint recorded: «وسوقهما : جمع ساق»: the meaning quotes the hadith's «سوقهما» (misreads.json)",
+   "«وصفها» (meanings.7.meaning) is kept as printed, with «ها»: the owner disagreed with the dual «وصفهما» on the ligature review page (2026-11-28) (misreads.json)"
   ]
  },
  "1885": {

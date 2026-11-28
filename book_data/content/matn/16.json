@@ -51,6 +51,18 @@
     "اللهِ عَزَّ وَجَلَّ؟",
     "اللهِ؟",
     "v1"
+   ],
+   [
+    "قَالَ لِي رَسُولُ",
+    "قَالَ رَسُولُ",
+    "riyad"
+   ]
+  ],
+  "misprint": [
+   [
+    "قَالَ لِي رَسُولُ",
+    "قَالَ رَسُولُ",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 392): drops «لي»; the hadith's source has al-Fahl's words: Muslim (6926), by hadith-api's numbering; the print's are v1's and sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
    ]
   ]
  },
@@ -154,7 +166,42 @@
    ]
   ]
  },
- "1421": {},
+ "1421": {
+  "fix": [
+   [
+    "مَكْتُوبَةٍ: ثَلاَثاً وثَلاثينَ تَسْبِيحَةً،",
+    "مَكْتُوبَةٍ: ثَلاثٌ وَثَلاثونَ تَسْبِيحَةً،",
+    "riyad"
+   ],
+   [
+    "تَسْبِيحَةً، وَثَلاَثاً وَثَلاَثِينَ تَحْمِيدَةً،",
+    "تَسْبِيحَةً، وَثَلاثٌ وثَلَاثونَ تَحْمِيدَةً،",
+    "riyad"
+   ],
+   [
+    "تَحْمِيدَةً، وَأَرْبَعاً وَثَلاثِينَ تَكبِيرَةً»",
+    "تَحْمِيدَةً، وَأرْبَعٌ وَثَلَاثونَ تَكبِيرَةً»",
+    "riyad"
+   ]
+  ],
+  "misprint": [
+   [
+    "مَكْتُوبَةٍ: ثَلاَثاً وثَلاثينَ تَسْبِيحَةً،",
+    "مَكْتُوبَةٍ: ثَلاثٌ وَثَلاثونَ تَسْبِيحَةً،",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 394): «ثلاث وثلاثون» for «ثلاثا وثلاثين», Muslim's wording; the hadith's source has al-Fahl's words: Muslim (1349, 1350), by hadith-api's numbering; the print's are v1's and sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+   ],
+   [
+    "تَسْبِيحَةً، وَثَلاَثاً وَثَلاَثِينَ تَحْمِيدَةً،",
+    "تَسْبِيحَةً، وَثَلاثٌ وثَلَاثونَ تَحْمِيدَةً،",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 394): «وثلاث وثلاثون» for «وثلاثا وثلاثين»; the hadith's source has al-Fahl's words: Muslim (1349, 1350), by hadith-api's numbering; the print's are v1's and sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+   ],
+   [
+    "تَحْمِيدَةً، وَأَرْبَعاً وَثَلاثِينَ تَكبِيرَةً»",
+    "تَحْمِيدَةً، وَأرْبَعٌ وَثَلَاثونَ تَكبِيرَةً»",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 394): «وأربع وثلاثون» for «وأربعا وثلاثين»; the hadith's source has al-Fahl's words: Muslim (1349, 1350), by hadith-api's numbering; the print's are v1's and sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+   ]
+  ]
+ },
  "1422": {
   "fix": [
    [
@@ -193,6 +240,18 @@
     "الرَّبَّ عَزَّ وَجَلَّ، وَأَمَّا",
     "الرَّبَّ، وَأَمَّا",
     "variant"
+   ],
+   [
+    "الرَّبَّ، وَأَمَّا",
+    "الرَّبَّ عَزَّ وَجَلَّ، وَأَمَّا",
+    "riyad"
+   ]
+  ],
+  "misprint": [
+   [
+    "الرَّبَّ، وَأَمَّا",
+    "الرَّبَّ عَزَّ وَجَلَّ، وَأَمَّا",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 395): adds «عز وجل» after «الرب»; the hadith's source has al-Fahl's words: Muslim (1074), by hadith-api's numbering; the print's are sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
    ]
   ]
  },
@@ -441,6 +500,11 @@
     "فَيَقُولُ: فَكَيْفَ لَو",
     "فَيَقُولُ: كَيْف لَو",
     "riyad"
+   ],
+   [
+    "قالَ: يَقُولُونَ: رَبِّ،",
+    "قالَ: فيقولون: رَبِّ،",
+    "riyad"
    ]
   ],
   "misprint": [
@@ -448,6 +512,11 @@
     "فَيَقُولُ: فَكَيْفَ لَو",
     "فَيَقُولُ: كَيْف لَو",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 399) has «كَيْفَ», as v1 does; the print's «فَكَيْفَ» stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "قالَ: يَقُولُونَ: رَبِّ،",
+    "قالَ: فيقولون: رَبِّ،",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 399): «فيقولون» for «يقولون»; the hadith's source has al-Fahl's words: Muslim (6839), by hadith-api's numbering; the print's are v1's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
    ]
   ]
  },
@@ -539,7 +608,22 @@
   ]
  },
  "1453": {},
- "1454": {},
+ "1454": {
+  "fix": [
+   [
+    "وَإِلَيْكَ المَصِيرُ» رَوَاهُ",
+    "وَإِلَيْكَ النُّشُورُ» رَوَاهُ",
+    "riyad"
+   ]
+  ],
+  "misprint": [
+   [
+    "وَإِلَيْكَ المَصِيرُ» رَوَاهُ",
+    "وَإِلَيْكَ النُّشُورُ» رَوَاهُ",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 402): «وإليك النشور» for «وإليك المصير» at the end of the evening words; the hadith's source has al-Fahl's words: Abu Dawud (5068) and al-Tirmidhi (3424), by hadith-api's numbering; the print's are v1's and sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+   ]
+  ]
+ },
  "1455": {
   "fix": [
    [
@@ -565,6 +649,18 @@
     "مِنْ عَذَابٍ فِي النَّارِ",
     "مِنْ عَذَابِ النَّارِ",
     "variant"
+   ],
+   [
+    "الْكِبَرِ، أَعُوذُ بِكَ مِنْ عَذَابِ النَّارِ،",
+    "الْكِبَرِ، رَبِّ أَعُوذُ بِكَ مِنْ عَذَابٍ فِي النَّارِ،",
+    "riyad"
+   ]
+  ],
+  "misprint": [
+   [
+    "الْكِبَرِ، أَعُوذُ بِكَ مِنْ عَذَابِ النَّارِ،",
+    "الْكِبَرِ، رَبِّ أَعُوذُ بِكَ مِنْ عَذَابٍ فِي النَّارِ،",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 402): «رب أعوذ بك من عذاب في النار», Muslim's wording; the hadith's source has al-Fahl's words: Muslim (6908), by hadith-api's numbering; the print's are v1's too; the hadith's source has al-Fahl's words: Muslim (6908), by hadith-api's numbering; the print's are sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
    ]
   ]
  },
@@ -654,6 +750,18 @@
     "رَهْبَةً وَرَغْبَةً",
     "رَغْبَةً ورَهْبَةً",
     "v1"
+   ],
+   [
+    "قَالَ لِي رَسُولُ",
+    "قَالَ رَسُولُ",
+    "riyad"
+   ]
+  ],
+  "misprint": [
+   [
+    "قَالَ لِي رَسُولُ",
+    "قَالَ رَسُولُ",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 404): drops «لي»; the hadith's source has al-Fahl's words: al-Bukhari (6335), by hadith-api's numbering; the print's are v1's and sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
    ]
   ]
  },

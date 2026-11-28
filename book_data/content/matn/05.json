@@ -75,6 +75,18 @@
     "أَحْيَانَا بعْدَ",
     "أَحْيَانَا مِنْ بَعْدِ",
     "variant"
+   ],
+   [
+    "أَحْيَانَا مِنْ بَعْدِ مَا أَمَاتَنَا",
+    "أَحْيَانَا بَعْدَ مَا أَمَاتَنَا",
+    "riyad"
+   ]
+  ],
+  "misprint": [
+   [
+    "أَحْيَانَا مِنْ بَعْدِ مَا أَمَاتَنَا",
+    "أَحْيَانَا بَعْدَ مَا أَمَاتَنَا",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 257): «بعد ما أماتنا» for «من بعد ما أماتنا», al-Bukhari's wording; the hadith's source has al-Fahl's words: al-Bukhari (6338, 6349), by hadith-api's numbering; the print's are its own. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
    ]
   ]
  },
@@ -466,6 +478,18 @@
     "مَنْ لا يَرْحَمُنَا",
     "مَنْ لَا يَرْحَمُنَا",
     "marks"
+   ],
+   [
+    "وبَينَ مَعْصِيتِكَ، ومنْ",
+    "وبَينَ مَعَاصِيكَ، ومنْ",
+    "riyad"
+   ]
+  ],
+  "misprint": [
+   [
+    "وبَينَ مَعْصِيتِكَ، ومنْ",
+    "وبَينَ مَعَاصِيكَ، ومنْ",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 260): «معاصيك» for «معصيتك»; the hadith's source has al-Fahl's words: al-Tirmidhi (3535), by hadith-api's numbering; the print's are v1's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
    ]
   ]
  },

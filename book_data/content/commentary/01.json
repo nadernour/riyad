@@ -892,19 +892,13 @@
    "وفي الحديث إشارة إلى قدرة الملائكة على التشكل ، وتنويه بفضل الإنسان حيث جعل الملك الحكم على صورة الآدمي ."
   ],
   "shared_with": [],
-  "corrections": [
-   {
-    "part": "benefits.5",
-    "printed": "( ولا تقتلوا النفس",
-    "correction": "( ولا يقتلون النفس",
-    "reason": "the verse quoted is al-Furqan 68, which the sentence places before al-Furqan 70: its words are «ولا يقتلون النفس التي حرم الله إلا بالحق»; «ولا تقتلوا» is the wording of al-An'am 151 and al-Isra' 33. A hand on the scan wrote «ولا يقتلون» over the printed words"
-   }
-  ],
+  "corrections": [],
   "notes": [
    "The OCR draft had joined the benefits in fours and threes where it lost the bullets; split into 11 items as printed, each ending with « .».",
    "Zoomed on p. 40: «نهض بجهد» (one dot under the first letter; the draft read «يجهد»); «الأرضَيْن» prints a fatha on the ض and a sukun on the ي, kept; «حائلاً وفاصلاً» print tanween.",
    "p. 41: «مراعاة لحسن» (printed run together as «مراعاةلحسن») and «ما يؤيده», «ما داموا», «ثقل ما أصابه» (printed «مايؤيده», «مادامو ا», «ثقلماأصابه») written as two words. The draft's «تقبلو» and «الله» were the handwritten «ولا يقتلون» above the line and the lost word «حب»: the latter restored as the first word of benefit 7.",
-   "Benefit 9 quotes the hadith in short («إنه قتل فهل له») as printed."
+   "Benefit 9 quotes the hadith in short («إنه قتل فهل له») as printed.",
+   "The verse quoted is printed «ولا تقتلوا النفس», the wording of al-Isra 33, where the sentence places al-Furqan 68 («ولا يقتلون النفس»). The round corrected it; under the test (2026-11-28) it isn't a slip of type but the authors' quotation, so it stays as printed."
   ]
  },
  "21": {
@@ -1318,7 +1312,7 @@
     "part": "meanings.71.meaning",
     "printed": "حمزة بن عمر",
     "correction": "حمزة بن عمرو",
-    "reason": "a name misspelled: the Companion is Hamza ibn Amr al-Aslami (عمرو, with the waw)"
+    "reason": "a name misspelled: the Companion is «حمزة بن عمرو الأسلمي», as Bukhari, Muslim, al-Nasa'i, al-Tirmidhi and Malik name him (.cache/hadith-api)"
    }
   ],
   "notes": [
@@ -2331,7 +2325,7 @@
   "meanings": [
    {
     "term": "يستبّان",
-    "meaning": "أي يسب كل منها صاحبه ."
+    "meaning": "أي يسب كل منهما صاحبه ."
    },
    {
     "term": "أوداجه",
@@ -2362,12 +2356,6 @@
   "shared_with": [],
   "corrections": [
    {
-    "part": "meanings.0.meaning",
-    "printed": "كل منها",
-    "correction": "كل منهما",
-    "reason": "the pronoun refers to the two men who revile each other (يستبّان is dual): «منها» is a slip for «منهما»"
-   },
-   {
     "part": "benefits.2",
     "printed": "مناسبه",
     "correction": "مناسبة",
@@ -2376,7 +2364,8 @@
   ],
   "notes": [
    "Zoomed on p. 79: the term is printed «يستبّان» with a shadda (kept); «كل منها» is printed without the second م (compared with «يقطعها» on the next line); «احترق» with ق (the OCR read «احترف»); «مناسبه» with a final ه.",
-   "The OCR's verse reference had Persian digits; written ٢٠٠ as printed."
+   "The OCR's verse reference had Persian digits; written ٢٠٠ as printed.",
+   "«منهما» (meanings.0.meaning) is the print's tight «هما» ligature, which the round read as «ها» and recorded as a misprint; written as the dual, with no correction (2026-11-28)."
   ]
  },
  "47": {
@@ -4051,8 +4040,7 @@
    },
    {
     "term": "فتناً",
-    "meaning": "الفتن جمع فتنة ، ولها في اللغة عدة معان ، منها الامتحان والاختبار ، والعذاب ، والمقصود بها هنا موانع وذنوب ومحن ومصائب شديدة مظلمة تحول بين المرء وعمل الخير .",
-    "in_text": "فِتَنٌ"
+    "meaning": "الفتن جمع فتنة ، ولها في اللغة عدة معان ، منها الامتحان والاختبار ، والعذاب ، والمقصود بها هنا موانع وذنوب ومحن ومصائب شديدة مظلمة تحول بين المرء وعمل الخير ."
    },
    {
     "term": "ويمسي كافراً",
@@ -4076,7 +4064,8 @@
   "notes": [
    "The OCR put the whole of «لغة الحديث» into the source note, so the draft had no meanings: all five were transcribed from the crop.",
    "Zoomed on «بعرض» (p. 123, 0.29–0.34): printed with a fatha on the ain and the ra and a single kasra under the dad, «بعَرَضِ».",
-   "«ابتدوا» is printed so (for «ابتدئوا»); kept as printed, as a simplified spelling rather than a plain misprint."
+   "«ابتدوا» is printed so (for «ابتدئوا»); kept as printed, as a simplified spelling rather than a plain misprint.",
+   "meanings.1: the term is the reading al-Fahl's edition has, which the hadith takes now (rule 8, 2026-11-28), so it needs no in_text"
   ]
  },
  "88": {
@@ -5023,6 +5012,12 @@
     "printed": "تعالي",
     "correction": "تعالى",
     "reason": "final «ي» dotted for «ى»: the book prints «تعالى» elsewhere (h. 114)"
+   },
+   {
+    "part": "meanings.0.term",
+    "printed": "حتى توفي أكثر ما كان الوحي عليه",
+    "correction": "حتى توفي أكثر ما كان الوحي",
+    "reason": "the hadith has al-Fahl's words here (rule 8), so the term quoting it follows them (the owner's decision, 2026-11-28)"
    }
   ],
   "notes": [
@@ -18735,7 +18730,8 @@
   "meanings": [
    {
     "term": "إنهم خيروني أن يسألوني بالفحش فأعطيهم",
-    "meaning": "قال النووي : إنهم ألحوا عليّ في السؤال لضعف إيمانهم ، وألجؤوني بمقتضى حالهم إلى السؤال بالفحش ، أو نسبتي إلى البخل . وقال القاضي عياض : إنهم اشتطوا عليه في السؤال على وجه يقتضي أنه إن أجابهم إليه حاباهم ، وإن منعهم آذوه وبخلوه ، فاختار ﷺ أن يعطي ، إذ ليس البخل من خلقه ، مداراةً وتألفاً ."
+    "meaning": "قال النووي : إنهم ألحوا عليّ في السؤال لضعف إيمانهم ، وألجؤوني بمقتضى حالهم إلى السؤال بالفحش ، أو نسبتي إلى البخل . وقال القاضي عياض : إنهم اشتطوا عليه في السؤال على وجه يقتضي أنه إن أجابهم إليه حاباهم ، وإن منعهم آذوه وبخلوه ، فاختار ﷺ أن يعطي ، إذ ليس البخل من خلقه ، مداراةً وتألفاً .",
+    "in_text": "إِنَّهُمْ خَيَّرُوني أَنْ يَسأَلُوني بالْفُحْشِ"
    }
   ],
   "benefits": [
@@ -18744,7 +18740,14 @@
    "جواز تألف قلوب الناس حتى تتشرب قلوبهم حقيقة الإيمان ."
   ],
   "shared_with": [],
-  "corrections": [],
+  "corrections": [
+   {
+    "part": "meanings.0.term",
+    "printed": "إنهم خيروني أن يسألوني بالفحش فأعطيهم",
+    "correction": "إنهم خيروني أن يسألوني بالفحش",
+    "reason": "the hadith now has al-Fahl's words here, which its source backs (rule 8, as the owner revised it on 2026-11-28), so the term quoting it follows them"
+   }
+  ],
   "notes": [
    "«وقال القاضي عياض : …» is a second scholar's explanation of the same words, not a term of the hadith: kept inside the meaning (the OCR made it an item). The three benefits run on in one paragraph, split at their bullets, each ending with « .». Zoomed p. 477, 0.23–0.32: «مداراة» carries a mark above its ta marbuta drawn like the book's shadda; a shadda can't stand on «ة», so it is read as the tanween of the accusative («مداراةً وتألفاً») — check on the scan if in doubt. «عليّ» carries a shadda."
   ]
@@ -20825,7 +20828,14 @@
    "استحقاق العذاب لكل من يتظاهر بصفات العزة على الناس والتكبر عليهم لأنهما لا يليقان بشأن الإنسان الضعيف ."
   ],
   "shared_with": [],
-  "corrections": [],
+  "corrections": [
+   {
+    "part": "meanings.3.term",
+    "printed": "فمن نازعني",
+    "correction": "فمن ينازعني",
+    "reason": "the hadith has al-Fahl's words here (rule 8), so the term quoting it follows them (the owner's decision, 2026-11-28)"
+   }
+  ],
   "notes": [
    "After «إزاره : … ما يستر أعلاه .» the book starts a new paragraph, with no heading, «قال النووي في شرحه لهذا الحديث : …». It begins with «قال النووي», not a word of the hadith, so it is kept inside the meaning it follows (the draft had made it a term of its own).",
    "Zoomed on p. 523: «أنهما», «بهما», «يدعيهما», «لأنهما» are printed with the ـهما ligature (the OCR read «ها»); «لله تعالى» (the OCR read «الله»). After «تقديره» there is a faint broken speck before «قال», too faint to read as a comma: none is written.",
@@ -21385,7 +21395,7 @@
    },
    {
     "term": "أيسرهما",
-    "meaning": "أسهلها ، مثل أن يخير بين عقوبتين ، فإنه يختار الأخف منها ، أو يخير بين فريضتين ، فيختار الأخف منها ، أو يخير بين الحرب والصلح ، فيختار الصلح ."
+    "meaning": "أسهلهما ، مثل أن يخير بين عقوبتين ، فإنه يختار الأخف منهما ، أو يخير بين فريضتين ، فيختار الأخف منهما ، أو يخير بين الحرب والصلح ، فيختار الصلح ."
    },
    {
     "term": "ما لم يكن إثماً",
@@ -21405,29 +21415,13 @@
    "يسر الإسلام ، ورحمة رسول الله ﷺ بأمته ، ومشروعية الغضب لله تعالى ."
   ],
   "shared_with": [],
-  "corrections": [
-   {
-    "part": "meanings.1.meaning",
-    "printed": "أسهلها ،",
-    "correction": "أسهلهما ،",
-    "reason": "broken grammar: the pronoun refers to the two matters (أمرين, أيسرهما), so it must be dual"
-   },
-   {
-    "part": "meanings.1.meaning",
-    "printed": "فإنه يختار الأخف منها",
-    "correction": "فإنه يختار الأخف منهما",
-    "reason": "broken grammar: the pronoun refers to the two punishments (عقوبتين), so it must be dual"
-   },
-   {
-    "part": "meanings.1.meaning",
-    "printed": "فيختار الأخف منها",
-    "correction": "فيختار الأخف منهما",
-    "reason": "broken grammar: the pronoun refers to the two obligations (فريضتين), so it must be dual"
-   }
-  ],
+  "corrections": [],
   "notes": [
    "Zoomed on «أسهلها» and the two «منها»: printed so, without the dual م; corrected as broken grammar.",
-   "«ما لم يكن إثماً» was run into the meaning before it in the draft: it is a term of its own after a full stop."
+   "«ما لم يكن إثماً» was run into the meaning before it in the draft: it is a term of its own after a full stop.",
+   "«أسهلهما» (meanings.1.meaning) is the print's tight «هما» ligature, which the round read as «ها» and recorded as a misprint; written as the dual, with no correction (2026-11-28).",
+   "«منهما» (meanings.1.meaning) is the print's tight «هما» ligature, which the round read as «ها» and recorded as a misprint; written as the dual, with no correction (2026-11-28).",
+   "«منهما» (meanings.1.meaning) is the print's tight «هما» ligature, which the round read as «ها» and recorded as a misprint; written as the dual, with no correction (2026-11-28)."
   ]
  },
  "642": {
@@ -21504,7 +21498,7 @@
     "part": "meanings.0.meaning",
     "printed": "أبو عمرو الراهب",
     "correction": "أبو عامر الراهب",
-    "reason": "a name misspelled: the monk who dug the pits at Uhud was Abu Amir al-Rahib (أبو عامر الراهب)"
+    "reason": "a name misspelled: the monk who dug the pits at Uhud is «أبو عامر الراهب», «أبو عامر الفاسق» (al-Halabi, al-Sira al-Halabiyya, Ghazwat Uhud: «وخرج معه أبو عامر الراهب في سبعين فارسا من الأوس»; «حفرها أبو عامر الفاسق والد حنظلة غسيل الملائكة»)"
    },
    {
     "part": "benefits.0",

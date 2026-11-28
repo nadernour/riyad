@@ -28,7 +28,7 @@ The app shows only the book's text. v1's additions to the commentary (extra word
 - **The scans of *Nuzhat al-Muttaqin*** (Mu'assasat al-Risala, Beirut, 14th edition, 1407 AH / 1987): one PDF of 1,433 scanned pages holding both volumes. About 1,270 of them are hadith and commentary, followed by the narrator biographies and indexes.
 - **Machine-OCR text of the same PDF**, one page per `PAGE_SEPARATOR`, so text page *n* is PDF page *n*. It is a second, independent reading. For the commentary it is close to the print, but it misreads the ﷺ glyph and digits, and its tashkeel on the matn is unreliable. [aljam3.com](https://aljam3.com/6507/17722/1) shows each page with this text.
 - **sunnah.com's Riyad al-Salihin**, through [hadith-json](https://github.com/AhmedBaset/hadith-json), is a check on the letters only. It has almost no tashkeel, and that dataset's numbering doesn't follow the book's.
-- **Riyad al-Salihin itself, in Maher al-Fahl's critical edition** (Dar Ibn Kathir, Damascus, 2007), as [al-Maktaba al-Shamila](https://shamela.ws/book/2348) serves it: 2,107 web pages, downloaded once into `.cache/fahl/` (`sources.fahl_pages`, a page a second). It vocalizes less than the print, and numbers 1,896 hadith, since it doesn't number the book's two cross-references (h. 153, 172). It settles what the print leaves in dispute (`tools/riyad.py`; rule 8 in [docs/matn.md](docs/matn.md)).
+- **Riyad al-Salihin itself, in Maher al-Fahl's critical edition** (Dar Ibn Kathir, Damascus, 2007), as [al-Maktaba al-Shamila](https://shamela.ws/book/2348) serves it: 2,107 web pages, downloaded once into `.cache/fahl/` (`sources.fahl_pages`, a page a second). It vocalizes less than the print, and numbers 1,896 hadith, since it doesn't number the book's two cross-references (h. 153, 172). It is one witness of what the print leaves in dispute, beside v1, sunnah.com and the collections, since its web text has slips of its own (`tools/riyad.py`; rule 8 in [docs/matn.md](docs/matn.md)).
 - **Hadith collections with tashkeel** ([hadith-api](https://github.com/fawazahmed0/hadith-api): the six books and the Muwatta) check the hadith text's tashkeel wherever the wording matches.
 - **Tesseract** reads the pages again, keeping each word's position. It reads the vocalized matn poorly, but it finds where each matn is printed, so it can be cropped from the scan.
 
@@ -150,6 +150,7 @@ The first `compare` takes a while, because Tesseract reads the 1,278 hadith page
 .venv/bin/python tools/riyad.py show ID ...          # a hadith's text beside Riyad al-Salihin's (al-Fahl's edition), word by word
 .venv/bin/python tools/riyad.py judge                # every change and misprint of the second reading, weighed against al-Fahl's text
 .venv/bin/python tools/riyad.py alone                # where the print stands alone against al-Fahl and v1 or sunnah.com, with a fix for each
+.venv/bin/python tools/riyad.py weigh                # where the text's words and al-Fahl's differ: each witness's reading, and rule 8's
 .venv/bin/python tools/short_titles.py check         # every short title is a phrase of its hadith
 .venv/bin/python tools/roles.py check                # the speaker roles against al-Fahl's «»: what still disagrees
 .venv/bin/python tools/roles.py show ID ...          # a hadith's pieces with their roles
@@ -160,6 +161,9 @@ The first `compare` takes a while, because Tesseract reads the 1,278 hadith page
 .venv/bin/python tools/commentary.py done            # check the inbox and file it in content/commentary/NN.json
 .venv/bin/python tools/commentary.py check           # check every transcribed hadith
 .venv/bin/python tools/commentary.py score           # the pilot: the transcription against the audit's text, word by word
+.venv/bin/python tools/misreads.py ligature|sin      # step 5's follow-ups: the words the rounds may have misread from the «هما» ligature or the toothless «سـ»
+.venv/bin/python tools/misreads.py apply             # apply content/commentary/misreads.json, the decisions on them
+.venv/bin/python tools/misreads.py crops             # crop each decided word from the scan, for the owner's review page
 .venv/bin/python tools/build_db.py                   # build the app's database, ../database/riyad.db
 ```
 

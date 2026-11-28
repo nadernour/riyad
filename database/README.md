@@ -68,7 +68,7 @@ Each new build replaces the file, and the `info` table says which build it is. B
 
 How a term is linked to its words in the text (tap a word) and a narrator to their name (tap a narrator) comes with content steps 5 and 6. They will most likely be ranges of the text, so a renderer that can style any range of a hadith's text, not just whole pieces, will take them without a rewrite.
 
-**`hadith_search`**: a full-text index (SQLite FTS5) of `hadith.search_text`. Its `rowid` is the hadith's `id`.
+**`hadith_search`**: a full-text index (SQLite FTS5) of `hadith.search_text`. Android's own SQLite can't read it, so the app doesn't use it (see "Search"); the build drops it when the app's search is written.
 
 ## Common queries
 
@@ -93,39 +93,39 @@ The next and previous hadith are `id + 1` and `id - 1`.
 Search finds any part of a word in the hadith text, ignoring the tashkeel and the forms of alif, ta marbuta and alif maqsura, or opens a hadith by its number:
 
 1. A query of digits only opens the hadith with that number.
-2. Otherwise, simplify the query (below). If it has 3 letters or more, search with it in double quotes, which finds it anywhere in a text, even inside a word:
+2. Otherwise, simplify the query (below). If it has 3 letters or more, find it anywhere in a text, even inside a word:
 
    ```sql
-   SELECT rowid FROM hadith_search WHERE hadith_search MATCH '"' || ? || '"' ORDER BY rowid LIMIT 100;
+   SELECT id FROM hadith WHERE search_text LIKE '%' || ? || '%' ORDER BY id LIMIT 100;
    ```
 
-   `SELECT id FROM hadith WHERE search_text LIKE '%' || ? || '%' ORDER BY id LIMIT 100` gives the same results, more slowly. expo-sqlite has FTS5 on Android and iPhone, but not on web.
+   Over 1,898 texts this is fast enough. The database's FTS5 index, `hadith_search`, can't be used: Android's own SQLite isn't built with FTS5 (Room supports only FTS3 and FTS4), and FTS4 has no tokenizer that finds a part of a word. The app mustn't query `hadith_search`; the build drops it when the app's search is written.
 
-The query must be simplified exactly as the build script simplifies the text (`simplify` in `book_data/tools/arabic.py`). [`simplify.json`](simplify.json) has the test cases, each an input and the output expected: run them in the app's tests. In TypeScript:
+The query must be simplified exactly as the build script simplifies the text (`simplify` in `book_data/tools/arabic.py`). [`simplify.json`](simplify.json) has the test cases, each an input and the output expected: run them in the app's tests. In Kotlin:
 
-```ts
+```kotlin
 // The same steps as simplify() in book_data/tools/arabic.py; database/simplify.json has the test cases.
-export function simplify(text: string): string {
-  return text
-    .replace(/ﷺ/g, ' صلى الله عليه وسلم ') // the salutation ﷺ, written out
-    .replace(/[ؐ-ًؚ-ٰٟۖ-ۭـ]/g, '') // tashkeel and tatweel
-    .replace(/[أإآٱ]/g, 'ا')
-    .replace(/ى/g, 'ي')
-    .replace(/ة/g, 'ه')
-    .replace(/[^ء-ي]+/g, ' ') // anything else but letters: one space
-    .trim();
-}
+private val TASHKEEL = Regex("[\u0610-\u061A\u064B-\u065F\u0670\u06D6-\u06ED\u0640]") // tashkeel and tatweel
+private val ALIF = Regex("[أإآٱ]")
+private val NOT_A_LETTER = Regex("[^\u0621-\u064A]+")
+
+fun simplify(text: String): String =
+    text.replace("ﷺ", " صلى الله عليه وسلم ") // the salutation ﷺ, written out
+        .replace(TASHKEEL, "")
+        .replace(ALIF, "ا")
+        .replace('ى', 'ي')
+        .replace('ة', 'ه')
+        .replace(NOT_A_LETTER, " ") // anything else but letters: one space
+        .trim()
 ```
 
 `search_text` has fewer characters than the text, so a match's position in it isn't its position in the text. To show where a match is, simplify the text word by word.
 
-## Using it in the Expo app
+## Using it in the app
 
-- **Bundle it as an asset.** Metro bundles a `.db` file only if `db` is in its asset extensions, in `metro.config.js`: `config.resolver.assetExts.push('db')`.
-- **Open it with expo-sqlite's `SQLiteProvider`**, which copies it into the app's storage on first launch: `<SQLiteProvider databaseName="riyad.db" assetSource={{ assetId: require('<path to>/database/riyad.db') }}>`.
-- **Keep the user's data out of it.** Bookmarks, the last hadith read and the settings go in their own storage. Then a new version of the app can simply replace the database, e.g. with `assetSource`'s `forceOverwrite: true` when the app's version changes.
-- **Fonts.** The text writes the salutation as the ligature ﷺ (U+FDFA), so check that the hadith font draws it. The text is fully vocalized: leave room for the marks above and below each line (iOS clips them when the line height is tight).
-- **If the Expo project is at the root of this repository,** keep Metro out of `book_data/` (its `.cache/` holds hundreds of megabytes of page images) and `v1/`, with `resolver.blockList`.
+- **Bundle it as an asset** (`src/main/assets/`), and copy it into the app's storage on first launch: Room's `createFromAsset("riyad.db")` does this, or copy the file yourself and open it read-only with `SQLiteDatabase`.
+- **Keep the user's data out of it.** Bookmarks, the last hadith read and the settings go in their own storage. Then a new version of the app can simply replace the database: copy it again when the `content` key in `info` differs from the copy's.
+- **Fonts.** The text writes the salutation as the ligature ﷺ (U+FDFA), so check that the hadith font draws it. The text is fully vocalized: leave room for the marks above and below each line (a tight line height clips them).
 
 ## Building it
 

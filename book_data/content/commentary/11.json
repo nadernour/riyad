@@ -261,26 +261,15 @@
   "benefits": [
    "تأكيد أمر الحج حتى إنه لا يسقط عن المكلف إذا عجز عن مباشرته بنفسه بل ينيب عنه من يقوم به ويؤديه بالواسطة عنه .",
    "مباشرة الحج بالنفس فيه فضل عظيم وثواب وفير .",
-   "بر الوالدين والاعتناء بها والقيام بمصالحها الدينية والدنيوية .",
+   "بر الوالدين والاعتناء بهما والقيام بمصالحهما الدينية والدنيوية .",
    "جواز الحج عن المتوفى ."
   ],
   "shared_with": [],
-  "corrections": [
-   {
-    "part": "benefits.2",
-    "printed": "والاعتناء بها",
-    "correction": "والاعتناء بهما",
-    "reason": "the pronoun refers to «الوالدين» and must be dual"
-   },
-   {
-    "part": "benefits.2",
-    "printed": "بمصالحها",
-    "correction": "بمصالحهما",
-    "reason": "the pronoun refers to «الوالدين» and must be dual"
-   }
-  ],
+  "corrections": [],
   "notes": [
-   "The OCR joined the first two benefits and read «وفير» as «وغير»: the scan prints a bullet before «مباشرة الحج بالنفس». Zoomed: «بها» and «بمصالحها» are printed with «ها», the same shape as «مقامها» in h. 1279 (so corrected to the dual); «المتوفى» ends in alif maqsura. A small stray circle printed before «الحج» in the first meaning («عليه ْالحج») is no mark of a letter and is left out. «والراحلة» is stretched with kashida in print."
+   "The OCR joined the first two benefits and read «وفير» as «وغير»: the scan prints a bullet before «مباشرة الحج بالنفس». Zoomed: «بها» and «بمصالحها» are printed with «ها», the same shape as «مقامها» in h. 1279 (so corrected to the dual); «المتوفى» ends in alif maqsura. A small stray circle printed before «الحج» in the first meaning («عليه ْالحج») is no mark of a letter and is left out. «والراحلة» is stretched with kashida in print.",
+   "«بهما» (benefits.2) is the print's tight «هما» ligature, which the round read as «ها» and recorded as a misprint; written as the dual, with no correction (2026-11-28).",
+   "«بمصالحهما» (benefits.2) is the print's tight «هما» ligature, which the round read as «ها» and recorded as a misprint; written as the dual, with no correction (2026-11-28)."
   ]
  },
  "1281": {
@@ -292,7 +281,7 @@
   "meanings": [
    {
     "term": "لا يستطيع الحج ولا العمرة",
-    "meaning": "أي لا يستطيع مباشرتها بالمشي ."
+    "meaning": "أي لا يستطيع مباشرتهما بالمشي ."
    },
    {
     "term": "الظْعَن",
@@ -307,16 +296,10 @@
    "جواز النيابة عن المعضوب وهو العاجز بسبب مرض لا يرجى برؤه أو شيخوخة في الحج والعمرة لكن يشترط فيمن يحج عن غيره أن يكون قد حج عن نفسه ، ولا فرق عند الجمهور في جواز النيابة في الحج عن الغير أن يكون الحج المنوب فيه فرضاً أو نفلاً ."
   ],
   "shared_with": [],
-  "corrections": [
-   {
-    "part": "meanings.0.meaning",
-    "printed": "مباشرتها",
-    "correction": "مباشرتهما",
-    "reason": "the pronoun refers to «الحج» and «العمرة» and must be dual"
-   }
-  ],
+  "corrections": [],
   "notes": [
-   "The book leaves out the full stop between «والسفر» and «واعتمر :», but «واعتمر» is the hadith's word with a colon, so it starts an item of its own and «والسفر» ends with « .». Zoomed: «مباشرتها» is printed with «ها» (same shape as «مقامها» in h. 1279), so corrected to the dual; «الظْعَن» prints a sukun-shaped mark over the kashida after the za and a fatha on the ain, kept as printed though «بفتح العين» suggests a fatha-ain reading; «أدّ» prints a shadda; «نفلاً» prints tanween."
+   "The book leaves out the full stop between «والسفر» and «واعتمر :», but «واعتمر» is the hadith's word with a colon, so it starts an item of its own and «والسفر» ends with « .». Zoomed: «مباشرتها» is printed with «ها» (same shape as «مقامها» in h. 1279), so corrected to the dual; «الظْعَن» prints a sukun-shaped mark over the kashida after the za and a fatha on the ain, kept as printed though «بفتح العين» suggests a fatha-ain reading; «أدّ» prints a shadda; «نفلاً» prints tanween.",
+   "«مباشرتهما» (meanings.0.meaning) is the print's tight «هما» ligature, which the round read as «ها» and recorded as a misprint; written as the dual, with no correction (2026-11-28)."
   ]
  },
  "1282": {

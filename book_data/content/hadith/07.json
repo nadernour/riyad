@@ -495,7 +495,7 @@
       },
       {
        "role": "prophet",
-       "text": "«مَنْ قالَ: لَا إِلهَ إِلاَّ اللهُ واللهُ أَكْبَرُ .. صدَّقَهُ رَبُّهُ فقالَ: لَا إِله إِلاَّ أَنَا وأَنا أَكْبرُ، وَإِذَا قالَ: لَا إِلهَ إِلاَّ اللهُ وحْدَهُ لَا شَرِيكَ لَهُ .. قالَ: يقولُ: لَا إِلهَ إِلاَّ أَنَا وحْدِي لَا شَرِيكَ لِي، وإِذَا قالَ: لَا إِلهَ إِلاَّ اللهُ، لَهُ المُلْكُ وَلَهُ الحَمْدُ .. قالَ: لاَ إِلهَ إِلاَّ أَنَا لِيَ الْحَمْدُ ولِيَ الْمُلْكُ، وإِذا قالَ: لاَ إلهَ إِلاَّ اللهُ، وَلا حَوْلَ ولَا قُوَّةَ إِلاَّ بِاللهِ .. قالَ: لَا إِلهَ إِلاَّ أَنَا وَلا حَوْلَ ولَا قُوَّةَ إِلاَّ بِي»"
+       "text": "«مَنْ قالَ: لَا إِلهَ إِلاَّ اللهُ واللهُ أَكْبَرُ .. صدَّقَهُ رَبُّهُ فقالَ: لَا إِله إِلاَّ أَنَا وأَنا أَكْبرُ، وَإِذَا قالَ: لَا إِلهَ إِلاَّ اللهُ وحْدَهُ لَا شَرِيكَ لَهُ .. قالَ: يقولُ: لَا إِلهَ إِلاَّ أَنَا وحْدِي لَا شَرِيكَ لِي، وإِذَا قالَ: لَا إِلهَ إِلاَّ اللهُ، لَهُ المُلْكُ وَلَهُ الحَمْدُ .. قالَ: لاَ إِلهَ إِلاَّ أَنَا لِيَ الْمُلْكُ ولِيَ الْحَمْدُ، وإِذا قالَ: لاَ إلهَ إِلاَّ اللهُ، وَلا حَوْلَ ولَا قُوَّةَ إِلاَّ بِاللهِ .. قالَ: لَا إِلهَ إِلاَّ أَنَا وَلا حَوْلَ ولَا قُوَّةَ إِلاَّ بِي»"
       },
       {
        "role": "narration",
@@ -513,7 +513,14 @@
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "لِيَ الْحَمْدُ ولِيَ الْمُلْكُ،",
+       "correction": "لِيَ الْمُلْكُ ولِيَ الْحَمْدُ،",
+       "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 276): word order: «لي الملك ولي الحمد», al-Tirmidhi's wording; the hadith's source has al-Fahl's words: al-Tirmidhi (3463) and Ibn Majah (3794), by hadith-api's numbering; the print's are its own. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+      }
+     ],
      "notes": []
     }
    ]
@@ -596,7 +603,7 @@
       },
       {
        "role": "prophet",
-       "text": "«اللَّهُمَّ؛ أَعِنِّي عَلى غمرَاتِ الموْتِ وَسَكَراتِ المَوْتِ»"
+       "text": "«اللَّهُمَّ؛ أَعِنِّي عَلى غمرَاتِ الموْتِ أَوْ سَكَرَاتِ المَوْتِ»"
       },
       {
        "role": "narration",
@@ -612,6 +619,12 @@
        "printed": "بِالموتِ، وعِنْدَهُ قَدَحٌ",
        "correction": "بِالموتِ، عِنْدَهُ قَدَحٌ",
        "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 276) has «عِنْدَهُ», as v1 does; the print's «وعِنْدَهُ» stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+      },
+      {
+       "part": "matn",
+       "printed": "الموْتِ وَسَكَراتِ المَوْتِ»",
+       "correction": "الموْتِ أَوْ سَكَرَاتِ المَوْتِ»",
+       "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 276): «أو سكرات الموت» for «وسكرات الموت», al-Tirmidhi's wording; the hadith's source has al-Fahl's words: al-Tirmidhi (980), by hadith-api's numbering; the print's are v1's and sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
       }
      ],
      "notes": []
@@ -971,7 +984,7 @@
       },
       {
        "role": "prophet",
-       "text": "«إِذا ماتَ وَلدُ العبْدِ .. قالَ اللهُ تعالَى لملائِكَتِهِ: قَبضْتُمْ وَلدَ عَبْدِي؟ فيقولُونَ: نعَمْ، فيقولُ: قَبَضْتُمْ ثمَرَةَ فُؤَادِهِ؟ فيقولونَ: نَعم ، فَيَقُولُ: فَمَاذَا قالَ عبْدِي؟ فيقُولُونَ: حمِدكَ واسْتَرْجعَ، فيقولُ اللهُ تَعالَى: ابْنُوا لعبدِي بَيْتاً فِي الجَنَّةِ، وَسَمُّوهُ بيْتَ الحمْدِ»"
+       "text": "«إِذا ماتَ وَلدُ العبْدِ .. قالَ اللهُ تعالَى لملائِكَتِهِ: قَبضْتُمْ وَلدَ عَبْدِي؟ فيقولُونَ: نعَمْ، فيقولُ: قَبَضْتُمْ ثمَرَةَ فُؤَادِهِ؟ فيقولونَ: نَعم ، فَيَقُولُ: مَاذَا قالَ عبْدِي؟ فيقُولُونَ: حمِدكَ واسْتَرْجعَ، فيقولُ اللهُ تَعالَى: ابْنُوا لعبدِي بَيْتاً فِي الجَنَّةِ، وَسَمُّوهُ بيْتَ الحمْدِ»"
       },
       {
        "role": "narration",
@@ -981,7 +994,14 @@
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "فَيَقُولُ: فَمَاذَا قالَ",
+       "correction": "فَيَقُولُ: مَاذَا قالَ",
+       "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 278): «ماذا» for «فماذا»; the hadith's source has al-Fahl's words: al-Tirmidhi (1023), by hadith-api's numbering; the print's are v1's and sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+      }
+     ],
      "notes": []
     },
     {
@@ -1147,13 +1167,20 @@
       },
       {
        "role": "narration",
-       "text": " . رَوَاهُ الْبُخَارِيُّ، وَرَوَى بَعْضَهُ مُسْلِمٌ.\nوالأَحاديثُ فِي البابِ كثيرةٌ فِي الصَّحِيحِ مَشْهُورَةٌ، واللهُ أَعْلَمُ."
+       "text": " . رَوَاهُ الْبُخَارِيُّ، وَرَوَى مُسْلِمٌ بَعْضَهُ.\nوالأَحاديثُ فِي البابِ كثيرةٌ فِي الصَّحِيحِ مَشْهُورَةٌ، واللهُ أَعْلَمُ."
       }
      ],
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "وَرَوَى بَعْضَهُ مُسْلِمٌ.",
+       "correction": "وَرَوَى مُسْلِمٌ بَعْضَهُ.",
+       "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 279): word order: «وروى مسلم بعضه»; the source doesn't settle it, and v1 and sunnah.com have al-Fahl's words. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+      }
+     ],
      "notes": []
     }
    ]
@@ -1852,7 +1879,7 @@
       },
       {
        "role": "speech",
-       "text": "أَنَّ رَجُلاً قالَ للنَّبيِّ ﷺ : إنَّ أُمِّي افتُلتَتْ نَفْسُهَا ، وَأُرَاهَا لوْ تَكَلَّمَتْ .. تَصَدَّقَتْ، فَهَلْ لهَا مِنْ أَجْرٍ إنْ تصَدَّقْتُ عَنْهَا؟ قالَ : "
+       "text": "أَنَّ رَجُلاً قالَ للنَّبيِّ ﷺ : إنَّ أُمِّي افتُلتَتْ نَفْسُهَا ، وَأُرَاهَا لوْ تَكَلَّمَتْ .. تَصَدَّقَتْ، فَهَلْ لهَا أَجْرٌ إنْ تصَدَّقْتُ عَنْهَا؟ قالَ : "
       },
       {
        "role": "prophet",
@@ -1866,7 +1893,14 @@
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "لهَا مِنْ أَجْرٍ",
+       "correction": "لهَا أَجْرٌ",
+       "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 284): drops «من» in «فهل لها من أجر»; the hadith's source has al-Fahl's words: al-Bukhari (1394) and Muslim (4220), by hadith-api's numbering; the print's are v1's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+      }
+     ],
      "notes": []
     },
     {

@@ -730,7 +730,7 @@
       },
       {
        "role": "speech",
-       "text": "قُلْتُ لِأُمِّ سَلَمَةَ رَضِيَ اللهُ عَنْهَا : يَا أُمَّ الْمُؤْمِنِينَ ؛ مَا أَكْثَرُ دُعَاءِ رَسُولِ اللهِ ﷺ إِذَا كَانَ عِنْدَكِ؟ قَالَتْ: كَانَ أَكْثَرُ دُعَائِهِ: "
+       "text": "قُلْتُ لِأُمِّ سَلَمَةَ رَضِيَ اللهُ عَنْهَا : يَا أُمَّ الْمُؤْمِنِينَ ؛ مَا كَانَ أَكْثَرُ دُعَاءِ رَسُولِ اللهِ ﷺ إِذَا كَانَ عِنْدَكِ؟ قَالَتْ: كَانَ أَكْثَرُ دُعَائِهِ: "
       },
       {
        "role": "prophet",
@@ -744,7 +744,14 @@
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "مَا أَكْثَرُ",
+       "correction": "مَا كَانَ أَكْثَرُ",
+       "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 412): «ما كان أكثر دعاء» for «ما أكثر دعاء»; the hadith's source has al-Fahl's words: al-Tirmidhi (3555), by hadith-api's numbering; the print's are v1's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+      }
+     ],
      "notes": []
     },
     {

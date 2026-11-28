@@ -52,7 +52,7 @@
       },
       {
        "role": "prophet",
-       "text": "«يَا أَيُّهَا النَّاسُ ؛ إِنَّ اللهَ قَدْ فَرَضَ عَلَيْكُمُ الْحَجَّ .. فَحُجُّوا » "
+       "text": "«أَيُّهَا النَّاسُ ؛ قَدْ فَرَضَ اللهُ عَلَيْكُمُ الْحَجَّ .. فَحُجُّوا » "
       },
       {
        "role": "speech",
@@ -78,7 +78,14 @@
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "«يَا أَيُّهَا النَّاسُ ؛ إِنَّ اللهَ قَدْ فَرَضَ عَلَيْكُمُ",
+       "correction": "«أَيُّهَا النَّاسُ ؛ قَدْ فَرَضَ اللهُ عَلَيْكُمُ",
+       "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 357): «أيها الناس، قد فرض الله عليكم الحج», Muslim's wording; the hadith's source has al-Fahl's words: Muslim (3257), by hadith-api's numbering; the print's are v1's and sunnah.com's too; the hadith's source has al-Fahl's words: Muslim (3257), by hadith-api's numbering; the print's are sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+      }
+     ],
      "notes": []
     },
     {

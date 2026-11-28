@@ -123,7 +123,7 @@
      "matn": [
       {
        "role": "narration",
-       "text": "وَعَنْ أَبِي ذَرٍّ رَضِيَ اللهُ عَنْهُ قَالَ: قَالَ لِي رَسُولُ اللهِ ﷺ: "
+       "text": "وَعَنْ أَبِي ذَرٍّ رَضِيَ اللهُ عَنْهُ قَالَ: قَالَ رَسُولُ اللهِ ﷺ: "
       },
       {
        "role": "prophet",
@@ -137,7 +137,14 @@
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "قَالَ لِي رَسُولُ",
+       "correction": "قَالَ رَسُولُ",
+       "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 392): drops «لي»; the hadith's source has al-Fahl's words: Muslim (6926), by hadith-api's numbering; the print's are v1's and sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+      }
+     ],
      "notes": []
     },
     {
@@ -419,7 +426,7 @@
       },
       {
        "role": "prophet",
-       "text": "«مُعَقِّبَاتٌ لاَ يَخِيبُ قَائِلُهُنَّ - أَوْ فَاعِلُهُنَّ - دُبُرَ كُلِّ صَلاةٍ مَكْتُوبَةٍ: ثَلاَثاً وثَلاثينَ تَسْبِيحَةً، وَثَلاَثاً وَثَلاَثِينَ تَحْمِيدَةً، وَأَرْبَعاً وَثَلاثِينَ تَكبِيرَةً»"
+       "text": "«مُعَقِّبَاتٌ لاَ يَخِيبُ قَائِلُهُنَّ - أَوْ فَاعِلُهُنَّ - دُبُرَ كُلِّ صَلاةٍ مَكْتُوبَةٍ: ثَلاثٌ وَثَلاثونَ تَسْبِيحَةً، وَثَلاثٌ وثَلَاثونَ تَحْمِيدَةً، وَأرْبَعٌ وَثَلَاثونَ تَكبِيرَةً»"
       },
       {
        "role": "narration",
@@ -429,7 +436,26 @@
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "مَكْتُوبَةٍ: ثَلاَثاً وثَلاثينَ تَسْبِيحَةً،",
+       "correction": "مَكْتُوبَةٍ: ثَلاثٌ وَثَلاثونَ تَسْبِيحَةً،",
+       "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 394): «ثلاث وثلاثون» for «ثلاثا وثلاثين», Muslim's wording; the hadith's source has al-Fahl's words: Muslim (1349, 1350), by hadith-api's numbering; the print's are v1's and sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+      },
+      {
+       "part": "matn",
+       "printed": "تَسْبِيحَةً، وَثَلاَثاً وَثَلاَثِينَ تَحْمِيدَةً،",
+       "correction": "تَسْبِيحَةً، وَثَلاثٌ وثَلَاثونَ تَحْمِيدَةً،",
+       "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 394): «وثلاث وثلاثون» for «وثلاثا وثلاثين»; the hadith's source has al-Fahl's words: Muslim (1349, 1350), by hadith-api's numbering; the print's are v1's and sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+      },
+      {
+       "part": "matn",
+       "printed": "تَحْمِيدَةً، وَأَرْبَعاً وَثَلاثِينَ تَكبِيرَةً»",
+       "correction": "تَحْمِيدَةً، وَأرْبَعٌ وَثَلَاثونَ تَكبِيرَةً»",
+       "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 394): «وأربع وثلاثون» for «وأربعا وثلاثين»; the hadith's source has al-Fahl's words: Muslim (1349, 1350), by hadith-api's numbering; the print's are v1's and sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+      }
+     ],
      "notes": []
     },
     {
@@ -613,7 +639,7 @@
       },
       {
        "role": "prophet",
-       "text": "«فَأَمَّا الرُّكُوعُ .. فَعَظِّمُوا فِيهِ الرَّبَّ، وَأَمَّا السُّجُودُ .. فَاجْتَهِدُوا فِي الدُّعَاءِ، فَقَمِنٌ أَنْ يُسْتَجَابَ لَكُمْ»"
+       "text": "«فَأَمَّا الرُّكُوعُ .. فَعَظِّمُوا فِيهِ الرَّبَّ عَزَّ وَجَلَّ، وَأَمَّا السُّجُودُ .. فَاجْتَهِدُوا فِي الدُّعَاءِ، فَقَمِنٌ أَنْ يُسْتَجَابَ لَكُمْ»"
       },
       {
        "role": "narration",
@@ -623,7 +649,14 @@
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "الرَّبَّ، وَأَمَّا",
+       "correction": "الرَّبَّ عَزَّ وَجَلَّ، وَأَمَّا",
+       "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 395): adds «عز وجل» after «الرب»; the hadith's source has al-Fahl's words: Muslim (1074), by hadith-api's numbering; the print's are sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+      }
+     ],
      "notes": []
     },
     {
@@ -1306,15 +1339,7 @@
       },
       {
        "role": "prophet",
-       "text": "«إِنَّ لِلهِ مَلاَئِكَةً سَيَّارَةً فُضَلاَءَ، يَتَتَبَّعُونَ مَجَالِسَ الذِّكْرِ، فَإِذَا وَجَدُوا مَجْلِساً فِيهِ ذِكْرٌ قَعَدُوا مَعَهُمْ ..، وحَفَّ بَعْضُهُمْ بَعْضاً بِأَجْنِحَتِهِمْ حَتَّى يَمْلَؤُوا ما بَيْنَهُمْ وبَيْنَ السَّماءِ الدُّنْيا، فَإِذَا تَفَرَّقُوا .. عَرَجُوا وَصَعِدُوا إِلَى السَّمَاءِ ، فَيَسْأَلُهُمُ اللهُ عَزَّ وَجَلَّ - وَهُوَ أَعْلَمُ -: مِنْ أَيْنَ جِئْتُمْ؟ فَيَقُولُونَ: جِئْنا مِنْ عِنْدِ عِبادٍ لَكَ فِي الْأَرْضِ، يُسَبِّحُونَكَ، ويُكَبِّرُونَكَ، ويُهَلِّلُونَكَ، ويَحْمَدُونَكَ، ويَسْأَلُونَكَ، قالَ: ومَاذَا يَسْأَلُونِي؟ قَالُوا: يَسْأَلُونَكَ جَنَّتَكَ ، قَالَ: وَهَلْ رَأَوْا جَنَّتِي؟ قَالُوا: لاَ ، أَيْ رَبِّ ، قَالَ: فَكَيْفَ لَوْ رَأَوْا جَنَّتِي ؟! قَالُوا: وَيَسْتَجِيرُونَكَ ، قَالَ: وَمِمَّ يَسْتَجِيرُونِي؟ قَالُوا: مِنْ نَارِكَ يَا رَبِّ ، قَالَ: وَهَلْ رَأَوْا نَارِي؟ قَالُوا: لاَ ، قَالَ: فَكَيْفَ لَوْ رَأَوْا نَارِي ؟! قالُوا: ويَسْتَغْفِرُونَكَ، فَيَقُولُ: قَدْ غَفَرْتُ لَهُمْ، فَأَعْطَيْتُهُمْ ما سَأَلُوا، وأَجَرْتُهُمْ مِمَّا اسْتَجَارُوا، قالَ:"
-      },
-      {
-       "role": "narration",
-       "text": " يَقُولُونَ: "
-      },
-      {
-       "role": "prophet",
-       "text": "رَبِّ، فِيهِمْ فُلانٌ عَبْدٌ خَطَّاءٌ، إِنَّما مَرَّ فَجَلَسَ مَعَهُمْ، فَيَقُولُ: ولَهُ غَفَرْتُ، هُمُ الْقَوْمُ لاَ يَشْقَى بِهِمْ جَلِيسُهُمْ »."
+       "text": "«إِنَّ لِلهِ مَلاَئِكَةً سَيَّارَةً فُضَلاَءَ، يَتَتَبَّعُونَ مَجَالِسَ الذِّكْرِ، فَإِذَا وَجَدُوا مَجْلِساً فِيهِ ذِكْرٌ قَعَدُوا مَعَهُمْ ..، وحَفَّ بَعْضُهُمْ بَعْضاً بِأَجْنِحَتِهِمْ حَتَّى يَمْلَؤُوا ما بَيْنَهُمْ وبَيْنَ السَّماءِ الدُّنْيا، فَإِذَا تَفَرَّقُوا .. عَرَجُوا وَصَعِدُوا إِلَى السَّمَاءِ ، فَيَسْأَلُهُمُ اللهُ عَزَّ وَجَلَّ - وَهُوَ أَعْلَمُ -: مِنْ أَيْنَ جِئْتُمْ؟ فَيَقُولُونَ: جِئْنا مِنْ عِنْدِ عِبادٍ لَكَ فِي الْأَرْضِ، يُسَبِّحُونَكَ، ويُكَبِّرُونَكَ، ويُهَلِّلُونَكَ، ويَحْمَدُونَكَ، ويَسْأَلُونَكَ، قالَ: ومَاذَا يَسْأَلُونِي؟ قَالُوا: يَسْأَلُونَكَ جَنَّتَكَ ، قَالَ: وَهَلْ رَأَوْا جَنَّتِي؟ قَالُوا: لاَ ، أَيْ رَبِّ ، قَالَ: فَكَيْفَ لَوْ رَأَوْا جَنَّتِي ؟! قَالُوا: وَيَسْتَجِيرُونَكَ ، قَالَ: وَمِمَّ يَسْتَجِيرُونِي؟ قَالُوا: مِنْ نَارِكَ يَا رَبِّ ، قَالَ: وَهَلْ رَأَوْا نَارِي؟ قَالُوا: لاَ ، قَالَ: فَكَيْفَ لَوْ رَأَوْا نَارِي ؟! قالُوا: ويَسْتَغْفِرُونَكَ، فَيَقُولُ: قَدْ غَفَرْتُ لَهُمْ، فَأَعْطَيْتُهُمْ ما سَأَلُوا، وأَجَرْتُهُمْ مِمَّا اسْتَجَارُوا، قالَ: فيقولون: رَبِّ، فِيهِمْ فُلانٌ عَبْدٌ خَطَّاءٌ، إِنَّما مَرَّ فَجَلَسَ مَعَهُمْ، فَيَقُولُ: ولَهُ غَفَرْتُ، هُمُ الْقَوْمُ لاَ يَشْقَى بِهِمْ جَلِيسُهُمْ »."
       }
      ],
      "meanings": [],
@@ -1326,6 +1351,12 @@
        "printed": "فَيَقُولُ: فَكَيْفَ لَو",
        "correction": "فَيَقُولُ: كَيْف لَو",
        "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 399) has «كَيْفَ», as v1 does; the print's «فَكَيْفَ» stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+      },
+      {
+       "part": "matn",
+       "printed": "قالَ: يَقُولُونَ: رَبِّ،",
+       "correction": "قالَ: فيقولون: رَبِّ،",
+       "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 399): «فيقولون» for «يقولون»; the hadith's source has al-Fahl's words: Muslim (6839), by hadith-api's numbering; the print's are v1's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
       }
      ],
      "notes": []
@@ -1531,7 +1562,7 @@
       },
       {
        "role": "prophet",
-       "text": "«اللهُمَّ ؛ بِكَ أَمْسَيْنَا، وَبِكَ نَحْيَا، وَبِكَ نمُوتُ، وَإِلَيْكَ المَصِيرُ»"
+       "text": "«اللهُمَّ ؛ بِكَ أَمْسَيْنَا، وَبِكَ نَحْيَا، وَبِكَ نمُوتُ، وَإِلَيْكَ النُّشُورُ»"
       },
       {
        "role": "narration",
@@ -1541,7 +1572,14 @@
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "وَإِلَيْكَ المَصِيرُ» رَوَاهُ",
+       "correction": "وَإِلَيْكَ النُّشُورُ» رَوَاهُ",
+       "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 402): «وإليك النشور» for «وإليك المصير» at the end of the evening words; the hadith's source has al-Fahl's words: Abu Dawud (5068) and al-Tirmidhi (3424), by hadith-api's numbering; the print's are v1's and sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+      }
+     ],
      "notes": []
     },
     {
@@ -1609,7 +1647,7 @@
       },
       {
        "role": "prophet",
-       "text": "«لَهُ الْمُلْكُ ، وَلَهُ الْحَمْدُ ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، رَبِّ ؛ أَسْأَلُكَ خَيْرَ مَا فِي هذِهِ اللَّيْلَةِ وَخَيْرَ مَا بَعْدَهَا، وَأَعُوذُ بِكَ مِنْ شَرِّ مَا فِي هَذِهِ اللَّيْلَةِ وَشَرِّ مَا بَعْدَهَا، رَبِّ؛ أَعُوذُ بِكَ مِنَ الْكَسَلِ، وَسُوءِ الْكِبَرِ، أَعُوذُ بِكَ مِنْ عَذَابِ النَّارِ، وَعَذَابٍ فِي الْقَبْرِ» "
+       "text": "«لَهُ الْمُلْكُ ، وَلَهُ الْحَمْدُ ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، رَبِّ ؛ أَسْأَلُكَ خَيْرَ مَا فِي هذِهِ اللَّيْلَةِ وَخَيْرَ مَا بَعْدَهَا، وَأَعُوذُ بِكَ مِنْ شَرِّ مَا فِي هَذِهِ اللَّيْلَةِ وَشَرِّ مَا بَعْدَهَا، رَبِّ؛ أَعُوذُ بِكَ مِنَ الْكَسَلِ، وَسُوءِ الْكِبَرِ، رَبِّ أَعُوذُ بِكَ مِنْ عَذَابٍ فِي النَّارِ، وَعَذَابٍ فِي الْقَبْرِ» "
       },
       {
        "role": "speech",
@@ -1627,7 +1665,14 @@
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "الْكِبَرِ، أَعُوذُ بِكَ مِنْ عَذَابِ النَّارِ،",
+       "correction": "الْكِبَرِ، رَبِّ أَعُوذُ بِكَ مِنْ عَذَابٍ فِي النَّارِ،",
+       "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 402): «رب أعوذ بك من عذاب في النار», Muslim's wording; the hadith's source has al-Fahl's words: Muslim (6908), by hadith-api's numbering; the print's are v1's too; the hadith's source has al-Fahl's words: Muslim (6908), by hadith-api's numbering; the print's are sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+      }
+     ],
      "notes": []
     },
     {
@@ -1851,7 +1896,7 @@
      "matn": [
       {
        "role": "narration",
-       "text": "وعَنِ الْبَرَاءِ بْنِ عَازِبٍ رَضِيَ اللهُ عَنْهُمَا قَالَ: قَالَ لِي رَسُولُ اللهِ ﷺ: "
+       "text": "وعَنِ الْبَرَاءِ بْنِ عَازِبٍ رَضِيَ اللهُ عَنْهُمَا قَالَ: قَالَ رَسُولُ اللهِ ﷺ: "
       },
       {
        "role": "prophet",
@@ -1865,7 +1910,14 @@
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "قَالَ لِي رَسُولُ",
+       "correction": "قَالَ رَسُولُ",
+       "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 404): drops «لي»; the hadith's source has al-Fahl's words: al-Bukhari (6335), by hadith-api's numbering; the print's are v1's and sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+      }
+     ],
      "notes": []
     },
     {

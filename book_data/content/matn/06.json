@@ -428,6 +428,18 @@
     "قال: « أوْلاهُمَا باللهِ تعالى",
     "قالَ: « أوْلاهُمَا باللهِ تَعالَى",
     "marks"
+   ],
+   [
+    "التِّرْمِذِيُّ: حَدِيثٌ",
+    "التِّرْمِذِيُّ: هَذَا حَدِيثٌ",
+    "riyad"
+   ]
+  ],
+  "misprint": [
+   [
+    "التِّرْمِذِيُّ: حَدِيثٌ",
+    "التِّرْمِذِيُّ: هَذَا حَدِيثٌ",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 266): adds «هذا» before «حديث حسن»; the hadith's source has al-Fahl's words: al-Tirmidhi (2707), by hadith-api's numbering; the print's are v1's and sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
    ]
   ]
  },
@@ -745,6 +757,11 @@
     "الإسْراءِ قالَ",
     "الإسْراءِ قالَ: قالَ",
     "riyad"
+   ],
+   [
+    "مُحَمَّدٌ، وإِلَى الثَّالِثَةِ والرَّابِعَةِ",
+    "مُحَمَّدٌ، وَالثَّالِثَةِ والرَّابِعَةِ",
+    "riyad"
    ]
   ],
   "misprint": [
@@ -752,6 +769,11 @@
     "الإسْراءِ قالَ",
     "الإسْراءِ قالَ: قالَ",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 269) has «قَالَ:» here, as v1 does, and the print lacks it: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "مُحَمَّدٌ، وإِلَى الثَّالِثَةِ والرَّابِعَةِ",
+    "مُحَمَّدٌ، وَالثَّالِثَةِ والرَّابِعَةِ",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 269): «والثالثة» for «وإلى الثالثة»; the source doesn't settle it, and v1 and sunnah.com have al-Fahl's words. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
    ]
   ]
  },
@@ -1120,6 +1142,18 @@
     "تلقى",
     "تَلْقَى",
     "marks"
+   ],
+   [
+    "بِوَجْهٍ طليقٍ» رَوَاهُ",
+    "بِوَجْهٍ طَلْقٍ» رَوَاهُ",
+    "riyad"
+   ]
+  ],
+  "misprint": [
+   [
+    "بِوَجْهٍ طليقٍ» رَوَاهُ",
+    "بِوَجْهٍ طَلْقٍ» رَوَاهُ",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 272): «بوجه طلق» for «بوجه طليق», Muslim's wording; the hadith's source has al-Fahl's words: Muslim (6690), by hadith-api's numbering; the print's are v1's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
    ]
   ]
  },

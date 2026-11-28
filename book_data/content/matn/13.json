@@ -10,7 +10,32 @@
   ]
  },
  "1379": {},
- "1380": {},
+ "1380": {
+  "fix": [
+   [
+    "أنَّ النَّبِيَّ ﷺ",
+    "أنَّ رسولَ اللهِ ﷺ",
+    "riyad"
+   ],
+   [
+    "مِنْ حُمْرِ النَّعَمِ",
+    "مِنْ أَنْ يَكُونَ لَكَ حُمْرُ النَّعَمِ",
+    "riyad"
+   ]
+  ],
+  "misprint": [
+   [
+    "أنَّ النَّبِيَّ ﷺ",
+    "أنَّ رسولَ اللهِ ﷺ",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 382): «رسول الله» for «النبي»; the hadith's source has al-Fahl's words: al-Bukhari (3715), by hadith-api's numbering; the print's are v1's and sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+   ],
+   [
+    "مِنْ حُمْرِ النَّعَمِ",
+    "مِنْ أَنْ يَكُونَ لَكَ حُمْرُ النَّعَمِ",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 382): «خير لك من أن يكون لك حمر النعم», al-Bukhari's wording; the hadith's source has al-Fahl's words: al-Bukhari (3715, 4226) and Muslim (6223), by hadith-api's numbering; the print's are v1's and sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+   ]
+  ]
+ },
  "1381": {},
  "1382": {
   "fix": [

@@ -164,7 +164,8 @@
    },
    {
     "term": "غير مكفي ولا مستغنى عنه",
-    "meaning": "قيل إن الضمير يعود إلى الطعام ، وقيل المراد بهذا الدعاء هو الله تعالى ، وتفسيره : أن الله مستغن عن الظهير والمعين وأنه يُطعِمُ ولا يُطعَم ، ويجوز أن يكون الكلام راجعاً إلى الحمد كأنه قال : حمداً كثيراً غير مكفي ولا مستغنى عنه ."
+    "meaning": "قيل إن الضمير يعود إلى الطعام ، وقيل المراد بهذا الدعاء هو الله تعالى ، وتفسيره : أن الله مستغن عن الظهير والمعين وأنه يُطعِمُ ولا يُطعَم ، ويجوز أن يكون الكلام راجعاً إلى الحمد كأنه قال : حمداً كثيراً غير مكفي ولا مستغنى عنه .",
+    "in_text": "غَيرَ مَكْفِيٍّ، وَلا مُوَدَّعٍ وَلَا مُسْتَغْنىً عَنْهُ"
    }
   ],
   "benefits": [
@@ -654,7 +655,7 @@
   "meanings": [
    {
     "term": "لقمة",
-    "meaning": "امم لما يلقم في مرة ."
+    "meaning": "اسم لما يلقم في مرة ."
    },
    {
     "term": "فليمط",
@@ -678,18 +679,12 @@
    "جواز مسح اليد من الطعام بالمنديل بعد لعقها ، وإذا توفر الغسل فهو أفضل ."
   ],
   "shared_with": [],
-  "corrections": [
-   {
-    "part": "meanings.0.meaning",
-    "printed": "امم لما",
-    "correction": "اسم لما",
-    "reason": "«امم» isn't a word: «اسم» with its «س» misprinted as «م»"
-   }
-  ],
+  "corrections": [],
   "notes": [
    "Zoomed on «امم» (p. 611, 0.755–0.79): the second letter has the loop of «م», not the teeth of «س».",
    "Zoomed on «ماخوذ» (no hamza printed), «النّدل» (shadda printed on the noon) and «حملا» / «وتحصيلا» (no tanween printed; «وقهراً» has one).",
-   "«وغيرهما» is as printed; kept."
+   "«وغيرهما» is as printed; kept.",
+   "«اسم» (meanings.0.meaning) is printed with the print's toothless «سـ»; the round read «امم» and recorded a misprint. Written as printed, with no correction (2026-11-28)."
   ]
  },
  "752": {
