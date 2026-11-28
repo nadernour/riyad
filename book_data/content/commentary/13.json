@@ -63,6 +63,9 @@
    951
   ],
   "see": "تقدم في باب الأمر بالمحافظة على السنة رقم ٧ / ١٦٣ .",
+  "see_ids": [
+   163
+  ],
   "meanings": [
    {
     "term": "غيث",
@@ -181,6 +184,9 @@
    952
   ],
   "see": "انظر تخريج الحديث وشرحه في باب قضاء حوائج المسلمين رقم ٢ / ٢٤٧ .",
+  "see_ids": [
+   247
+  ],
   "meanings": [],
   "benefits": [
    "فضل طلب العلم ، وأنه طريق دخول الجنة ، لأنه يجعل المسلم على بينة من أمره ، ويرشده الى أعمال البر ، ويجعل في قلبه نوراً يميز به الحق من الباطل ويعرف به العمل الصحيح من الفاسد ."
@@ -197,7 +203,7 @@
   "pages": [
    953
   ],
-  "see": "انظر الحديث في باب الدلالة على خير رقم ١ / ١٨٦ .",
+  "see": null,
   "meanings": [
    {
     "term": "دعا إلى هدى",
@@ -211,8 +217,9 @@
   "corrections": [],
   "notes": [
    "The heading is «أفاد الحديث هنا :»; «هنا» is part of the heading, so it isn't a benefit.",
-   "The number in «see» is printed as a fraction, ١ over ١٨٦, written «١ / ١٨٦»; a stray dot before ١٨٦ and one between «الدلالة» and «على» are specks, not kept.",
-   "Zoomed on «وحثَّ» (p. 953): the mark over the tha reads as a shadda with a fatha, though it is blurred."
+   "A stray dot between «الدلالة» and «على» is a speck, not kept.",
+   "Zoomed on «وحثَّ» (p. 953): the mark over the tha reads as a shadda with a fatha, though it is blurred.",
+   "see: the print has a cross-reference here, «انظر الحديث في باب الدلالة على خير رقم ١ / ١٨٦ .» (the number a fraction, ١ over ١٨٦). «١ / ١٨٦» names h. 186, the 1st of باب الأمر بالمعروف; the chapter named, باب الدلالة على خير, has this hadith as its 2nd, h. 176, so both numbers would have to change. Left out, as the owner decided (2026-11-28): a cross-reference whose numbers name another hadith, by more than a slip, is removed."
   ]
  },
  "1384": {
@@ -254,6 +261,9 @@
    954
   ],
   "see": "انظر تخريج الحديث وشرحه في باب فضل الزهد في الدنيا رقم ٢٢ / ٤٧٨ .",
+  "see_ids": [
+   478
+  ],
   "meanings": [],
   "benefits": [
    "الحث على تعلم العلم وتعليمه ، ليحصل على القرب من الله تعالى وينجو من الطرد من رحمته .",

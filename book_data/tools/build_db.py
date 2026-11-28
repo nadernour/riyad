@@ -7,9 +7,14 @@ with no title (content/titles.json; none now) would go on in the book before. Ea
 hadith's text as pieces with their speaker roles (the text is kept only there: a second copy of it
 whole would add a third to the file), and a copy simplified for search (arabic.simplify,
 whose test cases in ../database/simplify.json the app's own simplify must pass too), indexed with
-SQLite's full-text search. The word meanings and benefits have their tables already, empty until
-step 5 transcribes them, and so has the narrators' (step 6). A hadith's short title is a phrase of
-its text, taken from the text with its spelling and marks (title_text).
+SQLite's full-text search. A hadith's short title is a phrase of its text, taken from the text with
+its spelling and marks (title_text).
+
+The commentary (content/commentary/, step 5) as the app shows it, its misprints corrected, with the
+printed words and the reasons in corrections: the word meanings, each term linked to its words in the
+hadith's text (commentary.term_links), the benefits, stored once with the hadith they are printed
+after and shared with the hadith before it that they cover too, and the cross-references with the
+hadith they name. The narrators' table is empty until step 6.
 
 The database is made anew each time, and the same content makes the same file. It is committed, so
 the app can be built without the content tools: build it again when the app should get the latest
@@ -22,12 +27,13 @@ import re
 import sqlite3
 
 from arabic import simplify, words
+from commentary import corrected, kept, term_links
 from sources import REPO, ROOT
 
 CONTENT = ROOT / "content"
 OUT = REPO / "database" / "riyad.db"
 CASES = REPO / "database" / "simplify.json"
-SCHEMA_VERSION = 3   # raise it whenever the tables change, so the app can tell
+SCHEMA_VERSION = 4   # raise it whenever the tables change, so the app can tell
 WORD = re.compile(r"[ء-يٱً-ْٰ]+|ﷺ")  # a word of the text, its marks included, without the punctuation around it
 
 SCHEMA = f"""
@@ -67,12 +73,43 @@ CREATE TABLE meanings (
     meaning TEXT NOT NULL,
     PRIMARY KEY (hadith_id, seq)
 ) WITHOUT ROWID;
+CREATE TABLE term_links (
+    hadith_id INTEGER NOT NULL,
+    seq INTEGER NOT NULL,
+    start INTEGER NOT NULL,
+    length INTEGER NOT NULL,
+    PRIMARY KEY (hadith_id, seq, start),
+    FOREIGN KEY (hadith_id, seq) REFERENCES meanings (hadith_id, seq)
+) WITHOUT ROWID;
 CREATE TABLE benefits (
     hadith_id INTEGER NOT NULL REFERENCES hadith (id),
     seq INTEGER NOT NULL,
     text TEXT NOT NULL,
     PRIMARY KEY (hadith_id, seq)
 ) WITHOUT ROWID;
+CREATE TABLE shared_benefits (
+    hadith_id INTEGER PRIMARY KEY REFERENCES hadith (id),
+    benefits_of INTEGER NOT NULL REFERENCES hadith (id)
+);
+CREATE TABLE cross_refs (
+    hadith_id INTEGER PRIMARY KEY REFERENCES hadith (id),
+    text TEXT NOT NULL
+);
+CREATE TABLE cross_ref_targets (
+    hadith_id INTEGER NOT NULL REFERENCES cross_refs (hadith_id),
+    seq INTEGER NOT NULL,
+    target_id INTEGER NOT NULL REFERENCES hadith (id),
+    PRIMARY KEY (hadith_id, seq)
+) WITHOUT ROWID;
+CREATE TABLE corrections (
+    hadith_id INTEGER NOT NULL REFERENCES hadith (id),
+    part TEXT NOT NULL CHECK (part IN ('cross_ref', 'term', 'meaning', 'benefit')),
+    seq INTEGER,
+    printed TEXT NOT NULL,
+    correction TEXT NOT NULL,
+    reason TEXT NOT NULL
+);
+CREATE INDEX corrections_hadith ON corrections (hadith_id);
 CREATE TABLE narrators (
     id INTEGER PRIMARY KEY,
     name TEXT NOT NULL,
@@ -120,9 +157,36 @@ def title_text(title: str, matn: str) -> str | None:
 def content_version() -> str:
     """A short hash of the content the database is built from."""
     digest = hashlib.sha256()
-    for f in sorted((CONTENT / "hadith").glob("*.json")):
+    for f in sorted((CONTENT / "hadith").glob("*.json")) + sorted((CONTENT / "commentary").glob("[0-9][0-9].json")):
         digest.update(f.read_bytes())
     return digest.hexdigest()[:12]
+
+
+PARTS = {"see": "cross_ref", "term": "term", "meaning": "meaning", "benefits": "benefit"}
+
+
+def add_commentary(db: sqlite3.Connection, i: int, matn: str, entry: dict) -> None:
+    """A hadith's commentary as the app shows it: corrected, the terms linked to the text (character offsets into
+    the hadith's text, its pieces joined; all of it is in the BMP, so they are UTF-16 offsets too)."""
+    e = corrected(entry)
+    db.executemany("INSERT INTO meanings VALUES (?, ?, ?, ?)",
+                   [(i, k, m["term"], m["meaning"]) for k, m in enumerate(e["meanings"], 1)])
+    for k, links in enumerate(term_links(e["meanings"], matn), 1):
+        if links is None:
+            raise SystemExit(f"h. {i}: meaning {k}'s term isn't in the hadith's text (commentary.py check)")
+        db.executemany("INSERT INTO term_links VALUES (?, ?, ?, ?)", [(i, k, a, b - a) for a, b in links])
+    db.executemany("INSERT INTO benefits VALUES (?, ?, ?)", [(i, k, b) for k, b in enumerate(e["benefits"], 1)])
+    db.executemany("INSERT INTO shared_benefits VALUES (?, ?)", [(j, i) for j in e["shared_with"]])
+    if e["see"]:
+        db.execute("INSERT INTO cross_refs VALUES (?, ?)", (i, e["see"]))
+        db.executemany("INSERT INTO cross_ref_targets VALUES (?, ?, ?)",
+                       [(i, k, j) for k, j in enumerate(e["see_ids"], 1)])
+    for c in entry["corrections"]:
+        where = c["part"].split(".")
+        part = PARTS[where[-1] if where[0] == "meanings" else where[0]]
+        db.execute("INSERT INTO corrections VALUES (?, ?, ?, ?, ?, ?)",
+                   (i, part, None if part == "cross_ref" else int(where[1]) + 1, c["printed"], c["correction"],
+                    c["reason"]))
 
 
 def main() -> None:
@@ -133,6 +197,7 @@ def main() -> None:
     db = sqlite3.connect(tmp)
     db.executescript(SCHEMA)
     ids, from_v1, book_id = [], 0, 0
+    commentary = kept()
     for f in sorted((CONTENT / "hadith").glob("*.json")):
         book = json.loads(f.read_text(encoding="utf-8"))
         # The files follow v1's books. A book with no title goes on in the book before (none now: book 20,
@@ -150,10 +215,10 @@ def main() -> None:
                            (h["id"], book_id, c["number"], title or h["title"], h["page"], simplify(matn)))
                 db.executemany("INSERT INTO matn_pieces VALUES (?, ?, ?, ?)",
                                [(h["id"], k, p["role"], p["text"]) for k, p in enumerate(h["matn"], 1)])
-                db.executemany("INSERT INTO meanings VALUES (?, ?, ?, ?)",
-                               [(h["id"], k, m["term"], m["meaning"]) for k, m in enumerate(h["meanings"], 1)])
-                db.executemany("INSERT INTO benefits VALUES (?, ?, ?)",
-                               [(h["id"], k, b) for k, b in enumerate(h["benefits"], 1)])
+                if any(ord(ch) > 0xFFFF for ch in matn):
+                    raise SystemExit(f"h. {h['id']}: a character outside the BMP, so offsets in it differ in UTF-16")
+                if h["id"] in commentary:
+                    add_commentary(db, h["id"], matn, commentary[h["id"]])
                 ids.append(h["id"])
     if ids != list(range(1, len(ids) + 1)):
         raise SystemExit("the hadith aren't numbered 1, 2, 3, … in the book's order")
@@ -169,7 +234,8 @@ def main() -> None:
     db.close()
     tmp.replace(OUT)
     counts = {t: sqlite3.connect(OUT).execute(f"SELECT count(*) FROM {t}").fetchone()[0]
-              for t in ("books", "chapters", "hadith", "matn_pieces", "meanings", "benefits", "narrators")}
+              for t in ("books", "chapters", "hadith", "matn_pieces", "meanings", "term_links", "benefits",
+                        "shared_benefits", "cross_refs", "cross_ref_targets", "corrections", "narrators")}
     print(f"{OUT.relative_to(REPO)}: {OUT.stat().st_size / 1e6:.1f} MB, content {info['content']},"
           f" matn checked in {checked} of {len(ids)} hadith")
     print(", ".join(f"{t} {n}" for t, n in counts.items()))

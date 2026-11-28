@@ -44,6 +44,7 @@ FIELDS = ("id", "pages", "see", "meanings", "benefits", "shared_with", "correcti
 # Letters, the book's marks, Arabic-Indic digits, the punctuation it prints, ﷺ.
 ALLOWED = re.compile(r"[ء-غف-يً-ْٰٱ٠-٩ﷺ «»()\[\]﴿﴾،؛؟:.\-/!…\"]")
 PREFIXES = ("وبال", "فبال", "وال", "فال", "بال", "كال", "لل", "ال", "و", "ف", "ب", "ل", "ك")
+YEAR = re.compile(r"(?<=[٠-٩]) ?هـ")   # «سنة ٥٣ هـ»: the hijri year's sign, printed with its tail (the owner, 2026-11-28)
 NUMBERS = {"الحديثان": 1, "الثلاثه": 2, "الاربعه": 3, "الخمسه": 4, "السته": 5}
 
 
@@ -411,45 +412,131 @@ def todo(filed_only: bool = False) -> list[int]:
     return [h["id"] for h in matn.hadiths() if h["id"] not in done and (pilot is None or h["id"] in pilot)]
 
 
-def core(word: str) -> str:
-    w = normalize_word(word)
-    for p in PREFIXES:
-        if w.startswith(p) and len(w) - len(p) >= 2:
-            return w[len(p):]
-    return w
+TEXT_WORD = re.compile(r"[ء-يٱً-ْٰ]+|ﷺ")   # a word of a text, its marks included, without the punctuation around it
+STRETCHES = " … "                          # in_text's separator between stretches of the hadith's text
 
 
-def found_in(phrase: str, text: str) -> bool:
-    """The phrase's words are a run of the text's, each word compared without its prefixes (و ف ب ل ك ال)."""
-    want = [core(w) for w in expand_salutation(phrase).split() if normalize_word(w)]
-    have = [core(w) for w in expand_salutation(text).split() if normalize_word(w)]
+def forms(word: str) -> set[str]:
+    """A normalized word, and the word without each prefix it starts with (و ف ب ل ك ال), so «فضول» matches
+    «الفضول» and «والشربة» matches «الشربة»."""
+    return {word} | {word[len(p):] for p in PREFIXES if word.startswith(p) and len(word) - len(p) >= 2}
+
+
+def text_words(text: str) -> list[tuple[set[str], int, int]]:
+    """The words of a text with their place in it (start, end), ﷺ as its four words, each with the same place."""
+    out = []
+    for m in TEXT_WORD.finditer(text):
+        for w in expand_salutation(m.group()).split():
+            norm = normalize_word(w)
+            if norm:
+                out.append((forms(norm), m.start(), m.end()))
+    return out
+
+
+def runs(phrase: str, text: str) -> list[tuple[int, int]]:
+    """Every run of the text's words that is the phrase's words, as (start, end) in the text: two words match where
+    one of them is the other with a prefix added or taken away."""
+    want = [f for f, _, _ in text_words(phrase)]
+    have = text_words(text)
     if not want:
-        return False
-    return any(have[k:k + len(want)] == want for k in range(len(have) - len(want) + 1))
+        return []
+    return [(have[k][1], have[k + len(want) - 1][2]) for k in range(len(have) - len(want) + 1)
+            if all(want[j] & have[k + j][0] for j in range(len(want)))]
+
+
+def term_links(meanings: list[dict], text: str) -> list[list[tuple[int, int]] | None]:
+    """Where each term is in the hadith's text, for tap-a-word: one range per term (its in_text, or the term
+    itself), or one per stretch where in_text has several, joined by « … » (h. 140's «الأكلة … الشربة»); none
+    where in_text is "", and None where a stretch isn't in the text. The commentary explains the words in the
+    text's order, so where the text repeats a word, the places are chosen together: the fewest steps back in the
+    text from one term to the next, then the earliest places."""
+    options = []   # for each term, its possible links: each a list of ranges, the first stretch's first
+    for m in meanings:
+        parts = stretches(m)
+        found = [runs(part, text) for part in parts]
+        if not all(found):
+            options.append(None)
+            continue
+        choices = []
+        for first in found[0] if parts else []:
+            links = [first]
+            for f in found[1:]:
+                links.append(next((r for r in f if r[0] >= links[-1][1]), f[0]))
+            choices.append(links)
+        options.append(choices)
+    placed = [k for k, o in enumerate(options) if o]
+    # cost[c] of the best choices up to this term ending with its choice c: (steps back, sum of choice indexes)
+    cost, back = [(0, c) for c in range(len(options[placed[0]]))] if placed else [], []
+    for a, b in zip(placed, placed[1:]):
+        new_cost, new_back = [], []
+        for c, links in enumerate(options[b]):
+            best = min(range(len(cost)), key=lambda d: (cost[d][0] + (links[0][0] < options[a][d][0][0]), cost[d][1]))
+            new_cost.append((cost[best][0] + (links[0][0] < options[a][best][0][0]), cost[best][1] + c))
+            new_back.append(best)
+        cost, back = new_cost, back + [new_back]
+    chosen = {}
+    if placed:
+        c = min(range(len(cost)), key=lambda d: cost[d])
+        for k, b in zip(reversed(placed), reversed([None] + back)):
+            chosen[k] = c
+            if b is not None:
+                c = b[c]
+    return [None if o is None else options[k][chosen[k]] if o else [] for k, o in enumerate(options)]
+
+
+def stretches(m: dict) -> list[str]:
+    """The hadith's words a meaning explains: its term, or its in_text, which can name several stretches; none where
+    in_text is ""."""
+    if "in_text" not in m:
+        return [m["term"]]
+    return m["in_text"].split(STRETCHES) if m["in_text"] else []
+
+
+SEE_PAIR = re.compile(r"([٠-٩]+) / ([٠-٩]+)")      # «٥ / ١٢١»: the 5th hadith of its chapter, the book's 121
+SEE_NUMBER = re.compile(r"رقم ([٠-٩]+)(?![٠-٩]| /)")   # «رقم ٦٨٦»: the book's number alone
+
+
+def see_numbers(see: str) -> list[int]:
+    """The hadith numbers a cross-reference names, in order."""
+    found = [(m.start(), m.group(2)) for m in SEE_PAIR.finditer(see)]
+    found += [(m.start(), m.group(1)) for m in SEE_NUMBER.finditer(see)]
+    return [int(n.translate(str.maketrans("٠١٢٣٤٥٦٧٨٩", "0123456789"))) for _, n in sorted(found)]
 
 
 def problems(e: dict, ids: set[int]) -> list[str]:
-    """What is wrong with an entry: its format, its characters, terms not found in its hadith, shared_with."""
+    """What is wrong with an entry: its format, its characters, terms not found in its hadith, shared_with, and
+    the hadith a cross-reference names (see_ids)."""
     out = []
     i = e.get("id")
-    if set(e) - set(FIELDS) - {"in_text"} or any(f not in e for f in FIELDS):
-        out.append(f"fields must be {', '.join(FIELDS)}")
+    if set(e) - set(FIELDS) - {"see_ids"} or any(f not in e for f in FIELDS):
+        out.append(f"fields must be {', '.join(FIELDS)}, and see_ids with a cross-reference")
     if i not in records():
         return out + ["no such hadith"]
+    if e.get("see"):
+        named, want = e.get("see_ids"), see_numbers(corrected(e)["see"])
+        if not named or not all(isinstance(j, int) and j in records() and j != i for j in named):
+            out.append("see_ids: the hadith the cross-reference names, one or more")
+        elif want and named != want:
+            out.append(f"see_ids: {named}, but the sentence names {want}: correct a slip, or leave the "
+                       f"cross-reference out, with a note starting «see:» (the owner, 2026-11-28)")
+        elif not want and not any(n.startswith("see_ids:") for n in e.get("notes", [])):
+            out.append("see_ids: the sentence names no number: say why these, in a note starting «see_ids:»")
+    elif "see_ids" in e:
+        out.append("see_ids: only with a cross-reference")
     texts = [("see", e.get("see") or "")]
     for k, m in enumerate(e.get("meanings", [])):
         if not m.get("term") or not m.get("meaning"):
             out.append(f"meanings.{k}: a term and a meaning are both needed")
         texts += [(f"meanings.{k}.term", m.get("term", "")), (f"meanings.{k}.meaning", m.get("meaning", ""))]
-        place = m.get("in_text") or m.get("term", "")
-        if m.get("in_text") != "" and not found_in(place, records()[i]["text"]):
-            out.append(f"meanings.{k}: «{place}» isn't in the hadith: give in_text, the hadith's words it explains "
-                       f"(\"\" if none)")
+        missing = [s for s in stretches(m) if m.get("term") and not runs(s, records()[i]["text"])]
+        if missing:
+            out.append(f"meanings.{k}: «{missing[0]}» isn't in the hadith: give in_text, the hadith's words it "
+                       f"explains (stretches apart joined by «{STRETCHES.strip()}», \"\" if none)")
         if set(m) - {"term", "meaning", "in_text"}:
             out.append(f"meanings.{k}: only term, meaning and in_text")
     texts += [(f"benefits.{k}", b) for k, b in enumerate(e.get("benefits", []))]
     for name, t in texts:
-        bad = sorted(set(ALLOWED.sub("", t)))
+        bad = sorted(set(ALLOWED.sub("", YEAR.sub("", t))))
         if bad:
             out.append(f"{name}: characters the book doesn't print: {' '.join(f'U+{ord(c):04X}' for c in bad)}")
         if "  " in t or t != t.strip():

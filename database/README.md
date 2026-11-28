@@ -10,13 +10,14 @@
 | Hadith | All 1,898, with the book's numbers, their short titles and the page where each starts. |
 | Hadith text | All 1,898 checked against the printed book, twice (content step 4). |
 | Speaker roles | The Prophet's words (`prophet`) checked against al-Fahl's edition of Riyad al-Salihin (2026-11-17). `narration` and `speech` aren't kept apart consistently (v1 puts the Companion's account in either), so show them alike. |
-| Word meanings, benefits, narrators | Empty tables, filled when content steps 5 and 6 transcribe them. |
+| Commentary | *Nuzhat al-Muttaqin*'s word meanings (5,227) and benefits (3,588) for all 1,898 hadith, as printed, its misprints corrected (content step 5, 2026-11-27), with each term linked to its words in the hadith's text, and the 94 cross-references with the hadith they name. 381 hadith have no word meanings and 188 no benefits, as printed. |
+| Narrators | An empty table, filled when content step 6 transcribes the biographies. |
 
-Each new build replaces the file, and the `info` table says which build it is. Build every screen to work with what's there: a hadith with no word meanings or benefits yet shows nothing for them.
+Each new build replaces the file, and the `info` table says which build it is. Build every screen to work with what's there: a hadith with no word meanings or benefits shows nothing for them.
 
 ## Tables
 
-`PRAGMA user_version` is the schema version, now 3. It rises whenever the tables change. Version 2 (2026-10-25) dropped `hadith.old_id` and the `v1_ids` table, because v1 users' saved data isn't carried over. Version 3 (2026-11-17) followed the print's books: 19, not v1's 20, and `books.title` can be NULL (no book has a NULL title now). Since 2026-11-28 there are 20 again, the schema unchanged: the print heads no book over chapters 371–372, but al-Fahl's edition, v1 and sunnah.com head them «كتاب الاستغفار», and the editions decide (rule 8).
+`PRAGMA user_version` is the schema version, now 4. It rises whenever the tables change. Version 2 (2026-10-25) dropped `hadith.old_id` and the `v1_ids` table, because v1 users' saved data isn't carried over. Version 3 (2026-11-17) followed the print's books: 19, not v1's 20, and `books.title` can be NULL (no book has a NULL title now). Version 4 (2026-11-28) brought the commentary, with the tables `term_links`, `shared_benefits`, `cross_refs`, `cross_ref_targets` and `corrections`. Since 2026-11-28 there are 20 again, the schema unchanged: the print heads no book over chapters 371–372, but al-Fahl's edition, v1 and sunnah.com head them «كتاب الاستغفار», and the editions decide (rule 8).
 
 **`info`**: `key` and `value` (text):
 
@@ -60,13 +61,36 @@ Each new build replaces the file, and the `info` table says which build it is. B
 | `role` | `prophet`: the Prophet's words, which the app sets apart. `narration`: Nawawi's frame (the chain's lead-in, the source line, his explanations) and, in places, the Companion's account. `speech`: the Companion's account and other people's words. `gloss`: a word Nawawi explains after the hadith. `narration` and `speech` aren't kept apart consistently, so the app should show them alike. |
 | `text` | The piece's text. Joined in order, the pieces make the whole text, with its spaces and punctuation; a `\n` starts a new line. |
 
-**`meanings`**: the word meanings (لغة الحديث), in printed order: `hadith_id`, `seq`, `term` and `meaning`. Empty for now.
+The commentary's text is the book's, with its own few marks; it isn't vocalized as the hadith text is. Its misprints are corrected in the text the tables give, which is what the app shows; `corrections` keeps the printed words.
 
-**`benefits`**: the benefits (أفاد الحديث), in printed order: `hadith_id`, `seq` and `text`. Empty for now.
+**`meanings`**: the word meanings (لغة الحديث), in printed order.
 
-**`narrators`**: the narrator biographies: `id`, `name`, `biography` and `page`. Empty for now.
+| Column | |
+|---|---|
+| `hadith_id`, `seq` | The hadith, and the meaning's place in its list: 1, 2, 3, … |
+| `term` | The words explained, as the commentary prints them, e.g. «الهجرة». It needn't be spelled as in the hadith's text (h. 1's «الهجرة» explains «هجرته»): `term_links` says where it is. |
+| `meaning` | The explanation, ending with « .» |
 
-How a term is linked to its words in the text (tap a word) and a narrator to their name (tap a narrator) comes with content steps 5 and 6. They will most likely be ranges of the text, so a renderer that can style any range of a hadith's text, not just whole pieces, will take them without a rewrite.
+**`term_links`**: where each term is in the hadith's text, for tap-a-word.
+
+| Column | |
+|---|---|
+| `hadith_id`, `seq` | The meaning |
+| `start`, `length` | A range of the hadith's text: its `matn_pieces` joined in order, counted in characters. The text is all in Unicode's BMP, so these are Kotlin `String` (UTF-16) indexes too: `text.substring(start, start + length)` is the word or words. A range can cross from one piece into the next. |
+
+Every meaning has one range, with two exceptions: h. 140's «الأكلة والشربة» has two, one per word, since the words aren't side by side in the text; and 14 meanings have none, because the term explains no word of this hadith's text (a word of another narration, or of the source note). Show those in the list of meanings all the same. Where the text repeats a word, one place is linked, chosen by the commentary's order. Ranges can overlap: h. 21's «حبسه برداه والنظر في عطفيه» and «عطفيه» both take in «عطفيه», so tapping a word can find more than one meaning.
+
+**`benefits`**: the benefits (أفاد الحديث), in printed order: `hadith_id`, `seq` and `text`, each ending with « .».
+
+**`shared_benefits`**: where one list of benefits is printed for several hadith («أفاد الحديثان», «أفادت الأحاديث الثلاثة»), it is stored once, with the hadith it is printed after (the last of them), and each of the others has a row here: `hadith_id`, and `benefits_of`, the hadith whose benefits it shows. 106 hadith share another's. Two of them (h. 13 and h. 932) have benefits of their own too: show their own first, then the shared ones.
+
+**`cross_refs`**: where the commentary sends the reader to the hadith's earlier place («تقدم شرح الحديث في باب الخوف رقم ١٠ / ٤٠٦ .»): `hadith_id` and `text`, the sentence as printed. 94 hadith have one; the commentary of many of them is only this sentence, or this and the benefits. The numbers «١٠ / ٤٠٦» are the hadith's place in its chapter and its number in the book. How the app shows a cross-reference is decided with the app.
+
+**`cross_ref_targets`**: the hadith a cross-reference names, in its order: `hadith_id`, `seq` and `target_id`. Most name one; three name two. Where a digit of the print's numbers slipped, the sentence has the corrected number (the printed one is in `corrections`), and the target is the hadith it names. Where the sentence names only a chapter, or a place in this chapter, the target is the hadith there. The five whose numbers name another hadith, by more than a slip, are left out (the owner, 2026-11-28).
+
+**`corrections`**: the misprints corrected in the commentary, for the record; the app needn't read it. `hadith_id`; `part`: `term`, `meaning` or `benefit`, with `seq` the item's place, or `cross_ref`, with `seq` NULL; `printed`, the words as printed; `correction`, what the text has instead; and `reason`, in English.
+
+**`narrators`**: the narrator biographies: `id`, `name`, `biography` and `page`. Empty for now. How a narrator is linked to their name in the text (tap a narrator) comes with content step 6, most likely as ranges of the text like `term_links`.
 
 **`hadith_search`**: a full-text index (SQLite FTS5) of `hadith.search_text`. Android's own SQLite can't read it, so the app doesn't use it (see "Search"); the build drops it when the app's search is written.
 
@@ -80,6 +104,23 @@ WHERE h.id = ?;
 
 -- its text
 SELECT role, text FROM matn_pieces WHERE hadith_id = ? ORDER BY seq;
+
+-- its word meanings, with where each term is in its text (several rows for a term with two ranges)
+SELECT m.seq, m.term, m.meaning, l.start, l.length FROM meanings m
+LEFT JOIN term_links l ON l.hadith_id = m.hadith_id AND l.seq = m.seq
+WHERE m.hadith_id = ? ORDER BY m.seq, l.start;
+
+-- its benefits: its own, then any it shares with the hadith they are printed after
+SELECT text FROM (
+    SELECT 0 AS shared, seq, text FROM benefits WHERE hadith_id = ?1
+    UNION ALL
+    SELECT 1, b.seq, b.text FROM shared_benefits s JOIN benefits b ON b.hadith_id = s.benefits_of
+    WHERE s.hadith_id = ?1
+) ORDER BY shared, seq;
+
+-- its cross-reference, and the hadith it names
+SELECT r.text, t.target_id FROM cross_refs r JOIN cross_ref_targets t USING (hadith_id)
+WHERE r.hadith_id = ? ORDER BY t.seq;
 
 -- browsing: a book's chapters, each with its first hadith
 SELECT c.id, c.title, min(h.id) AS first FROM chapters c JOIN hadith h ON h.chapter_id = c.id

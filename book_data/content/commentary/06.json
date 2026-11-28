@@ -305,10 +305,20 @@
    666
   ],
   "see": "وقد تقدم شرح الحديث في الباب / ١١٩ / رقم ٦ / ٧٩٦ فليراجع .",
+  "see_ids": [
+   796
+  ],
   "meanings": [],
   "benefits": [],
   "shared_with": [],
-  "corrections": [],
+  "corrections": [
+   {
+    "part": "see",
+    "printed": "٦ / ٧٩٦",
+    "correction": "٧ / ٧٩٦",
+    "reason": "a digit slipped: h. 796 is the 7th of its chapter, as the book prints above it, not the 6th"
+   }
+  ],
   "notes": [
    "The crop on p. 666 stopped a line short; the cross-reference was read on a zoom of p. 666, 0.06–0.25. Its number is printed as a fraction, ٦ over ٧٩٦ (the hadith's number in its chapter over its number in the book), written «٦ / ٧٩٦» as in earlier entries; the OCR dropped it. «تقدم شرح» and «/رقم» are printed close: written as separate words. No meanings or benefits are printed: the book sends the reader to the hadith's earlier place."
   ]
@@ -753,10 +763,20 @@
    675
   ],
   "see": "وقد تقدم شرحه في الباب / ١٣٧ رقم ١ / ٨٦٤ .",
+  "see_ids": [
+   864
+  ],
   "meanings": [],
   "benefits": [],
   "shared_with": [],
-  "corrections": [],
+  "corrections": [
+   {
+    "part": "see",
+    "printed": "١ / ٨٦٤",
+    "correction": "٢ / ٨٦٤",
+    "reason": "a digit slipped: h. 864 is the 2nd of its chapter, as the book prints above it, not the 1st"
+   }
+  ],
   "notes": [
    "The see sentence follows the source note in the same paragraph; its number is printed as a fraction (١ over ٨٦٤), written «١ / ٨٦٤» as in earlier entries. No meanings or benefits printed here; h. 877's benefits are shared with it."
   ]
@@ -1179,12 +1199,22 @@
    683
   ],
   "see": "انظر الحديث في باب استحباب طيب الكلام وطلاقة الوجه رقم ٣ / ٦٩٦ .",
+  "see_ids": [
+   695
+  ],
   "meanings": [],
   "benefits": [
    "الحث على طلاقة الوجه والبشر عند اللقاء ، وخاصة إذا كان بعد غياب أو قدوم من سفر ."
   ],
   "shared_with": [],
-  "corrections": [],
+  "corrections": [
+   {
+    "part": "see",
+    "printed": "٣ / ٦٩٦",
+    "correction": "٣ / ٦٩٥",
+    "reason": "a digit slipped: h. 696 is in another chapter; the chapter named has this hadith as its 3rd, h. 695, as the book prints above it"
+   }
+  ],
   "notes": [
    "The see's number is printed as a fraction, ٣ over ٦٩٦, written «٣ / ٦٩٦» as in earlier entries."
   ]
@@ -1195,6 +1225,9 @@
    683
   ],
   "see": "الحديث تقدم تخريجه وشرحه في باب تعظيم حرمات المسلمين رقم ٤ / ٢٢٧ .",
+  "see_ids": [
+   227
+  ],
   "meanings": [
    {
     "term": "الولد",
