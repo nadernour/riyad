@@ -61,7 +61,7 @@ The app shows only the book's text. v1's additions to the commentary (extra word
    - A pilot on the audit's pages came first, scored against the book's text in `content/audit/`: done on 2026-11-18, one word misread in 1,800 once each difference was settled on the scan, at about $0.11 a hadith ([docs/transcription.md](docs/transcription.md), "The pilot").
    - The rules are in [docs/transcription.md](docs/transcription.md). `tools/commentary.py` cuts each hadith's commentary out of the OCR text (from the end of its matn to the start of the next), splits it at its headings into a draft, and crops the same part of the scan at 300 dpi. A round corrects the drafts against the crops. aljam3's OCR text has 95% of the audit's commentary words right; Tesseract only 75%, too few to serve as a second reading.
    - **Explained words:** every word under لغة الحديث should be found in the hadith. One that isn't gets checked: either the printed text differs from ours there, or the word has to be matched by hand (e.g. «الهجرة» explains «هجرته»).
-6. **Transcribe the narrator biographies** from the end of the book the same way. v1 doesn't have them, so aljam3's reading is the only cross-check. Each biography is then linked to the narrator's name in every hadith that names them. Names the tool can't match (a kunya, or a name written differently) are linked by hand.
+6. **Transcribe the narrator biographies** from the end of the book the same way (done on 2026-11-29; the rules and the results are in [docs/narrators.md](docs/narrators.md)): chapter 373, p. 1297–1341, 323 entries in four sections (names, kunyas, those known as «ابن فلان», and the compilers of the collections). 15 rounds of 3 pages corrected aljam3's draft against crops of the scan (`tools/narrators.py`, `NARRATORS=1 tools/long_run.sh`). v1 doesn't have them, so aljam3's reading was the only cross-check. 97 misprints are recorded; 18 names the rounds kept for want of a source were corrected afterwards from the collections, Nawawi's isnad, the book's other pages or a classical biography. `tools/narrator_links.py` then linked every hadith's isnad to the biographies: by name, by the collections' isnad where a name fits several (a bare «جابر»), by «رضي الله عنه» ruling out a Tabi'i, by the narrator's student in the collections, and the pronoun of «وعنه» by the hadith before. It linked 1,923 names in 1,893 hadith, 22 of them by hand, each with its reason. The owner's review of the decisions (`tools/narrator_review.py`): https://claude.ai/artifact/Wv471AttVQ2Sszzpxu4wZ8.
 7. **Owner review.** Questions the checks can't settle are listed per book (كتاب) for the owner to decide.
 
 ### Format
@@ -79,13 +79,13 @@ Each hadith has these fields:
 | `title` | The short title shown above it, from v1 (paired again in step 3; the book has none). The app shows it as a phrase of the hadith: `tools/build_db.py` takes its words from the hadith's text. Titles written in step 3 say so in `notes`, and the ones that aren't a phrase of their hadith are replaced after step 4 ([docs/matn.md](docs/matn.md)) |
 | `matn` | The hadith text as a list of pieces, each with a role: `narration`, `prophet` (the Prophet's words), `speech` (other people's words) or `gloss` (a word Nawawi explains) |
 | `meanings` | Empty: the word meanings are in `content/commentary/` ([docs/transcription.md](docs/transcription.md), "The entry"), and `tools/build_db.py` links each term to its words in the hadith for the tap feature |
-| `narrators` | The narrators named in the hadith who have a biography: each one's `id` in `content/narrators.json`, linked to their name in the hadith text |
+| `narrators` | Not used: the links from each hadith's isnad to the biographies are in `content/narrator_links.json` ([docs/narrators.md](docs/narrators.md), "Linking") |
 | `benefits` | Empty: the benefits are in `content/commentary/` |
 | `shared_with` | Empty: where one list of benefits is printed for several hadith (e.g. «أفاد الحديثان»), `content/commentary/` has the hadith it covers |
 | `corrections` | Misprints found in the book: the printed words, the correction and the reason. The text shows the correction, and the printed words are kept here |
 | `notes` | English notes from the checking |
 
-The narrator biographies are in `content/narrators.json`. Each has an `id`, the `name` as printed (with the kunya, if the book gives one), the `biography` as printed, its `page`, and any `corrections` and `notes`.
+The narrator biographies are in `content/narrators.json`, in printed order. Each has an `id`, its `section`, the `name` as printed in bold (with the kunya, if the book prints it there), the `biography` as printed, its `pages`, a cross-reference's `see` (the biography it sends the reader to), and any `corrections` and `notes` ([docs/narrators.md](docs/narrators.md), "The entry"). `content/narrator_links.json` links each hadith's isnad to them: by hadith, the linked words as the text writes them, which occurrence, the biography's `id`, and how the link was settled.
 
 **Search** covers the hadith text only, as in v1: not the word meanings, benefits or titles (the owner's decision, 2026-10-17). The database has a simplified copy of the text for it (tashkeel removed, أ/إ/آ → ا, ة → ه, ى → ي). The app must simplify the search query exactly as the build script does, and shared test cases keep the two in step (`../database/simplify.json`).
 
@@ -99,12 +99,15 @@ content/titles.json    step 4: the book and chapter titles as printed, read on t
 content/short_titles.json  step 4: the short titles that aren't v1's (a phrase of each hadith)
 content/roles.json     step 4: the speaker roles changed, as [phrase, role, n] per hadith
 content/commentary/    step 5: the commentary transcribed, one JSON file per book, by hadith number (docs/transcription.md)
+content/narrators.json step 6: the narrator biographies transcribed, in printed order (docs/narrators.md)
+content/narrator_links.json  step 6: each hadith's isnad linked to the biographies, with the links decided by hand
 content/audit/         the v1 audit: the book's text for 30 v1 hadith and how v1 differs (the test set)
 docs/audit.md          step 1: the audit's findings
 docs/numbering.md      step 3: numbering, pages, chapters and titles
 docs/matn.md           step 4: how the hadith text is checked, and the rules for the review rounds
 docs/matn-review.md    step 4: the second reading, which judges the rounds' decisions against the scan
 docs/transcription.md  step 5: the rules for transcribing the commentary, and how a round works
+docs/narrators.md      step 6: the rules for transcribing the narrator biographies, how a round works, the linking, and the results
 tools/                 the Python scripts (setup below)
 .venv/                 their Python environment (not in git)
 .cache/                downloads and files the tools make again (not in git); nothing that can't be remade
@@ -168,6 +171,11 @@ The first `compare` takes a while, because Tesseract reads the 1,278 hadith page
 .venv/bin/python tools/misreads.py ligature|sin      # step 5's follow-ups: the words the rounds may have misread from the «هما» ligature or the toothless «سـ»
 .venv/bin/python tools/misreads.py apply             # apply content/commentary/misreads.json, the decisions on them
 .venv/bin/python tools/misreads.py crops             # crop each decided word from the scan, for the owner's review page
+.venv/bin/python tools/narrators.py next             # step 6: the next 3 pages of biographies: drafts in content/narrators-inbox.json, crops of the scan
+.venv/bin/python tools/narrators.py done             # check the inbox and file it in content/narrators.json (then `done --checked`)
+.venv/bin/python tools/narrators.py check            # check every biography transcribed
+.venv/bin/python tools/narrator_links.py propose     # link every hadith's isnad to the biographies (keeps the hand links) and list the names left open
+.venv/bin/python tools/narrator_review.py            # the owner's review: .cache/narrator-review/items.json and crops of the scan
 .venv/bin/python tools/build_db.py                   # build the app's database, ../database/riyad.db
 ```
 
@@ -183,7 +191,7 @@ pkill -f '[t]ools/long_run.sh'; pkill -f '[c]laude -p Do one round'   # stop it
 
 The rounds run at medium effort. The first rounds, at low, often skipped the zooms the rules ask for: h. 21's round zoomed 4 spots for 103 words it gave marks to. So the 123 hadith they checked were checked again at medium (the owner's decision, 2026-10-23). Each round's line in the log gives its fixes and the zooms it read, and how many of those were too wide to read marks on, so the rounds can be compared. From 2026-10-27 to 11-03, a round checked about 11 hadith and used about 16% of the 5-hour window and 1.2% of the weekly limit (≈ $2.30 at API prices). To go back to low, start the run with `EFFORT=low nohup tools/long_run.sh ...`.
 
-The second reading runs on the same script, started with `REVIEW=1` ([docs/matn-review.md](docs/matn-review.md), "Running it"). So does step 5's transcription, started with `COMMENTARY=1`, and its pilot with `COMMENTARY=1 PILOT=1` ([docs/transcription.md](docs/transcription.md)). A transcription round that stops before `done` leaves `content/commentary/inbox.json`, and the next round finishes it.
+The second reading runs on the same script, started with `REVIEW=1` ([docs/matn-review.md](docs/matn-review.md), "Running it"). So does step 5's transcription, started with `COMMENTARY=1`, and its pilot with `COMMENTARY=1 PILOT=1` ([docs/transcription.md](docs/transcription.md)), and step 6's, started with `NARRATORS=1` ([docs/narrators.md](docs/narrators.md)). A transcription round that stops before `done` leaves `content/commentary/inbox.json`, and the next round finishes it.
 
 Look at the first rounds' changes (`git diff content/`) before leaving it unattended. The rounds don't commit, so commit `content/` now and then. If a round was stopped before applying its decisions, `content/matn/inbox.json` is left (it isn't in git): run `.venv/bin/python tools/matn.py apply` before committing. A round that finds a rule or a tool wrong says so in its summary in the log. The log isn't in git, so act on it in `docs/` or `tools/`.
 

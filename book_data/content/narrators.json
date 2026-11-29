@@ -1,0 +1,4924 @@
+{
+ "chapter": "باب تراجم الرواة من الرجال والنساء",
+ "sections": {
+  "1": "الأسماء",
+  "2": "الكنى",
+  "3": "فيمن عرف بابن فلان",
+  "4": "تراجم المخرجين"
+ },
+ "transcribed_to_page": 1341,
+ "narrators": [
+  {
+   "id": 1,
+   "section": 1,
+   "name": "ابراهيم بن عبد الرحمن بن عوف",
+   "biography": "الزهري ، تابعي ، قال الحافظ ابن حجر في « التقريب » : قيل له رواية ، وسماعه من ابن عمر ، خرج عنه البخاري ومسلم وابو داود والنسائي وابن ماجه ، توفي سنة ٩٥ هـ .",
+   "pages": [
+    1297
+   ],
+   "corrections": [],
+   "notes": []
+  },
+  {
+   "id": 2,
+   "section": 1,
+   "name": "ابي بن كعب ( ابو المنذر )",
+   "biography": "بن قيس بن عبيد ، من بني النجار من الخزرج ، كان قبل الاسلام يكتب ويقرا ، فلما اسلم جعله النبي صلى الله عليه وسلم من كتاب الوحي ، شهد بدرا واحدا والمشاهد كلها مع رسول الله صلى الله عليه وسلم ، توفي بالمدينة سنة ٣٠ هـ وله في كتب الحديث ١٦٤ حديثا .",
+   "pages": [
+    1297
+   ],
+   "corrections": [],
+   "notes": [
+    "Zoomed: «فلما اسلم» is printed with a bare alif."
+   ]
+  },
+  {
+   "id": 3,
+   "section": 1,
+   "name": "اسامة بن زيد",
+   "biography": "بن حارثة ، مولى رسول الله صلى الله عليه وسلم وحبه وابن حبه ، وأمه هي بركة الحبشية ، ام ايمن مولاة رسول الله وحاضنته ، امر النبي عليه الصلاة والسلام اسامة على جيش فيهم عمر بن الخطاب . وأمره بالمسير الى الشام ، فلما اشتد المرض بالنبي اوصى ان يسير جيش اسامة فساروا بعد موته ، توفي سنة ٥٤ هـ ودفن بالمدينة ، وله في كتب الحديث ١٢٨ حديثا .",
+   "pages": [
+    1297
+   ],
+   "corrections": [],
+   "notes": [
+    "Zoomed: «وأمه» and «وأمره» are printed with hamza; «امر النبي» and «اوصى» bare. The OCR dropped the number ١٢٨."
+   ]
+  },
+  {
+   "id": 4,
+   "section": 1,
+   "name": "اسامة بن عمير الهذلي",
+   "biography": "البصري ، صحابي ، روي له سبعة احاديث ، روى عنه ابنه ابو المليح فقط .",
+   "pages": [
+    1297
+   ],
+   "corrections": [],
+   "notes": [
+    "The draft ran this entry and the next into one; split at the bold name «أسلم مولى رسول الله …»."
+   ]
+  },
+  {
+   "id": 5,
+   "section": 1,
+   "name": "أسلم مولى رسول الله صلى عليه وسلم",
+   "biography": "وكنيته ابو رافع ، شهد احدا والخندق والمشاهد بعدها ، وزوجه النبي صلى الله عليه وسلم مولاته سلمى ، فولدت له عبيد الله بن ابي رافع ، توفي بالمدينة قبل مقتل عثمان ، وله ٦٨ حديثا .",
+   "pages": [
+    1297
+   ],
+   "corrections": [
+    {
+     "part": "name",
+     "printed": "صلى عليه وسلم",
+     "correction": "صلى الله عليه وسلم",
+     "reason": "a word dropped: the salutation is «صلى الله عليه وسلم», as printed in full in the same entry"
+    }
+   ],
+   "notes": [
+    "Zoomed: the bold «أسلم» has a hamza."
+   ]
+  },
+  {
+   "id": 6,
+   "section": 1,
+   "name": "اسماء بنت أبي بكر",
+   "biography": "عبد الله بن أبي قحافة عثمان بن عامر من قريش ، صحابية من الفضليات ، وهي أخت عائشة لأبيها ، وأم عبد الله بن الزبير ، وكانت فصيحة حاضرة القلب واللب وتقول الشعر ، طلقها زوجها الزبير بن العوام ، فعاشت مع ابنها عبد الله بمكة الى أن قتل ، فعميت بعد مقتله ، وتوفيت بمكة سنة ٧٣ هـ ، وسميت ذات النطاقين ، لأنها شقت نطاقها وشدت به الطعام لرسول الله حين هاجر الى المدينة ، فبشرها النبي صلى الله عليه وسلم بنطاقين في الجنة ، لها في كتب الحديث ٥٦ حديثا .",
+   "pages": [
+    1298
+   ],
+   "corrections": [],
+   "notes": [
+    "Zoomed: the bold «اسماء» is bare and «أبي» has a hamza; «أبي قحافة», «أخت», «لأبيها», «وأم», «أن قتل» and «لأنها» have hamza."
+   ]
+  },
+  {
+   "id": 7,
+   "section": 1,
+   "name": "أسماء بنت يزيد الانصارية",
+   "biography": "بن السكن بن رافع بن امرىء القيس الاشهلية ، خطيبة النساء ، شهدت اليرموك وقتلت يومئذ تسعة بعمود خبائها ، روي لها عن النبي صلى الله عليه وسلم ٨١ حديثا .",
+   "pages": [
+    1298
+   ],
+   "corrections": [],
+   "notes": [
+    "The draft had «انه حج بن» at the end, fragments of the next entry, and dropped the number ٨١.",
+    "Zoomed: a small mark (like a damma or hamza) is printed over the ب of «خطيبة»; it fits no reading of the word and is left out as a speck."
+   ]
+  },
+  {
+   "id": 8,
+   "section": 1,
+   "name": "الاسود بن يزيد",
+   "biography": "بن قيس النخعي ، أبو عمرو الكوفي ، التابعي ، قال عنه أحمد بن حنبل : هو ثقة من اهل الخير ، واتفقوا على توثيقه وجلالته ، وروي انه حج ثمانين حجة ، وكان يختم القرآن في كل ايلتين ، روى عن ابن مسعود وعائشة وأبي موسى وغيرهم ، توفي سنة ٧٤ هـ .",
+   "pages": [
+    1298
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "ايلتين",
+     "correction": "ليلتين",
+     "reason": "a letter misprinted: «ايلتين» is no word; «يختم القرآن في كل ليلتين» is the sense"
+    }
+   ],
+   "notes": [
+    "The print runs «عمروالكوفي» and «قالعنه» together: written apart.",
+    "Zoomed: «أبو عمرو», «أحمد» and «وأبي موسى» have hamza (the hamza of «أحمد» sits a little to the right of the alif). Stray specks over «التابعي» and «الخير» are left out."
+   ]
+  },
+  {
+   "id": 9,
+   "section": 1,
+   "name": "أسيد بن أبي اسيد",
+   "biography": "المدني ، النابعي ، روى عن ابيه واسمه يزيد ، وعبد الله بن أبي قتادة ، وروى عنه ابن جريج ، وسليمان بن بلال ، مات في اول خلافة المنصور .",
+   "pages": [
+    1298
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "النابعي",
+     "correction": "التابعي",
+     "reason": "a dot misplaced: «النابعي» is no word; he is a Tabi'i («روى عن ابيه … وروى عنه ابن جريج»), «التابعي» as in the entry of al-Aswad above"
+    }
+   ],
+   "notes": [
+    "Zoomed: the first «أسيد» and «أبي» of the name have hamza, the second «اسيد» is bare. The print runs «فياول» together: written apart."
+   ]
+  },
+  {
+   "id": 10,
+   "section": 1,
+   "name": "أبسيد بن الحضير",
+   "biography": "بن سماك بن عتيك الاوسي ، أبو يحيى ، صحابي ، كان شريفا في الجاهلية والاسلام ، يعد من عقلاء العرب ونوي الراي فيهم ، شهد العقبة الثانية مع السبعين من الانصار ، وكان احد النقباء الاثني عشر ، وشهد احداً فجرح سبع جراحات ، وثبت مع رسول الله صلى عليه وسلم حين انكشف الناس عنه ، توفي بالمدينة سنة ٢٠ هـ وله في كتب الحديث ١٨ حديثا .",
+   "pages": [
+    1298
+   ],
+   "corrections": [
+    {
+     "part": "name",
+     "printed": "أبسيد",
+     "correction": "أسيد",
+     "reason": "a letter added: the name is «أسيد بن حضير», as in the hadith text of Riyad (content/hadith/01.json: «أَبِي يحْيَى أُسَيْدِ بْنِ حُضَيْرٍ»), with the same kunya «أبو يحيى» as this entry"
+    },
+    {
+     "part": "biography",
+     "printed": "ونوي الراي",
+     "correction": "وذوي الراي",
+     "reason": "a dot dropped: «ونوي» is no word; «من عقلاء العرب وذوي الراي فيهم» is the sense"
+    },
+    {
+     "part": "biography",
+     "printed": "صلى عليه وسلم",
+     "correction": "صلى الله عليه وسلم",
+     "reason": "a word dropped: the salutation is «صلى الله عليه وسلم»"
+    }
+   ],
+   "notes": [
+    "Zoomed: the bold name has an extra tooth with a dot below between the alif and the س («أبسيد»).",
+    "Zoomed: after «١٨» the print has a short stroke with a dot under it, like «!»; it may be a broken third digit. Written «١٨», as it reads; the number is kept as printed.",
+    "The draft had «شيع» for «سبع» and dropped the numbers ٢٠ and ١٨."
+   ]
+  },
+  {
+   "id": 11,
+   "section": 1,
+   "name": "أسير بن عمر",
+   "biography": "ويقال ابن جابر ، قال ابن الاثير في كتابه « أسد الغابة » هو ابن عمرو الكندي السلولي وقيل الدريكي ، وقبل الشيباني ، له صحبة ، توفي النبي صلى الله عليه وسلم وهو ابن عشر سنين ، وعاش الى زمن الحجاج ، رزى عن النبي صلى الله عليه وسلم حديثين .",
+   "pages": [
+    1298
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "وقبل الشيباني",
+     "correction": "وقيل الشيباني",
+     "reason": "dots misplaced: «وقبل» makes no sense in the list «وقيل الدريكي ، وقيل الشيباني»"
+    },
+    {
+     "part": "biography",
+     "printed": "رزى",
+     "correction": "روى",
+     "reason": "a letter misprinted: «رزى» is no word; «روى عن النبي صلى الله عليه وسلم حديثين» is the sense"
+    },
+    {
+     "part": "name",
+     "printed": "أسير بن عمر",
+     "correction": "أسير بن عمرو",
+     "reason": "a letter dropped (the «و» of «عمرو»): Nawawi names him «أسير بن عمرو» in h. 373, and the entry itself quotes Ibn al-Athir's Usd al-Ghaba, «هو ابن عمرو»"
+    }
+   ],
+   "notes": [
+    "Zoomed: «رزى» is printed with a ز-like middle letter with a dot above.",
+    "Zoomed: a stroke with a dot below, like «!», is printed before «بن» in the bold name; read as a speck.",
+    "The bold name corrected after the run, from Nawawi's isnad (h. 373) and the entry's own quote of Usd al-Ghaba."
+   ]
+  },
+  {
+   "id": 12,
+   "section": 1,
+   "name": "أم كلثوم بنت عقبة",
+   "biography": "بن ابي معيط ، اسلمت بمكة قبل ان يأخذ النساء في الهجرة الى المدينة ثم هاجرت في سنة ٧ هـ في الهدنة التي كانت بين رسول الله صلى الله عليه وسلم وبين المشركين وفيها نزلت الآية الكريمة : ( اذا جاءكم المؤمنات مهاجرات … ) روي لها عن رسول الله صلى الله عليه وسلم ١٠ أحاديث .",
+   "pages": [
+    1298,
+    1299
+   ],
+   "corrections": [],
+   "notes": [
+    "Runs onto p. 1299 («مهاجرات … ) روي لها …»).",
+    "Zoomed: the print has «.:» before the verse, a stray dot with the colon; written « : ».",
+    "The print runs «الهجرةالى», «هاجرتفي» and «بينرسول» together: written apart."
+   ]
+  },
+  {
+   "id": 13,
+   "section": 1,
+   "name": "أمية بن مخشي",
+   "biography": "الخزاعي المدني ، صحابي ، كنيته ابو عبد الله ، روى عن رسول الله صلى الله عليه وسلم حديثا واحداً في التسمية وهو في الصحيحين .",
+   "pages": [
+    1299
+   ],
+   "corrections": [],
+   "notes": []
+  },
+  {
+   "id": 14,
+   "section": 1,
+   "name": "أنس بن مالك",
+   "biography": "الانصاري الخزرجي ، خادم رسول الله صلى الله عليه وسلم خدمه وهو ابن عشر سنين ولازمه عشر سنين ، كناه النبي « أبا حمزة » ، وامه ام سليم رضي الله عنها ، دعا له النبي فقال : « اللهم أكثر ماله وولده وبارك له وأدخله الجنة » فكان رضي الله عنه من اكثر الناس مالا ، ودفن وله من الاولاد بضعة وعشرون ومائة ، وطال عمره فعاش أكثر من مائة سنة . توفي بالبصرة سنة ٩٣ هـ ، وله في كتب الحديث ٢٢٨٦ حديثا .",
+   "pages": [
+    1299
+   ],
+   "corrections": [],
+   "notes": [
+    "The print spaces «وطا لعمره»: written «وطال عمره». It runs «امسليم» together: written apart.",
+    "Zoomed: «خدمه وهو ابن» shows a small speck over the alif of «ابن», read as a speck, not a hamza.",
+    "The draft had the quotation marks wrong: the print has « … » round «أبا حمزة» and round the prayer."
+   ]
+  },
+  {
+   "id": 15,
+   "section": 1,
+   "name": "أوس بن أوس",
+   "biography": "الثقفي ، صحابي ، سكن دمشق ، ومسجده وداره بها ، روي له عن رسول الله صلى الله عليه وسلم حديثان ، وخرج عنه الترمذي وابن ماجه .",
+   "pages": [
+    1299
+   ],
+   "corrections": [],
+   "notes": [
+    "The draft ran the next entry («إياس بن ثعلبة …») into this one; split at its bold name."
+   ]
+  },
+  {
+   "id": 16,
+   "section": 1,
+   "name": "إياس بن ثعلبة ( ابو امامة ) الانصاري",
+   "biography": "الحارثي ، أحد بني الحارث وبن الخزرج ، صحابي ، روي له عن رسول الله صلى الله عليه وسلم ثلاثة أحاديث .",
+   "pages": [
+    1299
+   ],
+   "corrections": [],
+   "notes": [
+    "«وبن الخزرج» is printed: the clan is likely «بني الحارث بن الخزرج», with «و» added, but no source is named on these pages, so the print is kept.",
+    "The print runs «وسلمثلاثة» together: written apart."
+   ]
+  },
+  {
+   "id": 17,
+   "section": 1,
+   "name": "إياس بن عبد الله",
+   "biography": "بن ذياب الدوسي ، نزيل مكة ، روى عنه عبد الله أو عبيد الله بن عبد الله بن عمر فقط ، ذكره ابن حبان في ثقات التابعين ، وقال ابن مندة وأبو نعيم اختلف في صحبته ، روي له حديث واحد .",
+   "pages": [
+    1299
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "بن ذياب",
+     "correction": "بن أبي ذباب",
+     "reason": "a dot slipped (two dots for one) and a word dropped: his name is «إياس بن عبد الله بن أبي ذباب» in Abu Dawud 2146 (hadith-api), and «ابن أبي ذباب» in Ibn Hajar's Tahdhib (hadithtransmitters.hawramani.com). The «أبي» is supplied at the owner's word in the review"
+    }
+   ],
+   "notes": [
+    "Zoomed: «ذياب» is printed with two dots below. The name is usually given as «ابن أبي ذباب», but no source in the repo has it, so the print is kept.",
+    "The draft had this entry's lines out of order.",
+    "Corrected from Abu Dawud 2146, the round having kept it for want of a source in the repo.",
+    "The owner's review (2026-11-29) asked for the name written in full, so the word the print also lacks is supplied with the dot."
+   ]
+  },
+  {
+   "id": 18,
+   "section": 1,
+   "name": "البراء بن عازب ( ابو عمارة )",
+   "biography": "بن الحارث الخزرجي ، قائد صحابي ، من أصحاب الفتوح ، اسلم صفيرا ، غزا مع رسول الله صلى عليه وسلم خمس عشرة غزوة اولها الخندق ، ولما ولي عثمان بن عفان الخلافة جعله اميرا على الري ( بفارس ) ، فغزا ابهر وفتحها ، ثم قزوين فملكها ، وانتقل الى زنجان فافتتحها عنوة ، توفي في زمن مصعب بن الزبير سنة ٧١ هـ وله في الصحيحين ٣٠٥ احاديث .",
+   "pages": [
+    1299
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "صفيرا",
+     "correction": "صغيرا",
+     "reason": "a dot misplaced: «اسلم صفيرا» makes no sense; «اسلم صغيرا» is the sense"
+    },
+    {
+     "part": "biography",
+     "printed": "صلى عليه وسلم",
+     "correction": "صلى الله عليه وسلم",
+     "reason": "a word dropped: the salutation is «صلى الله عليه وسلم»"
+    }
+   ],
+   "notes": [
+    "The bracket before «بفارس» is printed broken, like «!»: written «(».",
+    "The print runs «منأصحاب» together: written apart."
+   ]
+  },
+  {
+   "id": 19,
+   "section": 1,
+   "name": "بريدة بن الحصيب",
+   "biography": "بن عبد الله بن الحارث الاسلمي ، أسلم قبل بدر ولم يشهدها ، وقيل أسلم بعدها ، وشهد خيبر ، توفي بمرو سنة ٦٢ هـ ، وهو آخر من مات بخراسان من الصحابة ، وروي له عن النبي صلى الله عليه وسلم ١٧٧ حديثا .",
+   "pages": [
+    1299
+   ],
+   "corrections": [],
+   "notes": []
+  },
+  {
+   "id": 20,
+   "section": 1,
+   "name": "بشير بن قيس التغلبي",
+   "biography": "من اهل قنسرين ، صدوق ، من كبار التابعين ، خرج له أبو داود ، وكان جليسا للصحابي أبي الدرداء رضي الله عنه ، روى عنه ابنه قيس .",
+   "pages": [
+    1299,
+    1300
+   ],
+   "corrections": [],
+   "notes": [
+    "Runs onto p. 1300 («له أبو داود … ابنه قيس .»). The print runs «أبيالدرداء» together: written apart."
+   ]
+  },
+  {
+   "id": 21,
+   "section": 1,
+   "name": "بشير بن عبد المنذر",
+   "biography": "ابو لبابة الاوسي ، وهو بكنيته اشهر ، صحابي ، توفي قبل مقتل عثمان رضي الله عنه ، روي له عن رسول الله صلى الله عليه وسلم ١٥ حديثا .",
+   "pages": [
+    1300
+   ],
+   "corrections": [],
+   "notes": [
+    "Zoomed: «اشهر» is printed with a bare alif."
+   ]
+  },
+  {
+   "id": 22,
+   "section": 1,
+   "name": "بلال بن رباح",
+   "biography": "الحبشي التيمي ، مولى ابي بكر الصديق رضي الله عنه ، ومؤذن رسول الله صلى الله عليه وسلم ، وهو قديم الاسلام والهجرة ، وكان ممن عذب في الله فصبر عاى العذاب ، شهد بدرا واحدا والمشاهد كلها ، قدم الشام مجاهدا بعد وفاة النبي واقام بها حتى مات سنة ٢٠ هـ ، له في كتب الحديث ٤٤ حديثا .",
+   "pages": [
+    1300
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "فصبر عاى العذاب",
+     "correction": "فصبر على العذاب",
+     "reason": "a letter misset: «عاى» isn't a word; the lam of «على» is printed short, like an alif"
+    }
+   ],
+   "notes": [
+    "The draft ran this entry and the next into one; split at the bold name «بلال بن الحارث المزني …».",
+    "Zoomed: «ابي بكر» is printed bare; «ومؤذن» with hamza on the waw; «عاى» is printed so."
+   ]
+  },
+  {
+   "id": 23,
+   "section": 1,
+   "name": "بلال بن الحارث المزني ( ابو عبد الرحمن )",
+   "biography": "صحابي ، وفد إلى رسول الله صلى الله عليه وسلم في وفد مزينة سنة خمس من الهجرة ، وشهد فتح مكة وكان يحمل لواء قومه ، سكن البصرة وتوفي بها سنة ٦٠ هـ ، روي له عن رسول الله صلى الله عليه وسلم ٨ احاديث .",
+   "pages": [
+    1300
+   ],
+   "corrections": [],
+   "notes": [
+    "The bold name is followed by a comma, not a colon («… ( ابو عبد الرحمن ) ، صحابي»); the comma is left out as the colon would be, and the biography starts at «صحابي».",
+    "Zoomed: «إلى» is printed with hamza below; «رسول اللهصلى» is printed with no space and is written as two words. The OCR dropped the number ٨."
+   ]
+  },
+  {
+   "id": 24,
+   "section": 1,
+   "name": "تميم بن اوس الداري ( ابو رقية )",
+   "biography": "بن خارجة ، صحابي ، نسبته الى الدار بن هانيء من لخم ، أسلم سنة ٩ هـ ، وكان يسكن المدينة ، ثم انتقل الى الشام بعد مقتل عثمان فنزل بيت المقدس ، وهو اول من اسرج السراج بالمسجد ، توفي في فلسطين سنة ٤٠ هـ وله في البخاري ومسلم ١٨ حديثا .",
+   "pages": [
+    1300
+   ],
+   "corrections": [],
+   "notes": [
+    "Zoomed: the print sets «الداربن» with no visible space; «ر» doesn't join, so it is written «الدار بن», as for «ما» and «لا».",
+    "Zoomed: the bold «اوس» and «ابو» are bare; «أسلم» has hamza; «اول» and «اسرج» are bare. The OCR dropped the number ١٨ and read «لخم» as «اخم»."
+   ]
+  },
+  {
+   "id": 25,
+   "section": 1,
+   "name": "تميم بن اسيد ( ابو رفاعة )",
+   "biography": "بن عبد العزى الخزاعي ، اسلم وولاه النبي صلى الله عايه وسلم تجديد انصاب الحرم ( حدوده ) واعادتها ، نزل مكة ، وروي له عن رسول الله صلى الله عليه وسلم ١٨ حديثا .",
+   "pages": [
+    1300
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "صلى الله عايه وسلم",
+     "correction": "صلى الله عليه وسلم",
+     "reason": "a letter misset: «عايه» isn't a word; the lam of «عليه» is printed short, like an alif, in the salutation"
+    }
+   ],
+   "notes": [
+    "Zoomed: the bold «اسيد» and «ابو» are bare. A stray dot is printed between «،» and «اسلم» («،.اسلم»); left out as a speck.",
+    "Zoomed: «عايه» is printed so. The OCR dropped the number ١٨ and turned the brackets of «( حدوده )»."
+   ]
+  },
+  {
+   "id": 26,
+   "section": 1,
+   "name": "ثابت بن اسلم البناني",
+   "biography": "مولاهم ، ابو محمد البصري ، احد التابعين الاعلام ، يكثر الرواية عن انس ، وروى عن ابن عمر وعبد الله بن مغفل ، وخلق من التابعين ، وثقه النسائي واحمد والعجلي ، توفي سنة ١٢٧ هـ ، وروي له عن رسول الله صلى الله عليه وسلم ٢٥٠ حديثا .",
+   "pages": [
+    1300
+   ],
+   "corrections": [],
+   "notes": [
+    "Zoomed: the bold «اسلم», «ابو» and «احد» are printed bare."
+   ]
+  },
+  {
+   "id": 27,
+   "section": 1,
+   "name": "ثابت بن الضحاك الانصاري",
+   "biography": "ابو زيد ، صحابي ، من اهل بيعة الرضوان ، وكانت بالحديبية سنة ست من الهجرة ، توفي في فتنة ابن الزبير قريبا من سنة ٧٠ هـ .",
+   "pages": [
+    1301
+   ],
+   "corrections": [],
+   "notes": [
+    "The OCR dropped the year ٧٠, printed on a line of its own."
+   ]
+  },
+  {
+   "id": 28,
+   "section": 1,
+   "name": "ثوبان بن بجدد",
+   "biography": "مولى رسول الله صلى الله عليه وسلم ، ابو عبد الله ، اصله من اهل السراة ( بين مكة واليمن ) اشتراه النبي صلى الله عليه وسلم ثم أعتقه ، فلم يزل يخدمه حتى مات ، نزل حمص بعد ذلك وابتنى فيها دارا ، وتوفي بها سنة ٥٤ هـ ، روي له عن رسول الله صلى الله عليه وسلم ١٢٨ حديثا .",
+   "pages": [
+    1301
+   ],
+   "corrections": [],
+   "notes": [
+    "Zoomed: «أعتقه» has hamza. The OCR dropped the number ١٢٨."
+   ]
+  },
+  {
+   "id": 29,
+   "section": 1,
+   "name": "جابر بن سمرة ( ابو عبد الله )",
+   "biography": "بن جنادة السوائي ، صحابي ، كان حليف بني زهرة ، له ولابيه صحبة ، نزل الكوفة ، وتوفي في ولاية بشر على العراق سنة ٧٤ هـ ، روي له في كتب الحديث ١٤٦ حديثا .",
+   "pages": [
+    1301
+   ],
+   "corrections": [],
+   "notes": [
+    "The OCR dropped the year ٧٤, printed at the start of a line."
+   ]
+  },
+  {
+   "id": 30,
+   "section": 1,
+   "name": "جابر بن عبدالله الانصاري",
+   "biography": "الخزرجي السلمي ، ابو عبدالله ، أسلم قبل الهجرة ، وحضر مع ابيه بيعة العقبة وهو صغير ، وكان مجاهدا ، ففي صحيح مسلم عن جابر انه قال : « غزوت مع رسول الله صلى الله عليه وسلم تسع عشرة غزوة ولم أشهد بدرا ولا احدا ، منعني ابي ، فلما قتل ابي بأحد لم اتخلف عن رسول الله في غزوة قط » ، وكان من الرواة المكثرين فقد روي له ١٥٤٠ حديثا ، توفي بالمدينة سنة ٧٤ هـ .",
+   "pages": [
+    1301
+   ],
+   "corrections": [],
+   "notes": [
+    "Zoomed: «ابو عبدالله», «ابيه», «ابي» and «اتخلف» are bare; «أسلم», «أشهد» and «بأحد» have hamza."
+   ]
+  },
+  {
+   "id": 31,
+   "section": 1,
+   "name": "جابر بن سليم ( ابو جري )",
+   "biography": "الهجيمي ، نسبة الى الهجيم بن عمرو بن تميم البصري ، صحابي ، روى عن رسول الله صلى الله عليه وسلم احاديث ، وليس عنه في الصحيحين شيء .",
+   "pages": [
+    1301
+   ],
+   "corrections": [],
+   "notes": [
+    "Zoomed: «نسبة» is printed with a broken letter (like «نـ بة»); read as «نسبة»."
+   ]
+  },
+  {
+   "id": 32,
+   "section": 1,
+   "name": "جبلة بن سحيم",
+   "biography": "التيمي الكوفي ، تابعي ، روى عن معاوية وابن الزبير ، وروى عنه شعبة والثوري ، وثقة القطان وابن معين وابو حاتم والنسائي توفي سنة ١٢٥ هـ .",
+   "pages": [
+    1301
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "وثقة القطان",
+     "correction": "وثقه القطان",
+     "reason": "the dots of «ة» for «ه»: the verb «وثقه» (he declared him reliable) is meant, as in the entry of ثابت بن اسلم («وثقه النسائي»)"
+    }
+   ],
+   "notes": [
+    "Zoomed: «وثقة» is printed with the two dots of «ة»."
+   ]
+  },
+  {
+   "id": 33,
+   "section": 1,
+   "name": "جبير بن مطعم",
+   "biography": "بن عدي بن نوفل ، بن عبد مناف القرشي ، ابو عدي ، صحابي كان من علماء قريش وسادتهم ، وكان أنسب قريش لقريش والعرب قاطبة ، توفي بالمدينة سنة ٥٩ هـ ، وروي عن رسول الله صلى الله عليه وسلم ٦٠ حديثا .",
+   "pages": [
+    1301
+   ],
+   "corrections": [],
+   "notes": [
+    "The draft had «صحابي» at the end; it is printed at the start of the second line. Zoomed: «أنسب» has hamza."
+   ]
+  },
+  {
+   "id": 34,
+   "section": 1,
+   "name": "جرير بن عبد الله البجلي",
+   "biography": "بن جابر ( ابو عمرو ) من قبيلة بجيلة اسلم قبل وفاة النبي صلى الله عليه وسلم بأربعين يوما ، وكان حسن الصورة ، وهو سيد قومه في الجاهلية والاسلام ، وكان له في الحروب بالعراق اثر عظيم ، توفي سنة ٥١ هـ .",
+   "pages": [
+    1301,
+    1302
+   ],
+   "corrections": [],
+   "notes": [
+    "The entry runs onto p. 1302; the draft had only its first line.",
+    "Zoomed: «بأربعين» has hamza, «اثر» is bare. The year is printed with a gap between its digits («١ ٥»), read ٥١."
+   ]
+  },
+  {
+   "id": 35,
+   "section": 1,
+   "name": "جندب بن عبد الله البجلي",
+   "biography": "بن عبد الله بن سفيان العلقي ، وعلقة بطن من بجيلة ، له صحبة ، ليست بالقديمة ، يكنى ابا عبد الله ، سكن الكوفة ثم انتقل الى البصرة ، قدمها مع مصعب بن الزبير ، روي له عن رسول الله صلى الله عليه وسلم ٤٣ حديثا .",
+   "pages": [
+    1302
+   ],
+   "corrections": [],
+   "notes": [
+    "The draft had «من بني غفار ، من كنانه» of the next entry at the end."
+   ]
+  },
+  {
+   "id": 36,
+   "section": 1,
+   "name": "جندب بن جنادة ( أبو ذر )",
+   "biography": "بن سفيان بن عبيد ، من بني غفار ، من كنانه بن خزيمة ، صحابي ، قديم الاسلام ، روي عنه انه قال : « أنا خامس الاسلام » : يضرب به المثل في الصدق ، وهو اول من حيى رسول الله بتحية الاسلام ، توفي بالربذة سنة ٣٢ هـ ، وله في كتب الحديث ٢٨١ حديثا .",
+   "pages": [
+    1302
+   ],
+   "corrections": [],
+   "notes": [
+    "«كنانه» is printed with a final «ه»; the tribe is usually written «كنانة», but no source on the book's pages is named here, so the print is kept (a name: corrected only from a named source).",
+    "Zoomed: the bold «أبو» and «أنا» have hamza. The OCR read «بالربذة» as «بالريذة» and dropped the number ٢٨١."
+   ]
+  },
+  {
+   "id": 37,
+   "section": 1,
+   "name": "جرثوم بن ناشر الخشني ( ابو ثعلبة )",
+   "biography": "صحابي ، مشهور بكنيته ، اختلف في اسمه واسم ابيه ؛ فقيل : جرثوم ، وقيل : جرثومة ، وقيل جرثم او جرهم … توفي سنة ٧٥ هـ ، وقيل : في اول خلافة معاوية ، روي له عن رسول الله صلى الله عليه وسلم ٤٠ حديثا .",
+   "pages": [
+    1302
+   ],
+   "corrections": [],
+   "notes": [
+    "The print's «...» after «جرهم» is written «…», as in step 5."
+   ]
+  },
+  {
+   "id": 38,
+   "section": 1,
+   "name": "جويرية بنت الحارث",
+   "biography": "بن ابي ضرار المصطلقية ، ام المؤمنين ، لها احاديث ، انفرد عنها البخاري بحديثين ، ومسلم بحديثين ، روى عنها عبدالله بن السباق وجماعة ، توفيت سنة ٥٦ هـ .",
+   "pages": [
+    1302
+   ],
+   "corrections": [],
+   "notes": [
+    "The draft had «وجماعة» after the year, and «المشاهد» of the next entry."
+   ]
+  },
+  {
+   "id": 39,
+   "section": 1,
+   "name": "الحارث بن ربعى ( أبو قتادة )",
+   "biography": "الانصاري الخزرجي السلمي ، فارس رسول الله صلى الله عليه وسلم ، وهو مشهور بكنيته ، شهد احدا وما بعدها من المشاهد ، توفي بالمدينة سنة ٥٤ هـ وقيل : توفي بالكوفة في خلافة علي رضي الله عنه .",
+   "pages": [
+    1302
+   ],
+   "corrections": [],
+   "notes": [
+    "Zoomed: the bold «ربعى» ends in «ى» and «أبو» has hamza."
+   ]
+  },
+  {
+   "id": 40,
+   "section": 1,
+   "name": "الحارث بن عاصم الاشعري ( ابو مالك )",
+   "biography": "نسبة الى الاشعر قبيلة مشهورة من اليمن ، قدم مع الاشعريين على النبي صلى الله عليه وسلم ، ويعد في الشاميين ، توفي في خلافة عمر بن الخطاب بالطاعون ، وروي له عن النبي صلى الله عليه وسلم ٢٧ حديثا .",
+   "pages": [
+    1302
+   ],
+   "corrections": [],
+   "notes": [
+    "The bold «بنعاصم» is printed with no space and is written as two words. The OCR dropped the number ٢٧."
+   ]
+  },
+  {
+   "id": 41,
+   "section": 1,
+   "name": "الحارث بن عوف ( ابو واقد )",
+   "biography": "الليثي ، صحابي مشهور بكنيته ، وقد اختلف في اسمه واسم ابيه ، فقيل : عوف بن الحارث ، وقيل : الحارث . بن مالك ، شهد فتح مكة وكان معه لواء بني ضمرة وبني ليث وبني سعد بكر بن عبد مناة ، توفي بمكة سنة ٦٨ هـ ، وروي له عن رسول الله صلى الله عليه وسلم ٢٤ حديثا .",
+   "pages": [
+    1302,
+    1303
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "وبني سعد بكر",
+     "correction": "وبني سعد بن بكر",
+     "reason": "a word dropped: the clan is «سعد بن بكر»: Ibn Sa'd and Ibn Abd al-Barr say «كان يحمل لواء بني ليث وضمرة وسعد بن بكر يوم الفتح» (hadithtransmitters.hawramani.com, «ابو واقد الليثي»; tarajm.com/people/36235)"
+    }
+   ],
+   "notes": [
+    "The entry runs onto p. 1303 up to «حارثة بن وهب الخزاعي».",
+    "Zoomed: a full stop is printed in «الحارث . بن مالك», where the sense has none («وقيل : الحارث بن مالك»); kept as printed: a dot isn't a word, and the correction test is for words.",
+    "«وبني سعد بكر بن عبد مناة» reads as if «بن» was dropped («سعد بن بكر»), but that is a name with no source named here, so the print is kept.",
+    "Corrected from Ibn Sa'd and al-Isti'ab, the round having kept it for want of a source in the repo."
+   ]
+  },
+  {
+   "id": 42,
+   "section": 1,
+   "name": "حارثة بن وهب الخزاعي",
+   "biography": "اخو عبيد الله بن عمر بن الخطاب لامه ، صحابي ، روى عنه ابو اسحاق السبيعي ، ومعبد بن خالد الجهني ، له في كتب الحديث ٤ احاديث .",
+   "pages": [
+    1303
+   ],
+   "corrections": [],
+   "notes": [
+    "Zoomed: the count is printed «٤»."
+   ]
+  },
+  {
+   "id": 43,
+   "section": 1,
+   "name": "حدرد بن أبي حدرد ( أبو خراش )",
+   "biography": "الاسلمي ، ويقال : السليمي ، منسوب الى سليم ، صحابي ، روي له عن رسول الله صلى الله عليه وسلم حديث واحد رواه عنه عمران بن ابي انس .",
+   "pages": [
+    1303
+   ],
+   "corrections": [],
+   "notes": [
+    "Zoomed: the name prints «أبي» and «أبو» with hamza; «عمران بن ابي انس» is bare."
+   ]
+  },
+  {
+   "id": 44,
+   "section": 1,
+   "name": "حذيفة بن اليمان ( ابو عبد الله )",
+   "biography": "بن حسل بن جابر العبسي ، واليمان لقب حسل ، صحابي ، ومن الولاة الشجعان الفاتحين ، كان صاحب سر رسول الله صلى الله عليه وسلم في المنافقين لم يعلمهم احد غيره ، ولاه عمر على المدائن ، وتوفي بها سنة ٣٦ هـ ، له في كتب الحديث ٢٢٥ حديثا .",
+   "pages": [
+    1303
+   ],
+   "corrections": [],
+   "notes": [
+    "Zoomed: «ابو عبد الله» in the bold name is bare."
+   ]
+  },
+  {
+   "id": 45,
+   "section": 1,
+   "name": "الحسن البصري ( ابو سعيد )",
+   "biography": "وهو الحسن بن يسار البصري ، من كبار التابعين ، كان امام اهل البصرة وحبر الامة في زمنه ، واحد العلماء الفقهاء الفصحاء الشجعان النساك ، ولد في المدينة المنورة وشب في كنف علي بن ابي طالب رضي الله عنه ، سكن البصرة ، وفيها توفي سنة ١١٠ هـ .",
+   "pages": [
+    1303
+   ],
+   "corrections": [],
+   "notes": [
+    "The print sets «وهوالحسن» and «كبارالتابعين» without a space, and the brackets of «(ابو سعيد)» without spaces: written with the usual spacing.",
+    "Zoomed: between «البصرة» and «وفيها» the print has a small dot-like mark, read as the book's comma «،»."
+   ]
+  },
+  {
+   "id": 46,
+   "section": 1,
+   "name": "الحسن بن علي بن أبي طالب",
+   "biography": "الهاشمي القرشي ، ابو محمد ، ابن فاطمة الزهراء ، ولد في المدينة ونشأ في بيت النبوة ، كان عاقلا حليما محبا للخير ، فصيحا من أحسن الناس منطقا وبديهة ، بايعه أهل العراق بالخلافة بعد استشهاد أبيه ، وبعد ستة اشهر راى ان يحقن دماء المسلمين ، فاصطلح مع معاوية وتنازل له عن الخلافة على شروط ، فسمى الناس عام ٤١ هـ عام الجماعة ؛ لاجتماع كلمة المسلمين فيها على خليفة واحد ، وفي سنة ٥٠ هـ توفي الحسن بالمدينة ودفن بالبقيع ، وقد روي له عن جده رسول الله صلى الله عليه وسلم ١٣ حديثا .",
+   "pages": [
+    1303
+   ],
+   "corrections": [],
+   "notes": [
+    "Zoomed: «ونشأ», «أحسن», «أهل» and «أبيه» have hamza; «راى ان» is bare; a semicolon «؛» before «لاجتماع»."
+   ]
+  },
+  {
+   "id": 47,
+   "section": 1,
+   "name": "حصين بن وحوح",
+   "biography": "الانصاري المدني ، صحابي له حديث واحد ، رواه عنه سعيد الانصاري ، قال ابن الكلبي : استشهد بالقادسية وهو الذي روى قصة الصحابي طلحة بن البراء رضي الله عنه .",
+   "pages": [
+    1303
+   ],
+   "corrections": [],
+   "notes": []
+  },
+  {
+   "id": 48,
+   "section": 1,
+   "name": "حفصة بنت عمر",
+   "biography": "العدوية ، ام المؤمنين ، امها وام اخيها عبدالله زينب بنت مظعون ، وهي من المهاجرات ، وكانت قبل ان يتزوجها النبي صلى الله عليه وسلم عند خنيس بن حذافة السهمي وكان ممن شهد بدرا وتوفي بالمدينة ، فتزوجها النبي سنة اثنتين من الهجرة بعد عائشة ، توفيت سنة ٤١ هـ ، وروي لها عن رسول الله صلى عليه وسلم ٦٠ حديثا .",
+   "pages": [
+    1303,
+    1304
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "صلى عليه وسلم",
+     "correction": "صلى الله عليه وسلم",
+     "reason": "a word dropped: the salutation is «صلى الله عليه وسلم»"
+    }
+   ],
+   "notes": [
+    "«عبدالله» is printed as one word. Zoomed: «صلى عليه وسلم ٦٠ حديثا» on p. 1304."
+   ]
+  },
+  {
+   "id": 49,
+   "section": 1,
+   "name": "حكيم بن حزام ( ابو خالد )",
+   "biography": "بن خويلد بن أسد بن عبد العزى ، صحابي قرشي ، وهو ابن اخي خديجة بنت خويلد ام المؤمنين ، كان صديقا للنبي قبل البعثة وبعدها ، توفي بالمدينة سنة ٣٨ هـ ، وروي له عن رسول الله صلى الله علية وسلم ٤٠ حديثا .",
+   "pages": [
+    1304
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "صلى الله علية وسلم",
+     "correction": "صلى الله عليه وسلم",
+     "reason": "a dot: the salutation is «صلى الله عليه وسلم»; «علية» makes no sense here"
+    }
+   ],
+   "notes": [
+    "Zoomed: «ابو خالد» in the bold name is bare; «أسد» has hamza; «ام المؤمنين» is bare."
+   ]
+  },
+  {
+   "id": 50,
+   "section": 1,
+   "name": "حميد بن عبد الرحمن",
+   "biography": "بن عوف الزهري المدني ، ثقة ، من كبار التابعين ، روى عن امه ام كلثوم بنت عقبة وخاله عثمان وغيرهم ، وروى عنه ابنه عبد الرحمن وابن اخيه سعد والزهري ، توفي سنة ١٠٥ هـ .",
+   "pages": [
+    1304
+   ],
+   "corrections": [],
+   "notes": []
+  },
+  {
+   "id": 51,
+   "section": 1,
+   "name": "حنظلة بن الربيع ( الكاتب ) ( ابو ربعي )",
+   "biography": "بن صيف التميمي ، صحابي ، يقال له « حنظلة الكاتب » ، لانه كان من كتاب النبي صلى الله عليه وسلم ، وهو ابن اخي اكثم بن صيفي ، شهد القادسية ونزل الكوفة ، وتوفي في خلافة معاوية نحو ٤٥ هـ .",
+   "pages": [
+    1304
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "بن صيف التميمي",
+     "correction": "بن صيفي التميمي",
+     "reason": "a letter dropped: the same entry makes him the nephew of «اكثم بن صيفي», so his grandfather is «صيفي»"
+    }
+   ],
+   "notes": [
+    "Zoomed: «بن صيف» is printed without the final «ي»."
+   ]
+  },
+  {
+   "id": 52,
+   "section": 1,
+   "name": "حيان بن حصن ( ابو التياح )",
+   "biography": "الاسدي ، الكوفي ، من اوساط التابعين ، روى عن عمر وعلي ، وروى عنه ابناه منصور وجرير والشعبي ، ذكره ابن حبان في الثقات .",
+   "pages": [
+    1304
+   ],
+   "corrections": [
+    {
+     "part": "name",
+     "printed": "حيان بن حصن ( ابو التياح )",
+     "correction": "حيان بن حصين ( ابو الهياج )",
+     "reason": "the hadith he narrates (book 18, Muslim's «ألا أبعثك على ما بعثني عليه رسول الله») names him «أبي الهياج حيان بن حصين»: muslim 2243-2244 and nasai 2033 (hadith-api's numbering), and al-Fahl's edition of Riyad, p. 471; the hadith's text in content/hadith/18.json is corrected to «الهياج» on the same source"
+    }
+   ],
+   "notes": [
+    "Zoomed: the bold name prints «حصن» and «ابو التياح» (bare alif). The correction changes two letters of the kunya, more than a typesetting slip, but the print's hadith has the same «التياح» and was corrected under rule 8 from the source; the owner may want to confirm."
+   ]
+  },
+  {
+   "id": 53,
+   "section": 1,
+   "name": "خالد بن عمير العدوي",
+   "biography": "البصري ، تابعي ، روّى عن عتبة بن غزوان ، وروى عنه حميد بن هلال وغيره ، ذكره ابن حبان في الثقات .",
+   "pages": [
+    1304
+   ],
+   "corrections": [],
+   "notes": [
+    "Zoomed: the first «روّى» has a shadda-like mark over its «و», written as printed; it is likely a stray mark."
+   ]
+  },
+  {
+   "id": 54,
+   "section": 1,
+   "name": "خالد بن زيد ( أبو ايوب )",
+   "biography": "بن كليب بن ثعلبة الانصاري من بني النجار ، صحابي ، شهد العقبة وبدرا وسائر المشاهد ، وكان صابرا تقيا محبا للغزو والجهاد ، عاش الى ايام بني امية ، وغزا مع جيش يزيد بن معاوية القسطنطينية ، سنة ٥٢ هـ ، روي له عن رسول الله صلى الله عليه وسلم ١٥٥ حديثا .",
+   "pages": [
+    1304
+   ],
+   "corrections": [],
+   "notes": [
+    "Zoomed: «أبو» in the bold name has hamza, «ايوب» is bare. The print sets «العقبةوبدرا» without a space: written apart.",
+    "«القسطنطينية ، سنة ٥٢ هـ» has no verb for the year (his death), as printed."
+   ]
+  },
+  {
+   "id": 55,
+   "section": 1,
+   "name": "خالد بن الوليد",
+   "biography": "بن المغيرة المخزومي القرشي ، سيف الله ، الصحابي والفاتح الكبير ، اسلم قبل فتح مكة ، فسربه رسول الله صلى الله عليه وسلم وولاه الخيل ، ولما ولي ابو بكر وجهه لقتال المرتدين ، ثم سيره الى العراق ثم الى الشام ، وهو قائد معركة اليرموك ، وكان مظفراً خطيبا فصيحا ، توفي بحمص وقيل بالمدينة سنة ٢١ هـ وله في كتب الحديث ١٨ حديثا .",
+   "pages": [
+    1304,
+    1305
+   ],
+   "corrections": [],
+   "notes": [
+    "«فسربه» («فسر به») is printed as one word, written as printed. «مظفراً» is printed with tanwin. A small mark after the final full stop (p. 1305) is left out."
+   ]
+  },
+  {
+   "id": 56,
+   "section": 1,
+   "name": "خباب بن الارت",
+   "biography": "بن جندلة بن سعد التميمي ( أبو يحيى ) صحابي من السابقين ، وهو اول من أظهر اسلامه بمكة ، وقد استضعفه المشركون فعذبوه ليرجع عن دينه ، فصبر الى أن كانت الهجرة فهاجر ، وشهد المشاهد كلها ، ونزل الكوفة ومت فيها سنة ٣٧ هـ ، روي له ٣٢ حديثا .",
+   "pages": [
+    1305
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "ومت فيها",
+     "correction": "ومات فيها",
+     "reason": "a letter dropped: «ومت» makes no sense here; «ومات فيها» («and died there»)"
+    }
+   ],
+   "notes": [
+    "Zoomed: «أبو يحيى» and «أظهر» have hamza, «اول» is bare; «ومت» is printed without the alif."
+   ]
+  },
+  {
+   "id": 57,
+   "section": 1,
+   "name": "خريم بن فاتك ( ابو يحيى )",
+   "biography": "بن الاخرم بن شداد بن عمرو بن فاتك ، صحابي شهد الحديبية ، مات بالرقة في خلافة معاوية ، روي له عن رسول الله صلى الله عليه وسلم ١٠ احاديث ، وخرج حديثه اصحاب السنن الاربع .",
+   "pages": [
+    1305
+   ],
+   "corrections": [],
+   "notes": [
+    "Zoomed: «ابو يحيى», «احاديث» and «اصحاب» are bare."
+   ]
+  },
+  {
+   "id": 58,
+   "section": 1,
+   "name": "خولة بنت عامر الانصارية",
+   "biography": "وهي ام محمد ، امرأة حمزة بن عبد المطلب ، قتل عنها حمزة يوم أحد فخلف عليها النعمان بن عجلان الانصاري الذرقي ، روي لها عن رسول الله صلى الله عليه وسلم ٨ احاديث .",
+   "pages": [
+    1305
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "الذرقي",
+     "correction": "الزرقي",
+     "reason": "a dot slipped (ذ for ز): her second husband is «النعمان بن العجلان الأنصاري الزرقي» in al-Isti'ab and Usd al-Ghaba («قتل عنها حمزة يوم أحد فخلف عليها النعمان بن العجلان الأنصاري الزرقي», hadithtransmitters.hawramani.com, «خولة بنت قيس الانصارية»), of the Banu Zurayq"
+    }
+   ],
+   "notes": [
+    "The OCR ran this entry into the end of «خريم بن فاتك»: split.",
+    "«الذرقي» is printed with «ذ»; the nisba is likely «الزرقي» (Banu Zurayq), but with no source at hand naming this man it is kept as printed.",
+    "The print's «الله» in «رسول الله» has a faint second lam («اله» on the scan): read as «الله».",
+    "Corrected from al-Isti'ab, the round having kept it for want of a source in the repo."
+   ]
+  },
+  {
+   "id": 59,
+   "section": 1,
+   "name": "خولة بنت حكيم",
+   "biography": "بن أمية السلمية ، زوج عثمان بن مظعون ، ويقال لها ام شريك ، ويقال : هي التي وهبت نفسها للنبي صلى الله عليه وسلم ، روى لها عن رسول الله ١٥ حديثا ، وانفرد بالرواية عنها مسلم فروى عنها حديثا واحدا .",
+   "pages": [
+    1305
+   ],
+   "corrections": [],
+   "notes": []
+  },
+  {
+   "id": 60,
+   "section": 1,
+   "name": "خويلد بن عمرو الخزاعي ( ابو شريح )",
+   "biography": "اختلفوا في اسمه ، فقيل : خويلد بن عمرو ، وقيل : عمرو بن خويلد ، وقيل كعب بن عمرو ، وقيل : هانىء بن عمرو ، اسلم قبل فتح مكة ، وكان يحمل احد الوية بني كعب بن خزاعة يوم الفتح ، وكان من عقلاء الرجال ، توفي بالمدينة سنة ٦٨ هـ .",
+   "pages": [
+    1305
+   ],
+   "corrections": [],
+   "notes": [
+    "The bold name has no colon after it: the biography starts at «اختلفوا».",
+    "The final full stop is smudged on the scan."
+   ]
+  },
+  {
+   "id": 61,
+   "section": 1,
+   "name": "رافع بن المعلى ( ابو سعيد )",
+   "biography": "الانصاري الزرقي ، وقيل في اسمه « سعد بن عمارة ، وقيل : عمارة بن سعيد ، وقيل : عامر بن مسعود ، صحابي معدود في اهل المجاز ، روي له حديثان وروى عنه عبد الله بن مرة ومكحول .",
+   "pages": [
+    1305
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "اهل المجاز",
+     "correction": "اهل الحجاز",
+     "reason": "a letter: «اهل المجاز» makes no sense; the next entries use the same phrase, «صحابي يعد في أهل الحجاز» (ربيعة بن كعب, p. 1306)"
+    }
+   ],
+   "notes": [
+    "The « before «سعد بن عمارة» is never closed in the print.",
+    "Zoomed: «اهل المجاز» is printed with «م»."
+   ]
+  },
+  {
+   "id": 62,
+   "section": 1,
+   "name": "ربعي بن حراش",
+   "biography": "العبسي ، ابو مريم الكوفي ، تابعي جليل ، قال الذهبي : قانت لله لم يكذب قط ، وقال العجلي : من خيار الناس لم يكذب كذبة قط . توفي سنة ١٠٠ هـ .",
+   "pages": [
+    1305,
+    1306
+   ],
+   "corrections": [],
+   "notes": [
+    "A stray slanted stroke after «الكوفي ،» on the scan is left out."
+   ]
+  },
+  {
+   "id": 63,
+   "section": 1,
+   "name": "ربيعة بن كعب الاسلمي ( أبو فراس )",
+   "biography": "صحابي يعد في أهل الحجاز ، وهو الذي سأل النبي صلى الله عليه وسلم ان يرافقه في الجنة ، فقال له : « أعني على نفسك بكثرة السجود » وكان من اهل الصفة ويلازم النبي في السفر والحضر ، توفي بالمدينة سنة ٦٣ هـ .",
+   "pages": [
+    1306
+   ],
+   "corrections": [],
+   "notes": [
+    "The print spaces «الذ يسأل»: written «الذي سأل». Zoomed: «أهل الحجاز» has hamza, «اهل الصفة» and «ان يرافقه» are bare."
+   ]
+  },
+  {
+   "id": 64,
+   "section": 1,
+   "name": "ربيعة بن يزيد",
+   "biography": "الايادي ، ابو شعيب الدمشقي القصير ، أحد الاعلام ، روى عن واثلة وعبد الله الديلمي وجبير بن نفير ، وارسل عن عبد الله بن عمر والنعمان ابن بشير ، قال ابن يونس قتل سنة ١٢٣ هـ .",
+   "pages": [
+    1306
+   ],
+   "corrections": [],
+   "notes": [
+    "Zoomed: «أحد الاعلام» has hamza."
+   ]
+  },
+  {
+   "id": 65,
+   "section": 1,
+   "name": "رفاعة التيمي ( أبو رمثة )",
+   "biography": "من تيم بن عبد مناة بن اد وهم تيم الرباب ، صحابي ، قال ابن سعد : مات بافريقية ، خرج له ابو داود والترمذي والنسائي .",
+   "pages": [
+    1306
+   ],
+   "corrections": [],
+   "notes": [
+    "The draft had «مناة» before the name; the bold name is «رفاعة التيمي ( أبو رمثة )». The print runs «ادوهم» together («بن أد ، وهم تيم الرباب»): written apart."
+   ]
+  },
+  {
+   "id": 66,
+   "section": 1,
+   "name": "رفاعة بن رافع الزرقي",
+   "biography": "منسوب الى بني زريق من الانصار ، صحابي ابن صحابي ، شهد مع رسول الله صلى الله عليه وسلم العقبة وبدرا واحدا والخندق وبيعة الرضوان ، والمشاهد كلها ، توفي في خلافة معاوية ، وروي له ٢٤ حديثا .",
+   "pages": [
+    1306
+   ],
+   "corrections": [],
+   "notes": [
+    "The print spaces «الانص ار»: written «الانصار»."
+   ]
+  },
+  {
+   "id": 67,
+   "section": 1,
+   "name": "رملة بنت ابي سفيان ( ام حبيبة )",
+   "biography": "القرشية الاموية ، من السابقات الى الاسلام ، هاجرت مع زوجها عبيد الله بن جحش الى الحبشة ، فتوفي عنها بعد ان تنصر ، فثبتت هي على الاسلام فتزوجها رسول الله صلى الله عليه وسلم وهي هناك ، وقد زوجه اياها النجاشي واصدقها عن رسول الله صلى الله عليه وسلم اربعمائة درهم ، ثم جهزها وارسلها الى المدينة سنة سبع من الهجرة . توفيت سنة ٤٢ هـ ، وروي لها ٦٥ حديثا .",
+   "pages": [
+    1306
+   ],
+   "corrections": [],
+   "notes": [
+    "The print spaces «ورو يلها»: written «وروي لها». The draft had «وهي» moved to the end; it stands before «هناك» on the scan."
+   ]
+  },
+  {
+   "id": 68,
+   "section": 1,
+   "name": "الزبير بن عدي",
+   "biography": "ابو عدي ، الكوفي ، قاضي الريّ ، تابعي روى عن انس والمعرور بن سويد وابي وائل ، وروى عنه اسماعيل بن ابي خالد وابو إسحاق السبيعي والثوري ، وثقه احمد وابن معين والعجلي ، قال البخاري : مات بالري سنة ١٣١ هـ .",
+   "pages": [
+    1306
+   ],
+   "corrections": [],
+   "notes": [
+    "The bold name is spaced «الزبير بن عد ي»: written «عدي». Zoomed: the first «الريّ» has a shadda, the second «بالري» none; «إسحاق» has hamza under the alif, «ابو», «ابي» and «احمد» are bare. The year «١٣١» is on its own line, which the draft lost."
+   ]
+  },
+  {
+   "id": 69,
+   "section": 1,
+   "name": "الزبير بن العوام",
+   "biography": "بن خويلد الأسدي القرشي ، ابو عبد الله ، الصحابي الشجاع ، أحد العشرة المبشرين بالجنة ، واول من سل سيفه في الاسلام ، وهو ابن عمة النبي صلى الله عليه وسلم ، شهد بدراً واحداً وغيرهما ، وكان على أحد الكراديس في اليرموك ، قتله ابن جرموز غيلة يوم الجمل سنة ٣٦ هـ وله في كتب الحديث ٣٨ حديثاً .",
+   "pages": [
+    1306,
+    1307
+   ],
+   "corrections": [],
+   "notes": [
+    "Runs onto p. 1307 («الكراديس في اليرموك … ٣٨ حديثاً .»). Zoomed: the alif of the bold «العوام» is set as a stray glyph like «۴»: read «العوام». The print spaces «اليرمو ك»: written «اليرموك»."
+   ]
+  },
+  {
+   "id": 70,
+   "section": 1,
+   "name": "زر بن حبيش",
+   "biography": "تابعي ، ادرك الجاهلية ، سمع عمر وعليا رضي الله عنهما ، عاش مائة وعشرين سنة توفي سنة ٨٢ هـ .",
+   "pages": [
+    1307
+   ],
+   "corrections": [],
+   "notes": [
+    "The bold name is printed «زربن حبيش» run together: written apart. The draft ran this entry and the next into one; split at the bold name «زياد بن علاقة»."
+   ]
+  },
+  {
+   "id": 71,
+   "section": 1,
+   "name": "زياد بن علاقة",
+   "biography": "الثعلبي ، ابو مالك الكوفي ، تابعي روى عن عمه قطبة بن مالك وجرير البجلي ، واسامة بن شريك ، وروى عنه الاعمش ومسعر وشعبة وغيرهم ، وثقه ابن معين والنسائي وقل أبو حاتم : صدوق . توفي سنة ١٣٥ هـ .",
+   "pages": [
+    1307
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "وقل أبو حاتم",
+     "correction": "وقال أبو حاتم",
+     "reason": "a letter dropped: «وقل» makes no sense before the quoted verdict; «وقال», as in «قال ابن سعد» and «قال البخاري» on the same pages"
+    }
+   ],
+   "notes": [
+    "Zoomed: «وقل أبو حاتم» is printed so, with hamza on «أبو»."
+   ]
+  },
+  {
+   "id": 72,
+   "section": 1,
+   "name": "زيد بن أرقم",
+   "biography": "الخزرجي الانصاري ، صحابي ، غزا مع رسول الله صلى الله عليه وسلم سبع عشرة غزوة ، وشهد صفين مع علي رضي الله عنه ، ومات بالكوفة سنة ٦٨ هـ ، وله في كتب الحديث ٧٠ حديثا .",
+   "pages": [
+    1307
+   ],
+   "corrections": [],
+   "notes": []
+  },
+  {
+   "id": 73,
+   "section": 1,
+   "name": "زيد بن ثابت",
+   "biography": "بن الضحاك الانصاري الخزرجي ، ابو خارجة ، صحابي ، كان كاتب الوحي لرسول الله صلى الله عليه وسلم ، ولد في المدينة ، ونشأ بمكة ، وهاجر مع النبي الى المدينة وعمره ١١ سنة ، وكان عالما وفقيها في الدين ، وهو ممن حفظ القرآن وعرضه على زيد سنة ٤٥ هـ وله في كتب الحديث ٩٢ حديثا .",
+   "pages": [
+    1307
+   ],
+   "corrections": [],
+   "notes": [
+    "«وعرضه على زيد سنة ٤٥ هـ» is printed so: it reads as if words were dropped (on whom he recited the Quran, and «توفي» before the year), but no one slip-sized fix fits, so it is kept as printed."
+   ]
+  },
+  {
+   "id": 74,
+   "section": 1,
+   "name": "زيد بن سهل ( ابو طلحة )",
+   "biography": "بن الاسود بن حرام بن عمرو النجاري المدني ، صحابي شهد بدراً والمشاهد كلها ، وهم عم أنس بن مالك رضي الله عنه ، قال عنه انس : قتل ابو طلحة يوم حنين عشرين رجلا ، وابلى يوم أحد بلاء عظيماً وشلت يده التي وقى بها رسول الله صلى الله وسلم . وقال : عاش ابو طلحة بعد رسول الله ٤٠ سنة لم يفطر فيها الا يوم أضحى او فطر ، وكان في أيام النبي لا يصوم لاشتغاله بالغزو ، روي له في كتب الحديث ٩٢ حديثا .",
+   "pages": [
+    1307
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "وهم عم",
+     "correction": "وهو عم",
+     "reason": "one letter: «وهم» (they) makes no sense of one man; «وهو», as the entries write («وهو ابن عمة النبي» in al-Zubayr's)"
+    },
+    {
+     "part": "biography",
+     "printed": "صلى الله وسلم",
+     "correction": "صلى الله عليه وسلم",
+     "reason": "a word dropped: the salutation is «صلى الله عليه وسلم»"
+    }
+   ],
+   "notes": [
+    "Zoomed: «أنس» after «عم», «أحد», «أضحى» and «أيام» have hamza; «انس :», «ابو طلحة», «وابلى» and «او» are bare. The colon after the second «وقال» is faintly printed."
+   ]
+  },
+  {
+   "id": 75,
+   "section": 1,
+   "name": "زيد بن خالد الجهني",
+   "biography": "المدني ، صحابي ، شهد الحديبية ، وكان معه لواء جهينة يوم الفتح توفي بالمدينة سنة ٧٨ هـ ، وروي له عن رسول الله صلى الله عليه وسلم ٨١ حديثا .",
+   "pages": [
+    1307
+   ],
+   "corrections": [],
+   "notes": []
+  },
+  {
+   "id": 76,
+   "section": 1,
+   "name": "زينب بنت جحش",
+   "biography": "بن رئاب الاسدية ، من اسد خزيمة ، ام المؤمنين ، كانت زوجة زيد بن حارثة واسمها « برة » وطلقها « زيد » فتزوجها النبي وسماها « زينب » توفيت سنة ٢٠ هـ وروت عن النبي صلى الله عليه وسلم ١١ حديثا .",
+   "pages": [
+    1307
+   ],
+   "corrections": [],
+   "notes": []
+  },
+  {
+   "id": 77,
+   "section": 1,
+   "name": "زينب بنت ابي سلمة",
+   "biography": "المخزومية ، صحابية ، لها في صحيح البخاري حديثان ، وفي صحيح مسلم حديث واحد ، روى عنها ابنها ابو عبيدة بن عبدالله وعلي بن الحسين ، توفيت سنة ٧٣ هـ .",
+   "pages": [
+    1308
+   ],
+   "corrections": [],
+   "notes": []
+  },
+  {
+   "id": 78,
+   "section": 1,
+   "name": "زينب بنت عبد الله الثقفية",
+   "biography": "امراة عبد الله بن مسعود الهذلي ، صحابية روي لها ٨ أحاديث اتفق البخاري ومسلم على حديث منها ، وانفرد كل منهما بحديث ، روى عنها ابنها أبو عبيدة وبسر بن سعيد .",
+   "pages": [
+    1308
+   ],
+   "corrections": [],
+   "notes": []
+  },
+  {
+   "id": 79,
+   "section": 1,
+   "name": "السائب بن يزيد",
+   "biography": "بن سعيد بن ثمامة الكندي ، وقال الزهري : من الازد ، عداده في كنانة ، ويعرف بابن اخت نمر الكندي ، صحابي له أحاديث .",
+   "pages": [
+    1308
+   ],
+   "corrections": [],
+   "notes": []
+  },
+  {
+   "id": 80,
+   "section": 1,
+   "name": "سالم بن عبد الله بن عمر",
+   "biography": "القرشي العدوي ، ابو عمر ، المدني التابعي ، الامام الفقيه ، والزاهد العابد ، اجمعوا على امامته وجلالته وزهادته وعلو مرتبته ، وهو احد الفقهاء السبعة فيما عدهم عبدالله بن المبارك ، توفي بالمدينة سنة ١٠٦ هـ .",
+   "pages": [
+    1308
+   ],
+   "corrections": [],
+   "notes": [
+    "Zoomed: «اجمعوا» and «احد» are bare."
+   ]
+  },
+  {
+   "id": 81,
+   "section": 1,
+   "name": "سبرة بن معبد الجهني",
+   "biography": "ابو ثرية ، صحابي ، شهد الخندق وما بعدها ، روي له عن رسول الله صلى الله عليه وسلم ١٩ حديثا ، وانفرد له مسلم بحديث المتعة ، ورواه عنه ابنه الربيع ، توفي سبرة في آخر خلافة معاوية .",
+   "pages": [
+    1308
+   ],
+   "corrections": [],
+   "notes": [
+    "«عليه» is faintly printed (its «ل» barely shows): read by the sense."
+   ]
+  },
+  {
+   "id": 82,
+   "section": 1,
+   "name": "سعد بن ابي وقاص",
+   "biography": "مالك بن اهيب بن عبد مناف بن زهرة بن كلاب بن مرة بن كعب بن لؤي القرشي الزهري ، ابو اسحاق ، الصحابي الامير ، فاتح العراق ومدائن كسرى ، واحد الستة الذين عينهم عمر للخلافة بعده ، اسلم سعد قديما وكان من المهاجرين الاولين ، شهد بدرا وما بعدها ، وكان يقال له : فارس الاسلام وكان يحرس النبي صلى الله عليه وسلم في مغازيه ، دعا له النبي صلى الله عليه وسام فقال : « اللهم سدد رميته واجب دعوته » روي له عن النبي صلى الله عليه وسلم ٢٧٠ حديثا ، توفي في قصره بلعقيق وحمل الى المدينة ودفن فيها سنة ٥٥ هـ .",
+   "pages": [
+    1308
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "عليه وسام فقال",
+     "correction": "عليه وسلم فقال",
+     "reason": "one letter: the salutation is «صلى الله عليه وسلم»"
+    },
+    {
+     "part": "biography",
+     "printed": "بلعقيق",
+     "correction": "بالعقيق",
+     "reason": "a letter dropped: the place is «العقيق», after «ب» as in «بالمدينة»"
+    }
+   ],
+   "notes": [
+    "The draft's genealogy was out of order; it is as on the scan. Zoomed: «وسام» and «بلعقيق» are printed so. The print runs «الىالمدينة» together: written apart."
+   ]
+  },
+  {
+   "id": 83,
+   "section": 1,
+   "name": "سعد بن مالك بن سنان الخدري ( ابو سعيد )",
+   "biography": "نسبته الى خدرة بطن من الخزرج ، ردّ يوم أحد لصغره ، ومات ابوه فيها شهيدا ، وغزا بعدها مع رسول الله صلى الله عليه وسلم اثنتي عشرة غزوة ، وكان من فقهاء الصحابة وعلمائهم وفضلائهم ، توفي بالمدينة سنة ٦٤ هـ ، روي له في كتب الحديث ١١٧٠ حديثا .",
+   "pages": [
+    1308
+   ],
+   "corrections": [],
+   "notes": [
+    "Zoomed: «ردّ» has a shadda; the mark after «الحديث» is the «ث»'s dots, not a comma. Nothing of it runs onto p. 1309, which opens with «سعيد بن الحارث»."
+   ]
+  },
+  {
+   "id": 84,
+   "section": 1,
+   "name": "سعيد بن الحارث",
+   "biography": "بن ابي سعيد بن المعلى الانصاري ، قاضي المدينة ، تابعي روى عن ابي هريرة وابي سعيد وجابر ، وروى عنه عمرو بن الحارث وفليح بن سليمان . قال عنه ابن معين مشهور .",
+   "pages": [
+    1309
+   ],
+   "corrections": [],
+   "notes": [
+    "«تابعي» at the end of the first line: the ع is broken in the print (zoomed: «تابـ ي» with a stub of the letter), read as «تابعي»."
+   ]
+  },
+  {
+   "id": 85,
+   "section": 1,
+   "name": "سعيد بن زيد",
+   "biography": "بن عمرو بن نفيل ، القرشي ، العدوي ، أبو الاعور ، أحد العشرة المبشرين بالجنة ، وهو ابن عم عمر بن الخطاب وتزوج اخته فاطمة ، وقد اسلمت فاطمة بنت الخطاب مع زوجها زيد قبل عمر ، وكان اسلامها سبب اسلامه ، وكان سعيد من المهاجرين الاولين ، وشهد المشاهد كلها بعد بدر ، وشهد اليرموك وحصار دمشق ، توفي سنة ٥٠ هـ ، روي له ٤٨ حديثا .",
+   "pages": [
+    1309
+   ],
+   "corrections": [],
+   "notes": [
+    "«أحد» is split over the line break in the print («أحـ» at the end of one line, its tail at the start of the next); zoomed: «أبو» and «أحد» have the hamza.",
+    "«مع زوجها زيد»: her husband is Sa'id, the subject of the entry, so «زيد» looks wrong, but replacing it with «سعيد» is more than a typesetting slip: kept as printed."
+   ]
+  },
+  {
+   "id": 86,
+   "section": 1,
+   "name": "سعيد بن عبد العزيز",
+   "biography": "بن ابي يحيى التنوخي ، ابو محمد الدمشقي الفقيه ، وثقه ابن معين وابو حاتم والنسائي ، وقال الحاكم : هو لاهل الشام كمالك لاهل المدينة ، قال ابن سعد : توفى سنة ١٦٧ هـ .",
+   "pages": [
+    1309
+   ],
+   "corrections": [],
+   "notes": [
+    "The draft had split this entry in two at «المدينة ، قال ابن سعد» (taken as a name) and put its lines out of order; rejoined as printed.",
+    "«توفى» is printed with an undotted final ى (zoomed)."
+   ]
+  },
+  {
+   "id": 87,
+   "section": 1,
+   "name": "سعيد المقبري",
+   "biography": "بن ابي سعيد كيسان ، وكنيته أبو سعيد ، مدني ثقة ، من كبار التابعين ، وروايته عن عائشة وام سلمة مرسلة ، روى عنه اصحاب كتب الحديث الستة .",
+   "pages": [
+    1309
+   ],
+   "corrections": [],
+   "notes": []
+  },
+  {
+   "id": 88,
+   "section": 1,
+   "name": "سفيان بن عبد الله",
+   "biography": "بن ابي ربيعة بن الحارث بن مالك بن حطيط بن جشم الثقفي ، الطائفي ، له صحبة ورواية ، وكان عاملا لعمر بن الخطاب رضي الله عنه على الطائف .",
+   "pages": [
+    1309
+   ],
+   "corrections": [],
+   "notes": [
+    "A small stroke under the ث of «الحارث» (zoomed) looks like a speck rather than a kasra; the book prints no other marks here, so it is left out.",
+    "«على الطائف», the end of this entry, had been taken by the draft into the next entry's name."
+   ]
+  },
+  {
+   "id": 89,
+   "section": 1,
+   "name": "سلمان بن عامر",
+   "biography": "بن اوس الضبي البصري ، صحابي له أحاديث ، انفرد له البخاري بحديث ، وروى عنه محمد بن سيرين وام الهذيل ، روي له عن النبي صلى الله عليه وسلم ١٣ حديثا .",
+   "pages": [
+    1309
+   ],
+   "corrections": [],
+   "notes": [
+    "The number «١٣» was missing from the draft; read on the scan."
+   ]
+  },
+  {
+   "id": 90,
+   "section": 1,
+   "name": "سلمان الفارسي",
+   "biography": "صحابي اسلم قديما ، أصله من مجوس أصبهان ، عاش عمراً طويلا ، واول مشاهده الخندق ، وهو الذي اشار على رسول الله صلى الله عليه وسلم بحفره ، ولم يتخلف بعدها عن اي مشهد ، وكان من فضلاء الصحابة وزهادهم وعلمائهم ، سكن العراق وكان يعمل الخوص بيده فيأكل مته ، توفي بالمدائن وكان أميرا عليها ٣٦ هـ ، وله في كتب الحديث ٦٠ حديثا .",
+   "pages": [
+    1309
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "فيأكل مته",
+     "correction": "فيأكل منه",
+     "reason": "a dot: «مته» has two dots where «منه» (he ate from it, the palm-leaf work) has one"
+    }
+   ],
+   "notes": [
+    "The print spaces «وهو الذي» as «وه والذي» (the letters in order, the space one letter early): written «وهو الذي».",
+    "«مشهد ،» is printed with a gap inside the word («مشهـ د،»).",
+    "«توفي بالمدائن وكان أميرا عليها ٣٦ هـ» has no «سنة» in the print: kept.",
+    "Zoomed on «مته»: two dots side by side over the tooth."
+   ]
+  },
+  {
+   "id": 91,
+   "section": 1,
+   "name": "سلمة بن الاكوع",
+   "biography": "وهو سلمة بن عمرو بن الاكوع بن سنان الاسلمي ، وينسب الى جده ، ابو مسلم ، شهد بيعة الرضوان بالحديبية ، وكان شجاعا راميا ، محسنا خيرا فاضلا ، غزا مع رسول الله صلى الله عليه وسلم سبع غزوات وكان يسبق الفرس عدوا ، توفي بالمدينة سنة ٧٤ هـ ، وله في كتب الحديث ٧٧ حديثا .",
+   "pages": [
+    1309,
+    1310
+   ],
+   "corrections": [],
+   "notes": [
+    "The print spaces «ابو مسلم» as «اب ومسلم» (the letters in order, the space one letter early): written «ابو مسلم».",
+    "A small mark over the alif of «الاكوع» in the biography (zoomed) is a speck, not a hamza.",
+    "The entry ends at the top of p. 1310 («الفرس عدوا … ٧٧ حديثا .»)."
+   ]
+  },
+  {
+   "id": 92,
+   "section": 1,
+   "name": "سليم بن اسود ( ابو الشعثاء )",
+   "biography": "بن حنظلة المحاربي ، الكوفي ، روى عن عمر وابن مسعود وحديفة وابي ذر ، وروى عنه اشعث وابراهيم النخعي ، وثقة ابن معين والعجلي والنسائي ، توفي سنة ٨٢ هـ .",
+   "pages": [
+    1310
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "وحديفة",
+     "correction": "وحذيفة",
+     "reason": "a dot dropped: the Companion is «حذيفة», as the book's own entry «حذيفة بن اليمان ( ابو عبد الله )» names him"
+    },
+    {
+     "part": "biography",
+     "printed": "وثقة ابن معين",
+     "correction": "وثقه ابن معين",
+     "reason": "the dots of ة on the verb's pronoun: «وثقه ابن معين» (Ibn Ma'in deemed him reliable), as the other entries write it"
+    }
+   ],
+   "notes": [
+    "Zoomed on «وحديفة»: no dot over the د. Zoomed on «وثقة»: two dots over the final letter.",
+    "The draft's trailing «رضي» belonged to the next entry («مع علي رضي الله عنه»)."
+   ]
+  },
+  {
+   "id": 93,
+   "section": 1,
+   "name": "سليمان بن صرد",
+   "biography": "بن الجون بن أبي الجون عبد العزى بن منقذ ، السلولي الخزاعي ، ابو مطرف ، صحابي من الزعماء القادة ، شهد الجمل وصفين مع علي رضي الله عنه ، سكن الكوفة ، ثم كان ممن كاتب الحسين بن علي وتخلف عنه ، وخرج بعد ذلك مطالبا بدمه ، فترأس « التوابين » وكانت عدتهم نحو خمسة آلاف ، وعرفوا بالتوابين لقعودهم عن نصرة الحسين حين دعاهم وقيامهم بطلب ثأره بعد مقتله ، ونشبت معارك بين سليمان وعبيد الله بن زياد ، فقتل سليمان بعين الوردة سنة ٦٥ هـ ، وروي له عن النبي صلى الله عليه وسلم ١٥ حديثا .",
+   "pages": [
+    1310
+   ],
+   "corrections": [],
+   "notes": [
+    "The bold «بن» of the name has a small mark over it (zoomed), like a damma: a speck, left out.",
+    "The print runs «ذلك» and «مطالبا» together («ذلكمطالبا»): written as two words.",
+    "Zoomed: «أبي الجون», «فترأس» and «ثأره» have the hamza."
+   ]
+  },
+  {
+   "id": 94,
+   "section": 1,
+   "name": "سمرة بن جندب ( ابو سعيد )",
+   "biography": "الغزاري ، الصحابي ، توفي أبوه وهو صغير فقدمت به امه الى المدينة فتزوجها انصاري وكان في حجره حتى كبر ، فقيل اجازه النبي صلى الله عليه وسلم يوم احد ، سكن البصرة وكان الحسن البصري وابن سيرين وفضلاء البصرة يثنون عليه ، توفي بالبصرة سنة ٥٩ هـ ، وروي له عن رسول الله صلى الله عليه وسلم ١٠٠ حديث .",
+   "pages": [
+    1310
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "الغزاري",
+     "correction": "الفزاري",
+     "reason": "a dot slipped (غ for ف): he is «سمرة بن جندب الفزاري» in Ibn Hajar's Taqrib (1/416) and Tahdhib (shamela.ws/narrator/2651; sunnah.com/narrator/3642)"
+    }
+   ],
+   "notes": [
+    "«الغزاري» is printed with the dot of غ (zoomed). Samura is usually called «الفزاري», a one-dot slip, but no source in the book or the collections in hand names his nisba, so the print is kept (rule for names).",
+    "«فقيل اجازه» is as printed (zoomed: two dots over the ق and two under the ي).",
+    "The number «١٠٠» was missing from the draft; read on the scan.",
+    "Corrected from Ibn Hajar's Taqrib, the round having kept it for want of a source in the repo."
+   ]
+  },
+  {
+   "id": 95,
+   "section": 1,
+   "name": "سهل بن ابي حثمة",
+   "biography": "عبد الله بن ساعدة ، ابو يحيى ، وقيل : ابو محمد ، الانصاري الخزرجي ، وهو مدني ، توفي النبي صلى الله عليه وسلم وهو ابن ثمان سنين ، وقد حفظ عن رسول الله صلى الله عليه وسلم احاديث ، روي له في كتب الحديث ٢٥ حديثا .",
+   "pages": [
+    1310
+   ],
+   "corrections": [],
+   "notes": []
+  },
+  {
+   "id": 96,
+   "section": 1,
+   "name": "سهل بن حنيف",
+   "biography": "بن وهب الانصاري ، ابو سعد ، صحابي من السابقين ، شهد بدرا وثبت يوم احد ، وشهد المشاهد كلها ، وآخى النبي بينه وبين علي بن ابي طالب رضي الله عنه ، استخلفه علي على البصرة بعد وقعة الجمل ثم شهد معه صفين ، توفي بالكوفة سنة ٣٨ هـ وروي له ٤٠ حديثا .",
+   "pages": [
+    1310
+   ],
+   "corrections": [],
+   "notes": []
+  },
+  {
+   "id": 97,
+   "section": 1,
+   "name": "سهل ن سعد الساعدي",
+   "biography": "الانصاري الخزرجي ، ابو العباس ، هو وابوه صحابيان ، كان اسمه حزنا فسماه النبي صلى الله عليه وسلم سهلا ، وكان عمره يوم توفي النبي خمس عشرة سنة ، وعاش وطال عمره حتى أدرك الحجاج بن يوسف الثقفي ، توفي سنة ٨٨ هـ وقد جاوز عمره المائة .",
+   "pages": [
+    1310
+   ],
+   "corrections": [
+    {
+     "part": "name",
+     "printed": "سهل ن سعد",
+     "correction": "سهل بن سعد",
+     "reason": "a letter dropped: «بن»; the hadith names him «سَهْلِ بْنِ سَعْدٍ» (h. 871)"
+    }
+   ],
+   "notes": [
+    "Zoomed: the bold name is printed «سهل ن سعد الساعـدي», with no ب.",
+    "«ابو العباس» is printed in bold inside the biography, after the colon: it stays in the biography.",
+    "The print runs «حتى» and «أدرك» together: written as two words."
+   ]
+  },
+  {
+   "id": 98,
+   "section": 1,
+   "name": "سهل بن عمرو ( ابن الحنظلية )",
+   "biography": "وقيل سهل بن الربيع بن عمرو الانصاري ، المعروف « بابن الحنظلية » صحابي ، من اهل بيعة الرضوان ، وكان معتزلا عن الناس كثير الصلاة والذكر ، سكن دمشق ومات بها اول خلافة معاوية ولا عقب له ، وكان يقول ( لان يكون لي عقب ( اولاد ) احب الي مما طلعت عليه الشمس .",
+   "pages": [
+    1311
+   ],
+   "corrections": [],
+   "notes": [
+    "Brackets as printed: «( لان يكون لي عقب ( اولاد ) احب الي …»: two opening brackets and one closing one (zoomed), so they don't pair."
+   ]
+  },
+  {
+   "id": 99,
+   "section": 1,
+   "name": "سويد بن قيس",
+   "biography": "أبو صفوان ، صحابي ، روي له ثلاثة أحاديث ، روى عنه سماك حديثا واحدا في الصحيحين .",
+   "pages": [
+    1311
+   ],
+   "corrections": [],
+   "notes": []
+  },
+  {
+   "id": 100,
+   "section": 1,
+   "name": "سويد بن مقرن",
+   "biography": "أبو علي المزني ، صحابي ، سكن الكوفة ، روي له عن رسول الله صلى الله عليه وسلم ٦ أحاديث ، وانفرد له مسلم بحديث واحد ، روى عنه ابنه معاوية وهلال بن يساف وآخرون .",
+   "pages": [
+    1311
+   ],
+   "corrections": [],
+   "notes": []
+  },
+  {
+   "id": 101,
+   "section": 1,
+   "name": "شداد بن اوس",
+   "biography": "بن ثابت الخزرجي الانصاري ، أبو يعلى ، صحابي من الامراء ، ولاه عمر امارة حمص ، ولما قتل عثمان اعتزل وعكف على العبادة ، وكان فصيحا حليما حكيما ، توفي في القدس سنة ٥٨ هـ ، وله في كتب الحديث ٥٠ حديثا .",
+   "pages": [
+    1311
+   ],
+   "corrections": [],
+   "notes": [
+    "Under the letter heading «( ش )», left out."
+   ]
+  },
+  {
+   "id": 102,
+   "section": 1,
+   "name": "الشريد بن سويد",
+   "biography": "الثقفي ، صحابي ، شهد بيعة الرضوان ، له أحاديث ، انفرد له مسلم بحديثين ، روى عنه ابنه عمرو وابو سلمة بن عبد الرحمن ، وخرج له ابو داود والنسائي .",
+   "pages": [
+    1311
+   ],
+   "corrections": [],
+   "notes": []
+  },
+  {
+   "id": 103,
+   "section": 1,
+   "name": "شريح بن هانيء",
+   "biography": "بن المذجحي ، ابو المقدام اليمني ، نزيل الكوفة ، من كبار أصحاب علي بن ابي طالب رضي الله عنه ، روى عن أبيه وعمر وبلال ، وروى عنه ابنه المقدام والشعبي والحكم بن عتيبة ، وثقه ابن معين ، وقال ابو حاتم السجستاني : قتل سنة ٧٨ هـ .",
+   "pages": [
+    1311
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "المذجحي",
+     "correction": "المذحجي",
+     "reason": "two letters swapped («ذجح» for «ذحج»): he is «شريح بن هانئ … الحارثي المذحجي» in al-Mizzi's Tahdhib al-Kamal and Ibn Hajar's Tahdhib (shamela.ws/narrator/2771; sunnah.com/narrator/3787), of the tribe of Madhhij"
+    }
+   ],
+   "notes": [
+    "«المذجحي» is as printed (zoomed: ذ, then ج, then ح). The tribe is usually «مذحج», two letters swapped, but no source in the book or the collections in hand names his nisba, so the print is kept (rule for names).",
+    "«وقال ابو حاتم السجستاني : قتل سنة ٧٨ هـ» is as printed: what Abu Hatim said seems to have dropped out, and nothing on the page restores it.",
+    "The print runs «والشعبي» and «والحكم» together: written as two words.",
+    "Corrected from Ibn Hajar's Tahdhib, the round having kept it for want of a source in the repo."
+   ]
+  },
+  {
+   "id": 104,
+   "section": 1,
+   "name": "شقيق بن سلمة",
+   "biography": "التابعي ، مولى آل الخضرمي ، روى عن أنس ، وروى عنه روى عن أبي بكر وعمر وعثمان ومعاذ بن جبل وغيرهم ، قال ابن معين : ثقة لا يسأل عن مثله . توفي سنة ٦٤ هـ .",
+   "pages": [
+    1311
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "التابعي ، مولى آل الخضرمي ، روى عن أنس ، وروى عنه روى عن",
+     "correction": "روى عن",
+     "reason": "a line printed twice: «التابعي ، مولى آل الخضرمي ، روى عن أنس ، وروى عنه» is the first line of the next entry, Shaqiq ibn Abd Allah's (p. 1311), set here too, where it breaks off («وروى عنه روى عن»); it is about the other man, so it is left out"
+    }
+   ],
+   "notes": [
+    "As printed: the entry opens with the first line of the next entry, Shaqiq ibn Abd Allah's («التابعي ، مولى آل الخضرمي ، روى عن أنس ، وروى عنه»), and goes on with Shaqiq ibn Salama's own words («روى عن أبي بكر …»). The typesetter seems to have repeated a line; no single slip fixes it, so nothing is corrected.",
+    "Corrected after the round (2026-11-28): the repeated line is left out as a misprint; the entry's own first line, which it seems to have replaced, isn't printed."
+   ]
+  },
+  {
+   "id": 105,
+   "section": 1,
+   "name": "شقيق بن عبد الله",
+   "biography": "التابعي ، مولى آل الخضرمي ، روى عن انس : وروى عنه يحيى القطان ووكيع ، وثقه ابن معين ، وقال النوري : المتفق على جلالته .",
+   "pages": [
+    1311
+   ],
+   "corrections": [],
+   "notes": [
+    "The bold name is printed with «بن» and «عبد» run together: written as two words.",
+    "«روى عن انس :» has a colon in the print, kept.",
+    "«النوري» is as printed. It may be «النووي» or «الثوري», so no single fix fits: kept."
+   ]
+  },
+  {
+   "id": 106,
+   "section": 1,
+   "name": "شكل بن حميد",
+   "biography": "العبسي ، الكوفي ، صحابي ، روي له عن رسول الله صلى الله عليه وسلم حديث واحد .",
+   "pages": [
+    1311
+   ],
+   "corrections": [],
+   "notes": [
+    "The print has no full stop after «حديث واحد» (zoomed, end of p. 1311); the book's « .» is added as the biography's end, as this doc's conventions ask.",
+    "The draft had run this entry into Shaqiq ibn Abd Allah's biography."
+   ]
+  },
+  {
+   "id": 107,
+   "section": 1,
+   "name": "شهر بن حوشب",
+   "biography": "مولى اسماء بنت يزيد بن السكن ، ابو سعيد الشامي ، ارسل عن تميم الداري وسلمان ، وروى عن مولاته اسماء وابن عباس وعائشة وام سلمة وجابر وغيرهم ، وثقه ابن معين واحمد ، مات سنة ١٠٠ هـ .",
+   "pages": [
+    1312
+   ],
+   "corrections": [],
+   "notes": [
+    "«واحمد» is printed without a hamza (zoomed)."
+   ]
+  },
+  {
+   "id": 108,
+   "section": 1,
+   "name": "الصعب بن جثامة",
+   "biography": "الليثي ، الحجازي ، صحابي ، توفي في خلافة ابي بكر الصديق رضي الله عنه ، روي له عن رسول الله صلى الله عليه وسلم ١٦ حديثا .",
+   "pages": [
+    1312
+   ],
+   "corrections": [],
+   "notes": [
+    "The print ends the entry with a colon, «١٦ حديثا :», not a full stop (zoomed); the book's « .» is written as the biography's end.",
+    "The print has a colon-like mark after «الحجازي» where the other entries have a comma: written « ،».",
+    "In «صلى الله عليه وسلم» the word «الله» is printed with a broken letter that looks like «الئه» (zoomed): read as «الله», a damaged sort, not a misprint."
+   ]
+  },
+  {
+   "id": 109,
+   "section": 1,
+   "name": "صفوان بن عسال",
+   "biography": "المرادي ، الكوفي ، صحابي ، غزا مع رسول الله صلى الله عليه وسلم اثنتي عشرة غزوة ، ومن مناقبه ان عبد الله بن مسعود رضي الله عنه روى عنه . روي له في كتب الحديث ٢١ حديثا .",
+   "pages": [
+    1312
+   ],
+   "corrections": [],
+   "notes": []
+  },
+  {
+   "id": 110,
+   "section": 1,
+   "name": "صفية بنت حيي بن اخطب",
+   "biography": "الاسرائيلية ، ام المؤمنين ، لها احديث ، اتفق البخاري ومسلم على حديث واحد ، وروى عنها علي بن الحسين واسحاق بن عبد الحارث ، ماتت سنة ٣٥ هـ في خلافة علي رضي الله عنه وعنها .",
+   "pages": [
+    1312
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "لها احديث",
+     "correction": "لها احاديث",
+     "reason": "a letter dropped: «احديث» is no word; «احاديث» is the word these entries use for her hadith count"
+    }
+   ],
+   "notes": [
+    "«اخطب» in the bold name is printed without a hamza (zoomed).",
+    "«واسحاق بن عبد الحارث» is as printed. The narrator from her is usually named Ishaq ibn Abd Allah ibn al-Harith, but that would be two words dropped, more than a typesetting slip, and no source in hand was checked: kept."
+   ]
+  },
+  {
+   "id": 111,
+   "section": 1,
+   "name": "صفية بنت ابي عبيد",
+   "biography": "وابو عبيد هو ابن مسعود الثقفي ، وصفية هذه هي زوجة عبد الله بن عمر بن الخطاب ، ثقة من كبار التابعين ، خرج عنها البخاري في الادب ومسلم وابو داود وابن ماجه .",
+   "pages": [
+    1312
+   ],
+   "corrections": [],
+   "notes": [
+    "The print runs «البخاري» and «في» together: written as two words."
+   ]
+  },
+  {
+   "id": 112,
+   "section": 1,
+   "name": "صهيب بن سنان ( الرومي )",
+   "biography": "بن مالك من بني النمر بن قاسط ، ابو يحيى ، وانما قيل له الرومي ، لان الروم سبوه صغيرا فنشأ بينهم فكان الكن ، واشتراه منهم احد بني كلب وقدم به الى مكة ، فابتاعه عبد الله بن جدعان التيمي ثم اعتقه ، فاقام بمكة يحترف التجارة حتى ظهر الاسلام فأسلم ، قال الواقدي : أسلم هو وعمار في يوم واحد ، وكان اسلامهما بعد بضعة وثلاثين رجلا . وكان من المستضعفين الذين عذبوا ، هاجر الى المدينة مع علي بن ابي طالب ، وشهد المشاهد كلها مع النبي صلى الله عليه وسلم ، توفي بالمدينة سنة ٣٨ هـ وله في كتب الحديث ٣٠٧ احاديث .",
+   "pages": [
+    1312
+   ],
+   "corrections": [],
+   "notes": [
+    "«الكن» (for «ألكن», of halting speech) is as printed, without a hamza.",
+    "The print runs «عبدالله» together: written as two words.",
+    "The number «٣٠٧» was dropped by the OCR; zoomed: ٣, the dot-shaped zero, ٧."
+   ]
+  },
+  {
+   "id": 113,
+   "section": 1,
+   "name": "صخر بن حرب ( ابو سفيان )",
+   "biography": "بن امية بن عبد شمس بن عبد مناف ، صحابي ، من سادات قريش في الجاهلية ، وهو والد معاوية راس الدولة الاموية ، اسلم يوم فتح مكة سنة ٨ هـ ، وابلى بعد اسلامه البلاء الحسن ، وشهد حنينا والطائف ، وفقئت عينه يوم الطائف : ثم فقئت الاخرى يوم اليرموك فعمي ، توفي بالمدينة وقيل بالشام سنة ٣١ هـ .",
+   "pages": [
+    1312
+   ],
+   "corrections": [],
+   "notes": [
+    "The kunya «( ابو سفيان )» is printed in bold with the name, in brackets, so it is part of the name.",
+    "The colon after «يوم الطائف» is as printed (zoomed)."
+   ]
+  },
+  {
+   "id": 114,
+   "section": 1,
+   "name": "صخر بن وداعة الغامدي",
+   "biography": "نسبة الى غامد بطن من الازد . صحابي حجازي ، سكن الطائف ، روى عنه عمار بن حديد ، وخرج عنه الاربعة ، روي له عن رسول الله صلى الله عليه وسلم حديثان .",
+   "pages": [
+    1313
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "عمار بن حديد",
+     "correction": "عمارة بن حديد",
+     "reason": "a letter dropped: the narrator from Sakhr al-Ghamidi is «عمارة بن حديد» in the collections' isnads (Abu Dawud, al-Tirmidhi and Ibn Majah, .cache/hadith-api/)"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": 115,
+   "section": 1,
+   "name": "صدي بن عجلان",
+   "biography": "بن وهب الباهلي ، ابو امامة ، صحابي ، كان مع علي رضي الله عنه في « صفين » وسكن الشام فتوفي في ارض حمص سنة ٨١ هـ ، روي له عن رسول الله صلى الله عليه وسلم ٢٥٠ حديثا .",
+   "pages": [
+    1313
+   ],
+   "corrections": [],
+   "notes": [
+    "«ابو امامة» is printed without a hamza (zoomed). The number «٢٥٠» was dropped by the OCR."
+   ]
+  },
+  {
+   "id": 116,
+   "section": 1,
+   "name": "طارق بن اشيم",
+   "biography": "بن مسعود الاشجعي ، الكوفي ، والد سعد بن طارق وابي مالك روي له عن رسول الله صلى الله عليه وسلم اربعة احاديث .",
+   "pages": [
+    1313
+   ],
+   "corrections": [],
+   "notes": [
+    "«والد سعد بن طارق وابي مالك» is as printed: Sa'd ibn Tariq is himself Abu Malik al-Ashja'i, so the «و» may be extra, but no source was checked: kept. The print has no comma before «روي له»."
+   ]
+  },
+  {
+   "id": 117,
+   "section": 1,
+   "name": "طارق بن شهاب",
+   "biography": "بن عبد شمس بن سلمة ، البجلي ، ابو عبد الله ، من الغزاة ادرك النبي صلى الله عليه وسلم ، وغزا في خلافة ابي بكر وعمر ثلاثا وثلاثين غزوة ، سكن الكوفة ، وروى عن الصحابة وعن الخلفاء الاربعة احاديث ، توفي سنة ٨٣ هـ .",
+   "pages": [
+    1313
+   ],
+   "corrections": [],
+   "notes": []
+  },
+  {
+   "id": 118,
+   "section": 1,
+   "name": "طارق بن علي ( اليمامي )",
+   "biography": "بن المنذر بن قيس الشحيمي ، صحابي ، والد قيس بن طلق ، كنيته ابو علي ، وكان من الوفد الذين قدموا على رسول الله صلى الله عليه وسلم من اليمامة فأسلموا ، روي له ١٤ حديثا .",
+   "pages": [
+    1313
+   ],
+   "corrections": [
+    {
+     "part": "name",
+     "printed": "طارق",
+     "correction": "طلق",
+     "reason": "the name is «طلق بن علي»: the entry itself says he is «والد قيس بن طلق», and the collections name him «طلق بن علي» (Abu Dawud, al-Nasa'i, al-Tirmidhi, .cache/hadith-api/). The typesetter seems to have carried «طارق» over from the two entries before"
+    },
+    {
+     "part": "biography",
+     "printed": "الشحيمي",
+     "correction": "السحيمي",
+     "reason": "the dots of «ش» for «س»: he is «طلق بن علي … الحنفي السحيمي اليمامي» in Ibn Hajar's Tahdhib (sunnah.com/narrator/4030; hadithtransmitters.hawramani.com, «طلق بن علي السحيمي اليمامي الحنفي»), of the Banu Suhaym of Hanifa"
+    }
+   ],
+   "notes": [
+    "The bold name reads «طارق» (zoomed), the same shape as the two «طارق» entries above it.",
+    "«الشحيمي» is as printed; his nisba is usually «السحيمي», but no source in hand names it: kept.",
+    "The print has no full stop after «١٤ حديثا»; the book's « .» is added as the biography's end.",
+    "Corrected from Ibn Hajar's Tahdhib, the round having kept it for want of a source in the repo."
+   ]
+  },
+  {
+   "id": 119,
+   "section": 1,
+   "name": "طخفة الغفاري",
+   "biography": "بن قيس ، مختلف في اسمه ، صحابي ، له حديث عندهم في سنده اضطراب ، وهو حديث النهي عن النوم على بطنه .",
+   "pages": [
+    1313
+   ],
+   "corrections": [],
+   "notes": []
+  },
+  {
+   "id": 120,
+   "section": 1,
+   "name": "طلحة بن عبيد الله",
+   "biography": "بن عثمان بن عمرو بن كعب التيمي ، ابو محمد المكي المدني ، احد العشرة المبشرين بالجنة ، اسلم قديما على يد ابي بكر رضي الله عنه ، سماه النبي صلى الله عليه وسلم طلحة الخير ، شهد احدا وما بعدها من المشاهد ، قتل شهيدا يوم الجمل سنة ٣٦ هـ ، وله في كتب الحديث ٣٨ حديثا .",
+   "pages": [
+    1313
+   ],
+   "corrections": [],
+   "notes": [
+    "The number «٣٨» was dropped by the OCR."
+   ]
+  },
+  {
+   "id": 121,
+   "section": 1,
+   "name": "طلحة بن البراء بن عميرة",
+   "biography": "بن وبرة البلوي الانصاري ، حليف ابني عمرو بن عوف من الانصار ، صحابي ، زاره النبي صلى الله عليه وسلم في مرض موته ودعا له بعد دفنه فقال : « اللهم الق طلحة وانت تضحك اليه وهو يضحك اليك » .",
+   "pages": [
+    1313
+   ],
+   "corrections": [],
+   "notes": [
+    "The OCR's «لغة الحديث م - ٢» at the end is the page's signature line, left out."
+   ]
+  },
+  {
+   "id": 122,
+   "section": 1,
+   "name": "الطفيل بن ابي بن كعب",
+   "biography": "المدني ، ابو بطن ، كانت بطنه عظيمة ، تابعي ثقة ، روى عن ابيه أبي بن كعب رضي الله عنه ، وثقة ابن سعد والعجلي وابن حبان .",
+   "pages": [
+    1314
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "وثقة ابن سعد",
+     "correction": "وثقه ابن سعد",
+     "reason": "two dots added: «وثقة» makes no sense before the names of those who judged him reliable; the verb is «وثقه», as in the other entries («وثقه ابن معين»)"
+    }
+   ],
+   "notes": [
+    "«أبي بن كعب» in the biography is printed with a hamza, the name in bold without (zoomed)."
+   ]
+  },
+  {
+   "id": 123,
+   "section": 1,
+   "name": "ظالم بن عمرو ( ابو الاسود الديلي )",
+   "biography": "، وقيل في اسمه عمرو بن سفيان ، قاضي البصرة ، تابعي ثقة ، مخضرم فاضل ، توفي سنة ٦٩ هـ ، وخرج عنه الجميع .",
+   "pages": [
+    1314
+   ],
+   "corrections": [],
+   "notes": [
+    "The bold name is followed by a comma, not a colon: the name is the bold words and the biography starts after them, with the printed comma.",
+    "The draft had run this entry into al-Tufayl's biography, in pieces."
+   ]
+  },
+  {
+   "id": 124,
+   "section": 1,
+   "name": "عائذ بن عمرو المزني",
+   "biography": "ابو هبيرة ، صحابي ، كان ممن بايع رسول الله صلى الله عليه وسلم تحت الشجرة يوم الحديبية ، وكان من صحالي الصحابة ، سكن البصرة وابتنى بها دارا ، وتوفي في امارة عبيد الله بن زياد .",
+   "pages": [
+    1314
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "صحالي الصحابة",
+     "correction": "صالحي الصحابة",
+     "reason": "two letters swapped: «صحالي» is no word; «من صالحي الصحابة» is the sense"
+    }
+   ],
+   "notes": [
+    "«عائذ» is printed with «ذ» (zoomed)."
+   ]
+  },
+  {
+   "id": 125,
+   "section": 1,
+   "name": "عائذ بن عبيد الله بن عمر",
+   "biography": "( ابو ادريس الخولاني ) ، تابعي فقيه ، كان واعظ اهل دمشق وقاصهم في خلافة عبد الملك ، وولاه عبد الملك القضاء في دمشق ، قال الذهبي عنه : عالم أهل الشام ، توفي سنة ٨٠ هـ .",
+   "pages": [
+    1314
+   ],
+   "corrections": [],
+   "notes": [
+    "«عائذ» is printed with «ذ» (zoomed); the draft had «عائد».",
+    "The name is as printed. Abu Idris al-Khawlani is usually «عائذ الله بن عبد الله», but no source in hand was checked: kept.",
+    "«عالم أهل الشام» has a hamza in the print, «اهل دمشق» none (zoomed)."
+   ]
+  },
+  {
+   "id": 126,
+   "section": 1,
+   "name": "عائشة بنت ابي بكر الصديق",
+   "biography": "ام المؤمنين ، كانت من أعلم النساء وافقههن ، تزوجها رسول الله صلى الله عليه وسلم بمكة وهي بنت ست سنين ، ودخل بها في شوال سنة ثنتين من الهجرة وهي بنت سبع سنين ، وتوفي عنها وعمرها ثماني عشرة سنة ، وعاشت بعده صلى الله عليه وسلم اربعين سنة ، وتوفيت سنة ٥٧ هـ .",
+   "pages": [
+    1314
+   ],
+   "corrections": [],
+   "notes": [
+    "«وهي بنت سبع سنين» is as printed (zoomed): the usual report is nine, but numbers are kept as printed.",
+    "The print runs «وسلم» and «اربعين» together: written as two words.",
+    "The draft had run this entry into the biography of the entry before."
+   ]
+  },
+  {
+   "id": 127,
+   "section": 1,
+   "name": "عابس بن ربيعة",
+   "biography": "بن عامر الفطيفي النخعي الكوفي ، والد عبيد الرحمن بن عابس ، ثقة مخضرم من كبار التابعين .",
+   "pages": [
+    1314
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "عبيد الرحمن",
+     "correction": "عبد الرحمن",
+     "reason": "a letter added: «عبيد الرحمن» is no name; his son is «عبد الرحمن بن عابس» in the collections' isnads (al-Bukhari, Muslim, Abu Dawud, al-Nasa'i, Ibn Majah, .cache/hadith-api/)"
+    },
+    {
+     "part": "biography",
+     "printed": "الفطيفي",
+     "correction": "الغطيفي",
+     "reason": "one letter («ف» for «غ», which share a dot above and differ in shape): Usd al-Ghaba names him «عابس بن ربيعة بن عامر الغطيفي» (tarajm.com/people/10585; hadithtransmitters.hawramani.com, «عابس بن ربيعة بن عامر الغطيفي»); «الفطيفي» is no nisba"
+    }
+   ],
+   "notes": [
+    "«الفطيفي» is as read on the zoom (a closed loop with one dot above). His nisba is usually «الغطيفي», and medial «غ» and «ف» are close in this font, but no source in hand names it: kept as read.",
+    "Zoomed again: the letter after «ال» has the closed loop of «ف», like the «ف» of «يفي»: a misprint, corrected from Usd al-Ghaba."
+   ]
+  },
+  {
+   "id": 128,
+   "section": 1,
+   "name": "عاصم الاحول",
+   "biography": "هو ابن سليمان ، يكنى ابا عبد الرحمن ، بصري ثقة ، من اوساط التابعين ، مات بعد سنة ١٤٠ هـ ، وخرج حديثه الجميع .",
+   "pages": [
+    1314
+   ],
+   "corrections": [],
+   "notes": [
+    "The draft had run this entry into the biography of the entry before."
+   ]
+  },
+  {
+   "id": 129,
+   "section": 1,
+   "name": "عامر بن عبد الله بن الجراح ( ابو عبيدة )",
+   "biography": "الفهري ، القرشي ، الامير القائد ، فاتح ديار الشام ، واحد العشرة المبشرين بالجنة ، ومن السابقين الى الاسلام ، وشهد المشاهد كلها ، وفي الحديث : « لكل نبي امين واميني ابو عبيدة بن الجراح » . توفي بطاعون عمواس ودفن في غوربيسان سنة ١٨ هـ ، روى له في كتب الحديث ١٤ حديثا .",
+   "pages": [
+    1314
+   ],
+   "corrections": [],
+   "notes": [
+    "«عمواس» has a small stroke under the «م»–«و» join (zoomed at 1600 dpi); it isn't clearly a kasra, and «عمواس» isn't read with one, so it is left out.",
+    "«غوربيسان» is printed as one word: kept."
+   ]
+  },
+  {
+   "id": 130,
+   "section": 1,
+   "name": "عامر بن اسامة الهذلي ( ابو المليح )",
+   "biography": "ويقال عمير بن اسامة الهذلي ، تابعي روى عن ابيه اسامة بن عمير الهذلي .",
+   "pages": [
+    1315
+   ],
+   "corrections": [],
+   "notes": [
+    "Zoomed: the bracket after «ابو المليح» is printed as a broken mark, read as «)»."
+   ]
+  },
+  {
+   "id": 131,
+   "section": 1,
+   "name": "عامر بن ابي موسى ( ابو بردة )",
+   "biography": "الفقيه ، قاضي الكوفة ، اختلف في اسمه فقيل الحارث وقيل عامر ، روى عن ابيه ابي موسى الاشعري ، وعن علي والزبير وحذيفة وغيرهم ، وروى عنه بنوه عبد الله ويوسف وسعيد وبلال وغيرهم وثقة غير واحد ، توفي سنة ١٠٣ هـ .",
+   "pages": [
+    1315
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "وثقة غير واحد",
+     "correction": "وثقه غير واحد",
+     "reason": "a dot slip: «وثقة» makes no sense here; the phrase is «وثقه غير واحد» (more than one scholar deemed him trustworthy), with the pronoun «ه»"
+    }
+   ],
+   "notes": [
+    "Zoomed: «وثقة» is printed with the two dots of «ة»."
+   ]
+  },
+  {
+   "id": 132,
+   "section": 1,
+   "name": "عبادة بن الصامت",
+   "biography": "بن قيس الانصاري الخزرجي ، ابو الوليد ، كان احد من بايع رسول الله صلى الله عليه وسلم في منى بيعة العقبة ، وكان فيها احد النقباء ، شهد بدرا والمشاهد كلها ، وكان قويا شجاعا ، امارا بالمعروف نهاء عن المنكر ، توفي ببيت المقدس سنة ٣٤ هـ .",
+   "pages": [
+    1315
+   ],
+   "corrections": [],
+   "notes": []
+  },
+  {
+   "id": 133,
+   "section": 1,
+   "name": "العباس بن عبد المطلب",
+   "biography": "بن هاشم بن عبد مناف ، ابو الفضل ، عم رسول الله صلى الله عليه وسلم ، من أكابر الجاهلية والاسلام ، وجد الخلفاء العباسيين ، كان اليه أمر السقاية في الجاهلية ، واقره رسول الله على ذلك ، اسلم قبل الهجرة وكتم اسلامه ، واقام بمكة يكتب الى رسول الله صلى الله عليه وسلم اخبار المشركين ، ثم هاجر الى المدينة قبل فتح مكة ، وشهد معركة حنين وثبت فيها مع النبي ، توفي بالمدينة سنة ٣٢ هـ وروي له ٣٥ حديثا .",
+   "pages": [
+    1315
+   ],
+   "corrections": [],
+   "notes": [
+    "The print runs «يكتبالى» and «صلىالله» together; written apart."
+   ]
+  },
+  {
+   "id": 134,
+   "section": 1,
+   "name": "عبدالله بن قيس ( ابو موسى الاشعري )",
+   "biography": "نسبة الى الاشعر قبيلة مشهورة باليمن ، قدم ابو موسى مكة على النبي صلى الله عليه وسلم قبل الهجرة فاسلم ثم هاجر ، وقدم مع جعفر واصحاب السفينة من الاشعرين بعد خيبر ، وكان رسول الله يكرمه ويجله وقال له : « لقد اوتيت مزمارا من مزامير ال داود » . روي له عن رسول الله ٣٦٠ حديثا توفي بالكوفة سنة ٤٤ هـ .",
+   "pages": [
+    1315
+   ],
+   "corrections": [],
+   "notes": [
+    "Zoomed: the number is ٣٦ with the dot-shaped zero, read ٣٦٠ (the OCR's order of the lines was wrong: «روي له عن رسول الله» is one phrase)."
+   ]
+  },
+  {
+   "id": 135,
+   "section": 1,
+   "name": "عبد الله بن عباس",
+   "biography": "بن عبد المطلب الهاشمي ، ابو العباس ، ابن عم رسول الله صلى الله عليه وسلم ، ولد بمكة قبل الهجرة بثلاث سنين بالشعب والرسول والمسلمون محاصرون فيه ، دعا له النبي فقال : « اللهم فقهه في الدين وعلمه التأويل وكان عمر بن الخطاب رضي الله عنه يدنيه في مجلسه ويستعين بعلمه الغزير وعقله الكبير ، توفي بالطائف سنة ٧١ هـ ودفن فيها رحمه الله تعالى ورضي عنه .",
+   "pages": [
+    1315
+   ],
+   "corrections": [],
+   "notes": [
+    "The print opens « before «اللهم فقهه في الدين وعلمه التأويل» and never closes it; written as printed.",
+    "The print runs «دعاله» together; written apart."
+   ]
+  },
+  {
+   "id": 136,
+   "section": 1,
+   "name": "عبد الله بن عمر بن الخطاب",
+   "biography": "ابو عبد الرحمن ، ولد في السنة الثانية من البعثة ، واسلم مع ابيه وهو صغير لم يبلغ الحلم ، وهاجر مع ابيه وامه وعمره احدى عشر سنة ، رده النبي صلى الله عليه وسلم يوم بدر واحد لصغر سنه رحمة به واشفاقا عليه ، ولم يقبله مجاهدا في سبيل الله حتى اتم خمسة عشر عاما ، نحضر غزوة الخندق ولم يتخلف بعدها عن اي غزوة او سرية ، وهو من الستة المكثرين من رواية الحديث وهم ( ابو هريرة ثم ابن عمر ، ثم انس ، وابن عباس ، وجابر ، وعائشة ) روي له ١٦٣٠ حديثا ، توفي سنة ٧٣ هـ .",
+   "pages": [
+    1315,
+    1316
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "نحضر غزوة",
+     "correction": "فحضر غزوة",
+     "reason": "a dot slip: «نحضر» (we attend) makes no sense in the narrative; «فحضر» (so he attended) follows «حتى اتم خمسة عشر عاما»"
+    }
+   ],
+   "notes": [
+    "Zoomed: the first letter of «نحضر» (p. 1316, first lines) has no loop, read as «ن».",
+    "Zoomed: the number is ١٦٣ with the dot-shaped zero, read ١٦٣٠; kept as printed (numbers aren't corrected)."
+   ]
+  },
+  {
+   "id": 137,
+   "section": 1,
+   "name": "عبد الله بن كعب",
+   "biography": "بن مالك بن كعب الانصاري السلمي ، قال ابن الاثير في كتابه « أسد الغابة » ذكره ابو احمد العسكري فيمن لحق بالنبي صلى الله عليه وسلم ، وكان قائد كعب رضي الله عنه - من بنيه ، وهم : عبدالله هذا ، وعبد الرحمن ، وعبيد الله ، وذلك حين صار كعب اعمى .",
+   "pages": [
+    1316
+   ],
+   "corrections": [],
+   "notes": [
+    "The print has a dash before «من بنيه» with no dash to close it; written as printed. A stray dot after «الرحمن» is left out."
+   ]
+  },
+  {
+   "id": 138,
+   "section": 1,
+   "name": "عبدالله بن مسعود",
+   "biography": "الهذلي ، ابو عبد الرحمن ، من السابقين الى الاسلام ، اسلم سادس ستة ، وهو من كبار علماء الصحابة ، هاجر الى الحبشة ثم الى المدينة ، وشهد مع رسول الله صلى الله عليه وسلم المشاهد كلها ، وكان رسول الله يكرمه ويدنيه ، ولي قضاء الكوفة وبيت مالها في خلافة عمر واول خلافة عثمان ، ثم رجع الى المدينة وتوفي بها سنة ٣٢ هـ .",
+   "pages": [
+    1316
+   ],
+   "corrections": [],
+   "notes": [
+    "Zoomed: the year is printed with a gap between its digits («٢ ٣»), read ٣٢ as with «١ ٥» on an earlier page."
+   ]
+  },
+  {
+   "id": 139,
+   "section": 1,
+   "name": "عبد الله بن ابي اوفى",
+   "biography": "واسم ابي اوفى علقمة بن خالد الاسلمي ، ابو ابراهيم ، هو وابوه صحابيان ، بايع عبدالله بيعة الرضوان وشهد خيبر وما بعدها من المشاهد ، قدم الكوفة بعد وفاة النبي صلى الله عليه وسلم وتوفي فيها سنة ٨٦ هـ ، وله في كتب الحديث ٩٥ حديثا .",
+   "pages": [
+    1316
+   ],
+   "corrections": [],
+   "notes": [
+    "The print spaces «او فى» in the biography; written «اوفى» as in the name."
+   ]
+  },
+  {
+   "id": 140,
+   "section": 1,
+   "name": "عبدالله بن ابي قحافة ( ابو بكر الصديق )",
+   "biography": "واسم ابي قحافة عثمان بن عامر بن كعب التيمي القرشي ، أول الخلفاء الراشدين ، وأول من آمن برسول الله صلى الله عليه وسلم من الرجال ، ولد بمكة ، ونشأ سيدا من سادات قريش ، وعالما بانساب القبائل واخبارها وسياستها ، ثم كانت له في عصر النبوة مواقف عظيمة وكبيرة ، فشهد الحروب واحتمل الشدائد ، وبذل امواله كلها ، وفي مدة خلافته التي دامت سنتان وثلاثة آشهر حارب المرتدين ، وافتتحت بلاد الشام وقسم كبير من العراق ، توفي بالمدينة سنة ١٣ هـ ، وله في كتب الحديث ١٤٢ حديثا .",
+   "pages": [
+    1316
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "آشهر",
+     "correction": "أشهر",
+     "reason": "a mark slip: «آشهر» with madda isn't a word; the plural is «أشهر»"
+    }
+   ],
+   "notes": [
+    "The OCR ran this entry into the one before; split at the bold name.",
+    "The print runs «بنابي» together in the bold name and «(ابو بكر الصديق):» without spaces; written apart.",
+    "«دامت سنتان» is ungrammatical (for «سنتين») but kept: a case ending, not a typesetting slip."
+   ]
+  },
+  {
+   "id": 141,
+   "section": 1,
+   "name": "عبد الله بن بسر الاسلمي",
+   "biography": "ابو صفوان ، ويقال ابو بسر ، من بني مازن بن منصور ، صحابي ، كان ممن صلى الى القبلتين ، توفي بحمص سنة ٨٨ هـ ، وهو اخر الصحابة موتا بالشام ، روي في كتب الحديث ٥٠ حديثا .",
+   "pages": [
+    1316
+   ],
+   "corrections": [],
+   "notes": [
+    "Zoomed: the number is ٥ with the dot-shaped zero, read ٥٠."
+   ]
+  },
+  {
+   "id": 142,
+   "section": 1,
+   "name": "عبد الله بن عمرو بن العاص",
+   "biography": "السهمي القرشي ، اسلم قبل ابيه ، وكان من عباد الصحابة وعلمائهم ، كن يكتب في الجاهلية ، فاستأذن الرسول عليه الصلاة والسلام في ان يكتب ما يسمع منه فأذن له ، وكان يشهد الحروب والغزوات ويضرب بسيفين ، حمل راية ابيه يوم اليرموك ، وشهد صفين مع معاوية وولاه معاوية الكوفة مدة قصيرة ، توفي سنة ٦٥ هـ وله في كتب الحديث ٧٠ حديث .",
+   "pages": [
+    1317
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "كن يكتب",
+     "correction": "كان يكتب",
+     "reason": "a letter dropped: «كن» makes no sense here; the narrative needs «كان يكتب»"
+    }
+   ],
+   "notes": [
+    "Zoomed: the count is printed «٧» with a dot-shaped zero set a space apart from it, read ٧٠; «حديث» (singular) after it suggests a hundreds number (٧٠٠) whose other zero is missing. Kept as read: numbers aren't corrected.",
+    "Zoomed: «كن» is printed with a gap between its letters, where the alif of «كان» would stand."
+   ]
+  },
+  {
+   "id": 143,
+   "section": 1,
+   "name": "عبد الله بن مغفل",
+   "biography": "المزني ، صحابي ، من اصحاب بيعة الرضوان يوم الحديبية ، سكن المدينة ، ثم كان احد العشرة الذين بعثهم عمر بن الخطاب رضي الله عنه ليفقهوا الناس بالبصرة ، فتحول اليها وتوفي بها سنة ٥٧ هـ ، روي له عن رسول الله صلى الله عليه وسلم ٤٣ حديثا .",
+   "pages": [
+    1317
+   ],
+   "corrections": [],
+   "notes": []
+  },
+  {
+   "id": 144,
+   "section": 1,
+   "name": "عبد الله بن الزبير",
+   "biography": "بن العوام القرشي الاسدي ، ابو خبيب ، فارس قريش في زمنه ، واول مولود في المدينة بعد الهجرة ، شهد فتح افريقية زمن عثمان ، وبويع له بالخلافة سنة ٦٤ هـ ، وقد دامت خلافته تسع سنين ، ثم كان بينه وبين الحجاج ابن يوسف الثقفي حروب انتهت بمقتل عبد الله سنة ٧٣ هـ بمكة ، روي له في كتب الحديث ٣٣ حديثا .",
+   "pages": [
+    1317
+   ],
+   "corrections": [],
+   "notes": [
+    "The OCR dropped the count «٣٣»; read from the crop."
+   ]
+  },
+  {
+   "id": 145,
+   "section": 1,
+   "name": "عبدالله بن زمعة",
+   "biography": "بن الاسود بن المطلب بن اسد بن عبد العزى الاسدي ، صحابي ، كان من أشراف قريش ، وكان يأذن على النبي صلى الله عليه وسلم ، قتل عبد الله مع عثمان يوم الدار ، وروي له حديثان فقط .",
+   "pages": [
+    1317
+   ],
+   "corrections": [],
+   "notes": []
+  },
+  {
+   "id": 146,
+   "section": 1,
+   "name": "عبد الله بن دينار",
+   "biography": "هو ابو عبد الرحمن القرشي العدوي ، مولى عمر بن الخطاب ، سمع ابن عمر وانسا وجماعة ، وروى عنه ابنه عبد الرحمن ويحيى الانصاري وسهيل وربيعة الراي وموسى بن عقبة وغيرهم ، اتفقوا على توثيقه ، توفي سنة ١٢٧ هـ .",
+   "pages": [
+    1317
+   ],
+   "corrections": [],
+   "notes": [
+    "Zoomed: «وانسا» and «الراي» are printed bare."
+   ]
+  },
+  {
+   "id": 147,
+   "section": 1,
+   "name": "عبد الله بن الشخير",
+   "biography": "بن عوف بن كعب العامري الكعبي الجرشي البصري ، صحابي ، روي له عن النبي صلى الله عليه وسلم ٦ أحاديث ، وانفرد مسلم بالرواية عنه عن النجاري .",
+   "pages": [
+    1317
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "عن النجاري",
+     "correction": "عن البخاري",
+     "reason": "dots misplaced: «انفرد مسلم بالرواية عنه عن النجاري» makes no sense; the phrase sets Muslim against al-Bukhari (Muslim alone, not al-Bukhari, narrates from him), as the book's other entries use «انفرد» of one of the two («انفرد له البخاري بحديث», «انفرد له مسلم بحديث واحد», content/narrators.json); «النجاري» is «البخاري» with the dots of two letters moved"
+    }
+   ],
+   "notes": [
+    "Zoomed: «النجاري» is printed so, and «أحاديث» with hamza."
+   ]
+  },
+  {
+   "id": 148,
+   "section": 1,
+   "name": "عبدالله بن زيد",
+   "biography": "بن عاصم الانصاري ، المدني ، صحابي ، شهد احدا وما بعدها من المشاهد مع رسول الله صلى الله عليه وسلم ، وهو قاتل مسيلمة الكذاب يوم اليمامة ، وقيل اشترك هو ووحشي في قتله ، روي له احاديث ، وقتل يوم الحرة سنة ٣ هـ .",
+   "pages": [
+    1317
+   ],
+   "corrections": [],
+   "notes": [
+    "Zoomed: the year is printed «٣» alone (the day of al-Harra was in 63 AH); kept as printed, since numbers aren't corrected."
+   ]
+  },
+  {
+   "id": 149,
+   "section": 1,
+   "name": "عبد الله بن سلام",
+   "biography": "بن الحارث الاسرائيلي ، ابو يوسف صحابي ، إسلم عند قدوم النبي صلى الله عليه وسلم المدينة ، وكان اسمه « الحصين » فسماه النبي عبد الله ، شهد مع عمر بن الخطاب فتح بيت المقدس والجابية ، ولما كانت الفتنة بين علي ومعاوية اتخذ سيفا من خشب واعتزلها ، توفي بالمدينة سنة ٤٣ هـ ، روي له عن رسول الله صلى الله عليه وسلم ٢٥ حديثا .",
+   "pages": [
+    1318
+   ],
+   "corrections": [],
+   "notes": [
+    "Zoomed: «إسلم» is printed with the hamza below the alif (the verb «أسلم»); kept as printed, as a hamza seat. No comma between «ابو يوسف» and «صحابي» in the print."
+   ]
+  },
+  {
+   "id": 150,
+   "section": 1,
+   "name": "عبد الله بن جعفر",
+   "biography": "بن ابي طالب القرشي الهاشمي ، امه اسماء بنت عميس الخثعمية ، قدم مع ابيه المدينة من الحديبية ، وهو اخو محمد بن ابي بكر الصديق ويحيى بن علي بن ابي طالب لامهما ، ، توفي سنة ٨٠ هـ ، وروي ٢٥ حديثا .",
+   "pages": [
+    1318
+   ],
+   "corrections": [],
+   "notes": [
+    "Zoomed: the print has two commas after «لامهما» («لامهما ، ، توفي»), kept as printed; the year is ٨٠."
+   ]
+  },
+  {
+   "id": 151,
+   "section": 1,
+   "name": "عبد الله بن سرجس",
+   "biography": "المزني نسبة لمزينة ، حليف بني مخزوم ، صحابي ، سكن البصرة ، وخرج حديثه اصحاب كتب الحديث الستة ، روي له ١٧ حديثا ، وروى عنه عثمان بن حكيم وعاصم الاحول وقتادة .",
+   "pages": [
+    1318
+   ],
+   "corrections": [],
+   "notes": []
+  },
+  {
+   "id": 152,
+   "section": 1,
+   "name": "عبدالله بن عبد الرحمن بن ابي صعصعة",
+   "biography": "المازني الانصاري ، تابعي ، يروي ن ابي سعيد الخدري ، وروى عنه ابناه عبد الرحمن ومحمد ، ثقة ، خرج له البخاري وابو داود والنسائي وابن ماجه .",
+   "pages": [
+    1318
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "يروي ن ابي",
+     "correction": "يروي عن ابي",
+     "reason": "a letter dropped: «ن» alone makes no sense; «يروي عن» is the phrase the entries use for whom a narrator relates from"
+    }
+   ],
+   "notes": [
+    "«عبدالله» is printed as one word in the name. Zoomed: the line starts «ن ابي سعيد», with no «ع» printed before the «ن»."
+   ]
+  },
+  {
+   "id": 153,
+   "section": 1,
+   "name": "عبد الله بن السائب",
+   "biography": "ابو عبد الرحمن المخزومي ، قارىء اهل مكة ، قال الذهبي : له صحبة ، قرا على ابي بن كعب ، روى عنه مجاهد وعطاء ، توفي في قتال عبد الله بن الزبير ، روي له ٧ احاديث .",
+   "pages": [
+    1318
+   ],
+   "corrections": [],
+   "notes": [
+    "Zoomed: «قرا» and «ابي» are bare."
+   ]
+  },
+  {
+   "id": 154,
+   "section": 1,
+   "name": "عبد الله بن خبيب",
+   "biography": "الجهني ، حليف الانصار ، هو وابوه صحابيان ، وعداده ي اهل المدينة ، روي له عن رسول الله صلى الله عليه وسلم ثلاثة احاديث ، روى عنه ابناه معاذ وعبد الله .",
+   "pages": [
+    1318
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "وعداده ي اهل",
+     "correction": "وعداده في اهل",
+     "reason": "a letter dropped: «ي» alone makes no sense; «في اهل المدينة» as in «يعد في اهل المدينة» (عبد الرحمن بن سعد الساعدي, the same page)"
+    }
+   ],
+   "notes": [
+    "Zoomed: the name is «خبيب» (a dot above the first letter, then two letters dotted below), not the draft's «حبيب»; the line starts «ي اهل المدينة», with no «ف» printed."
+   ]
+  },
+  {
+   "id": 155,
+   "section": 1,
+   "name": "عبدالله بن الحارث",
+   "biography": "بن الصمة الانصاري الخزرجي ، ابو الجيهم ، وهو ابن اخت ابي بن كعب الانصاري ، روي له عن رسول الله صلى الله عليه وسلم حديثان كلاهما في البخاري ومسلم .",
+   "pages": [
+    1318
+   ],
+   "corrections": [],
+   "notes": [
+    "«عبدالله» is printed as one word in the name. Zoomed: «حديثان» has a small mark above the first letter, higher and smaller than the print's dots, read as a speck, not a «خ»."
+   ]
+  },
+  {
+   "id": 156,
+   "section": 1,
+   "name": "عبد الرحمن بن سعد الساعدي ( ابو حميد )",
+   "biography": "وهو مشهور بكنيته ، واختلف في اسمه فقيل المنذر بن سعد ، يعد في اهل المدينة ، وتوفي في آخر خلافة معاوية رضي الله عنه .",
+   "pages": [
+    1318
+   ],
+   "corrections": [],
+   "notes": []
+  },
+  {
+   "id": 157,
+   "section": 1,
+   "name": "عبد الرحمن بن عوف",
+   "biography": "بن عبد عوف بن عبد الحارث ، ابو محمد ، القرشي الزهري ، احد العشرة المبشرين بالجنة ، واحد السابقين الى الاسلام ، واحد الستة اصحاب الشورى الذين جعل عمر الخلافة فيهم ، شهد بدرا واحدا والمشاهد كلها ، وجرح يوم احد ٢١ جراحة ، وكلن يحترف التجارة فاجتمعت له ثروة كبيرة ، وكان جوادا سخيا ، اعتق في يوم واحد ثلاثين عبدا ، وتصدق يوما بقافلة فيها ٧٠٠ راحلة تحمل الحنطة والدقيق والطعام ، ولما حضرته الوفاة اوصى بألف فرس وبخمسين الف دينار في سبيل الله . توفي بالمدينة سنة ٣٢ هـ ، روي له ٦٥ حديثا .",
+   "pages": [
+    1319
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "وكلن يحترف",
+     "correction": "وكان يحترف",
+     "reason": "a letter misprinted: «وكلن» makes no sense; «وكان» as in «وكان جوادا» in the next clause"
+    }
+   ],
+   "notes": [
+    "Zoomed: «وكلن» is printed. The number before «راحلة» is printed as «٧», a round «٠», and a smaller flat mark at the baseline right after «فيها»; read as ٧٠٠, the flat mark a second «٠». If it is a stray mark, the printed number is ٧٠. «بألف» has a hamza, «اوصى» is bare."
+   ]
+  },
+  {
+   "id": 158,
+   "section": 1,
+   "name": "عبد الرحمن بن صخر الدوسي ( ابو هريرة )",
+   "biography": "الصحابي المحبوب ، اسلم عام خيبر وشهدها مع رسول الله صلى الله عليه وسلم ، ثم لازمة الملازمه التامة ، وكان احفظ الصحابة ببركة دعاء النبي صلى الله عليه وسلم له بذلك ، وشهد له النبي انه حريص على العلم والحديث ، توفي بالمدينة سنة ٥٧ هـ وروي له في كتب الحديث ٥٣٧٤ حديثا .",
+   "pages": [
+    1319
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "ثم لازمة",
+     "correction": "ثم لازمه",
+     "reason": "two dots added: the verb with its pronoun is «لازمه» (he kept close to him); «لازمة» makes no sense here"
+    }
+   ],
+   "notes": [
+    "Zoomed: «لازمة الملازمه» is printed so; «الملازمه» (for «الملازمة») is kept as printed, as a final «ه» / «ة». In the first «عليه» the «ل» is printed short, like an alif, a damaged letter: written «عليه»."
+   ]
+  },
+  {
+   "id": 159,
+   "section": 1,
+   "name": "عبد الرحمن بن سمرة",
+   "biography": "بن حبيب بن عبد شمس القرشي ، ابو سعيد ، صحابي من القادة الولاة ، اسلم يوم فتح مكة ، وشهد غروة مؤته ، وسكن البصرة ، وافتتح سجستان وكابل وغيرهما ، وولي سجستان وغزا خراسان ، توفي بالبصرة سنة ٥٠ هـ وروي له ١٤ حديثا .",
+   "pages": [
+    1319
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "غروة",
+     "correction": "غزوة",
+     "reason": "a dot dropped: «غروة» makes no sense; «غزوة مؤته» is the battle, and «وغزا خراسان» in the same entry"
+    }
+   ],
+   "notes": [
+    "Zoomed: «غروة» (no dot on the «ز») and «مؤته» are printed so. The print runs «شمسالقرشي» together and spaces «ع.بد»: written «عبد شمس القرشي»."
+   ]
+  },
+  {
+   "id": 160,
+   "section": 1,
+   "name": "عبد الرحمن بن جبر",
+   "biography": "بن عمرو بن زيد بن جشم بن مجدعة الانصاري ، ابو عبس ، صحابي جليل ، شهد بدرا ، روي له خمسة احاديث ، وانفرد البخاري عن مسلم برواية حديث واحد ، روى عنه عبابة بن رفاعة ، مات سنة ٣٤ هـ ، وصلى عليه عثمان رضي الله عنه .",
+   "pages": [
+    1319
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "عبابة",
+     "correction": "عباية",
+     "reason": "a dot slipped (one dot below for two): the man who narrates from Abu Abs is «عباية بن رفاعة» in Bukhari 907 and 2811 (hadith-api), «عباية بن رفاعة بن رافع بن خديج» in Ibn Hajar's Tahdhib"
+    }
+   ],
+   "notes": [
+    "Zoomed: «عبابة بن رفاعة» is printed with one dot below the second «ب»; the narrator may be «عباية», but no source on the book's pages was found to correct it: kept as printed.",
+    "Corrected from Bukhari 907, the round having kept it for want of a source in the repo."
+   ]
+  },
+  {
+   "id": 161,
+   "section": 1,
+   "name": "عبد الرحمن بن شماسة ( ابن شماسة )",
+   "biography": "المهري ، ابو عمرو المصري ، تابعي روى عن زيد بن ثابت وابي ذر ، وثقة العجلي وابن حبان ، قال ابن بكير : مات بعد المائة .",
+   "pages": [
+    1319
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "وثقة العجلي",
+     "correction": "وثقه العجلي",
+     "reason": "two dots added: the verb is «وثقه» (al-Ijli held him trustworthy); «وثقة» makes no sense before the subject"
+    }
+   ],
+   "notes": [
+    "The print has no spaces inside the bracket «(ابن شماسة)»: written with them, by the conventions. No comma after «تابعي» (end of the line). The draft ran the next entry (عبيد الله بن زياد) into this one: split."
+   ]
+  },
+  {
+   "id": 162,
+   "section": 1,
+   "name": "عبيد الله بن زياد",
+   "biography": "بن ابيه ، وال فاتح ، من الشجعان ، ولد بالبصرة ، وكان مع والده زياد لما مات بالعراق ، فقصد الشام فولاه معاوية خراسان سنة ٥٣ هـ ، واقام بخراسان سنتين ونقله معاوية الى البصرة اميرا عليها سنة ٦٠ هـ ، قتله ابن الاشتر سنة ٦٧ هـ وذلك في « خازر » من أرض الموصل .",
+   "pages": [
+    1319
+   ],
+   "corrections": [],
+   "notes": [
+    "The OCR lost this entry's name and ran its text into the entry before: added. Zoomed: «واقام» is bare, «أرض» has a hamza."
+   ]
+  },
+  {
+   "id": 163,
+   "section": 1,
+   "name": "عبيد الله بن محصن",
+   "biography": "الانصاري الخطمي ، صحابي ، روى عن النبي صلى الله عليه وسلم حديثا واحدا ، وروى عنه ابنه سلمة .",
+   "pages": [
+    1319
+   ],
+   "corrections": [],
+   "notes": []
+  },
+  {
+   "id": 164,
+   "section": 1,
+   "name": "عتبان بن مالك",
+   "biography": "بن عمر بن العجلان الانصاري الخزرجي السالمي ، وهو ممن شهد بدرا ، قال ابن الاثير : ولم يذكره ابن اسحاق في البدريين وذكره غيره ، ولم يخرج له البخاري ومسلم الا حديثا واحدا ، توفي في خلافة معاوية ، وكان قائما بديات قومه إلى أن مات رحمه الله تعالى .",
+   "pages": [
+    1320
+   ],
+   "corrections": [],
+   "notes": [
+    "Zoomed: «إلى أن» both have a hamza."
+   ]
+  },
+  {
+   "id": 165,
+   "section": 1,
+   "name": "عتبة بن غزوان",
+   "biography": "بن جابر وهيب الحارثي المازني ، ابو عبدالله ، باني مدينة البصرة ، صحابي ، من السابقين الى الاسلام ، هاجر الى الحبشة وشهد بدرا ، ثم شهد القادسية ، ووجهه عمر الى ارض البصرة واليا عليها ، توفي سنة ١٧ هـ ، روي له عن النبي صلى الله عليه وسلم اربعة احاديث .",
+   "pages": [
+    1320
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "بن جابر وهيب",
+     "correction": "بن جابر بن وهيب",
+     "reason": "a word dropped: Ibn Manda and Abu Nu'aym give «عتبة بن غزوان بن جابر بن وهيب» (Usd al-Ghaba, via tarajm.com/people/31263; medievalmideast.org/person/6963)"
+    }
+   ],
+   "notes": [
+    "«بن جابر وهيب» is printed so; a «بن» may have dropped between the names, but no source on the book's pages was found: kept as printed. «ابو عبدالله» is one word. Zoomed: the «الله» of the salutation is printed with a short second «ل» (like «الاه»), a damaged letter: written «الله».",
+    "Corrected from Usd al-Ghaba, the round having kept it for want of a source in the repo."
+   ]
+  },
+  {
+   "id": 166,
+   "section": 1,
+   "name": "عثمان بن عفان",
+   "biography": "الاموي القرشي ، ثالث الخلفاء الراشدين ، واحد العشرة المبشرين بالجنة ، من كبار الرجال الذين اعتز بهم الاسلام عند ظهوره ، ولد بمكة واسلم بعد البعثة بقليل ، وكان غنيا شريفا في الجاهلية ، ومن اعظم اعماله في الاسلام تجهيزه جيش العسرة من ماله الخاص ، وافتتحت في ايام خلافته بلاد كثيرة ، توفي بعد ان حاصره البغاة في داره بالمدينة وقتلوه وهو يقرا القرآن سنة ٣٥ هـ ، روى عن النبي صلى الله عليه وسلم ١٤٦ حديثا .",
+   "pages": [
+    1320
+   ],
+   "corrections": [],
+   "notes": [
+    "Zoomed: «ان حاصره» is bare."
+   ]
+  },
+  {
+   "id": 167,
+   "section": 1,
+   "name": "عثمان بن ابي العاص",
+   "biography": "ثقفي طائفي ، وصحابي شهير ، اسلم مع وفد ثقيف ، واستعمله النبي صلى الله عليه وسلم على الطائف ، ومات في خلافة معاوية بالبصرة وقد روي له عن رسول الله صلى الله عليه وسلم ٩ احاديث .",
+   "pages": [
+    1320
+   ],
+   "corrections": [],
+   "notes": []
+  },
+  {
+   "id": 168,
+   "section": 1,
+   "name": "عدي بن حاتم الطائي",
+   "biography": "وفد عدي على النبي صلى الله عليه وسلم سنة تسع في شعبان فأسلم وحسن اسلامه ، ولما توفي رسول الله قدم على ابي بكر الصديق وقت الردة بصدقات قومه ، وكان جوادا شريفا في قومه معظما عندهم وعند غيرهم ، روي عنه انه قال : « ما دخل علي وقت صلاة الا انا مشتاق اليها » . توفي سنة ٦٧ هـ ، وله في كتب الحديث ٦٦ حديثا .",
+   "pages": [
+    1320
+   ],
+   "corrections": [],
+   "notes": [
+    "Zoomed: «فأسلم» has a hamza."
+   ]
+  },
+  {
+   "id": 169,
+   "section": 1,
+   "name": "عدي بن عميرة",
+   "biography": "بن فروة الكندي ، ابو زرارة ، صحابي ، سكن الكوفة ، وانتقل الى حرّان ثم توفي بالكوفة سنة ٤٠ هـ ، وله في كتب الحديث ١٠ احاديث .",
+   "pages": [
+    1320
+   ],
+   "corrections": [],
+   "notes": [
+    "Zoomed: «حرّان» is printed with a shadda on the «ر»."
+   ]
+  },
+  {
+   "id": 170,
+   "section": 1,
+   "name": "العرباض بن سارية",
+   "biography": "السلمي ، يكنى ابا نجيح ، صحابي ، روى عنه عبد الرحمن بن عمرو وجبير بن نفير وخالد بن معدان وغيرهم ، سكن الشام ، توفي سنة ٧٥ هـ .",
+   "pages": [
+    1320
+   ],
+   "corrections": [],
+   "notes": [
+    "The draft ran the next entry (عروة بن الزبير) into this one: split."
+   ]
+  },
+  {
+   "id": 171,
+   "section": 1,
+   "name": "عروة بن الزبير",
+   "biography": "بن العوام الاسدي ، ابو عبد الله المدني ، احد الفقهاء السبعة في المدينة ، واحد علماء التابعين ، روى عن ابيه وامه ، وعن خالته عائشة ام المؤمنين ، وعن علي ومحمد بن مسلمة وابي هريرة . قال عنه ابن سعد : ثقة كثير الحديث ، فقيه عالم ثبت مامون ، كان يقرا كل ليلة ربع القرآن ، مات وهو صائم سنة ٩٢ هـ .",
+   "pages": [
+    1320,
+    1321
+   ],
+   "corrections": [],
+   "notes": [
+    "Runs onto p. 1321: its end is the first two lines there."
+   ]
+  },
+  {
+   "id": 172,
+   "section": 1,
+   "name": "عروة البارقي",
+   "biography": "بن ابي الجعد الاسدي ، صحابي ، سكن الكوفة ، وولي قضاءها لعمر ، وهو اول قاض بها ، وكان مرابطا في سبيل الله ، روي له عن رسول الله صلى الله عليه وسلم ١٣ حديثا .",
+   "pages": [
+    1321
+   ],
+   "corrections": [],
+   "notes": [
+    "The text above this entry on p. 1321 («وعن علي ومحمد بن مسلمة وابي هريرة . قال عنه ابن سعد : …») is the end of «عروة بن الزبير», already filed; the draft had it as two entries, removed."
+   ]
+  },
+  {
+   "id": 173,
+   "section": 1,
+   "name": "عروة بن عامر",
+   "biography": "المكي ، اختلف في صحبته ، له احاديث في الطيرة ، وذكره ابن حبان في ثقات التابعين ، خرج احاديثه اصحاب السنن .",
+   "pages": [
+    1321
+   ],
+   "corrections": [],
+   "notes": []
+  },
+  {
+   "id": 174,
+   "section": 1,
+   "name": "عطاء بن ابي رباح",
+   "biography": "وهو ابو محمد القرشي مولاهم ، المكي ، احد الاعلام ، روى عن عائشة وابي هريرة ، وروى عن الاوزاعي وابن جريج وابو حنيفة والليث ، خرج عنه الستة وغيرهم ، عاش ثمانين سنة ومات سنة ١١٤ هـ .",
+   "pages": [
+    1321
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "وروى عن الاوزاعي",
+     "correction": "وروى عنه الاوزاعي",
+     "reason": "a letter dropped: al-Awza'i, Ibn Jurayj, Abu Hanifa and al-Layth are Ata's students, and «وابو حنيفة» in the nominative is a subject of «روى عنه», not the object of «عن»"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": 175,
+   "section": 1,
+   "name": "عطية بن عروة السعدي",
+   "biography": "الصحابي ، نزل الشام ، وروى عنه ابنه محمد وربيعة بن يزيد ، روي له عن رسول الله صلى الله عليه وسلم ٣ احاديث .",
+   "pages": [
+    1321
+   ],
+   "corrections": [],
+   "notes": []
+  },
+  {
+   "id": 176,
+   "section": 1,
+   "name": "عقبة بن عمرو ( ابو مسعود )",
+   "biography": "الخزرجي البدري ، شهد العقبة مع السبعين وكان اصغرهم سنا ، سكن بدرا وشهدها ، وشهد احدا وما بعدها ، ونزل الكوفة وابتنى بها دارا ، توفي سنة ٤١ هـ ، وله في كتب الحديث مائة وحديثان .",
+   "pages": [
+    1321
+   ],
+   "corrections": [],
+   "notes": []
+  },
+  {
+   "id": 177,
+   "section": 1,
+   "name": "عقبة بن الحارث",
+   "biography": "بن عامر القرشي النوفلي ، يكنى ابا سروعة ، اسلم عام الفتح ، وهو الذي طلب من النبي صلى الله عليه وسلم أن يترك زوجته بسبب الرضاع .",
+   "pages": [
+    1321
+   ],
+   "corrections": [],
+   "notes": [
+    "The draft ran this entry into the end of «عقبة بن عمرو»; split."
+   ]
+  },
+  {
+   "id": 178,
+   "section": 1,
+   "name": "عقبة بن عامر",
+   "biography": "بن عبس الجهني القضاعي ، صحابي كبير ، وامير شريف ، ومقرىء فرضي شاعر ، ولي غزو البحر ، وباشر فتوح الشام ، وكان البشير لعمر بفتح دمشق سكن دمشق ثم انتقل الى مصر واليا لمعاوية ، ومات بها سنة ٥٨ هـ ، وروى له ٥٥ حديثا .",
+   "pages": [
+    1321
+   ],
+   "corrections": [],
+   "notes": [
+    "No comma is printed between «بفتح دمشق» and «سكن دمشق»: kept as printed."
+   ]
+  },
+  {
+   "id": 179,
+   "section": 1,
+   "name": "عمار بن ياسر",
+   "biography": "بن عامر الكناني المذحجي ، العنسي القحطاني ، ابو اليقظان ، صحابي من الولاة الشجعان ذوي الراي ، وهو احد السابقين الى الاسلام والجهر به مع امه سمية وابيه ياسر ، شهد بدرا واحدا والخندق وبيعة الرضوان ، ولاه عمر الكوفة ، وشهد الجمل وصفين مع علي بن ابي طالب رضي الله عنه ، وقتل بصفين سنة ٣٧ هـ ، روي له عن رسول الله صلى الله عليه وسلم ٦٢ حديثا .",
+   "pages": [
+    1321
+   ],
+   "corrections": [],
+   "notes": []
+  },
+  {
+   "id": 180,
+   "section": 1,
+   "name": "عمارة بن رويبة ( ابو زهير )",
+   "biography": "الثقفي من بني حيثم بن ثقيف ، كوفي ، صحابي ، روى عنه ابنه ابو بكر وابو اسحاق السبيعي وغيرهما ، روي له عن رسول الله صلى الله عليه وسلم ٩ احاديث .",
+   "pages": [
+    1322
+   ],
+   "corrections": [],
+   "notes": [
+    "«كوفي» (zoomed, p. 1322, 0.13–0.16): the first letter is tall like a kaf, not the short tooth of «ت», and the fa's dot is faint; the OCR read «توفي», which makes no sense before «صحابي».",
+    "«بنيحيثم» is printed without a space: written «بني حيثم». «حيثم» is as printed (it may be «جشم»), kept: no source checked."
+   ]
+  },
+  {
+   "id": 181,
+   "section": 1,
+   "name": "عمران بن الحصين",
+   "biography": "الخزاعي الكعبي ، ابو نجيد ، اسلم عام خيبر وغزا مع رسول الله صلى الله عليه وسلم غزوات ، وبعثه عمر بن الخطاب الى البصرة ليفقه اهلها ، وكان مجاب الدعوة ، ولم يشهد الفتنة ، توفي بالبصرة سنة ٥٢ هـ ، روي له في كتب الحديث ١٨٠ حديثا .",
+   "pages": [
+    1322
+   ],
+   "corrections": [],
+   "notes": [
+    "«البصرةليفقه» is printed without a space: written «البصرة ليفقه». The number is «١٨٠» (zoomed; the zero is the Arabic dot)."
+   ]
+  },
+  {
+   "id": 182,
+   "section": 1,
+   "name": "عمر بن الخطاب",
+   "biography": "بن نفيل بن عبد العزى بن رباح بن عبد الله بن قرظ بن زاح بن عدي بن كعب بن غالب ، القرشي العدوي ، ابو حفص ، امير المؤمنين ، كان سفير قريش الى القبائل في الجاهلية ، وكان اول البعثة شديدا على المسلمين ، ثم اسلم فكان اسلامه فتحا عليهم وفرجا لهم من الضيق ، وكان اسلامه سنة ست من البعثة ، وهاجر الى المدينة جهرا على اعين قريش ، وحضر المشاهد كلها مع رسول الله صلى الله عليه وسلم ، بويع له بالخلافة سنة ١٣ هـ بعهد من ابي بكر الصديق رضي الله عنه ، وقد فتحت في عهده الفتوحات العظيمة ، استشهد سنة ٢٣ هـ بعد ان طعنه ابو لؤلؤة المجوسي وهو يصلي صلاة الصبح رحمه الله تعالى ورضي عنه .",
+   "pages": [
+    1322
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "بن رباح بن",
+     "correction": "بن رياح بن",
+     "reason": "a dot: hadith 1, where Nawawi gives Umar's lineage, has «بْنِ رِيَاحِ»"
+    },
+    {
+     "part": "biography",
+     "printed": "بن قرظ بن",
+     "correction": "بن قرط بن",
+     "reason": "a dot: hadith 1, where Nawawi gives Umar's lineage, has «بْن قُرْطِ»"
+    },
+    {
+     "part": "biography",
+     "printed": "بن زاح بن",
+     "correction": "بن رزاح بن",
+     "reason": "a letter dropped: hadith 1, where Nawawi gives Umar's lineage, has «بْنِ رَزَاحِ»"
+    }
+   ],
+   "notes": [
+    "Zoomed on the lineage (p. 1322, 0.33–0.40): «رباح» has one dot below, «قرظ» a dot above, «زاح» no «ر».",
+    "Hadith 1 also has «بْن كَعْبِ بْن لُؤَيِّ بْنِ غالبٍ» where this page prints «بن كعب بن غالب»: two words dropped, a link of the lineage, not a slip of a letter; kept as printed, not corrected."
+   ]
+  },
+  {
+   "id": 183,
+   "section": 1,
+   "name": "عمر بن ابي سلمة",
+   "biography": "عبد الله بن عبد الاسد القرشي المخزومي ، ابو حفص ، وامه ام سلمة زوج النبي صلى الله عليه وسلم ، ولد بأرض الحبشة ، وهو ربيب النبي عليه الصلاة والسلام ، استعمله علي رضي الله عنه على البحرين وفارس ، توفي سنة ٨٣ هـ ، وله في كتب الحديث ١٢ حديثا .",
+   "pages": [
+    1322
+   ],
+   "corrections": [],
+   "notes": [
+    "«بأرض» is printed with the hamza (zoomed)."
+   ]
+  },
+  {
+   "id": 184,
+   "section": 1,
+   "name": "عمرو بن الاحوص",
+   "biography": "بن جعفر بن كلاب الجشمي الكلابي ، قال ابن الاثير : قول ابي عمر : انه جشمي كلابي ، لا اعرفه ، فانه ليس في نسبته الى كلاب جشم ولا فيما بعد كلاب ايضا ، وانما الاحوص بن جعفر بن كلاب نسب معروف ، ولعله له حلف في جشم فنسب اليه ، صحابي ، روى عنه ابنه سليمان ، له في كتب الحديث حديثان .",
+   "pages": [
+    1322
+   ],
+   "corrections": [],
+   "notes": [
+    "The print has no full stop after «حديثان» (zoomed, p. 1322, 0.64–0.80); « .» added, because `done` requires every biography to end with it."
+   ]
+  },
+  {
+   "id": 185,
+   "section": 1,
+   "name": "عمرو بن شعيب",
+   "biography": "بن محمد بن عبد الله بن عمرو بن العاص السهمي ، ابو ابراهيم المدني ، نزيل الطائف ، روى عن ابيه وعن جده وطاووس والربيع بنت معوذ ، وروى عنه عمرو بن دينار وقتادة والزهري وايوب وغيرهم ، وثقة النسائي ، توفي سنة ١١٠ هـ .",
+   "pages": [
+    1322
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "وثقة النسائي",
+     "correction": "وثقه النسائي",
+     "reason": "two dots: the verb «وثقه» (al-Nasa'i declared him trustworthy); «وثقة» makes no sense before «النسائي»"
+    }
+   ],
+   "notes": [
+    "The year is «١١٠» (zoomed; the zero is the Arabic dot)."
+   ]
+  },
+  {
+   "id": 186,
+   "section": 1,
+   "name": "عمرو بن عبسة السلمي ( ابو نجيح )",
+   "biography": "الصحابي الصالح ، اسلم رابع اربعة وهاجر الى المدينة فقدمها بعد غزوة الخندق وسكنها ، ثم نزل الشام ، وسكن حمص وتوفي بها ، روي له عن رسول الله صلى الله عليه وسلم ٣٨ حديثا .",
+   "pages": [
+    1322,
+    1323
+   ],
+   "corrections": [],
+   "notes": []
+  },
+  {
+   "id": 187,
+   "section": 1,
+   "name": "عمرو بن عوف الانصاري",
+   "biography": "حليف بني عامر بن لؤي ، صحابي ، شهد بدرأ مع رسول الله صلى الله عليه وسلم ، روي له حديث واحد ، وروى عنه المسور بن مخرمة .",
+   "pages": [
+    1323
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "بدرأ",
+     "correction": "بدرا",
+     "reason": "a stray hamza: the battle is «بدر», written «بدرا» everywhere else on these pages"
+    }
+   ],
+   "notes": [
+    "Zoomed (p. 1323, 0.20–0.22): the alif of «بدرأ» carries a hamza."
+   ]
+  },
+  {
+   "id": 188,
+   "section": 1,
+   "name": "عمرو بن الحارث",
+   "biography": "بن ابي ضرار الخزاعي المصطلقي ، اخي جويرية بنت الحارث زوج النبي صلى الله عليه وسلم وام المؤمنين ، وهو صحابي ، قليل الحديث ، بقي الى ما بعد السنة الخمسين من الهجرة ، اخرج البخاري له حديثا واحدا وانفرد به عن مسلم .",
+   "pages": [
+    1323
+   ],
+   "corrections": [],
+   "notes": [
+    "«بنابيضرار» is printed without spaces: written «بن ابي ضرار».",
+    "«اخي» is printed where the grammar wants «اخو»; the meaning is clear, so kept, not corrected."
+   ]
+  },
+  {
+   "id": 189,
+   "section": 1,
+   "name": "عمرو بن تغلب",
+   "biography": "النمري ، نسبة الى نمر بن قاسط ، ويقال : العبدي نسبة الى عبد القيس ، وهو صحابي معروف ، نزل البصرة ويعد في اهلها ، روى عن النبي صلى الله عليه وسلم احاديث اخرجها البخاري ، ابرز صفاته ما اثنى عليه فيه رسول الله صلى الله عليه وسلم من حسن الاسلام ، وكمال الايمان ، وصدق اليقين ، وغنى النفس ، وحب الخير ، اذ قال : « واكل اقواما الى ما جعل الله في قلوبهم من الغنى والخير فيهم عمرو بن تغلب » .",
+   "pages": [
+    1323
+   ],
+   "corrections": [],
+   "notes": [
+    "Zoomed: «احاديث اخرجها» and «اثنى» carry no hamza (the flare at the alif's top is the font's)."
+   ]
+  },
+  {
+   "id": 190,
+   "section": 1,
+   "name": "عمرو بن سعد الانماري ( ابو كبشة )",
+   "biography": "اختلف في اسمه ، ويعد في الشاميين ، روى له عن رسول الله صلى الله عليه وسلم احاديث ذكر منها المزي في « الاطراف » اربعين حديثا وليس منها شيء في البخاري ومسلم .",
+   "pages": [
+    1323
+   ],
+   "corrections": [],
+   "notes": []
+  },
+  {
+   "id": 191,
+   "section": 1,
+   "name": "عمرو بن حريث",
+   "biography": "بن عمرو بن عثمان بن عبيد الله بن عمر بن مخزوم الكوفي ، ابو سعيد ، صحابي ، روي له عن رسول الله صلى الله عليه وسلم ١٨ حديثا ، انفرد له مسلم بحديثين ، قل البخاري : توفي سنة ٨٥ هـ .",
+   "pages": [
+    1323
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "قل البخاري",
+     "correction": "قال البخاري",
+     "reason": "a letter dropped: «قال» before the colon and the quotation"
+    }
+   ],
+   "notes": [
+    "Zoomed (p. 1323, 0.70–0.73): «قل» is printed without the alif."
+   ]
+  },
+  {
+   "id": 192,
+   "section": 1,
+   "name": "عمرو بن قيس ( ابن ام مكتوم )",
+   "biography": "وقيل في اسم : عبد الله ، قال النووي : الصحيح في اسمه عمرو ، مؤذن النبي صلى الله عليه وسلم ، وهو ابن خال خديجة بنت خويلد ام المؤمنين ، هاجر الى المدينة قبل مقدم النبي اليها ، استخلفه النبي ثلاث عشرة مرة على المدينة في غزواته ، شهد القادسية ومات بها شهيدا ، وهو الاعمى المذكور في قوله تعالى : ( عبس وتولى ان جاءه الاعمى ) ، روي له ٣ احاديث .",
+   "pages": [
+    1323
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "وقيل في اسم :",
+     "correction": "وقيل في اسمه :",
+     "reason": "a letter dropped: «في اسمه», as in «الصحيح في اسمه عمرو» after it"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": 193,
+   "section": 1,
+   "name": "عمرو بن عطاء",
+   "biography": "بن ابي الحوار ، تابعي صدوق ، خرج له مسلم وابو داود .",
+   "pages": [
+    1324
+   ],
+   "corrections": [],
+   "notes": [
+    "Zoomed: the print has «الحوار» (no dot on the ح), kept as printed: no source on these pages names him otherwise."
+   ]
+  },
+  {
+   "id": 194,
+   "section": 1,
+   "name": "عمرو بن اخطب الانصاري",
+   "biography": "ابو اخطب ، صحابي جليل ، غزا مع رسول الله صلى الله عليه وسلم ثلاث عشرة غزوة ، ومسح رسول الله راسه ودعا له ، روي له اربعة احاديث ، ويقال انه عاش مائة وعشرين سنة وليس في راسه الا شعرات بيض ؛ يفضل دعاء النبي له بقوله : « اللهم جمله » ، خرج عنه مسلم واصحاب السنن الاربعة .",
+   "pages": [
+    1324
+   ],
+   "corrections": [],
+   "notes": [
+    "Zoomed: «ودعا» is printed damaged (the alif after the ع is broken into a small mark); read as «ودعا».",
+    "Zoomed: after «بيض» the print has «؛» (a comma above a dot), written as printed."
+   ]
+  },
+  {
+   "id": 195,
+   "section": 1,
+   "name": "عمرو بن العاص",
+   "biography": "بن وائل السهمي القرشي ، ابو عبدالله ، الصحابي فاتح مصر ، اسلم في هدنة الحديبية ، ولاه النبي امرة غزوة « ذات السلاسل » ثم استعمله على عمان ، ثم كان من امراء الفتوح في الشام ، ولما كانت الفتنة بين علي ومعاوية ، كان عمرو مع معاوية ، فولاه معاوية مصر سنة ٣٨ هـ ، وتوفي بها سنة ٤٣ هـ ، وله في كتب الحديث ٣٩ حديثا .",
+   "pages": [
+    1324
+   ],
+   "corrections": [],
+   "notes": []
+  },
+  {
+   "id": 196,
+   "section": 1,
+   "name": "عمرو بن مرة بن عبس الجهني ( ابو مريم )",
+   "biography": "ويقال : الاسدي ، ويقال : الازدي ، وفد الى النبي صلى الله عليه وسلم وشهد معه أكثر المشاهد ، وروي له حديث واحد .",
+   "pages": [
+    1324
+   ],
+   "corrections": [],
+   "notes": [
+    "Zoomed: the bold name has «عبس», as printed."
+   ]
+  },
+  {
+   "id": 197,
+   "section": 1,
+   "name": "علي بن ابي طالب",
+   "biography": "بن عبد المطلب الهاشمي القرشي ، أبو الحسن ، امير المؤمنين ، ورابع الخلفاء الراشدين ، واحد العشرة المبشرين بالجنة ، ابن عم رسول الله صلى الله عليه وسلم وصهره ، بطل شجاع ، ومن اكابر الخطباء والعلماء بالقضاء وأول الناس اسلاما بعد خديجة ، ولي الخلافة بعد مقتل عثمان سنة ٣٥ هـ ، واقام بالكوفة ، دار خلافته ، الى ان استشهد سنة ٤٠ هـ بعد ان ضربه عبد الرحمن ملحم المرادي الخارجي بالسيف وهو خارج الى صلاة الصبح فأصاب جبهته .",
+   "pages": [
+    1324
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "عبد الرحمن ملحم",
+     "correction": "عبد الرحمن بن ملجم",
+     "reason": "a dot slipped (ح for ج) and a word dropped: Ali's killer is «عبد الرحمن بن ملجم المرادي» in Ibn Hajar's al-Isaba (5/85, quoted at ar.wikishia.net, «عبد الرحمن بن ملجم المرادي») and Lisan al-Mizan. The «بن» is supplied as in #17, where the owner's review asked for the name written in full"
+    }
+   ],
+   "notes": [
+    "Zoomed: «أبو» and «وأول» have the hamza, «امير», «واقام» are bare; «المؤمنين» has «ؤ».",
+    "Zoomed: the print has «عبد الرحمن ملحم» (ح, no dot, and no «بن»). The assassin is usually named «عبد الرحمن بن ملجم», but no source this round may name (the book's other pages, the collections in .cache/hadith-api) has the name, so the print is kept.",
+    "Corrected from al-Isaba, the round having kept it for want of a source in the repo.",
+    "The «بن» supplied as in #17, at the owner's word in the review (2026-11-29)."
+   ]
+  },
+  {
+   "id": 198,
+   "section": 1,
+   "name": "علي بن ربيعة",
+   "biography": "بن نضلة الوالبي ، ابو المغيرة الكوفي ، ثقة ، من كبار التابعين روى عن علي وسلمان ، وروى عنه الحكم وابو اسحاق ، وله في البخاري ومسلم حديث واحد .",
+   "pages": [
+    1324
+   ],
+   "corrections": [],
+   "notes": []
+  },
+  {
+   "id": 199,
+   "section": 1,
+   "name": "عوف بن مالك بن الطفيل",
+   "biography": "بن سخبر الازدي ، من اوساط التابعين ، وهو رضيع عائشة رضي الله عنها .",
+   "pages": [
+    1324
+   ],
+   "corrections": [],
+   "notes": [
+    "Zoomed: a stray mark above the ن of «التابعين» is not a printed vowel mark; left out."
+   ]
+  },
+  {
+   "id": 200,
+   "section": 1,
+   "name": "عوف بن مالك الاشجعي",
+   "biography": "الغطفاني ، ابو عبد الرحمن ، صحابي اول مشاهدة فتح مكة ، وكان حامل راية قومه ، سكن دمشق ، روي له عن رسول الله صلى الله عليه وسلم ٦٧ حديثا .",
+   "pages": [
+    1324
+   ],
+   "corrections": [],
+   "notes": [
+    "Zoomed: «مشاهدة» is printed with «ة»; kept."
+   ]
+  },
+  {
+   "id": 201,
+   "section": 1,
+   "name": "عويمر بن عامر ( ابو الدرداء )",
+   "biography": "الانصاري الخزرجي . تأخر اسلامه قليلا ، فكان اخر اهل داره اسلاما ، وحسن اسلامه ، وكان فقيها عاملا حكيما ، قال عنه صلى الله عليه وسلم : « عويمر حكيم امتي » شهد مع رسول الله صلى الله عليه وسلم المشاهد كلها بعد احد ، وولي قضاء دمشق في خلافة عثمان وتوفي سنة ٣٢ هـ ، وله في كتب الحديث ١٧٩ حديثا .",
+   "pages": [
+    1325
+   ],
+   "corrections": [],
+   "notes": [
+    "Zoomed: the print has a full stop after «الخزرجي» and «تأخر» with the hamza."
+   ]
+  },
+  {
+   "id": 202,
+   "section": 1,
+   "name": "عياض بن حمار",
+   "biography": "التميمي المجاشعي ، صحابي ، نزل البصرة وهو معدود من اهلها ، روي له عن رسول الله صلى الله عليه وسلم ٣٠ حديثا .",
+   "pages": [
+    1325
+   ],
+   "corrections": [],
+   "notes": []
+  },
+  {
+   "id": 203,
+   "section": 1,
+   "name": "فاختة بنت ابي طالب ( ام هانىء )",
+   "biography": "القرشية الهاشمية ، صحابية ، وهي شقيقة علي رضي الله عنه ، خرج حديثها الجماعة ، ولها في البخاري ومسلم حديثان ، روى عنها ابنها جعد وحفيدها جعدة وعودة وطائفة ، ماتت في خلافة معاوية .",
+   "pages": [
+    1325
+   ],
+   "corrections": [],
+   "notes": [
+    "Zoomed: «هانىء» is printed with a dotless ى and a hamza after it."
+   ]
+  },
+  {
+   "id": 204,
+   "section": 1,
+   "name": "فاطمة بنت قيس",
+   "biography": "بن خالد الاكبر بن وهب بن ثعلبة الفهرية القرشية ، اخت الضحاك بن قيس رضي الله عنه ، صحابية ومن المهاجرات الاول وذات عقل وافر وكمال ، روي لها ٣٤ حديثا ، وروى عنها جماعة من كبار التابعين .",
+   "pages": [
+    1325
+   ],
+   "corrections": [],
+   "notes": [
+    "«التابعين» is printed with a gap inside it («التا بعين»): a spacing slip, written as one word."
+   ]
+  },
+  {
+   "id": 205,
+   "section": 1,
+   "name": "فضالة بن عبيد الانصاري",
+   "biography": "الاوسي ، ابو محمد ، شهد احدا وبيعة الرضوان ، ولي قضاء دمشق ، روي عن النبي صلى الله عليه وسلم ٥٠ حديثا ، توفي سنة ٥٣ هـ .",
+   "pages": [
+    1325
+   ],
+   "corrections": [],
+   "notes": []
+  },
+  {
+   "id": 206,
+   "section": 1,
+   "name": "القاسم بن محمد",
+   "biography": "بن ابي بكر الصديق ، القرشي التيمي ، قال الحافظ ابن حجر : هو ثقة ، واحد الفقهاء بالمدينة ، ومن كبار التابعين ، مات سنة ١٠٦ هـ خرج عنه اصحاب الكتب الستة .",
+   "pages": [
+    1325
+   ],
+   "corrections": [],
+   "notes": [
+    "Zoomed: the print has no full stop at the end of this entry (after «الستة»), nor a comma after «١٠٦ هـ». The comma is left out as printed; the final « .» is added only because `done` requires every biography to end with it (the doc's convention), not because the print has it."
+   ]
+  },
+  {
+   "id": 207,
+   "section": 1,
+   "name": "قبيصة بن المخارق",
+   "biography": "بن عبد الله بن شداد العامري ، صحابي ، وفد على رسول الله صلى الله عليه وبسلم فاسلم ، وروي له ٦ احاديث ، سكن البصرة ، وخرج عنه مسلم وابو داود والنسائي .",
+   "pages": [
+    1325
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "عليه وبسلم",
+     "correction": "عليه وسلم",
+     "reason": "a letter added: the salutation is «صلى الله عليه وسلم», as everywhere on these pages"
+    }
+   ],
+   "notes": [
+    "Zoomed: «وبسلم» is printed."
+   ]
+  },
+  {
+   "id": 208,
+   "section": 1,
+   "name": "قتادة بن ملحان : القيسي",
+   "biography": "صحابي ، نزل البصرة روى عنه ابنه عبد الملك ، وروي له عن رسول الله صلى الله عليه وسلم حديثان .",
+   "pages": [
+    1326
+   ],
+   "corrections": [],
+   "notes": [
+    "Zoomed: «القيسي» is printed in bold too, between two colons («قتادة بن ملحان : القيسي : صحابي»), so the name is the bold words with the colon between them, as printed.",
+    "The comma after «صحابي» is printed misshapen (like «»»); written as «،»."
+   ]
+  },
+  {
+   "id": 209,
+   "section": 1,
+   "name": "قتادة بن دعامة السدوسي",
+   "biography": "ابو الخطاب ، البصري ، الاكمه ، احد الائمة الاعلام ، روى عن انس وابن المسيب وابن سيرين وغيرهم ، قال ابن المسيب : ما اتانا عراقي احفظ من قتادة ، توفي سنة ١١٧ هـ .",
+   "pages": [
+    1326
+   ],
+   "corrections": [],
+   "notes": [
+    "The draft had «الدوسي»: the bold name is «السدوسي», printed with a kashida («الســدوسي»)."
+   ]
+  },
+  {
+   "id": 210,
+   "section": 1,
+   "name": "قطبة بن مالك",
+   "biography": "التعلبي ، صحابي سكن الكوفة ، وروي له عن رسول الله صلى الله عليه وسلم حديثان ، روى عنه ابن اخيه زياد بن علاقة فقط .",
+   "pages": [
+    1326
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "التعلبي",
+     "correction": "الثعلبي",
+     "reason": "a dot dropped: the book's commentary names him «قطبة بن مالك : الثعلبي صحابي سكن الكوفة» (p. 1011, content/commentary/17.json), in the same words as this entry"
+    }
+   ],
+   "notes": [
+    "Zoomed: the print has two dots («التعلبي»)."
+   ]
+  },
+  {
+   "id": 211,
+   "section": 1,
+   "name": "قيس بن بشير التغلبي",
+   "biography": "الشامي ، قال الحافظ ابن حجر في كتابه « التقريب » : مقبول ، وهو ممن عاصر صغار التابعين ، روى عنه ابو داود ، وقال عنه ابو حاتم : ما ارى بحديثه بأسا .",
+   "pages": [
+    1326
+   ],
+   "corrections": [],
+   "notes": [
+    "Zoomed: «صغار»: in this font medial غ and ف look nearly alike; the head is the flat open shape of غ, as in «المغيرة» on p. 1324, and the sense is «صغار التابعين»."
+   ]
+  },
+  {
+   "id": 212,
+   "section": 1,
+   "name": "قيس بن ابي حازم",
+   "biography": "البجلي الاحمسي ، أبو عبد الله الكوفي ، احذ كبار التابعين واعيانهم ، ادرك الجاهلية وجاء ليبايع النبي صلى الله عليه وسلم فتوفي النبي ، روى عن ابي بكر وعمر وعثمان وعلي ، وثقة ابن معين ويعقوب بن شيبة ، توفي سنة ٩٨ هـ .",
+   "pages": [
+    1326
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "احذ كبار",
+     "correction": "احد كبار",
+     "reason": "a dot added: «احذ» makes no sense here; «احد كبار التابعين» (one of the senior Tabi'is), as «احد الائمة الاعلام» in the entry after it"
+    },
+    {
+     "part": "biography",
+     "printed": "وثقة ابن معين",
+     "correction": "وثقه ابن معين",
+     "reason": "a dot added: «وثقة» makes no sense before a subject; the verb «وثقه ابن معين» (Ibn Ma'in held him reliable), as the book writes it in another entry («وثقه ابن معين والنسائي», زياد بن علاقة)"
+    }
+   ],
+   "notes": [
+    "Zoomed: «احذ» has a clear dot above the د, and «وثقة» has two dots above the final letter.",
+    "Zoomed: «أبو» has the hamza."
+   ]
+  },
+  {
+   "id": 213,
+   "section": 1,
+   "name": "قيلة بنت مخرمة",
+   "biography": "العنبرية ، صحابية من المهاجرات ، لها حديث طويل ذكرت فيه انها كانت تحت حبيب بن ازهر فولدت البنات ، فمات عنها ، فانتزع بناتها عمر بن ايوب بن أزهر ، فذهبت الى النبي صلى الله عليه وسلم تشكو ذلك اليه .",
+   "pages": [
+    1326
+   ],
+   "corrections": [],
+   "notes": [
+    "Zoomed: «ازهر» is bare the first time and «أزهر» has the hamza the second time, as printed."
+   ]
+  },
+  {
+   "id": 214,
+   "section": 1,
+   "name": "كعب بن مالك",
+   "biography": "بن كعب الانصاري السلمي ، شهد العقبة والمشاهد كلها الا بدرا وتبوك ، وجرح يوم احد احد عشر جرحاً في سبيل الله ، وهو احد شعراء النبي صلى الله عليه وسلم المجاهدين بألسنتهم وايديهم وهم ثلاثة : حسان بن ثابت ، وكعب بن مالك ، وعبد الله بن رواحة . روي له عن رسول الله صلى الله عليه وسلم ١٨٠ حديثا ، توفي بالبصرة سنة ٥٢ هـ .",
+   "pages": [
+    1326
+   ],
+   "corrections": [],
+   "notes": [
+    "The draft ran this entry into «قيلة بنت مخرمة» (the OCR lost the letter heading «( ك )» and the line break); split.",
+    "Zoomed: «جرحاً» is printed with the tanwin; «بألسنتهم» with the hamza, «وايديهم» bare."
+   ]
+  },
+  {
+   "id": 215,
+   "section": 1,
+   "name": "كعب بن عياض",
+   "biography": "الاشعري ، صحابي معدود في الشاميين ، روى عنه جابر ابن عبدالله ، وقيل روت عنه ام الدرداء ، خرج عنه الترمذي والنسائي .",
+   "pages": [
+    1326
+   ],
+   "corrections": [],
+   "notes": []
+  },
+  {
+   "id": 216,
+   "section": 1,
+   "name": "كعب بن عجرة",
+   "biography": "بن امية بن عدي بن عبيد بن الحارث القضاعي البلوي ، حليف القواقل ، ابو محمد المدني ، روي له عن رسول الله صلى الله عليه وسلم ٤٧ حديثا ، وروى عنه بنوه محمد واسحاق وعبد الملك ، سكن الكوفة ، وتوفي بالمدينة سنة ٥١ هـ .",
+   "pages": [
+    1327
+   ],
+   "corrections": [],
+   "notes": [
+    "The draft dropped the year ٥١. Zoomed: «امية» is bare."
+   ]
+  },
+  {
+   "id": 217,
+   "section": 1,
+   "name": "كبشة بنت ثابت",
+   "biography": "وهي ام ثابت ، اخت حسان بن ثابت احد شعراء النبي صلى الله عليه وسلم ، روت عن النبي حديثا واحدا ، وروى عنها عبد الرحمن بن ابي عمرة .",
+   "pages": [
+    1327
+   ],
+   "corrections": [],
+   "notes": []
+  },
+  {
+   "id": 218,
+   "section": 1,
+   "name": "كلدة بن الحنبل",
+   "biography": "او ابن عبد الله بن الحنبل اليماني اخو صفوان ين امية ، صحابي له حديث ، روى عنه ابن اخيه امية وعمرو بن عبد الله بن صفوان .",
+   "pages": [
+    1327
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "صفوان ين امية",
+     "correction": "صفوان بن امية",
+     "reason": "a dot: «ين» is no word here; the genealogy's «بن» has one dot below"
+    }
+   ],
+   "notes": [
+    "Zoomed: the bold name is «كلدة» (no dot over the third letter); the draft had «كلفة».",
+    "The draft ran this entry and the next into one; split at the bold name «كناز بن الحصين ( ابو مرثد )».",
+    "The print spaces «وعمر وبن عبدالله»: the space of «وعمرو بن» is set after the ر instead of after the و, and «عبدالله» is run together. Written «وعمرو بن عبد الله»."
+   ]
+  },
+  {
+   "id": 219,
+   "section": 1,
+   "name": "كناز بن الحصين ( ابو مرثد )",
+   "biography": "بن يربوع الغنوي ، حليف بني عبد المطلب ، صحابي ، بدري ، مشهور بكنيته ، مات سنة ١٢ هـ ، روي له حديثان ، خرج له مسلم وابو داود والترمذي والنسائي .",
+   "pages": [
+    1327
+   ],
+   "corrections": [],
+   "notes": [
+    "The draft had this entry at the end of the one before, and dropped the year ١٢. The print runs «خرج‌له‌مسلم» together: written apart. Zoomed: «الغنوي» has the dot of غ."
+   ]
+  },
+  {
+   "id": 220,
+   "section": 1,
+   "name": "لقيط بن عامر",
+   "biography": "بن صبرة بن عبد الله بن المنتفق ، ابو رزين العقيلي ، صحابي ، وفد على رسول الله صلى الله عليه وسلم مع قومه بني المنتفق فاسلم ، روى عنه ابنه عاصم وابن اخيه وكيع بن عدس وعمرو بن اوس وغيرهم . ويقال له : « لقيط بن صبرة » نسبة الى جده .",
+   "pages": [
+    1327
+   ],
+   "corrections": [],
+   "notes": [
+    "Zoomed: «ابو رزين», «فاسلم» and «اوس» are bare. «لقيط بن صبرة» is printed in bold inside « »."
+   ]
+  },
+  {
+   "id": 221,
+   "section": 1,
+   "name": "مالك بن ربيعة الساعدي ( ابو اسيد )",
+   "biography": "واسمه عامر بن عوف بن حارثة بن عمرو بن الخزرج بن ساعدة بن كعب ، الخزرجي الساعدي ، البدري ، صحابي جليل ، توفي سنة ٦٠ هـ ، وله في كتب الحديث ٢٨ حديثا .",
+   "pages": [
+    1327
+   ],
+   "corrections": [],
+   "notes": [
+    "The draft dropped «بن» after «حارثة» and the number ٢٨."
+   ]
+  },
+  {
+   "id": 222,
+   "section": 1,
+   "name": "مالك بن الحويرث",
+   "biography": "ويقال ابن الحارث ، ابو سليمان الليثي ، وهو من اهل البصرة ، قدم على النبي صلى الله عليه وسلم في شباب من قومه فعلمهم الصلاة ، توفي بالبصرة سنة ٩٤ هـ ، روي له عن النبي صلى الله عليه وسلم ١٥ حديثا .",
+   "pages": [
+    1328
+   ],
+   "corrections": [],
+   "notes": [
+    "Zoomed: «اهل» is bare."
+   ]
+  },
+  {
+   "id": 223,
+   "section": 1,
+   "name": "مالك بن هبيرة",
+   "biography": "بن خالد بن مسلم السكوني ، او الكندي ، صحابي ، نزل مصر ، وولي حمص ، ومات في ايام مروان بن الحكم ، روي له عن رسول الله صلى الله عليه وسلم ٤ احاديث .",
+   "pages": [
+    1328
+   ],
+   "corrections": [],
+   "notes": [
+    "Zoomed: «او», «ايام» and «احاديث» are bare. The print splits «وما ت»: written «ومات»."
+   ]
+  },
+  {
+   "id": 224,
+   "section": 1,
+   "name": "مالك بن عامر ( ابو عطية )",
+   "biography": "او ابن ابي عامر ، الوادعي الهمداني ، تابعي ، يروي عن ابن مسعود وابي موسى ، وروى عنه ابو اسحاق والاعمش ، ثقة من كبار التابعين ، توفي نحو ٧٠ هـ ، روى له البخاري ومسلم وابو داود والترمذي .",
+   "pages": [
+    1328
+   ],
+   "corrections": [],
+   "notes": [
+    "The draft dropped the year ٧٠. Zoomed: «ابي», «وابي موسى» and «وابو داود» are bare."
+   ]
+  },
+  {
+   "id": 225,
+   "section": 1,
+   "name": "مجيبة الباهلية",
+   "biography": "روت عن ابيها او عن عمها ، ولم يذكر لها اسم ، وقد اختلف في مجيبة هل هو اسم لمذكر ام لمؤنث .",
+   "pages": [
+    1328
+   ],
+   "corrections": [],
+   "notes": [
+    "Zoomed: «ابيها» and «او» are bare; the draft dropped the ل of «لمؤنث»."
+   ]
+  },
+  {
+   "id": 226,
+   "section": 1,
+   "name": "محمد بن سيرين",
+   "biography": "الانصاري ، مولاهم ، ابو بكر البصري ، تابعي ، روى عن مولاه انس بن مالك وزيد بن ثابت وعمران بن حصين وابي هريرة وعائشة وغيرهم ، وهو من كبار التابعين ، قال عنه ابن سعد : كان ثقة مأمونا عاليا رفيعا فقيها اماما كثير العلم ، روي انه كان يصوم يوما ويفطر يوما ، توفي سنة ١١٠ هـ .",
+   "pages": [
+    1328
+   ],
+   "corrections": [],
+   "notes": [
+    "The print runs «وزيدبن» together: written apart."
+   ]
+  },
+  {
+   "id": 227,
+   "section": 1,
+   "name": "محمد بن زيد",
+   "biography": "بن عبد الله بن عمر بن الخطاب رضي الله عنهما ، المدني الحافظ ، تابعي ثقة ، من أوساط التابعين .",
+   "pages": [
+    1328
+   ],
+   "corrections": [],
+   "notes": [
+    "Zoomed: «أوساط» has a hamza."
+   ]
+  },
+  {
+   "id": 228,
+   "section": 1,
+   "name": "محمد بن عباد",
+   "biography": "بن جعفر المخزومي ، المكي ، ثقة ، من اوساط التابعين ، خرج عنه اصحاب كتب الحديث الستة .",
+   "pages": [
+    1328
+   ],
+   "corrections": [],
+   "notes": []
+  },
+  {
+   "id": 229,
+   "section": 1,
+   "name": "مخرمة العبدي",
+   "biography": "نسبة الى عبد القيس ، بن ربيعة بن نزار ، ليس له في كتب التراجم ذكر ، ولا يعرف اصحابي هو أم تابعي .",
+   "pages": [
+    1328
+   ],
+   "corrections": [],
+   "notes": [
+    "Zoomed: «أم» has a hamza, «اصحابي» is bare."
+   ]
+  },
+  {
+   "id": 230,
+   "section": 1,
+   "name": "مرداس الاسلمي",
+   "biography": "صحابي ، شهد الحديبية ، وبايع رسول الله صلى الله عليه وسلم تحت الشجرة ، وهو قليل الحديث ، ليس له في البخاري الا حديث واحد ، ولا يعرف أحد روى عنه الا قيس بن حازم .",
+   "pages": [
+    1328
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "قيس بن حازم",
+     "correction": "قيس بن ابي حازم",
+     "reason": "a word dropped: the one man who narrates from Mirdas is «قيس بن ابي حازم», the book's own entry (#212, p. 1326), and «قيس بن أبي حازم عن مرداس الأسلمي» in Bukhari 6434 (hadith-api)"
+    }
+   ],
+   "notes": [
+    "Zoomed: «أحد» has a hamza. The print splits «رو ىعنه»: written «روى عنه».",
+    "Mirdas al-Aslami's one narrator is usually named «قيس بن أبي حازم»; the print has «قيس بن حازم». No source was found in .cache/hadith-api (no hadith there names «مرداس»), so the print is kept.",
+    "Corrected from the book's entry on Qays ibn Abi Hazim (#212), which the round hadn't taken as the source."
+   ]
+  },
+  {
+   "id": 231,
+   "section": 1,
+   "name": "مرثد بن عبد الله اليزني",
+   "biography": "ابو الخير المصري ، ثقة فقيه ، من كبار التابعين توفي سنة ٩٠ هـ ، خرج عنه اصحاب الكتب الستة .",
+   "pages": [
+    1328
+   ],
+   "corrections": [],
+   "notes": [
+    "Zoomed: «اصحاب» is bare."
+   ]
+  },
+  {
+   "id": 232,
+   "section": 1,
+   "name": "مسروق بن الاجدع",
+   "biography": "بن مالك الهمداني الوادعي ، ابو عائشة الكوفي ، تابعي ثقة ، فقيه عابد مخضرم ، روى عنه اصحاب السنن .",
+   "pages": [
+    1329
+   ],
+   "corrections": [],
+   "notes": [
+    "The draft had a stray «بي» at the end."
+   ]
+  },
+  {
+   "id": 233,
+   "section": 1,
+   "name": "المستورد بن شداد",
+   "biography": "بن عمرو بن حنبل بن الاحب القرشي الفهري ، وامه دعد بنت جابر بن حنبل بن الاحب اخت كرز بن جابر ، قال الواقدي : لما قبض النبي صلى الله عليه وسلم كان غلاما ، وقال غيره : انه سمع من النبي صلى الله عليه وسلم سماعا واتقنه ، سكن الكوفة ثم مصر ، روي له ٧ احاديث ، وانفرد مسلم بالرواية عنه دون البخاري .",
+   "pages": [
+    1329
+   ],
+   "corrections": [],
+   "notes": [
+    "The draft dropped «بن» before the second «الاحب» and the number ٧, and had «بن» for «النبي». Zoomed: «اخت», «انه», «واتقنه» and «احاديث» are bare; the second «صلى» has a short ل joined to the ى."
+   ]
+  },
+  {
+   "id": 234,
+   "section": 1,
+   "name": "مصعب بن سعد بن ابي وقاص",
+   "biography": "الزهري ، ابو زرارة المدني ، تابعي روى عن ابيه وعلي وغيرهما ، وروى عنه ابن اخيه اسماعيل بن محمد ، وطلحة بن مصرف ، وطائفة ، قال ابن سعد : ثقة كثير الحديث ، توفي سنة ١٠٣ هـ .",
+   "pages": [
+    1329
+   ],
+   "corrections": [],
+   "notes": [
+    "The draft dropped «عن» before «ابيه». The print runs «اخيه‌اسماعيل» and «ابن‌سعد» together: written apart.",
+    "Zoomed: after «الزهري ،» a stroke with a dot below, like «!», is printed before «ابو»; and under the ب of «تابعي» the dot has a stroke like it, so the word looks «تايعي». Both read as specks."
+   ]
+  },
+  {
+   "id": 235,
+   "section": 1,
+   "name": "معاذ بن انس",
+   "biography": "الجهني ، صحابي ، سكن مصر ، وروى عنه ابنه سهل ، له سخة كبيرة ، اورد منها احمد بن حنبل في مسنده ، وابو داود والنسائي والترمذي وابن ماجه والائمة بعدهم في كتبهم ، روي له عن رسول الله صلى الله عليه وسلم ٣٠ حديثا .",
+   "pages": [
+    1329
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "له سخة كبيرة",
+     "correction": "له نسخة كبيرة",
+     "reason": "a letter dropped: «سخة» is no word; a narrator's «نسخة» is the collection of hadith he passed on, which «اورد منها احمد … في مسنده» goes on to describe"
+    }
+   ],
+   "notes": [
+    "Zoomed: «اورد» and «احمد» are bare. The draft dropped the number ٣٠ and had a stray «بن» at the end."
+   ]
+  },
+  {
+   "id": 236,
+   "section": 1,
+   "name": "معاذ بن جبل",
+   "biography": "الانصاري الخزرجي ، ابو عبد الرحمن الامام المقدم في علم الحلال والحرام بشهادة رسول الله صلى الله عليه وسلم اذ قال : « أعلم أمتي بالحلال والحرام معاذ بن جبل » كان شابا جميلا ، ومن افضل شباب الانصار حلما وسخاء وحياء ، اسلم وعمره ١٨ سنة ، وشهد العقبة وبدرا والمشاهد كلها ، وبعثه الرسول صلى الله عليه وسلم واليا على اليمن توفي في ريعان شبايه مجاهدا سنة ١٨ هـ بطاعون عمواس وعمره اربع وثلاثون سنة ، روي له عن رسول الله صلى الله عليه وسلم ١٥٧ حديثا .",
+   "pages": [
+    1329
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "ريعان شبايه",
+     "correction": "ريعان شبابه",
+     "reason": "a dot: «شبايه» is no word; «في ريعان شبابه» is «in the prime of his youth», which «وعمره اربع وثلاثون سنة» bears out"
+    }
+   ],
+   "notes": [
+    "Zoomed: «أعلم» and «أمتي» have hamza; «افضل» and «اسلم» are bare; «شبايه» has two dots under the letter after the alif. The draft dropped «بن» in «معاذ بن جبل» and the year ١٨."
+   ]
+  },
+  {
+   "id": 237,
+   "section": 1,
+   "name": "معاذة العدوية",
+   "biography": "بنت عبه الله ، امراة صلة بن ايثم ، وهي من اهل البصرة ، تكنى ام الصهباء ، من اوساط التابعين ، دخلت على عائشة وروت عنها ، خرج حديثها اصحاب الكتب الستة .",
+   "pages": [
+    1329
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "بنت عبه الله",
+     "correction": "بنت عبد الله",
+     "reason": "a letter: «عبه» is no word; the name is «عبد الله» (the د's hook is printed closed, like a ه, perhaps by ink)"
+    }
+   ],
+   "notes": [
+    "Zoomed: the bold name is «معاذة», with the dot of ذ; the draft had «معلاة». «اهل», «اوساط» and «اصحاب» are bare.",
+    "Her husband is usually named «صلة بن أشيم»; the print has «ايثم». Not corrected: no source was checked, and the fix is more than one slip (two letters swapped and a dot)."
+   ]
+  },
+  {
+   "id": 238,
+   "section": 1,
+   "name": "معاوية بن ابي سفيان",
+   "biography": "صخر بن حرب بن امية القرشي الاموي ، مؤسس الدولة الاموية في الشام ، ولد بمكة واسلم يوم فتحها سنة ٨ هـ ، وتعلم الكتابة والحساب فجعله رسول الله صلى الله عليه وسلم من كتابه ، ولاه عمر الاردن ثم دمشق ، وجمع له عثمان الديار الشامية ، وفي سنة ٤١ هـ تنازل الحسن بن علي عن الخلافة الى معاوية . وقد دامت له الخلافة تسعة عشر عاما ، توفي في دمشق ودفن فيها سنة ٦٠ هـ وله في كتب الحديث ١٣٠ حديثا .",
+   "pages": [
+    1329,
+    1330
+   ],
+   "corrections": [],
+   "notes": [
+    "The draft ended with words of a footnote or page mark («لغة الحديث م - ٣»); the entry's end is at the top of p. 1330. Zoomed: «ابي», «امية» and «واسلم» are bare, «مؤسس» has a hamza."
+   ]
+  },
+  {
+   "id": 239,
+   "section": 1,
+   "name": "معاوية بن الحكم السلمي",
+   "biography": "نسبة الى بني سليم ، قبيلة من العرب ، صحابي نزل المدينة ، وروى عن رسول الله صلى الله عليه وسلم ١٣ حديثا ، وانفرد مسلم برواية حديث واحد منها . قال النووي رحمه الله : وخرج له ابو داود والنسائي .",
+   "pages": [
+    1330
+   ],
+   "corrections": [],
+   "notes": [
+    "The draft dropped the number ١٣ and the full stop after «منها». No comma is printed after «صحابي»."
+   ]
+  },
+  {
+   "id": 240,
+   "section": 1,
+   "name": "معاوية بن حيدة",
+   "biography": "بن معاوية بن قشير بن كعب القشيرى ، نزيل البصرة ، غزا خراسلن ومات بها ، صحابي له أحاديث ، وهو جد بهز بن حكيم ، زوى عنه ابن حكيم ، وقال ابو داود : بهز بن حكيم بن معاوية احاديثه صحاح .",
+   "pages": [
+    1330
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "غزا خراسلن",
+     "correction": "غزا خراسان",
+     "reason": "a letter: «خراسلن» is no word; the land is «خراسان», as the book prints it on p. 1331 («ثم غزا خراسان», in the entry of Nadla b. 'Ubayd)"
+    },
+    {
+     "part": "biography",
+     "printed": "زوى عنه",
+     "correction": "روى عنه",
+     "reason": "a dot: «زوى عنه» makes no sense here; «روى عنه» («narrated from him») is the phrase of every entry"
+    },
+    {
+     "part": "biography",
+     "printed": "ابن حكيم",
+     "correction": "ابنه حكيم",
+     "reason": "a letter dropped: Hakim is his son, «حكيم بن معاوية القشيري عن أبيه» in Abu Dawud 2142 (hadith-api), and the entry itself says he is the grandfather of «بهز بن حكيم»"
+    }
+   ],
+   "notes": [
+    "Zoomed: «القشيرى» ends in a dotless ى, written as printed; «خراسلن» has a ل-like stroke joined to the ن, where «خراسان» has an alif; «زوى» has a dot on its first letter; «أحاديث» has a hamza, «احاديثه» is bare. Specks before «أحاديث» and under the space of «بهز بن» are left out.",
+    "«روى عنه ابن حكيم» is printed so; the one who narrates from him is usually his son «حكيم» («ابنه حكيم»), but no source was checked: kept as printed.",
+    "The print has no full stop after «صحاح» (zoomed, the line's end); the book's « .» is added as the biography's end.",
+    "Corrected from Abu Dawud 2142, the round having kept it for want of a source."
+   ]
+  },
+  {
+   "id": 241,
+   "section": 1,
+   "name": "المعرور بن سويد",
+   "biography": "الاسدي ، ابو امية الكوفي ، ثقة من كبار التابعين ، روى عن عمر وابن مسعود وجماعة ، وروى عنه واصل الاحدب والاعمش ، وثقه ابو حاتم عاش مائة وعشرين سنة .",
+   "pages": [
+    1330
+   ],
+   "corrections": [],
+   "notes": [
+    "Zoomed: the bold name is «المعرور», with no dot on the ع; the draft had «المغرور». The draft dropped «روى» before «عن عمر»."
+   ]
+  },
+  {
+   "id": 242,
+   "section": 1,
+   "name": "معن بن يزيد بن الاخنس",
+   "biography": "السلمي ، ابو يزيد ، هو وابوه وجده صحابيون ، وكانت لمعن مكانة عند « عمر » شهد فتح دمشق ، وكان ينزل الكوفة ، ودخل مصر ، ثم سكن الشام وشهد صفين مع معاوية ، ووقعة « مرج راهط » مع الضحاك بن قيس وقتل فيها سنة ٥٤ هـ ، وروي له عن رسول الله صلى الله عليه وسلم ٥ احاديث .",
+   "pages": [
+    1330
+   ],
+   "corrections": [],
+   "notes": [
+    "The draft had the lines out of order. Zoomed: a dot is printed at the foot of the ص in «وجده.صحابيون», with no space; read as a speck. The «عليه» of the salutation has a broken ل («عايه»): written «عليه»."
+   ]
+  },
+  {
+   "id": 243,
+   "section": 1,
+   "name": "معقل بن يسار",
+   "biography": "بن عبد الله المزني ، ابو يعلى ، صحابي ، أسلم قبل الحديبية ، على النبي صلى الله عليه وسلم من كندة بالشام ، توفي سنة ٨٧ هـ ، وروي له عن رسول الله صلى الله عليه وسلم ٣٤ حديثا .",
+   "pages": [
+    1330
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "، على النبي صلى الله عليه وسلم من كندة بالشام ، توفي سنة ٨٧ هـ ،",
+     "correction": "،",
+     "reason": "a line of type set in the wrong place: «على النبي صلى الله عليه وسلم من كندة بالشام ، توفي سنة ٨٧ هـ» are the words of al-Miqdam ibn Ma'dikarib's entry two below («… قدموا على النبي صلى الله عليه وسلم من كندة بالشام ، توفي سنة ٨٧ هـ», p. 1330), set here in place of this entry's own, which are lost. The app leaves them out, as with the line printed twice in Shaqiq ibn Salama's entry, rather than give Ma'qil al-Miqdam's tribe and year of death"
+    }
+   ],
+   "notes": [
+    "The print has «أسلم قبل الحديبية ، على النبي صلى الله عليه وسلم من كندة بالشام ، توفي سنة ٨٧ هـ»: the words from «على النبي» to «٨٧ هـ» are those of the next entry but one (al-Miqdad b. Ma'dikarib, «قدموا على النبي … من كندة بالشام ، توفي سنة ٨٧ هـ»), set here in place of this entry's own words. Kept as printed: the fix is more than a slip and nothing shows the words lost. Flag for the owner.",
+    "The misplaced words corrected out after the run, as the round asked the owner to decide."
+   ]
+  },
+  {
+   "id": 244,
+   "section": 1,
+   "name": "المغيرة بن شعبة",
+   "biography": "بن ابي عامر الثقفي ، ابو محمد ، شهد الحديبية ، واسلم زمن الخندق ، وشهد اليمامة واليرموك والقادسية ، وكان عاقلا أديبا فطنا لبيبا داهيا ، توفي سنة ٥٠ هـ وروي عنه ١٣٦ حديثا .",
+   "pages": [
+    1330
+   ],
+   "corrections": [],
+   "notes": [
+    "Zoomed: «ابي» and «واسلم» are bare, «أديبا» has a hamza. The draft dropped the comma after «ابو محمد»."
+   ]
+  },
+  {
+   "id": 245,
+   "section": 1,
+   "name": "المقداد بن معد يكرب",
+   "biography": "الكندي ، ابو كريمة ، وهو احد الوفد الذين قدموا على النبي صلى الله عليه وسلم من كندة بالشام ، توفي سنة ٨٧ هـ ، وروي له عن رسول الله صلى الله عليه وسلم ٤٤٧ حديثا .",
+   "pages": [
+    1330
+   ],
+   "corrections": [
+    {
+     "part": "name",
+     "printed": "المقداد بن معد يكرب",
+     "correction": "المقدام بن معدي كرب",
+     "reason": "a letter («د» for «م») and a space set one letter early: Nawawi names him «أبي كريمة المقدام بن معدي كرب» in h. 384 and 516, and «المقدام بن معدي كرب» in h. 543. The isnad is linked to him by this name, not to «المقداد بن الاسود»"
+    }
+   ],
+   "notes": [
+    "«معد يكرب» is printed as two words. The number ٤٤٧ is as printed.",
+    "The bold name corrected from Nawawi's own isnad (h. 384, 516, 543)."
+   ]
+  },
+  {
+   "id": 246,
+   "section": 1,
+   "name": "المقداد بن الاسود",
+   "biography": "بن عمرو بن ثعلبة البهراني الكندي ، ابو معبد ، الصحابي ، فهو المقداد بن عمرو وانما قال النووي : المقداد بن الاسود ، لانه كان في حجر الاسود بن عبد يغوث الزهري فتبناه اليه ، من السابقين الى الاسلام ، هاجر الى الحبشة ، ثم هاجر الى المدينة ، وحضر مع النبي صلى الله عليه وسلم سائر المشاهد ، توفي سنة ٤٣ هـ ، وروي له ٤٢ حديثا .",
+   "pages": [
+    1330,
+    1331
+   ],
+   "corrections": [],
+   "notes": [
+    "The draft split this entry in two at «بن عمرو وانما قال النووي» and left its end, at the top of p. 1331, in the next entry. «اللهعليه» is printed run together: written apart. Zoomed: «الاسود» at the top of p. 1331 is the لا ligature, with no hamza."
+   ]
+  },
+  {
+   "id": 247,
+   "section": 1,
+   "name": "ميمون بن ابي شبيب",
+   "biography": "الربعي ، ابو نصر الكوفي ، قال الحافظ في « التقريب » ، صدوق كثير الارسال ، تابعي من الطبقة الثالثة ، مت سنة ٨٣ هـ في وقعة الجماجم .",
+   "pages": [
+    1331
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "مت سنة",
+     "correction": "مات سنة",
+     "reason": "a letter dropped: «مت» makes no sense before «سنة ٨٣ هـ»; «مات سنة» («died in the year») is the phrase"
+    }
+   ],
+   "notes": [
+    "Zoomed: «مت» is printed with no alif; «ابو» is bare. The draft had a stray «هلال» at the end, from the next entry."
+   ]
+  },
+  {
+   "id": 248,
+   "section": 1,
+   "name": "ميمونة بنت الحارث",
+   "biography": "بن حزن بن بجير بن الهزم بن رويبة بن عبد الله بن هلال العامرية ، الهلالية ، ام المؤمنين ، روى عنها ابن عباس ويزيد بن الاصم وجماعة ، قال الزهري : هي التي وهبت نفسها ، توفيت سنة ٥١ هـ وروي لها ٤٦ حديثا .",
+   "pages": [
+    1331
+   ],
+   "corrections": [],
+   "notes": [
+    "The draft split this entry at «قال الزهري» and dropped «هلال». «بنعبد الله» is printed run together: written apart. Zoomed: «ام» is bare, «المؤمنين» has a hamza on the و."
+   ]
+  },
+  {
+   "id": 249,
+   "section": 1,
+   "name": "نافع العدوي",
+   "biography": "ابو عبدالله المدني ، احد التابعين الاعلام ، روى عن مولاه عبدالله بن عمر بن الخطاب وابي لباية وابي هريرة وعائشة وخلق ، قال البخاري : أصح الاسايند : مالك عن نافع عن ابن عمر . روى عنه ابناه ابو بكر وعمر ، وايوب وابن جريح ومالك وغيرهم ، توفي سنة ١٢٠ هـ .",
+   "pages": [
+    1331
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "وابي لباية",
+     "correction": "وابي لبابة",
+     "reason": "a dot: the Companion is «ابو لبابة», as the book names him in the entry of «بشير بن عبد المنذر» (p. 1300, «ابو لبابة الاوسي»)"
+    },
+    {
+     "part": "biography",
+     "printed": "أصح الاسايند",
+     "correction": "أصح الاسانيد",
+     "reason": "two letters swapped: «الاسايند» is no word; «أصح الاسانيد» («the soundest chains») is al-Bukhari's saying, which «مالك عن نافع عن ابن عمر» completes"
+    },
+    {
+     "part": "biography",
+     "printed": "وابن جريح",
+     "correction": "وابن جريج",
+     "reason": "a dot: the narrator is «ابن جريج», as the book names him in the entry of «أسيد بن أبي اسيد» (p. 1298, «وروى عنه ابن جريج»)"
+    }
+   ],
+   "notes": [
+    "«عبدالله» is printed as one word, twice. Zoomed: «لباية» has two dots under the letter after the alif; «الاسايند» has a dot below the first tooth after the alif and a dot (or small mark) above the next, then «د»: read «ي» then «ن»; «جريح» has no dot in the last letter; «أصح» has a hamza. The draft dropped «عن» before «ابن عمر», the year ١٢٠, and had a stray «عن» at the end."
+   ]
+  },
+  {
+   "id": 250,
+   "section": 1,
+   "name": "نافع بن جبير",
+   "biography": "بن مطعم ، تابعي ، شريف مفت ، خرج عنه اصحاب كتب الحديث الستة ، توفي سنة ٩٩ هـ .",
+   "pages": [
+    1331
+   ],
+   "corrections": [],
+   "notes": []
+  },
+  {
+   "id": 251,
+   "section": 1,
+   "name": "النزال بن سبرة",
+   "biography": "العامري الهلالي ، من كبار التابعين ، وقيل : له صحبة ، روى عن ابي بكر وعثمان ، وروى عنه الشعبي والضحاك ، قال عنه العجلي : ثقة .",
+   "pages": [
+    1331
+   ],
+   "corrections": [],
+   "notes": [
+    "«وروى عنه» is printed with a space inside «ورو ىعنه»: written as the words. A stroke before «العجلي» is a speck."
+   ]
+  },
+  {
+   "id": 252,
+   "section": 1,
+   "name": "نسيبة بنت كعب الانصارية ( ام عطية )",
+   "biography": "واسمها نسيبة بالتصغير ، ويقال نسيبة بالتكبير ، مدنية ثم سكنت البصرة ، وكانت تغسل الميتات في عهد رسول الله صلى الله عليه وسلم ، ويشاركها في النسب « ام عمارة » نسيبة بنت كعب الانصارية ، روي لام عطية عن رسول الله صلى الله عليه وسلم ٤٠ حديثا .",
+   "pages": [
+    1331
+   ],
+   "corrections": [],
+   "notes": [
+    "The draft had «) أم عطية )» for the brackets: zoomed, «( ام عطية )», with a bare «ام». The draft dropped the « » around «ام عمارة»."
+   ]
+  },
+  {
+   "id": 253,
+   "section": 1,
+   "name": "نضلة بن عبيد الاسلمي ( ابو برزة )",
+   "biography": "انفرد بكنيته فلا يعرف في الصحابة من يكنى بها غيره ، أسلم قديما وشهد مع رسول الله صلى الله عليه وسلم فتح مكة ، نزل البصرة وولده بها ، ثم غزا خراسان ، وقيل انه رجع الى البصرة وتوفي فيها سنة ٦ هـ ، وقيل غير ذلك ، روي له ٤٦ حديثا .",
+   "pages": [
+    1331
+   ],
+   "corrections": [],
+   "notes": [
+    "Zoomed: the bold name is «نضلة»; the draft had «نفصلة». «أسلم» has a hamza.",
+    "The year is printed «سنة ٦ هـ» with a wide gap before the ٦, where a digit seems to be missing; written as printed. The draft had «سنة» at the end of the entry."
+   ]
+  },
+  {
+   "id": 254,
+   "section": 1,
+   "name": "النعمان بن بشير",
+   "biography": "الانصاري الخزرجي ، ابوه صحابي ، وامه صحابة ايضا ، رضي الله عنهم ، سكن النعمان الشام ، وولي امرة الكوفة من قبل معاوية ، ثم نقله معاوية الى حمص ، وقتل بها سنة ٦٤ هـ ، روي له في كتب الحديث ١١٤ حديثا .",
+   "pages": [
+    1332
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "وامه صحابة ايضا",
+     "correction": "وامه صحابية ايضا",
+     "reason": "a letter dropped: after «ابوه صحابي» his mother is «صحابية» (a woman Companion), not «صحابة» (the Companions)"
+    }
+   ],
+   "notes": [
+    "Zoomed: «وامه» and «ايضا» are bare. «فيكتب» is printed run together: written apart."
+   ]
+  },
+  {
+   "id": 255,
+   "section": 1,
+   "name": "النعمان بن مقرن",
+   "biography": "بن عائذ المزني ، ابو عمرو ويقال ابو حكيم ، صحابي مشهور ، استشهد بنهاوند سنة ٢١ هـ ، روي له عن رسول الله صلى الله عليه وسلم ٦ احاديث .",
+   "pages": [
+    1332
+   ],
+   "corrections": [],
+   "notes": [
+    "The draft dropped the year ٢١."
+   ]
+  },
+  {
+   "id": 256,
+   "section": 1,
+   "name": "نفيع بن الحارث الثقفي ( ابو بكرة )",
+   "biography": "صحابي من اهل الطائف ، قيل له « ابو بكرة » لانه تدلى ببكرة من حصن الطائف الى النبي صلى الله عليه وسلم ، وهو ممن اعتزل الفتنة يوم « الجمل » ويوم « صفين » توفي بالبصرة سنة ٥٢ هـ ، وله في كتب الحديث ١٣٢ حديثا .",
+   "pages": [
+    1332
+   ],
+   "corrections": [],
+   "notes": [
+    "Zoomed: «اعتزل» is bare; a short stroke over the alif of «الفتنة» is a speck. The draft dropped the number ١٣٢ and turned the opening « of «الجمل» and «صفين»."
+   ]
+  },
+  {
+   "id": 257,
+   "section": 1,
+   "name": "النواس بن سمعان",
+   "biography": "بن خالد بن عمرو العامري الكلابي صحابي معدود في الشاميين ، وفد ابوه سمعان على النبي صلى الله عليه وسلم فدعا له ، روي للنواس عن رسول الله صلى الله عليه وسلم ١٧ حديثا .",
+   "pages": [
+    1332
+   ],
+   "corrections": [],
+   "notes": [
+    "The draft had «وقد» for «وفد», dropped the number ١٧, and ran the next entry into this one."
+   ]
+  },
+  {
+   "id": 258,
+   "section": 1,
+   "name": "هشام بن حكيم بن حزام",
+   "biography": "بن خويلد القرشي الاسدي ، صحابي ، اسلم يوم فتح مكة ، وكان يأمر بالمعروف وينهي عن المنكر ، وكان عمر بن الخطاب رضي الله عنه اذا بلغه امر ينكره « هشام » يقول : أما ما بقيت أنا وهشام بن حكيم فلا يكون ذلك ، توفي بعد سنة ١٥ هـ ، وله احاديث وانفرد مسلم له بحديث واحد .",
+   "pages": [
+    1332
+   ],
+   "corrections": [],
+   "notes": [
+    "The draft had this entry inside the one before. A speck between «بن» and «خويلد» is left out. «وينهي» is printed with the ي's dots."
+   ]
+  },
+  {
+   "id": 259,
+   "section": 1,
+   "name": "هند بنت امية ( ام سلمة )",
+   "biography": "القرشية المخزومة ، من زوجات النبي صلى الله عليه وسلم ، تزوجها في السنة الرابعة للهجرة ، وكانت من اكمل النساء عقلا وخلقا توفيت بالمدينة سنة ٦٢ هـ ، ولها في كتب الحديث ٣٧٨ حديثا .",
+   "pages": [
+    1332
+   ],
+   "corrections": [
+    {
+     "part": "name",
+     "printed": "هند بنت امية",
+     "correction": "هند بنت ابي امية",
+     "reason": "a word dropped: Nawawi names her «أم سلمة ، واسمها هند بنت أبي أمية حذيفة المخزومية» (h. 82, content/hadith/01.json)"
+    },
+    {
+     "part": "biography",
+     "printed": "القرشية المخزومة",
+     "correction": "القرشية المخزومية",
+     "reason": "a letter dropped: «المخزومة» is no nisba; Nawawi calls her «المخزومية» (h. 82)"
+    }
+   ],
+   "notes": [
+    "Zoomed: «( ام سلمة )» and «اكمل» are bare. The draft had «) ام سلمة )» and dropped the number ٣٧٨."
+   ]
+  },
+  {
+   "id": 260,
+   "section": 1,
+   "name": "همام بن الحارث",
+   "biography": "بن قيس بن عمرو النخعي الكوفي ، ثقة عالم عابد ، من كبار التابعين ، توفي سنة ٦٥ هـ ، وخرج عنه الجميع .",
+   "pages": [
+    1332
+   ],
+   "corrections": [],
+   "notes": []
+  },
+  {
+   "id": 261,
+   "section": 1,
+   "name": "وائل بن حجر ( ابو هنيدة )",
+   "biography": "الحضرمي ، من اقيال حضرموت ، وكان ابوه من ملوكهم ، وفد على رسول الله صلى الله عليه وسلم فرحب به وبسط له رداءه فاجلسه معه عليه ، وقال : « اللهم بارك في وائل وولده » ، استعمله النبي على اقيال حضرموت واقطعه ارضا ، شهد الفتوح وسكن الكوفة ، وتوفي بها سنة ٥٠ هـ ، وروي له ٧١ حديثا .",
+   "pages": [
+    1332,
+    1333
+   ],
+   "corrections": [],
+   "notes": [
+    "The entry runs onto the top of p. 1333. Zoomed: «اقيال» (twice), «ابوه», «فاجلسه» and «ارضا» are bare; «رداءه» has its hamza on the line."
+   ]
+  },
+  {
+   "id": 262,
+   "section": 1,
+   "name": "وابصة بن معبد",
+   "biography": "بن مالك بن عبيد الاسدي ، صحابي ، وفد على رسول الله صلى الله عليه وسلم سنة تسع فاسلم ، وكان كثير البكاء لا يملك دمعته ، سكن الرقة ومات بها ، روي له عن رسول الله صلى الله عليه وسلم ١١ حديثا .",
+   "pages": [
+    1333
+   ],
+   "corrections": [],
+   "notes": [
+    "Zoomed: «فاسلم» is bare; the draft dropped the number ١١. The second «صلى الله عليه وسلم» is printed with «الله» squeezed against «عليه»; written in full."
+   ]
+  },
+  {
+   "id": 263,
+   "section": 1,
+   "name": "واثلة بن الاسقع",
+   "biography": "( ابو الاسقع ) الكناني الليثي ، صحابي اسلم والنبي صلى الله عليه وسلم يتجهز الى تبوك وشهدها معه ، ثم شهد فتح دمشق وحمص ، وكان من اهل الصفة في المدينة ، توفي بدمشق سنة ٨٦ هـ ، وروي له ٥٦ حديثا .",
+   "pages": [
+    1333
+   ],
+   "corrections": [],
+   "notes": [
+    "Zoomed: the name is printed «واثلة بن الاسقع» (with «ث», bare alif); the draft had «وائلة بن الأسقع». The draft also had «( ابو الاسقع (».",
+    "«الصفة»: the alif of «ال» is broken on the scan (only its top shows), written in full."
+   ]
+  },
+  {
+   "id": 264,
+   "section": 1,
+   "name": "وحشي بن حرب",
+   "biography": "الحبشي ، ابو دسمة ، مولى بني نوفل ، صحابي ، من سودان مكة ، وهو قاتل حمزة بن عبد المطلب رضي الله عنه ، وفد على النبي صلى الله عليه وسلم مع وفد اهل الطائف واسلم ، وشارك في قتل مسيلمة الكذاب ، وشهد اليرموك ، ثم سكن حمص ومات بها سنة ٢٥ هـ روي له عن رسول الله صلى الله عليه وسلم ٤ احاديث .",
+   "pages": [
+    1333
+   ],
+   "corrections": [],
+   "notes": [
+    "No comma is printed after «٢٥ هـ»."
+   ]
+  },
+  {
+   "id": 265,
+   "section": 1,
+   "name": "وهب بن عبد الله السوائي ( ابو جحيفة )",
+   "biography": "وهو من صغار الصحابة ، توفي النبي صلى الله عليه وسلم ولم يبلغ الحلم ، ولاه علي رضي الله عنه على بيت المال ، وكان من كبار اصحاب علي ، توفي سنة ٧٤ هـ ، وروي له عن رسول الله صلى الله عليه وسلم ٤٥ حديثا .",
+   "pages": [
+    1333
+   ],
+   "corrections": [],
+   "notes": [
+    "The draft had «( ابو جحيفة (» and took in the next entry, «وراد كاتب المغيرة», split off here."
+   ]
+  },
+  {
+   "id": 266,
+   "section": 1,
+   "name": "وراد كاتب المغيرة",
+   "biography": "مولى المغيرة بن شعبة وكاتبه ، روى عن مولاه المغيرة ، وروى عن القاسم بن مخيمرة ورجاء بن حيوة ، وثقة ابن حبان .",
+   "pages": [
+    1333
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "وثقة ابن حبان",
+     "correction": "وثقه ابن حبان",
+     "reason": "two dots added: «وثقة» makes no sense before the name of the one who judged him reliable; the verb is «وثقه», as the book writes it in other entries («وثقه ابن معين والنسائي», زياد بن علاقة)"
+    }
+   ],
+   "notes": [
+    "Zoomed (p. 1333, 0.60–0.68): «وثقة» has the two dots of «ة», and the print has no full stop after «ابن حبان»; « .» is added because `done` requires every biography to end with it."
+   ]
+  },
+  {
+   "id": 267,
+   "section": 1,
+   "name": "يزيد بن شريك بن طارق",
+   "biography": "التيمي الكوفي ، تابعي ثقة ، يقال : انه ادرك الجاهلية ، وهو من كبار التابعين ، مات في خلافة عبد الملك ، وخرج عنه الجميع .",
+   "pages": [
+    1333
+   ],
+   "corrections": [],
+   "notes": [
+    "The draft ended with «الطبقة .», a word of the next entry; removed. It also dropped the comma after «التابعين»."
+   ]
+  },
+  {
+   "id": 268,
+   "section": 1,
+   "name": "يزيد بن حيان",
+   "biography": "التميمي الكوفي ، قال الحافظ ابن حجر : ثقة من الطبقة الرابعة ، من اواسط التابعين ، روى عنه مسلم وابو داود والنسائي .",
+   "pages": [
+    1333
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "التميمي",
+     "correction": "التيمي",
+     "reason": "a letter added (a second «م»): he is «يزيد بن حيان التيمي الكوفي» in Ibn Hajar's Taqrib, the book the entry quotes (sunnah.com/narrator/8409; en.tohed.com/hadith/rawi/8409), of the Banu Taym"
+    }
+   ],
+   "notes": [
+    "Zoomed (p. 1333, 0.795–0.82): «التميمي» is printed so. Yazid ibn Hayyan of Muslim's isnad is usually called «التيمي», but no source in hand was checked: kept.",
+    "The draft took in the next entry, «يعيش بن طخفة», split off here.",
+    "Corrected from Ibn Hajar's Taqrib, the round having kept it for want of a source in the repo."
+   ]
+  },
+  {
+   "id": 269,
+   "section": 1,
+   "name": "يعيش بن طخفة",
+   "biography": "الغفاري ، نسبة لبني غفار ، قبيلة ابي ذر ، تابعي ، روى عن ابيه طخفة حديث النهي عن النوم على بطنه .",
+   "pages": [
+    1333
+   ],
+   "corrections": [],
+   "notes": [
+    "The print has no full stop after «بطنه» (zoomed, p. 1333, 0.84–0.93); « .» is added because `done` requires every biography to end with it."
+   ]
+  },
+  {
+   "id": 270,
+   "section": 2,
+   "name": "ابو ابراهيم الاشهلي",
+   "biography": "نسبة الى بني عبد الاشهل ، قال الحافظ ابن حجر في كتابه « التقريب » : مقبول الرواية من كبار التابعين ، روى عن ابي سعيد الخدري ، وروى عنه يحيى بن ابي كثيرة ، ابوه صحابي لا يعرف اسمه .",
+   "pages": [
+    1334
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "كثيرة",
+     "correction": "كثير",
+     "reason": "a letter added (a final «ة»): Abu Ibrahim al-Ashhali's student is «يحيى بن أبي كثير» in Tirmidhi 1024 («يحيى بن أبي كثير عن أبي إبراهيم الأشهلي», hadith-api)"
+    }
+   ],
+   "notes": [
+    "Zoomed (p. 1334, 0.26–0.36): the name is printed «ابو ابراهيم» with bare alifs.",
+    "«مقبول الرواية» is printed with the space misplaced, «مقبو لالرواية»; written with the words apart.",
+    "«يحيى بن ابي كثيرة» is printed so (the final «ة» is clear). The man is usually «يحيى بن ابي كثير», but no source in hand names him: kept.",
+    "Corrected from Tirmidhi 1024, the round having kept it for want of a source in the repo."
+   ]
+  },
+  {
+   "id": 271,
+   "section": 2,
+   "name": "ابو الاسود الديلي",
+   "biography": "اسمه ظالم بن عمرو ، وقيل عمرو بن سفيان ، انظر ترجمته في حرف ال « ظ » .",
+   "pages": [
+    1334
+   ],
+   "see": 123,
+   "corrections": [],
+   "notes": [
+    "Section 2 prints «حرف الـ» with a tatweel in most entries (and «ال» without it in some). `done` refuses the tatweel (no kashida), so «ال» is written throughout, though this doc's example of a cross-reference writes «الـ»: the doc and the tool disagree."
+   ]
+  },
+  {
+   "id": 272,
+   "section": 2,
+   "name": "ابو ادريس الخولاني",
+   "biography": "اسمه عائد بن عبد الله بن عمر ، انظر ترجمته في حرف ال « ع » .",
+   "pages": [
+    1334
+   ],
+   "see": 125,
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "عائد",
+     "correction": "عائذ",
+     "reason": "a dot dropped: the biography this sends the reader to is «عائذ بن عبيد الله بن عمر» (section 1, p. 1314), printed with «ذ»"
+    }
+   ],
+   "notes": [
+    "Zoomed (p. 1334, 0.395–0.415): «عائد» has no dot over its last letter.",
+    "This page has «عبد الله» where the section 1 entry (p. 1314) has «عبيد الله»; both kept as printed.",
+    "`see` set by hand: «عائذ بن عبد الله بن عمر» is section 1's «عائذ بن عبيد الله بن عمر» (#125), whose biography is Abu Idris al-Khawlani's; the two print his father's name differently."
+   ]
+  },
+  {
+   "id": 273,
+   "section": 2,
+   "name": "ابو ايوب الانصاري",
+   "biography": "اسمه خالد بن زيد ، انظر ترجمته في حرف ال « خ » .",
+   "pages": [
+    1334
+   ],
+   "see": 54,
+   "corrections": [],
+   "notes": []
+  },
+  {
+   "id": 274,
+   "section": 2,
+   "name": "ابو امامة الباهلي",
+   "biography": "اسمه صدي بن عجلان ، انظر ترجمته في حرف ال « ص » .",
+   "pages": [
+    1334
+   ],
+   "see": 115,
+   "corrections": [],
+   "notes": []
+  },
+  {
+   "id": 275,
+   "section": 2,
+   "name": "ابو امامة الانصاري",
+   "biography": "اسمه اياس بن ثعلبة ، انظر ترجمته في حرف ال « أ » .",
+   "pages": [
+    1334
+   ],
+   "see": 16,
+   "corrections": [],
+   "notes": [
+    "Zoomed (p. 1334, 0.545–0.565): the letter in the brackets is an alif with a small hamza on it, «أ»."
+   ]
+  },
+  {
+   "id": 276,
+   "section": 2,
+   "name": "ابو بكر الصديق",
+   "biography": "اسمه عبدالله بن ابي قحافة ، انظر ترجمته في حرف ال « ع » .",
+   "pages": [
+    1334
+   ],
+   "see": 140,
+   "corrections": [],
+   "notes": [
+    "Zoomed (p. 1334, 0.63–0.67): the line is tightly set, «اسمهعبدالله بنابي»; written with the words apart, and «عبدالله» as one word, as printed here and in his entry under the name (p. 1316). «ال» is printed without the tatweel here."
+   ]
+  },
+  {
+   "id": 277,
+   "section": 2,
+   "name": "ابو بردة الاشعري",
+   "biography": "اسمه عامر بن ابي موسى ، وقيل الحارث ، انظره في حرف ال « ع » .",
+   "pages": [
+    1334
+   ],
+   "see": 131,
+   "corrections": [],
+   "notes": [
+    "Zoomed (p. 1334, 0.67–0.73): at the start of the second line the «ح» of «حرف» is broken off on the scan, which shows only «رف»; written «حرف». A stray mark over the final «ى» of «موسى» is left out. «ال» is printed without the tatweel."
+   ]
+  },
+  {
+   "id": 278,
+   "section": 2,
+   "name": "ابو برزة الاسلمي",
+   "biography": "اسمه نضلة بن عبيد الاسلمي ، انظره في حرف ال « ن » .",
+   "pages": [
+    1334
+   ],
+   "see": 253,
+   "corrections": [],
+   "notes": []
+  },
+  {
+   "id": 279,
+   "section": 2,
+   "name": "ابو بكرة",
+   "biography": "اسمه نفيع بن الحارث الثقفي ، انظر ترجمته في حرف ال « ن » .",
+   "pages": [
+    1334
+   ],
+   "see": 256,
+   "corrections": [],
+   "notes": [
+    "«ترجمته في» is printed run together; written apart."
+   ]
+  },
+  {
+   "id": 280,
+   "section": 2,
+   "name": "ابو بكر بن ابي موسى الاشعري",
+   "biography": "قال الحافظ ابن حجر : اسمه عمرو او عامر ، ثقة ، من اوساط التابعين ، توفي سنة ١٠٦ هـ ، وكان اكبر من اخيه ابي بردة ، خرج من حديثه البخاري ومسلم وابو داود والترمذي والنسائي .",
+   "pages": [
+    1334,
+    1335
+   ],
+   "corrections": [],
+   "notes": [
+    "The entry runs onto the top of p. 1335; the draft cut it off after «عامر ،»."
+   ]
+  },
+  {
+   "id": 281,
+   "section": 2,
+   "name": "ابو ثعلبة الخشني",
+   "biography": "اسمه جرثوم بن ناشر ، انظر ترجمته في حرف ال « ج » .",
+   "pages": [
+    1335
+   ],
+   "see": 37,
+   "corrections": [],
+   "notes": [
+    "The draft dropped this entry."
+   ]
+  },
+  {
+   "id": 282,
+   "section": 2,
+   "name": "ابو جري الهجيمي",
+   "biography": "اسمه « جابر بن سليم » ، انظره في حرف ال « ج » .",
+   "pages": [
+    1335
+   ],
+   "see": 31,
+   "corrections": [],
+   "notes": [
+    "The draft merged this entry with the next and read «الهجيعي»; zoomed, the print has «الهجيمي»."
+   ]
+  },
+  {
+   "id": 283,
+   "section": 2,
+   "name": "ابو جحيفة",
+   "biography": "اسمه « وهب بن عبد الله السوائي » ، انظر ترجمته في حرف ال « و » .",
+   "pages": [
+    1335
+   ],
+   "see": 265,
+   "corrections": [],
+   "notes": []
+  },
+  {
+   "id": 284,
+   "section": 2,
+   "name": "ابو حميد الساعدي",
+   "biography": "اسمه « عبد الرحمن بن سعد » انظر ترجمته في حرف ال « ع » .",
+   "pages": [
+    1335
+   ],
+   "see": 156,
+   "corrections": [],
+   "notes": []
+  },
+  {
+   "id": 285,
+   "section": 2,
+   "name": "ابو الدرداء",
+   "biography": "اسمه « عويمر بن عامر » انظره في حرف ال « ع » .",
+   "pages": [
+    1335
+   ],
+   "see": 201,
+   "corrections": [],
+   "notes": []
+  },
+  {
+   "id": 286,
+   "section": 2,
+   "name": "ابو ذر الغفاري",
+   "biography": "اسمه « جندب بن جنادة » انظره في حرف ال « ج » .",
+   "pages": [
+    1335
+   ],
+   "see": 36,
+   "corrections": [],
+   "notes": []
+  },
+  {
+   "id": 287,
+   "section": 2,
+   "name": "ابو سعيد الخدري",
+   "biography": "اسمه « سعد بن مالك » انظره في حرف ال « س » .",
+   "pages": [
+    1335
+   ],
+   "see": 83,
+   "corrections": [],
+   "notes": [
+    "Zoomed (p. 1335, 0.80–0.84): the closing bracket is printed as «\"» and the entry ends with a mark like «،» rather than a full stop; written « س » and the book's « .», because `done` requires every biography to end with it."
+   ]
+  },
+  {
+   "id": 288,
+   "section": 2,
+   "name": "ابو سعيد المقبري",
+   "biography": "اسمه « سعيد بن ابي سعيد كيسان المقبري » ، انظره في حرف ال « س » .",
+   "pages": [
+    1335
+   ],
+   "see": 87,
+   "corrections": [],
+   "notes": [
+    "Zoomed (p. 1335, 0.84–0.91): «ابي» is bare; a small stray mark after «سعيد» and a broken alif in «المقبري» are left out.",
+    "`see` set by hand: «سعيد بن ابي سعيد كيسان المقبري» is section 1's «سعيد المقبري» (#87), whose biography opens «بن ابي سعيد كيسان»."
+   ]
+  },
+  {
+   "id": 289,
+   "section": 2,
+   "name": "ام سلمة",
+   "biography": "اسمها « هند بنت ابي امية » تقدمت ترجمتها في حرف ال « ه » .",
+   "pages": [
+    1336
+   ],
+   "see": 259,
+   "corrections": [],
+   "notes": [
+    "Zoomed (p. 1336, 0.12–0.17): the letter in brackets is printed «ه», as in the letter heading «( ه )», and written « ه » (no tatweel)."
+   ]
+  },
+  {
+   "id": 290,
+   "section": 2,
+   "name": "ابو شريح الخزاعي",
+   "biography": "اسمه « خويلد بن عمرو » وقيل غير ذلك ، انظر ترجمته في حرف ال « خ » .",
+   "pages": [
+    1336
+   ],
+   "see": 60,
+   "corrections": [],
+   "notes": [
+    "The OCR ran this entry into the end of «ام سلمة»'s; split out as on the scan, after the letter heading «( ش )»."
+   ]
+  },
+  {
+   "id": 291,
+   "section": 2,
+   "name": "ابو الشعثاء",
+   "biography": "اسمه « سليم بن اسود » انظر ترجمته في حرف ال « س » .",
+   "pages": [
+    1336
+   ],
+   "see": 92,
+   "corrections": [],
+   "notes": []
+  },
+  {
+   "id": 292,
+   "section": 2,
+   "name": "ام شريك",
+   "biography": "قال خليفة : اسمها « غزيلة بنت دودان » بن عمرو بن عامر بن رواحة بن منقد بن عمرو بن معيص بن عامر بن لؤي ، صحابية ، لها أحاديث ، اتفق البخاري ومسلم على حديث واحد ، روى عنها جابر وابن المسيب وعروة .",
+   "pages": [
+    1336
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "منقد",
+     "correction": "منقذ",
+     "reason": "a dot dropped (د for ذ): her genealogy runs «رواحة بن منقذ بن عمرو بن معيص بن عامر بن لؤي» in Ibn al-Kalbi, as Ibn Hajar quotes him in al-Isaba (hadithtransmitters.hawramani.com, «أم شريك القرشية العامرية»)"
+    }
+   ],
+   "notes": [
+    "Zoomed (p. 1336, 0.33–0.41): «منقد» is printed without the dot of «ذ»; kept as printed, with no source named here to correct a name from. «لؤي» is printed with the hamza; «أحاديث» with «أ».",
+    "Corrected from al-Isaba, the round having kept it for want of a source in the repo."
+   ]
+  },
+  {
+   "id": 293,
+   "section": 2,
+   "name": "ابو عطية",
+   "biography": "اسمه « مالك بن عامر او ابن ابي عامر » انظر ترجمته في حرف ال « م » .",
+   "pages": [
+    1336
+   ],
+   "see": 224,
+   "corrections": [],
+   "notes": [
+    "The OCR ran this entry into the end of «ام شريك»'s; split out as on the scan, after the letter heading «( ع )»."
+   ]
+  },
+  {
+   "id": 294,
+   "section": 2,
+   "name": "ام عطية",
+   "biography": "اسمها « نسيبة بنت كعب الانصارية » انظر ترجمتها في حرف ال « ن » .",
+   "pages": [
+    1336
+   ],
+   "see": 252,
+   "corrections": [],
+   "notes": []
+  },
+  {
+   "id": 295,
+   "section": 2,
+   "name": "ام عمارة الانصارية",
+   "biography": "اسمها « نسيبة بنت كعب بن عمرو بن عوف بن مبلول » صحابية ، شهدت أحدا والمشاهد بعدها ، وقطعت يدها يوم اليمامة ، روى عنها حفيدها عباد بن تميم وكريب وجماعة .",
+   "pages": [
+    1336
+   ],
+   "corrections": [],
+   "notes": [
+    "The word «اسمها» after the colon is printed in bold, like the name; it is taken as the biography's first word, since the colon closes the name.",
+    "Zoomed (p. 1336, 0.58–0.63): «أحدا» is printed with «أ»."
+   ]
+  },
+  {
+   "id": 296,
+   "section": 2,
+   "name": "ابو قتادة",
+   "biography": "اسمه « الحارث بن ربعي » انظر ترجمته في حرف ال « ح » .",
+   "pages": [
+    1336
+   ],
+   "see": 39,
+   "corrections": [],
+   "notes": []
+  },
+  {
+   "id": 297,
+   "section": 2,
+   "name": "ابو مالك الاشعري",
+   "biography": "اسمه « الحارث بن عاصم الاشعري » انظر ترجمته في حرف ال « ح » .",
+   "pages": [
+    1336
+   ],
+   "see": 40,
+   "corrections": [],
+   "notes": []
+  },
+  {
+   "id": 298,
+   "section": 2,
+   "name": "ابو مريم الازدي",
+   "biography": "اسمه « عمرو بن مرة بن عبس الجهني » الازدي ويقال : الاسدي ، انظر ترجمته في حرف ال « ع » .",
+   "pages": [
+    1337
+   ],
+   "see": 196,
+   "corrections": [],
+   "notes": []
+  },
+  {
+   "id": 299,
+   "section": 2,
+   "name": "ابو مسعود البدري",
+   "biography": "اسمه « عقبة بن عمرو » انظر ترجمته في حرف ال « ع » .",
+   "pages": [
+    1337
+   ],
+   "see": 176,
+   "corrections": [],
+   "notes": [
+    "Zoomed (p. 1337, 0.20–0.24): the print has no full stop after «« ع »»; the book's « .» is added because `done` requires every biography to end with it."
+   ]
+  },
+  {
+   "id": 300,
+   "section": 2,
+   "name": "ابو المليح",
+   "biography": "اسمه « عامر بن اسامة الهذلي » ويقال : عمير بن اسامة ، انظره في حرف ال « ع » .",
+   "pages": [
+    1337
+   ],
+   "see": 130,
+   "corrections": [],
+   "notes": [
+    "The OCR ran this entry into the end of «ابو مسعود البدري»'s; split out as on the scan."
+   ]
+  },
+  {
+   "id": 301,
+   "section": 2,
+   "name": "ابو موسى الاشعري",
+   "biography": "اسمه « عبد الله بن قيس » انظره في حرف ال « ع » .",
+   "pages": [
+    1337
+   ],
+   "see": 134,
+   "corrections": [],
+   "notes": [
+    "The print has no full stop after «« ع »»; the book's « .» is added because `done` requires every biography to end with it."
+   ]
+  },
+  {
+   "id": 302,
+   "section": 2,
+   "name": "ابو هريرة",
+   "biography": "اسمه « عبد الرحمن بن صخر الدوسي » انظر ترجمته في حرف ال « ع » .",
+   "pages": [
+    1337
+   ],
+   "see": 158,
+   "corrections": [],
+   "notes": []
+  },
+  {
+   "id": 303,
+   "section": 2,
+   "name": "ام هانىء",
+   "biography": "اسمها « فاختة بنت ابي طالب » تقدمت ترجمتها في حرف ال « ف » .",
+   "pages": [
+    1337
+   ],
+   "see": 203,
+   "corrections": [],
+   "notes": [
+    "The name is printed «هانىء», with the hamza after the dotless «ى»."
+   ]
+  },
+  {
+   "id": 304,
+   "section": 3,
+   "name": "ابن شماسة",
+   "biography": "اسمه « عبد الرحمن بن شماسة » انظر ترجمته في حرف ال « ع » .",
+   "pages": [
+    1338
+   ],
+   "see": 161,
+   "corrections": [],
+   "notes": [
+    "Zoomed (p. 1338, 0.24–0.33): «بن شماسة» and «في حرف» are set with almost no space between the words; written apart."
+   ]
+  },
+  {
+   "id": 305,
+   "section": 3,
+   "name": "ابن الحنظلية",
+   "biography": "اسمه « سهل بن عمرو » انظر ترجمته في حرف ال « س » .",
+   "pages": [
+    1338
+   ],
+   "see": 98,
+   "corrections": [],
+   "notes": []
+  },
+  {
+   "id": 306,
+   "section": 3,
+   "name": "ابن عمر",
+   "biography": "اسمه « عبد الله بن عمر بن الخطاب » انظر ترجمته في حرف ال « ع » .",
+   "pages": [
+    1338
+   ],
+   "see": 136,
+   "corrections": [],
+   "notes": [
+    "«بن عمر» is set with almost no space between the words; written apart."
+   ]
+  },
+  {
+   "id": 307,
+   "section": 3,
+   "name": "ابن مسعود",
+   "biography": "اسمه « عبدالله بن مسعود » انظر ترجمته في حرف ال « ع » .",
+   "pages": [
+    1338
+   ],
+   "see": 138,
+   "corrections": [],
+   "notes": [
+    "«عبدالله» is printed as one word, as in other entries."
+   ]
+  },
+  {
+   "id": 308,
+   "section": 4,
+   "name": "احمد بن الحسين بن علي ، ابو بكر ( البيهقي )",
+   "biography": "من ائمة الحديث ، ولد في خسروجرد ( من قرى بيهق بينسابور ) نشا في بيهق ، ورحل الى بغداد ثم الى الكوفة ومكة وغيرهما ، مات في نيسابور سنة ٤٥٨ هـ ثم نقل جثمانه الى بلده . من تصانيفه « السنن الكبرى » و « دلائل النبوة » و « الجامع المصنف في شعب الايمان » .",
+   "pages": [
+    1339
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "بينسابور",
+     "correction": "بنيسابور",
+     "reason": "two letters swapped: «بينسابور» is no word; the town is «نيسابور», as this entry prints it two lines on («مات في نيسابور») and Muslim's entry on p. 1341 («ولد بنيسابور»)"
+    }
+   ],
+   "notes": [
+    "Zoomed: «نشا» is printed with a bare alif (the dot above is the «ف» of «في»)."
+   ]
+  },
+  {
+   "id": 309,
+   "section": 4,
+   "name": "احمد بن محمد بن احمد بن غالب ، ابو بكر المعروف ( بالبرقاني )",
+   "biography": "عالم الوائلي ، امام المذهب الحنبلي ، واحد الائمة الاربعة ، اصله من مرو ، ولد ببغداد ، ونشأ منكبا على طلب العلم ، وسافر في سبيله اسفارا طويلة ، سجنه المعتصم ثمان وعشرين شهرا لانه لم يقل بخلق القرآن ، صنف « المسند » في الحديث ، ويحتوي على ثلاثين الف حديث ، توفي سنة ٢٤١ هـ .",
+   "pages": [
+    1339
+   ],
+   "corrections": [
+    {
+     "part": "name",
+     "printed": "احمد بن محمد بن احمد بن غالب ، ابو بكر المعروف ( بالبرقاني )",
+     "correction": "احمد بن محمد بن حنبل",
+     "reason": "a line of type set in the wrong place: the entry is headed by the next entry's bold line, al-Barqani's, but its biography is Ahmad ibn Hanbal's («امام المذهب الحنبلي ، واحد الائمة الاربعة», his «المسند», died ٢٤١). The app shows the name the biography is about, as Ibn Hajar's Taqrib gives it («أحمد بن محمد بن حنبل»), written as the print writes names. More than a slip of a letter, but without it the app shows al-Barqani's name over two biographies"
+    }
+   ],
+   "notes": [
+    "The print heads this entry with al-Barqani's name, the same bold line as the next entry, but its biography is Ahmad ibn Hanbal's (the Hanbali imam, one of the four, «المسند», died ٢٤١). The bold name and the start of the biography («عالم الوائلي») look like a line of the typesetting lost and replaced by the next entry's name. Kept as printed: the fix is a whole name, not a slip, so it fails the misprint test; the owner should decide what the app shows for this name.",
+    "Zoomed: «اصله» and «اسفارا» bare alif, «ونشأ» with hamza, «الف» bare.",
+    "The bold name corrected by Claude after the run: the round kept the print and asked for a decision."
+   ]
+  },
+  {
+   "id": 310,
+   "section": 4,
+   "name": "احمد بن محمد بن احمد بن غالب ، ابو بكر المعروف ( بالبرقاني )",
+   "biography": "عالم بالحديث من أهل خوارزم ، استوطن بغداد ومات فيها سنة ٤٢٥ هـ . له « مسند » ضمنه ما اشتمل عليه البخاري ومسلم ، وجمع حديث سفيان الثوري وشعبة وايوب وآخرين ، ولم ينقطع عن التصنيف الى ان مات .",
+   "pages": [
+    1339
+   ],
+   "corrections": [],
+   "notes": [
+    "Zoomed: «أهل» with hamza."
+   ]
+  },
+  {
+   "id": 311,
+   "section": 4,
+   "name": "احمد بن علي بن شعيب بن علي بن سنان بن بحر بن دينار ( النسائي )",
+   "biography": "ابو عبد الرحمن ، صاحب السنن الكبرى في الحديث ، القاضي الحافظ ، شيخ الاسلام ، اصله من نسا ( بخراسان ) توفي سنة ٣٣٠ هـ .",
+   "pages": [
+    1339
+   ],
+   "corrections": [],
+   "notes": [
+    "Zoomed: the year is printed «٣٣» with the dot-shaped zero set on its left, read ٣٣٠ as on earlier pages; kept as read (numbers aren't corrected).",
+    "Zoomed: «اصله» bare alif."
+   ]
+  },
+  {
+   "id": 312,
+   "section": 4,
+   "name": "احمد بن عمرو بن عبد الخالق ( البزار ) ابو بكر",
+   "biography": "حافظ من العلماء بالحديث ، من اهل البصرة توفي بالرملة سنة ٢٩٢ هـ ، له مسندان : احدهما كبير سماه « البحر الزاخر » والثاني صغير .",
+   "pages": [
+    1339
+   ],
+   "corrections": [],
+   "notes": []
+  },
+  {
+   "id": 313,
+   "section": 4,
+   "name": "حمد بن محمد بن ابراهيم بن الخطاب البستي ، ابو سليمان ( الخطابي )",
+   "biography": "فقيه محدث ، من اهل بست ( من بلاد كابل ) ومن نسل زيد بن الخطاب ( اخي عمر بن الخطاب ) رضي الله عنهما ، له كتاب « معالم السنن » في شرح سنن أبي داوذ ، توفي في بست سنة ٣٨٨ هـ .",
+   "pages": [
+    1340
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "داوذ",
+     "correction": "داود",
+     "reason": "a dot added: the book is «سنن أبي داود», as the next entry, Abu Dawud's own (p. 1340), prints his name «( ابو داود )»"
+    }
+   ],
+   "notes": [
+    "The name is printed «حمد» (not «احمد»), as is the colon after it, shaped like «؟».",
+    "«بن الخطاب» after «عمر» is printed with its letters spaced oddly («ب ن‌الخطاب»): written «بن الخطاب».",
+    "Zoomed: «داوذ» has a dot over its last letter."
+   ]
+  },
+  {
+   "id": 314,
+   "section": 4,
+   "name": "سليمان بن الاشعث بن اسحق بن بشير الازدي السجستاني ، ( ابو داود )",
+   "biography": "امام اهل الحديث في زمانه ، اصله من سجستان ، توفي في البصرة سنة ٢٧٥ هـ ، وله كتاب السنن ، احد الكتب الستة ، جمع فيه ٤٨٠٠ حديث .",
+   "pages": [
+    1340
+   ],
+   "corrections": [],
+   "notes": [
+    "Zoomed: the count is ٤٨ followed by two dot-shaped zeros, read ٤٨٠٠."
+   ]
+  },
+  {
+   "id": 315,
+   "section": 4,
+   "name": "عبد الله بن الزبير الحميدي الاسدي ابو بكر ، المعروف ( بالحميدي )",
+   "biography": "احد الائمة في الحديث ، من أهل مكة ، رحل منها مع الامام الشافعي الى مصر ، ولزمه الى ان مات ، فعاد الى مكة يفتي فيها ، وهو شيخ الامام البخاري ، روى عنه البخاري / ٧٥ / حدثنا ، وذكره مسلم في مقدمة كتابه ، توفي بمكة سنة ٢١٩ هـ وله « مسند » .",
+   "pages": [
+    1340
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "حدثنا",
+     "correction": "حديثا",
+     "reason": "«روى عنه البخاري ٧٥ حدثنا» makes no sense: after a count the word is «حديثا»; two letters swapped and a dot moved"
+    }
+   ],
+   "notes": [
+    "«الائمة في» is printed with the «ة» set against «في» («الائه ةفي»): written «الائمة في»."
+   ]
+  },
+  {
+   "id": 316,
+   "section": 4,
+   "name": "عبد الله بن عبد الرحمن بن الفضل بن بهرام التميمي ( الدارمي )",
+   "biography": "السمرقندي ، ابو محمد ، من حفاظ الحديث ، وكان عاقلا فاضلاً مفسرا ، فقيها ، اظهر علم الحديث والآثار بسمرقند ، واه « المسند » في الحديث .",
+   "pages": [
+    1340
+   ],
+   "corrections": [
+    {
+     "part": "biography",
+     "printed": "واه",
+     "correction": "وله",
+     "reason": "a letter dropped: «واه « المسند »» makes no sense; the book's other entries say «وله « مسند »» (al-Humaydi, p. 1340)"
+    }
+   ],
+   "notes": [
+    "The print has no full stop after «في الحديث» (zoomed); « .» is added because `done` requires every biography to end with it.",
+    "«فاضلاً» is printed with tanwin, «عاقلا» and «مفسرا» without."
+   ]
+  },
+  {
+   "id": 317,
+   "section": 4,
+   "name": "علي بن عمر بن احمد بن مهدي ، ، ابو الحسن ( الدار قطني )",
+   "biography": "الشافعي ، امام عصره في الحديث ، واول من صنف القراءات وعقد لها أبوابا ، ولد بدار القطن ( من احياء بغداد ) توفي ببغداد سنة ٨٣٥ هـ ، من تصانيفه « السنن » .",
+   "pages": [
+    1340
+   ],
+   "corrections": [],
+   "notes": [
+    "The name has two commas after «مهدي», as printed (zoomed).",
+    "Zoomed: the year is printed «٨٣٥», which looks too late (the digits may be set in reverse); numbers are kept as printed."
+   ]
+  },
+  {
+   "id": 318,
+   "section": 4,
+   "name": "مالك بن انس بن مالك الاصبحي الحميري ( الامام مالك )",
+   "biography": "ابو عبد الله ، امام دار الهجرة ، واحد الائمة الاربعة عند أهل السنة ، واليه تنسب المالكية ، مولده ووفاته بالمدينة ، كان صلبا في دينه بعيدا عن الامراء والخلفاء ، سأله المنصور ان يضع كتابا يحمل الناس على العمل به ، فصنف « الموطأ » .",
+   "pages": [
+    1340
+   ],
+   "corrections": [],
+   "notes": []
+  },
+  {
+   "id": 319,
+   "section": 4,
+   "name": "محمد بن اسماعيل بن ابراهيم بن المغيرة ( البخاري )",
+   "biography": "ابو عبد الله ، حبر الاسلام والحافظ لحديث رسول الله صلى الله عليه وسلم ، ولد في بخارى ، وقام برحلة طويلة في طلب الحديث ، فزار خرسان والعراق ومصر والشام ، وسمع من نحو ألف شيخ ، وجمع نحو / ٦٠٠٠٠٠ / حديث ، اختار منها في صحيحه ما وثق برواته ، وكتابه في الحديث من اوثق الكتب الستة ، توفي البخاري في خرتنك ( من قرى سمرقند ) سنة ٢٥٦ هـ .",
+   "pages": [
+    1340,
+    1341
+   ],
+   "corrections": [],
+   "notes": [
+    "«اسماعيل بن» is printed without a space between the words: written apart.",
+    "The number is printed «٦٠٠ر٠٠٠» with the Arabic thousands separator (shaped like «ر»), which `done` refuses (U+066C), and «ر» between the digits would break their order in right-to-left text: written «٦٠٠٠٠٠» without it.",
+    "«خرسان» is printed so (no alif after «خ»), kept.",
+    "The draft lacked the entry's end at the top of p. 1341 («برواته … سنة ٢٥٦ هـ .»), added from the scan."
+   ]
+  },
+  {
+   "id": 320,
+   "section": 4,
+   "name": "محمد بن عيسى بن سورة السلمي البوعي ( الترمذي )",
+   "biography": "ابو عيسى ، صاحب « الجامع في الحديث » ، من آئمة علماء الحديث وحفاظه ، من اهل ترمذ ( على نهر جيحون ) تتلمذ للبخاري ، وكان يضرب به المثل في الحفظ ، مات بترمذ سنة ٢٧٩ هـ .",
+   "pages": [
+    1341
+   ],
+   "corrections": [
+    {
+     "part": "name",
+     "printed": "البوعي",
+     "correction": "البوغي",
+     "reason": "a dot dropped (ع for غ): al-Tirmidhi is «البوغي», from Bugh, a village of Tirmidh, in al-Sam'ani's al-Ansab and Ibn Hajar's Tahdhib (hadithtransmitters.hawramani.com, «محمد بن عيسى بن سورة بن موسى بن الضحاك»; medievalmideast.org/person/10329)"
+    }
+   ],
+   "notes": [
+    "Zoomed: «البوعي» is printed with no dot on the «ع»; kept as printed, since no source for the name was checked this round.",
+    "Zoomed: «آئمة» is printed with a madda-like mark over its alif; written as printed.",
+    "Zoomed: «ترمذ» and «بترمذ» both have the dot of «ذ». «به المثل» is printed without a space: written apart.",
+    "Corrected from al-Sam'ani's al-Ansab, the round having kept it for want of a source."
+   ]
+  },
+  {
+   "id": 321,
+   "section": 4,
+   "name": "محمد بن يزيد الربعي القزويني ، ابو عبد الله ( ابن ماجه )",
+   "biography": "احد الائمة في علم الحديث ، من اهل قزوين ، رحل الى البصرة وبغداد والشام ومصر والحجاز والرىء في طلب الحديث ، وصنف كتابه « سنن ابن ماجه » ، وهو احد الكتب الستة المعتمدة .",
+   "pages": [
+    1341
+   ],
+   "corrections": [],
+   "notes": [
+    "Zoomed: «والرىء» is printed with a small hamza after the final «ى»; `done` refuses the hamza mark (U+0654), so it is written as the letter «ء».",
+    "The draft ran Muslim's entry into this one; split."
+   ]
+  },
+  {
+   "id": 322,
+   "section": 4,
+   "name": "مسلم بن الحجاج بن مسلم القشيري النيسابوري ، ابو الحسين ( الامام مسلم )",
+   "biography": "ابو الحسين حافظ ، من ائمة المحدثين ، ولد بنيسابور ورحل الى الحجاز ومصر والشام والعراق توفي بظاهر نيسابور سنة ٢٦١ هـ ، اشهر كتبه « صحيح مسلم » جمع فيه اثني عشر الف حديث ، وهذا الكتاب احد الصحيحين المعول عليهما عند اهل السنة في الحديث ، وقد شرحه كثيرون منهم الامام النووي رحمه الله تعالى .",
+   "pages": [
+    1341
+   ],
+   "corrections": [],
+   "notes": [
+    "Zoomed: «اشهر» bare alif."
+   ]
+  },
+  {
+   "id": 323,
+   "section": 4,
+   "name": "يحيى بن بكير بن عبد الرحمن ، التميمي الحنظلي ، ابو زكريا ، الحاكم النيسابوري )",
+   "biography": "امام في الحديث ، ورع ثقة ، كان من سادات اهل زمانه علما ودينا ونسكا واتقانا ، توفي سنة ٢٢٦ هـ .",
+   "pages": [
+    1341
+   ],
+   "corrections": [],
+   "notes": [
+    "The bold name closes a bracket it never opens («… الحاكم النيسابوري )»): written as printed.",
+    "«الحاكم النيسابوري» in the name of Yahya ibn Bukayr looks like a slip of the print (al-Hakim al-Naysaburi is a different compiler); kept as printed, since a fix would be more than a slip."
+   ]
+  }
+ ]
+}
