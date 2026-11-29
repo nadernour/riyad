@@ -39,7 +39,7 @@ Each new build replaces the file, and the `info` table says which build it is. B
 
 | Column | |
 |---|---|
-| `id` | The book's chapter number, 1–372, numbered through the whole book. The few chapters that have no numbered hadith, only verses, aren't included, so some numbers are missing. |
+| `id` | The book's chapter number, 1–372, numbered through the whole book. The few chapters that have no numbered hadith, only verses, aren't included yet, so some numbers are missing; content step 7 adds them, with each chapter's introduction (`book_data/docs/introductions.md`). |
 | `book_id` | Its book |
 | `title` | The chapter's heading as printed, without its number and without marks, e.g. «باب التوبة» or «باب المبادرة إلى الخيرات وحث من توجه لخير على الإقبال عليه بالجد من غير تردد». Some are long (the longest has 44 words), so a screen that lists them should let them wrap. |
 

@@ -31,6 +31,7 @@ The app shows only the book's text. v1's additions to the commentary (extra word
 - **Riyad al-Salihin itself, in Maher al-Fahl's critical edition** (Dar Ibn Kathir, Damascus, 2007), as [al-Maktaba al-Shamila](https://shamela.ws/book/2348) serves it: 2,107 web pages, downloaded once into `.cache/fahl/` (`sources.fahl_pages`, a page a second). It vocalizes less than the print, and numbers 1,896 hadith, since it doesn't number the book's two cross-references (h. 153, 172). It is one witness of what the print leaves in dispute, beside v1, sunnah.com and the collections, since its web text has slips of its own (`tools/riyad.py`; rule 8 in [docs/matn.md](docs/matn.md)).
 - **Riyad al-Salihin in Shu'ayb al-Arna'ut's edition** (Mu'assasat al-Risala, 3rd ed., 1998), as [al-Maktaba al-Shamila](https://shamela.ws/book/12014) serves it: 810 web pages, downloaded once into `.cache/editions/risala/` (`sources.edition_pages`). A witness for the book and chapter titles, which sunnah.com's data doesn't have (`tools/titles.py weigh`; rule 8 in [docs/matn.md](docs/matn.md)).
 - **Hadith collections with tashkeel** ([hadith-api](https://github.com/fawazahmed0/hadith-api): the six books and the Muwatta) check the hadith text's tashkeel wherever the wording matches.
+- **A verified text of the Qur'an** (Hafs; Tanzil's, or the King Fahd Complex's) gives the words of the verses Nawawi opens a chapter with (step 7, [docs/introductions.md](docs/introductions.md)). The scan only settles which words he quotes.
 - **Tesseract** reads the pages again, keeping each word's position. It reads the vocalized matn poorly, but it finds where each matn is printed, so it can be cropped from the scan.
 
 ### Steps
@@ -62,7 +63,8 @@ The app shows only the book's text. v1's additions to the commentary (extra word
    - The rules are in [docs/transcription.md](docs/transcription.md). `tools/commentary.py` cuts each hadith's commentary out of the OCR text (from the end of its matn to the start of the next), splits it at its headings into a draft, and crops the same part of the scan at 300 dpi. A round corrects the drafts against the crops. aljam3's OCR text has 95% of the audit's commentary words right; Tesseract only 75%, too few to serve as a second reading.
    - **Explained words:** every word under لغة الحديث should be found in the hadith. One that isn't gets checked: either the printed text differs from ours there, or the word has to be matched by hand (e.g. «الهجرة» explains «هجرته»).
 6. **Transcribe the narrator biographies** from the end of the book the same way (done on 2026-11-29; the rules and the results are in [docs/narrators.md](docs/narrators.md)): chapter 373, p. 1297–1341, 323 entries in four sections (names, kunyas, those known as «ابن فلان», and the compilers of the collections). 15 rounds of 3 pages corrected aljam3's draft against crops of the scan (`tools/narrators.py`, `NARRATORS=1 tools/long_run.sh`). v1 doesn't have them, so aljam3's reading was the only cross-check. 97 misprints are recorded; 18 names the rounds kept for want of a source were corrected afterwards from the collections, Nawawi's isnad, the book's other pages or a classical biography. `tools/narrator_links.py` then linked every hadith's isnad to the biographies: by name, by the collections' isnad where a name fits several (a bare «جابر»), by «رضي الله عنه» ruling out a Tabi'i, by the narrator's student in the collections, and the pronoun of «وعنه» by the hadith before. It linked 1,923 names in 1,893 hadith, 22 of them by hand, each with its reason. The owner's review of the decisions (`tools/narrator_review.py`): https://claude.ai/artifact/Wv471AttVQ2Sszzpxu4wZ8.
-7. **Owner review.** Questions the checks can't settle are listed per book (كتاب) for the owner to decide.
+7. **The chapter introductions** (the pilot on chapters 1–10 is done and reviewed, and round 2, chapters 11–20; round 3, chapters 21–30; round 4, chapters 31–40; round 5, chapters 41–50; chapters 51–372 in one go, under the owner's review, 2026-11-29; [docs/introductions.md](docs/introductions.md); the owner's decision, 2026-11-29). Nawawi's text between a chapter's heading and its first hadith (the verses he quotes, his lead-ins and notes, his own opening words) goes into `content/introductions.json`, with the chapters that have an introduction but no numbered hadith. A verse's words are copied from a verified Qur'an text, never read off the scan: the scan, the OCR and al-Fahl settle only which words he quotes and their reference, and a tool matches each quotation to its exact span. The pilot on chapters 1–10 came first; on its review the owner chose the dictation script for the verses.
+8. **Owner review.** Questions the checks can't settle are listed per book (كتاب) for the owner to decide.
 
 ### Format
 
@@ -101,6 +103,7 @@ content/roles.json     step 4: the speaker roles changed, as [phrase, role, n] p
 content/commentary/    step 5: the commentary transcribed, one JSON file per book, by hadith number (docs/transcription.md)
 content/narrators.json step 6: the narrator biographies transcribed, in printed order (docs/narrators.md)
 content/narrator_links.json  step 6: each hadith's isnad linked to the biographies, with the links decided by hand
+content/introductions.json  step 7: each chapter's introduction, Nawawi's text before its first hadith (docs/introductions.md)
 content/audit/         the v1 audit: the book's text for 30 v1 hadith and how v1 differs (the test set)
 docs/audit.md          step 1: the audit's findings
 docs/numbering.md      step 3: numbering, pages, chapters and titles
@@ -108,6 +111,7 @@ docs/matn.md           step 4: how the hadith text is checked, and the rules for
 docs/matn-review.md    step 4: the second reading, which judges the rounds' decisions against the scan
 docs/transcription.md  step 5: the rules for transcribing the commentary, and how a round works
 docs/narrators.md      step 6: the rules for transcribing the narrator biographies, how a round works, the linking, and the results
+docs/introductions.md  step 7: the chapter introductions: what is taken, where the verses' text comes from, the format and the pilot
 tools/                 the Python scripts (setup below)
 .venv/                 their Python environment (not in git)
 .cache/                downloads and files the tools make again (not in git); nothing that can't be remade
@@ -176,6 +180,8 @@ The first `compare` takes a while, because Tesseract reads the 1,278 hadith page
 .venv/bin/python tools/narrators.py check            # check every biography transcribed
 .venv/bin/python tools/narrator_links.py propose     # link every hadith's isnad to the biographies (keeps the hand links) and list the names left open
 .venv/bin/python tools/narrator_review.py            # the owner's review: .cache/narrator-review/items.json and crops of the scan
+.venv/bin/python tools/introductions.py show 3       # step 7: a chapter's introduction in both editions, the print's OCR, and each quotation matched to the Qur'an
+.venv/bin/python tools/introductions.py check        # every verse in content/introductions.json is the Qur'an's words over its span
 .venv/bin/python tools/build_db.py                   # build the app's database, ../database/riyad.db
 ```
 

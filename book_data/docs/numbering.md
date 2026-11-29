@@ -52,7 +52,7 @@ The four hadith v1 lacks were transcribed from the scan in this step, and step 4
 | 261 | باب بيان ما يجوز من الكذب | Holds hadith 1548; added to the content |
 | 265 | باب جواز لعن أصحاب المعاصي غير المعينين | No numbered hadith |
 
-The chapters with no hadith aren't in the content, since the app shows hadith.
+The chapters with no hadith aren't in the content yet: step 7 adds those that print verses or Nawawi's words as their introductions ([introductions.md](introductions.md)).
 
 ### Titles
 
