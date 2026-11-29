@@ -2,7 +2,7 @@
 
 A chapter's introduction is Nawawi's text between its heading and its first hadith. Most open with verses of the Qur'an: a lead-in («قال الله تعالى:», «وقال تعالى:»), the verse or the part of it he quotes, and at times a note of his own after them («والآيات في الأمر بالصبر وبيان فضله كثيرة معروفة»). A few open with words of his own instead («اعلم أن …», chapter 53). v2 shows the introductions, on a page of their own before the chapter's first hadith (the owner's decision, 2026-11-29, reversing the earlier "no chapter introductions or verses"). Until now they were left out: step 5 didn't transcribe them, and the chapters that have an introduction but no numbered hadith aren't in the content ([numbering.md](numbering.md), "Chapters v1 lacks").
 
-Status: done for the whole book (2026-11-29), waiting for the owner's review of chapters 51–372. The pilot on chapters 1–10 and rounds 2–5 (chapters 11–50) were each reviewed the same day; the owner then asked for the rest in one go, its questions on one page ("Chapters 51–372"). 180 chapters have an introduction (991 pieces); the others print their first hadith straight after the heading, or (109, 165, 168, 207, 239, 305, 328) only run their heading on in the editions. Still to come: the database (schema 6) and the app.
+Status: done for the whole book and reviewed (2026-11-29). The pilot on chapters 1–10 and rounds 2–5 (chapters 11–50) were each reviewed the same day; the owner then asked for the rest in one go, its questions on one page ("Chapters 51–372"). 180 chapters have an introduction (991 pieces); the others print their first hadith straight after the heading, or (109, 165, 168, 207, 239, 305, 328) only run their heading on in the editions. Still to come: the database (schema 6) and the app.
 
 ## What is taken
 
@@ -14,7 +14,7 @@ Everything Nawawi prints between a chapter's heading and its first hadith:
 
 - **«وَأَمَّا الْأَحَادِيثُ:»**, which closes the verses of some chapters, printed after the first hadith's number («١/٥٤ وأما الأحاديث فالأول عن …»): the hadith text leaves it out with the ordinal, so it ends the introduction, as al-Fahl sets it. Where Nawawi says more («وأما الأحاديث فكثيرة جدا، وهي غير منحصرة، فنذكر طرفا منها», chapter 13; «وأما الأحاديث فمنها:», chapter 15), his words are taken as printed. So is a sentence that points to a hadith (chapter 9's «ومن الأحاديث الحديث السابق …», 17's «وفيه من الأحاديث حديث أبي هريرة …»). The owner left «وأما الأحاديث» out on the pilot's review, then took it back on round 2's (2026-11-29): it is kept everywhere.
 
-Left out: Nuzhat's footnotes on the verses beyond the reference (the word explanations it prints there, e.g. on «اصبروا» in chapter 3). They could be a later step of their own, as the word meanings of the hadith were.
+Left out: Nuzhat's footnotes on the verses beyond the reference (the word explanations it prints there, e.g. on «اصبروا» in chapter 3). The owner decided against taking them as a later step (2026-11-29).
 
 And Nuzhat's «أفادت الآيات» after some introductions (chapter 6), the commentary's benefits of the verses.
 
@@ -30,7 +30,7 @@ A verse's words come from a verified text of the Qur'an (Hafs), copied verbatim,
 
 **The script is the dictation script** (the owner's choice on the pilot's review, 2026-11-29): the Qur'an's spelling in the standard script with full marks, Tanzil's "simple" text, which is how the print sets the verses and how the verses inside the hadith are written, shown in Amiri like the hadith text. The Uthmani script of the mushaf, in Amiri Quran, was the other choice; the tool can still map a span to it (`uthmani_words`).
 
-**The source is Tanzil** ([tanzil.net](https://tanzil.net), "simple" and "uthmani" texts, version 1.1, with pause marks), downloaded by `tools/introductions.py` into `.cache/quran/`. Its terms: the text is copied verbatim, never changed; an app that uses it names Tanzil as its source and links to tanzil.net, so the About screen must say so. Tanzil writes the basmala at the head of verse 1 of each surah but al-Fatiha and al-Tawba, and the hizb sign «۞» at the head of some verses: the tool takes both off, since neither is the verse's words, and a pause mark goes with the word before it, dropped after a quotation's last word. The Uthmani text splits some words otherwise («يَـٰٓأَيُّهَا» for «يَا أَيُّهَا»), so its span is found by matching the letters of the two texts.
+**The source is Tanzil** ([tanzil.net](https://tanzil.net), "simple" and "uthmani" texts, version 1.1, with pause marks), downloaded by `tools/introductions.py` into `.cache/quran/`. Its terms: the text is copied verbatim, never changed; an app that uses it names Tanzil as its source and links to tanzil.net. The owner chose to name it in the README's credits (2026-11-29). Tanzil writes the basmala at the head of verse 1 of each surah but al-Fatiha and al-Tawba, and the hizb sign «۞» at the head of some verses: the tool takes both off, since neither is the verse's words, and a pause mark goes with the word before it, dropped after a quotation's last word. The Uthmani text splits some words otherwise («يَـٰٓأَيُّهَا» for «يَا أَيُّهَا»), so its span is found by matching the letters of the two texts.
 
 ## Format
 
@@ -139,7 +139,7 @@ Read in one go at the owner's request, from `draft`'s output, every introduction
 - **Kept against both editions**: Al Imran 134 to «المحسنين» (73), the print quoting more of the verse. Where the editions quote more than the print (Muhammad 19 in 371), the majority stands.
 - **References**: the print's footnote misprints corrected in 54, 75, 76, 212, 263, 282 (and 41 before); where it names one of two verses with the same words (al-A'raf 34 for al-Nahl 61 in 65, al-A'raf 200 for Fussilat 36 in 369, Al Imran 30 for 28 in 368), it stands.
 - **Where the introduction ends**: where the print numbers a pointer or a sentence as the first hadith (203, 261's «أم كلثوم …», 96's «وأما الأحاديث فمنها حديث زيد …»), the hadith text has it and the introduction stops before it.
-- **Open**: chapters 99 and 267 print a sentence explaining the heading («كالوضوء والغسل …», «وهي التحذير من الاقتداء به …») after it in body type; the settled titles end before it. It is taken as the introduction, the question put to the owner.
+- **Open**: chapters 99 and 267 print a sentence explaining the heading («كالوضوء والغسل …», «وهي التحذير من الاقتداء به …») after it in body type; the settled titles end before it. It is taken as the introduction, the question put to the owner, who agreed.
 
-**The owner's review**: https://claude.ai/artifact/Ttts2uawijFCPZh7GwRA9P (its `verdicts` collection; `ROUNDS[6]` in the tool).
+**The owner's review** (https://claude.ai/artifact/Ttts2uawijFCPZh7GwRA9P, its `verdicts` collection; `ROUNDS[6]` in the tool) agreed with all 23 items, the two open questions among them: the sentences after the headings of 99 and 267 are the introduction. Nothing changed.
 
