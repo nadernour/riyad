@@ -14,7 +14,7 @@ A round doesn't start while the 5-hour window is at START percent or more, becau
 cut off by the limit loses the hadith it was working on. When a limit is reached (the 5-hour
 or the weekly one), the next round waits until it resets.
 
-checked prints how many hadith are left to check, and how many there are in all.
+checked prints how many hadith are left to check, and how many there are in all (pages, with NARRATORS=1).
 
 report prints the log lines for a finished round: its length and cost, how much of each
 limit it used, how many hadith it checked, its fixes and zooms, and its closing message.
@@ -57,6 +57,22 @@ if COMMENTARY:
     def todo() -> list[int]:  # noqa: F811
         import commentary
         return commentary.todo(filed_only=True)
+
+NARRATORS = os.environ.get("NARRATORS")  # the narrator biographies (tools/narrators.py, docs/narrators.md): by page
+if NARRATORS:
+    INBOX = "content/narrators-inbox.json"
+
+    def hadiths() -> list[int]:  # noqa: F811
+        import narrators
+        return list(range(narrators.FIRST, narrators.LAST + 1))
+
+    def checked_ids() -> set[int]:  # noqa: F811
+        import narrators
+        return set(range(narrators.FIRST, narrators.load()["transcribed_to_page"] + 1))
+
+    def todo() -> list[int]:  # noqa: F811
+        done = checked_ids()
+        return [n for n in hadiths() if n not in done]
 
 NAMES = {"five_hour": "5-hour", "seven_day": "weekly"}
 
@@ -155,7 +171,7 @@ def work(events: list[dict]) -> str:
                     ids |= set(written)
                 except (ValueError, TypeError):
                     pass
-    if COMMENTARY:
+    if COMMENTARY or NARRATORS:
         crops = {n for n in zooms}
         return f"zooms read: {len(crops)}"
     kept = {i: d for f in CHECKED.glob("[0-9][0-9].json") for i, d in json.loads(f.read_text(encoding="utf-8")).items()}

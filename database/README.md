@@ -11,13 +11,13 @@
 | Hadith text | All 1,898 checked against the printed book, twice (content step 4). |
 | Speaker roles | The Prophet's words (`prophet`) checked against al-Fahl's edition of Riyad al-Salihin (2026-11-17). `narration` and `speech` aren't kept apart consistently (v1 puts the Companion's account in either), so show them alike. |
 | Commentary | *Nuzhat al-Muttaqin*'s word meanings (5,227) and benefits (3,588) for all 1,898 hadith, as printed, its misprints corrected (content step 5, 2026-11-27), with each term linked to its words in the hadith's text, and the 94 cross-references with the hadith they name. 381 hadith have no word meanings and 188 no benefits, as printed. |
-| Narrators | An empty table, filled when content step 6 transcribes the biographies. |
+| Narrators | The 323 entries of the book's narrator biographies (chapter 373, p. 1297–1341), as printed, their misprints corrected (content step 6, 2026-11-29): 273 biographies, 34 cross-references from a kunya or «ابن فلان» to the biography, and the 16 compilers of the collections. Each hadith's isnad is linked to its narrators' biographies: 1,923 links in 1,893 hadith. |
 
 Each new build replaces the file, and the `info` table says which build it is. Build every screen to work with what's there: a hadith with no word meanings or benefits shows nothing for them.
 
 ## Tables
 
-`PRAGMA user_version` is the schema version, now 4. It rises whenever the tables change. Version 2 (2026-10-25) dropped `hadith.old_id` and the `v1_ids` table, because v1 users' saved data isn't carried over. Version 3 (2026-11-17) followed the print's books: 19, not v1's 20, and `books.title` can be NULL (no book has a NULL title now). Version 4 (2026-11-28) brought the commentary, with the tables `term_links`, `shared_benefits`, `cross_refs`, `cross_ref_targets` and `corrections`. Since 2026-11-28 there are 20 again, the schema unchanged: the print heads no book over chapters 371–372, but al-Fahl's edition, v1 and sunnah.com head them «كتاب الاستغفار», and the editions decide (rule 8).
+`PRAGMA user_version` is the schema version, now 5. It rises whenever the tables change. Version 2 (2026-10-25) dropped `hadith.old_id` and the `v1_ids` table, because v1 users' saved data isn't carried over. Version 3 (2026-11-17) followed the print's books: 19, not v1's 20, and `books.title` can be NULL (no book has a NULL title now). Version 4 (2026-11-28) brought the commentary, with the tables `term_links`, `shared_benefits`, `cross_refs`, `cross_ref_targets` and `corrections`. Since 2026-11-28 there are 20 again, the schema unchanged: the print heads no book over chapters 371–372, but al-Fahl's edition, v1 and sunnah.com head them «كتاب الاستغفار», and the editions decide (rule 8). Version 5 (2026-11-29) brought the narrator biographies: `narrators` gained `section` and `see_id`, and the tables `narrator_corrections` and `narrator_links` came with them.
 
 **`info`**: `key` and `value` (text):
 
@@ -90,7 +90,22 @@ Every meaning has one range, with two exceptions: h. 140's «الأكلة وال
 
 **`corrections`**: the misprints corrected in the commentary, for the record; the app needn't read it. `hadith_id`; `part`: `term`, `meaning` or `benefit`, with `seq` the item's place, or `cross_ref`, with `seq` NULL; `printed`, the words as printed; `correction`, what the text has instead; and `reason`, in English.
 
-**`narrators`**: the narrator biographies: `id`, `name`, `biography` and `page`. Empty for now. How a narrator is linked to their name in the text (tap a narrator) comes with content step 6, most likely as ranges of the text like `term_links`.
+**`narrators`**: the narrator biographies (تراجم الرواة) at the end of *Nuzhat al-Muttaqin*, in printed order. Their text is the book's, like the commentary's, with its misprints corrected.
+
+| Column | |
+|---|---|
+| `id` | The entry's place in the chapter, 1–323 |
+| `section` | 1: the names (الأسماء), 2: the kunyas (الكنى), 3: those known as «ابن فلان», 4: the compilers of the collections (تراجم المخرجين) |
+| `name` | The bold words that open the entry, e.g. «ابي بن كعب ( ابو المنذر )»: the name, with the kunya where the book prints it there |
+| `biography` | The rest of the entry, ending with « .» |
+| `page` | The page of the printed book where it starts |
+| `see_id` | For a cross-reference, the biography it sends the reader to; NULL otherwise. The 34 cross-references (30 kunyas, «ابو هريرة», and the 4 of section 3, «ابن عمر») are entries of their own, whose `biography` is the book's pointer («اسمه « عبد الرحمن بن صخر الدوسي » انظر ترجمته في حرف ال « ع » .»). Open the `see_id` entry instead. |
+
+The compilers (section 4) aren't in any isnad, so no hadith links to them; a list of narrators would show sections 1 and 2's biographies, or all four sections with the cross-references leading on.
+
+**`narrator_links`**: where each hadith names a narrator who has a biography, for tap-a-narrator. `hadith_id`; `start` and `length`, a range of the hadith's text as in `term_links` (its `matn_pieces` joined, UTF-16 offsets); and `narrator_id`, the biography (never a cross-reference). The range is the name as the isnad gives it, kunya and lineage included («أَبِي عَبْدِ الرَّحْمن عَبْدِ اللَّهِ بْنِ عُمرَ بْنِ الخطَّاب»), or the pronoun of «وعنه» / «وعنها» / «وعنهما», which stands for the narrator of the hadith before. One range can have two rows: «وعنهما» names two narrators. Only the isnad is linked, not names in the hadith's own words: the book's biographies cover the isnad (content step 6, `book_data/docs/narrators.md`). 1,893 hadith have links; the other five name only men the book gives no biography.
+
+**`narrator_corrections`**: the misprints corrected in the biographies, for the record, as `corrections` is for the commentary: `narrator_id`; `part`, `name` or `biography`; `printed`; `correction`; and `reason`, in English.
 
 **`hadith_search`**: a full-text index (SQLite FTS5) of `hadith.search_text`. Android's own SQLite can't read it, so the app doesn't use it (see "Search"); the build drops it when the app's search is written.
 
@@ -121,6 +136,13 @@ SELECT text FROM (
 -- its cross-reference, and the hadith it names
 SELECT r.text, t.target_id FROM cross_refs r JOIN cross_ref_targets t USING (hadith_id)
 WHERE r.hadith_id = ? ORDER BY t.seq;
+
+-- the narrators its isnad names, for tap-a-narrator
+SELECT l.start, l.length, n.id, n.name FROM narrator_links l JOIN narrators n ON n.id = l.narrator_id
+WHERE l.hadith_id = ? ORDER BY l.start;
+
+-- a biography; a cross-reference leads on to the one it names
+SELECT n.name, n.biography, n.page FROM narrators n WHERE n.id = coalesce((SELECT see_id FROM narrators WHERE id = ?1), ?1);
 
 -- browsing: a book's chapters, each with its first hadith
 SELECT c.id, c.title, min(h.id) AS first FROM chapters c JOIN hadith h ON h.chapter_id = c.id
