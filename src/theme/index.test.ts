@@ -24,12 +24,14 @@ const TEXT: (keyof Colors)[] = ['text', 'muted', 'accent', 'prophet', 'speech'];
 test.each(
   Object.entries(PALETTES).flatMap(([name, modes]) => Object.entries(modes).map(([mode, c]) => [name, mode, c])),
 )(
-  'every text colour of the %s palette, %s, is readable on its background and behind a highlight',
+  'every text colour of the %s palette, %s, is readable on its background, behind a highlight and on a tappable word',
   (_name, _mode, colors) => {
     const c = colors as Colors;
     for (const key of TEXT) expect(contrast(c[key], c.background)).toBeGreaterThanOrEqual(4.5);
     // The highlight is behind the hadith text only, where the Prophet's words are bold.
     for (const key of ['text', 'speech'] as const) expect(contrast(c[key], c.highlight)).toBeGreaterThanOrEqual(4.5);
     expect(contrast(c.prophet, c.highlight)).toBeGreaterThanOrEqual(4.3);
+    // So is the tint behind a word a tap explains, which can be any speaker's.
+    for (const key of ['text', 'speech', 'prophet'] as const) expect(contrast(c[key], c.tappable)).toBeGreaterThanOrEqual(4.5);
   },
 );

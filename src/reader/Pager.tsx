@@ -134,6 +134,10 @@ export function Pager({ count, index, onIndexChange, renderPage, onTap }: Props)
     // nothing to scroll, would take a vertical drag as a tap.
     maxDistance: 10,
     maxDuration: 300,
+    // A tap on a word or a link in the text is theirs too: by default this gesture would cancel React Native's touch
+    // when it fires, and with it a word's press (src/reader/HadithText.tsx). tapGuard keeps such a tap from also
+    // toggling full screen. The pan still cancels it, so a swipe that began on a word doesn't open it.
+    cancelsJSResponder: false,
     onActivate: () => {
       'worklet';
       if (onTap) scheduleOnRN(onTap);

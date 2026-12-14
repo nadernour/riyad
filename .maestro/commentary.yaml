@@ -1,0 +1,30 @@
+# The commentary in the reader: a cross-reference that opens the hadith it names, and benefits shared with the hadith
+# they are printed after. Tap-a-word and tap-a-narrator are tested in src/reader/HadithText.test.tsx: Maestro taps a
+# word inside a paragraph at the paragraph's middle, not at the word.
+#   ~/.maestro/bin/maestro test .maestro/commentary.yaml
+appId: com.nad.riyadalsalheen.dev
+---
+- launchApp:
+    clearState: true
+- extendedWaitUntil:
+    visible: 'الحديث رقم 1 من 1898'
+    timeout: 15000
+# h. 246's commentary sends the reader to h. 235.
+- openLink: riyadalsalheen-dev://?id=246
+- extendedWaitUntil:
+    visible: 'الحديث رقم 246 من 1898'
+    timeout: 5000
+- assertVisible: '.*تقدم شرح الحديث في باب تعظيم حرمات المسلمين.*'
+- tapOn: 'الحديث رقم 235'
+- extendedWaitUntil:
+    visible: 'الحديث رقم 235 من 1898'
+    timeout: 5000
+# h. 13 has a benefit of its own, then shows h. 14's, printed after both.
+- openLink: riyadalsalheen-dev://?id=13
+- extendedWaitUntil:
+    visible: 'الحديث رقم 13 من 1898'
+    timeout: 5000
+- scrollUntilVisible:
+    element: '• مع ما قبله أن المطلوب كثرة الاستغفار.*'
+    direction: DOWN
+- assertVisible: '• حض الأمة على التوبة والاستغفار.*'

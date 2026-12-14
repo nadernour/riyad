@@ -4,16 +4,21 @@ This is the plan for v2 on iPhone as well as Android: one React Native app, buil
 
 **Status: a proposal, not the plan.** On 2026-11-28 the owner decided that v2's app is Kotlin with Jetpack Compose, for Android only, carrying on v1's code, and dropped the iPhone app and the Expo plan for now ([README.md](README.md), "The v2 app"). The README is the plan the work follows. This file keeps what the Expo app is, how it works and what it would take to ship it, for if iPhone support comes back. Nothing here overrides the README or `CLAUDE.md`.
 
-The Expo app was built through phase P5, with follow-ups, from 2026-10-30 to 2026-11-10, against the database as it stood then (schema 2).
+The Expo app was built through phase P5, with follow-ups, from 2026-10-30 to 2026-11-10, against the database as it stood then (schema 2), and caught up with schema 5 on 2026-12-14.
 
-## Before it runs on the current database
+## Catching up with the content
 
-The owner's content moved on after the app's last commit. These gaps are open:
+The owner's content moved on after the app's P5. Where it stands (2026-12-14):
 
-- **Schema.** `database/riyad.db` is now schema 5 (commentary in schema 4, narrator biographies in schema 5; see [database/README.md](database/README.md)). `src/db/content.ts` is written for schema 2 (`SCHEMA_VERSION`), so the app stops at startup with an error until its queries are updated.
-- **The preview database is obsolete.** Content step 5 is done: the book's word meanings and benefits are in `riyad.db`, so `npm run preview-db` and v1's commentary in test builds (below) aren't needed any more, and can be removed.
-- **Search.** The app searches with the database's FTS5 index, `hadith_search`, which expo-sqlite has on Android and iPhone. The owner's `database/README.md` now says the app mustn't query it, because Android's own SQLite (which a Kotlin app would use) has no FTS5, and that the build drops it once the app's search is written. If the Expo app comes back, the index needs to stay, or search falls back to `LIKE` (the same results, more slowly).
-- **New content to show:** tap-a-word (term links), tap-a-narrator (narrator links and biographies), and the chapter introductions, each on a page of its own before the chapter's first hadith (the owner's decision, 2026-11-29).
+- [x] **Schema 5.** The tables the app read were unchanged, so only `SCHEMA_VERSION` rose; book 1 is now «المقدمات», and chapter 1 has Nawawi's full heading.
+- [x] **The book's commentary.** The word meanings and benefits are the book's, and a hadith that shares its benefits with the one they are printed after (106 of them) shows its own, then the shared ones.
+- [x] **Tap-a-word and tap-a-narrator.** A word with a meaning, and a narrator's name in the isnad, are on a quiet tint (`tappable` in `src/theme`); a tap opens a sheet from the foot of the screen with the meaning, or the narrator's biography and its page (`src/reader/GlossSheet.tsx`). A biography that is only the book's pointer («ابو هريرة») opens the one it names. Ranges can overlap and cross pieces (`src/reader/spans.ts`): h. 1's «حفص» is a term inside the narrator's name, and opens both.
+- [x] **Cross-references.** «تقدم شرح الحديث في باب …» shows under the text, with a link to each hadith it names.
+- [x] **The preview database is gone,** with its scripts, its Metro switch and its label: the book's commentary is in `riyad.db`.
+- [x] **Search keeps working if the index is dropped.** `database/README.md` says a later build drops `hadith_search`, which Android's own SQLite can't read. The app makes it again in its copy on the phone when it is missing (`ensureSearchIndex`, `src/db/content.ts`), the same FTS5 table, in milliseconds, so search finds the same hadith either way (tested in `src/db/content.test.ts`).
+- [ ] **The chapter introductions** (the owner's decision, 2026-11-29), each on a page of its own before the chapter's first hadith, and the chapters that have an introduction but no hadith. They wait for the database's schema 6, which the owner's README says "follows".
+
+**Full screen stays on a tap.** The plan was to move it to a header button once words became tappable. Instead a tap on a tinted word or name is the word's, and a tap anywhere else still toggles full screen: the word claims its tap (`src/reader/tapGuard.ts`), as the chapter link does, and the pager's tap gesture no longer cancels React Native's touch (`cancelsJSResponder: false`, `src/reader/Pager.tsx`), which had cancelled the word's press. A swipe that starts on a word still turns the page.
 
 ## Why Expo
 
@@ -28,7 +33,7 @@ The owner's content moved on after the app's last commit. These gaps are open:
 
 Choices made while building it (the collaborator's, 2026-11-04 to 2026-11-10):
 
-- **Full screen:** a tap on the page slides the header and the phone's bars away and the text rises into their place (a page already scrolled down stays where it is). When tap-a-word and tap-a-narrator come, full screen moves to a button in the header, so a tap on the text is the word's or narrator's.
+- **Full screen:** a tap on the page, but not on a tinted word or name, slides the header and the phone's bars away and the text rises into their place (a page already scrolled down stays where it is).
 - **Bookmarks:** removing one happens at once, with «تراجع» (undo) for a few seconds; v1 asks first.
 - **Sharing is the way to copy a hadith:** the text isn't selectable, which would compete with the swipes and the tap for full screen.
 - **The Prophet's words** are shown in colour and in bold.
@@ -49,14 +54,14 @@ npx expo start          # later runs, once the development app is installed
 npm test                # unit tests
 npm run lint
 npm run typecheck
-maestro test .maestro/   # device tests (Maestro, https://maestro.dev): swipes, taps and links on a running test build
+maestro test .maestro/   # device tests (Maestro, https://maestro.dev): swipes, taps and links on a Release test build
 ```
+
+The device tests start each flow with `clearState`, which makes a development build forget its dev server, so run them on a Release test build, which carries its JavaScript: `npx expo run:ios --configuration Release` (still the `.dev` test app). Maestro needs Java; Android Studio's will do (`JAVA_HOME="/Applications/Android Studio.app/Contents/jbr/Contents/Home"`).
 
 The app forces right-to-left layout, which Expo Go doesn't apply reliably, so use a development build (`expo run:ios`, `expo run:android`, or `eas build --profile development`) rather than Expo Go. `ios/` and `android/` are generated from `app.json` by `npx expo prebuild` and are not in git: configure native settings in `app.json`, never in those folders.
 
 Every build but the release is a test build, «رياض الصالحين (تجربة)» with the id `com.nad.riyadalsalheen.dev`, so it installs next to the app from the store instead of conflicting with it (`app.config.js`). Only `APP_VARIANT=production` gives the release id, name and link scheme: the `production` build profile in `eas.json` sets it, and `npm run submit` sets it for EAS Submit, whose profiles can't. Submit with `npm run submit`, not `eas submit` directly.
-
-**Word meanings and benefits before content step 5** (now obsolete, see above). The collaborator decided (2026-10-30, within the owner's decision that v2 isn't released with v1's commentary) that until content step 5, `.dev` test builds could bundle a preview database with v1's word meanings and benefits, labelled on screen as v1's and not reviewed. `npm run preview-db` builds `.preview/riyad.db`: `database/riyad.db` with v1's commentary split into word meanings and benefits (`scripts/build-preview-db.js`), matched to v2's numbers by each hadith's `old_id`. Test builds bundle it when it's there (`metro.config.js`), and label that commentary «من شرح النسخة الأولى، غير مراجَع». It is never committed, and a release (`APP_VARIANT=production`) never bundles it (tested in `metro.config.test.js`). Once `database/riyad.db` changes, test builds bundle it instead, with a warning, until the preview is rebuilt; delete `.preview/` to test with the real database.
 
 `npm run typecheck` checks twice: everything, and the app's code alone (`tsconfig.app.json`), without Node's types, so code that would only work in Node (`Buffer`, `fs`) fails before it reaches a phone.
 
@@ -109,7 +114,7 @@ Search finds the hadith with every word of the query, in any order, each anywher
 The Google Play side follows the README (same listing, package `com.nad.riyadalsalheen`, v1's key, no v1 data carried over, internal testers then a staged rollout). For the Expo app:
 
 - **`versionCode`:** v1's is 1; `app.json` has 2, raised by hand for each upload.
-- **Built on the collaborator's Mac,** for both platforms, with no EAS account (the collaborator's decision, 2026-11-08). EAS remains a way to build the iPhone app without a Mac. A release build must run with `APP_VARIANT=production`: without it, it is a test build, with the `.dev` id and the permissions (`app.config.js`, `metro.config.js`). P6 adds the local release commands that set it.
+- **Built on the collaborator's Mac,** for both platforms, with no EAS account (the collaborator's decision, 2026-11-08). EAS remains a way to build the iPhone app without a Mac. A release build must run with `APP_VARIANT=production`: without it, it is a test build, with the `.dev` id and the permissions (`app.config.js`). P6 adds the local release commands that set it.
 - **No permissions,** as v1 asks for none: the release blocks those the native modules add (internet, storage, drawing over other apps, vibration) in `app.config.js`, so v1's users see none new in the update. Test builds keep them, since the development build loads its JavaScript over the network.
 - **iPhone only, not iPad** (`supportsTablet: false`, the collaborator's decision, 2026-11-08): the layout isn't made for a tablet's width. It can come later, with a narrower reading column.
 - **The iPhone app needs an Apple Developer account** ($99 a year), and goes through TestFlight before the App Store.
@@ -124,7 +129,8 @@ The Google Play side follows the README (same listing, package `com.nad.riyadals
 - [x] P5: polish and tests: v1's icon and a splash screen (on Android 12+ the splash icon is cut to a circle, so its art is 46% of the image, and Android draws it at 300 dp, iPhone at 420); screen readers read only the hadith on screen, and turn pages with «الحديث التالي» and «الحديث السابق» actions; every screen checked at the largest text size and in dark mode on both platforms; the search field takes the focus when opened from the side menu. Code-reviewed; its 7 Maestro flows pass on the iPhone simulator and a Galaxy A17 (2026-11-04). Not yet tried: the page-turn actions with VoiceOver and TalkBack, which Maestro can't trigger.
 - [x] Follow-ups to the codebase review of 2026-11-06: the palettes, the release's permissions, iPhone only, Arabic errors with «إعادة المحاولة», the position and its links, bookmark undo, keep-awake, «عرض المزيد» in search (2026-11-08)
 - [x] Full-screen text rises, search by words with «هل تقصد؟» (2026-11-10)
-- [ ] Catch up with the database: schema 5, the commentary, tap-a-word, tap-a-narrator, the chapter introductions; drop the preview database
+- [x] Catch up with the database: schema 5, the book's commentary with shared benefits and cross-references, tap-a-word, tap-a-narrator; the preview database dropped; the search index made again where a build drops it (2026-12-14)
+- [ ] The chapter introductions, once the database has them (schema 6)
 - [ ] P6: internal test builds on Google Play and TestFlight, signed with v1's key, built on the Mac
 - [ ] Release on Android and iPhone, once the content is done, if the owner takes this plan
 
@@ -135,7 +141,6 @@ src/app/     the screens (Expo Router: every file is a route, _layout.tsx files 
 src/         the rest of the app: db/ (queries, bookmarks, settings), reader/, search/, components/ (shared views and icons), theme/
 assets/      the app's icons, splash image and fonts (Scheherazade New, and Cairo from v1)
 .maestro/    the device tests
-scripts/     the preview database's build (scripts/build-preview-db.js, scripts/v1-commentary.js)
 plugins/     Expo config plugins
 ```
 

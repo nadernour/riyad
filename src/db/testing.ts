@@ -1,5 +1,5 @@
 // For tests only: Node's own SQLite behind the interfaces the app's database code takes, so tests run the app's SQL.
-import type { ContentDb } from './content';
+import type { ContentDb, IndexableDb } from './content';
 import type { UserDb } from './user';
 
 // eslint-disable-next-line @typescript-eslint/no-require-imports
@@ -12,6 +12,17 @@ export function openContentDb(path: string): ContentDb {
   return {
     getAllAsync: async <T>(source: string, params: Params) => db.prepare(source).all(...params) as T[],
     getFirstAsync: async <T>(source: string, params: Params) => (db.prepare(source).get(...params) as T) ?? null,
+  };
+}
+
+// A copy of riyad.db the test can change, as the app's copy on the phone is.
+export function openWritableContentDb(path: string): IndexableDb & { close(): void } {
+  const db = new DatabaseSync(path);
+  return {
+    getAllAsync: async <T>(source: string, params: Params) => db.prepare(source).all(...params) as T[],
+    getFirstAsync: async <T>(source: string, params: Params) => (db.prepare(source).get(...params) as T) ?? null,
+    execAsync: async (source: string) => db.exec(source),
+    close: () => db.close(),
   };
 }
 
