@@ -10,7 +10,7 @@ appId: com.nad.riyadalsalheen.dev
 - extendedWaitUntil:
     visible: 'الحديث رقم 1 من 1898'
     timeout: 15000
-- assertVisible: 'الكتاب الأول'
+- assertVisible: 'المقدمات'
 
 # Pages turn right to left, as a printed Arabic book: a drag to the right brings in the next hadith.
 - swipe:
@@ -37,7 +37,7 @@ appId: com.nad.riyadalsalheen.dev
 - swipe:
     start: 50%, 70%
     end: 50%, 40%
-- assertVisible: 'الكتاب الأول'
+- assertVisible: 'المقدمات'
 
 # Nor is scrolling a long one (hadith 1).
 - swipe:
@@ -46,16 +46,16 @@ appId: com.nad.riyadalsalheen.dev
 - swipe:
     start: 50%, 80%
     end: 50%, 30%
-- assertVisible: 'الكتاب الأول'
+- assertVisible: 'المقدمات'
 - assertNotVisible: 'الحديث رقم 1 من 1898'
 
 # A tap hides the header for full screen, and a second brings it back.
 - tapOn:
     point: 50%, 60%
-- assertNotVisible: 'الكتاب الأول'
+- assertNotVisible: 'المقدمات'
 - tapOn:
     point: 50%, 60%
-- assertVisible: 'الكتاب الأول'
+- assertVisible: 'المقدمات'
 
 # The chapter line opens Books & chapters, and the number opens search; neither is the tap for full screen, so the
 # header is there on coming back.
@@ -65,16 +65,16 @@ appId: com.nad.riyadalsalheen.dev
 - swipe:
     direction: RIGHT
 - assertVisible: 'الحديث رقم 3 من 1898'
-- tapOn: 'الإخلاص و إحضار النية'
+- tapOn: 'باب الإخلاص وإحضار النية.*'
 - assertVisible: 'الكتب والأبواب'
 - tapOn: 'القائمة'
 - tapOn: 'القراءة'
-- assertVisible: 'الكتاب الأول'
+- assertVisible: 'المقدمات'
 - tapOn: 'الحديث رقم 3 من 1898'
 - assertVisible: 'كلمة أو رقم حديث'
 - tapOn: 'القائمة'
 - tapOn: 'القراءة'
-- assertVisible: 'الكتاب الأول'
+- assertVisible: 'المقدمات'
 
 # Links open a hadith, the same one twice, and past the last one open the last.
 - openLink: 'riyadalsalheen-dev:///?id=1500'
