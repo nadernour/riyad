@@ -6,8 +6,9 @@ import Animated, { useAnimatedStyle, useSharedValue, withTiming } from 'react-na
 
 import { Icon } from '@/components/Icon';
 import { Text } from '@/components/Text';
-import { setBookmarked, useIsBookmarked } from '@/db/bookmarks';
+import { setBookmarked, useBookmarks } from '@/db/bookmarks';
 import type { Hadith } from '@/db/content';
+import type { Bookmark } from '@/db/user';
 import { fonts, MAX_SCALE, useColors } from '@/theme';
 
 import { shareText } from './shareText';
@@ -25,14 +26,17 @@ type Props = {
   // The phone's status bar, above the header.
   insetTop: number;
   hidden: boolean;
+  // The bookmark the button just removed, as it was, so the reader can offer «تراجع»; null when it adds one.
+  onBookmarkRemoved?: (bookmark: Bookmark | null) => void;
 };
 
 // The reader's bar: the menu, the current book's title, and the search, share and bookmark buttons. v1 shares on a
 // long press, which nothing shows; v2 has a button for it. It lies over the pages rather than above them, and as it
 // slides away for full screen the text rises into its place (src/reader/HadithPage.tsx).
-export function ReaderHeader({ title, hadithId, hadith, insetTop, hidden }: Props) {
+export function ReaderHeader({ title, hadithId, hadith, insetTop, hidden, onBookmarkRemoved }: Props) {
   const colors = useColors();
-  const bookmarked = useIsBookmarked(hadithId);
+  const bookmark = useBookmarks().find((b) => b.hadithId === hadithId);
+  const bookmarked = bookmark !== undefined;
   const height = insetTop + HEADER_HEIGHT;
   const offset = useSharedValue(0);
 
@@ -63,7 +67,10 @@ export function ReaderHeader({ title, hadithId, hadith, insetTop, hidden }: Prop
         </HeaderButton>
         <HeaderButton
           label={bookmarked ? 'إزالة من المفضلة' : 'إضافة إلى المفضلة'}
-          onPress={() => setBookmarked(hadithId, !bookmarked)}>
+          onPress={() => {
+            setBookmarked(hadithId, !bookmarked);
+            onBookmarkRemoved?.(bookmark ?? null);
+          }}>
           <Icon name={bookmarked ? 'bookmarked' : 'bookmark'} color={bookmarked ? colors.accent : colors.text} />
         </HeaderButton>
       </View>

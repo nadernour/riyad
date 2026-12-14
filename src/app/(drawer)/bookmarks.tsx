@@ -1,25 +1,19 @@
-import { useIsFocused } from 'expo-router';
 import { Drawer } from 'expo-router/drawer';
-import { useEffect, useState } from 'react';
-import { AccessibilityInfo, ActivityIndicator, Alert, FlatList, Pressable, StyleSheet, View } from 'react-native';
-import { useSafeAreaInsets } from 'react-native-safe-area-context';
+import { ActivityIndicator, Alert, FlatList, Pressable, StyleSheet, View } from 'react-native';
 
 import { ErrorView } from '@/components/ErrorView';
 import { HadithRow } from '@/components/HadithRow';
 import { Icon } from '@/components/Icon';
 import { Text } from '@/components/Text';
+import { UNDO_BAR_ROOM, UndoBar, useRemovedBookmark } from '@/components/UndoBar';
 import { removeAllBookmarks, restoreBookmark, setBookmarked, useBookmarks } from '@/db/bookmarks';
 import { listHadith } from '@/db/content';
 import { useQuery } from '@/db/hooks';
-import type { Bookmark } from '@/db/user';
 import { openHadith } from '@/reader/openHadith';
 import { fonts, useColors } from '@/theme';
 
-// How long «تراجع» is offered after a bookmark is removed.
-const UNDO_MS = 6000;
-
 // Clearing them all asks first, as v1 does. One bookmark is removed at once, with «تراجع» to put it back, where v1
-// asks first.
+// asks first; so is one removed with the reader's button (src/app/(drawer)/index.tsx).
 function confirm(message: string, action: string, onConfirm: () => void) {
   Alert.alert(message, undefined, [
     { text: 'إلغاء', style: 'cancel' },
@@ -37,29 +31,12 @@ export default function BookmarksScreen() {
   // A bookmark of a hadith this database doesn't have isn't listed; «مسح الكل» still clears it.
   const empty = ids.length === 0 || (list.status === 'done' && !list.stale && list.value.length === 0);
 
-  // The bookmark last removed, while it can be put back: until the time is up, the next removal, or the screen closes.
-  // With a screen reader on, the time doesn't run out: it may take longer to reach the button.
-  const [removed, setRemoved] = useState<Bookmark | null>(null);
-  const focused = useIsFocused();
-  if (!focused && removed) setRemoved(null);
-  useEffect(() => {
-    if (!removed) return;
-    let timer: ReturnType<typeof setTimeout> | undefined;
-    let current = true;
-    AccessibilityInfo.isScreenReaderEnabled().then((on) => {
-      if (current && !on) timer = setTimeout(() => setRemoved(null), UNDO_MS);
-    });
-    return () => {
-      current = false;
-      clearTimeout(timer);
-    };
-  }, [removed]);
+  const [removed, setRemoved] = useRemovedBookmark();
   const remove = (hadithId: number) => {
     const bookmark = bookmarks.find((b) => b.hadithId === hadithId);
     if (!bookmark) return;
     setBookmarked(hadithId, false);
     setRemoved(bookmark);
-    AccessibilityInfo.announceForAccessibility(`أزيل الحديث رقم ${hadithId} من المفضلة`);
   };
   const undo = () => {
     if (removed) restoreBookmark(removed);
@@ -125,19 +102,6 @@ export default function BookmarksScreen() {
   );
 }
 
-function UndoBar({ hadithId, onUndo }: { hadithId: number; onUndo: () => void }) {
-  const colors = useColors();
-  const insets = useSafeAreaInsets();
-  return (
-    <View style={[styles.undoBar, { backgroundColor: colors.text, marginBottom: insets.bottom + 12 }]}>
-      <Text style={[styles.undoText, { color: colors.background }]}>أزيل الحديث رقم {hadithId} من المفضلة</Text>
-      <Pressable onPress={onUndo} hitSlop={8} accessibilityRole="button" accessibilityLabel="تراجع عن الإزالة">
-        <Text style={[styles.undoButton, { color: colors.background }]}>تراجع</Text>
-      </Pressable>
-    </View>
-  );
-}
-
 const styles = StyleSheet.create({
   fill: { flex: 1 },
   empty: { flex: 1, alignItems: 'center', justifyContent: 'center', gap: 12, padding: 32 },
@@ -146,19 +110,5 @@ const styles = StyleSheet.create({
   headerButton: { paddingHorizontal: 16 },
   headerButtonText: { fontFamily: fonts.uiSemiBold, fontSize: 15 },
   remove: { padding: 16 },
-  roomForUndo: { paddingBottom: 96 },
-  undoBar: {
-    position: 'absolute',
-    bottom: 0,
-    left: 16,
-    right: 16,
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: 16,
-    paddingVertical: 12,
-    paddingHorizontal: 16,
-    borderRadius: 12,
-  },
-  undoText: { flex: 1, fontFamily: fonts.ui, fontSize: 15, textAlign: 'left' },
-  undoButton: { fontFamily: fonts.uiBold, fontSize: 15 },
+  roomForUndo: { paddingBottom: UNDO_BAR_ROOM },
 });
