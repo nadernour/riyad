@@ -6,6 +6,7 @@ import os from 'os';
 import path from 'path';
 
 import {
+  checkCopy,
   checkSchema,
   ensureSearchIndex,
   getHadith,
@@ -276,4 +277,60 @@ test('a database without the search index gets it again, and finds the same hadi
     writable.close();
     fs.rmSync(path.dirname(copy), { recursive: true });
   }
+});
+
+// A copy of riyad.db in a folder of its own, for a test that changes it.
+function withCopy(test: (file: string) => Promise<void>) {
+  return async () => {
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'riyad-'));
+    const file = path.join(dir, 'riyad.db');
+    fs.copyFileSync(DATABASE, file);
+    try {
+      await test(file);
+    } finally {
+      fs.rmSync(dir, { recursive: true });
+    }
+  };
+}
+
+test(
+  'a search index rebuild that fails leaves no index behind, so the next launch builds it again',
+  withCopy(async (file) => {
+    const writable = openWritableContentDb(file);
+    try {
+      await writable.execAsync('DROP TABLE hadith_search');
+      // The index is of hadith.search_text: without the column, filling it fails after the table is made.
+      await writable.execAsync('ALTER TABLE hadith RENAME COLUMN search_text TO gone');
+      await expect(ensureSearchIndex(writable)).rejects.toThrow();
+      expect(
+        await writable.getFirstAsync("SELECT name FROM sqlite_master WHERE name = 'hadith_search'", []),
+      ).toBeNull();
+    } finally {
+      writable.close();
+    }
+  }),
+);
+
+test('the database as built passes the copy check', async () => {
+  expect(await checkCopy(db)).toBe(true);
+});
+
+test(
+  'a copy cut short fails the copy check',
+  withCopy(async (file) => {
+    fs.truncateSync(file, Math.floor(fs.statSync(file).size / 2));
+    const cut = openWritableContentDb(file);
+    try {
+      expect(await checkCopy(cut)).toBe(false);
+    } finally {
+      cut.close();
+    }
+  }),
+);
+
+test('a query typed on a Persian keyboard finds what the Arabic one does', async () => {
+  const ids = async (query: string) => (await search(db, query, 'book')).hadith.map((h) => h.id);
+  const persian = '\u0627\u0644\u0630\u06A9\u0631'; // الذکر
+  expect(await ids(persian)).toEqual(await ids('الذكر'));
+  expect((await ids(persian)).length).toBeGreaterThan(0);
 });
