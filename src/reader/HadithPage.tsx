@@ -1,5 +1,5 @@
 import { router, type Href } from 'expo-router';
-import type { ReactNode } from 'react';
+import { useState, type ReactNode } from 'react';
 import {
   ActivityIndicator,
   Pressable,
@@ -21,11 +21,12 @@ import Animated, {
 
 import { ErrorView } from '@/components/ErrorView';
 import { Text } from '@/components/Text';
-import { usePreviewCommentary } from '@/db/ContentProvider';
 import { useHadith } from '@/db/hooks';
 import { fonts, MAX_SCALE, TEXT_LINE_HEIGHT, useColors } from '@/theme';
 
-import { HadithText } from './HadithText';
+import { GlossSheet } from './GlossSheet';
+import { HadithText, type Selection } from './HadithText';
+import { openHadith } from './openHadith';
 import { claimTap, releaseTap } from './tapGuard';
 
 type Props = {
@@ -44,12 +45,13 @@ type Props = {
   highlight?: string;
 };
 
-// One hadith, as v1 shows it: its chapter and number, its short title, its text, then the word meanings and benefits
-// from Nuzhat al-Muttaqin, which show only once they are transcribed (content step 5).
+// One hadith, as v1 shows it: its chapter and number, its short title, its text, then the commentary from Nuzhat
+// al-Muttaqin: where it sends the reader to the hadith's earlier place, the word meanings and the benefits. A tap on a
+// word with a meaning, or a narrator's name, opens it in a sheet (src/reader/GlossSheet.tsx).
 export function HadithPage({ id, total, fontSize, insetTop, insetBottom, textTop, onTurn, highlight }: Props) {
   const colors = useColors();
   const state = useHadith(id);
-  const previewDb = usePreviewCommentary();
+  const [selection, setSelection] = useState<Selection | null>(null);
   const scroll = useAnimatedRef<ScrollView>();
   const offset = useScrollOffset(scroll);
   const space = useAnimatedStyle(() => ({ height: textTop.get() }));
@@ -92,11 +94,6 @@ export function HadithPage({ id, total, fontSize, insetTop, insetBottom, textTop
       else if (event.nativeEvent.actionName === 'previous') onTurn(-1);
     },
   };
-  const preview = previewDb && (
-    <Text maxFontSizeMultiplier={MAX_SCALE.reader} style={[styles.meta, { color: colors.muted }]}>
-      من شرح النسخة الأولى، غير مراجَع
-    </Text>
-  );
   const bodySize = fontSize * 0.8;
   const body = { fontFamily: fonts.text, fontSize: bodySize, lineHeight: bodySize * TEXT_LINE_HEIGHT };
 
@@ -131,14 +128,40 @@ export function HadithPage({ id, total, fontSize, insetTop, insetBottom, textTop
 
       <View style={[styles.rule, { backgroundColor: colors.border }]} />
 
-      <HadithText pieces={hadith.pieces} fontSize={fontSize} highlight={highlight} {...turn} />
+      <HadithText
+        pieces={hadith.pieces}
+        fontSize={fontSize}
+        highlight={highlight}
+        termLinks={hadith.termLinks}
+        narratorLinks={hadith.narratorLinks}
+        onSelect={setSelection}
+        {...turn}
+      />
+
+      {/* «تقدم شرح الحديث في باب …»: the commentary of many such hadith is only this sentence. Each hadith it names opens
+          in the reader. */}
+      {hadith.crossRef && (
+        <View style={styles.section}>
+          <Text maxFontSizeMultiplier={MAX_SCALE.reader} style={[body, { color: colors.text }]}>
+            {hadith.crossRef.text}
+          </Text>
+          <View style={styles.targets}>
+            {hadith.crossRef.targets.map((target) => (
+              <PageLink key={target} onPress={() => openHadith(target)} hint="يفتح الحديث في القراءة">
+                <Text maxFontSizeMultiplier={MAX_SCALE.reader} style={[styles.meta, { color: colors.accent }]}>
+                  الحديث رقم {target}
+                </Text>
+              </PageLink>
+            ))}
+          </View>
+        </View>
+      )}
 
       {hadith.meanings.length > 0 && (
         <View style={styles.section}>
           <Text maxFontSizeMultiplier={MAX_SCALE.reader} style={[styles.sectionTitle, { color: colors.accent }]}>
             لغة الحديث
           </Text>
-          {preview}
           {hadith.meanings.map((meaning, i) => (
             <Text maxFontSizeMultiplier={MAX_SCALE.reader} key={i} style={[body, { color: colors.text }]}>
               <Text style={{ fontFamily: fonts.textBold }} maxFontSizeMultiplier={MAX_SCALE.reader}>
@@ -155,7 +178,6 @@ export function HadithPage({ id, total, fontSize, insetTop, insetBottom, textTop
           <Text maxFontSizeMultiplier={MAX_SCALE.reader} style={[styles.sectionTitle, { color: colors.accent }]}>
             أفاد الحديث
           </Text>
-          {preview}
           {hadith.benefits.map((benefit, i) => (
             <Text maxFontSizeMultiplier={MAX_SCALE.reader} key={i} style={[body, { color: colors.text }]}>
               • {benefit}
@@ -164,13 +186,18 @@ export function HadithPage({ id, total, fontSize, insetTop, insetBottom, textTop
         </View>
       )}
 
-      {/* The page of the printed book, so a reader can check the text against it; not shown under v1's commentary,
-          which isn't that page's. It is v2's own addition: v1 doesn't show it. */}
-      {!(previewDb && (hadith.meanings.length > 0 || hadith.benefits.length > 0)) && (
-        <Text maxFontSizeMultiplier={MAX_SCALE.reader} style={[styles.meta, styles.page, { color: colors.muted }]}>
-          نزهة المتقين، صفحة {hadith.page}
-        </Text>
-      )}
+      {/* The page of the printed book, so a reader can check the text against it. It is v2's own addition: v1 doesn't
+          show it. */}
+      <Text maxFontSizeMultiplier={MAX_SCALE.reader} style={[styles.meta, styles.page, { color: colors.muted }]}>
+        نزهة المتقين، صفحة {hadith.page}
+      </Text>
+
+      <GlossSheet
+        selection={selection}
+        meanings={hadith.meanings}
+        fontSize={fontSize}
+        onClose={() => setSelection(null)}
+      />
     </AnimatedScrollView>
   );
 }
@@ -180,20 +207,20 @@ const AnimatedScrollView = Animated.createAnimatedComponent(ScrollView);
 // A link on the page, to another screen. Its press is not the pager's tap for full screen (src/reader/tapGuard.ts).
 function PageLink({
   href,
+  onPress,
   hint,
   style,
   children,
 }: {
-  href: Href;
   hint: string;
   style?: StyleProp<ViewStyle>;
   children: ReactNode;
-}) {
+} & ({ href: Href; onPress?: never } | { href?: never; onPress: () => void })) {
   return (
     <Pressable
       onPressIn={() => claimTap()}
       onPressOut={() => releaseTap()}
-      onPress={() => router.navigate(href)}
+      onPress={() => (onPress ? onPress() : router.navigate(href!))}
       style={style}
       accessibilityRole="link"
       accessibilityHint={hint}>
@@ -214,4 +241,5 @@ const styles = StyleSheet.create({
   section: { gap: 6, marginTop: 12 },
   sectionTitle: { fontFamily: fonts.uiBold, fontSize: 16, textAlign: 'left' },
   page: { marginTop: 20, textAlign: 'center' },
+  targets: { flexDirection: 'row', flexWrap: 'wrap', columnGap: 16 },
 });

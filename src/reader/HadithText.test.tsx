@@ -1,4 +1,4 @@
-import { render, screen } from '@testing-library/react-native';
+import { fireEvent, render, screen } from '@testing-library/react-native';
 import { StyleSheet } from 'react-native';
 
 import { HadithRow } from '@/components/HadithRow';
@@ -58,4 +58,32 @@ test('a search result highlights the query in its title and its excerpt', async 
   );
   expect(background(screen.getByText('صلاة'))).toBe(color);
   expect(background(screen.getByText('الصَّلَاةِ'))).toBe(color);
+});
+
+test('a word with a meaning and a narrator are on the tint, and a tap on one says what it opens', async () => {
+  let tint: unknown;
+  function Probe() {
+    tint = useColors().tappable;
+    return null;
+  }
+  await render(<Probe />);
+  const onSelect = jest.fn();
+  const word = (w: string) => ({ start: text.indexOf(w), end: text.indexOf(w) + w.length });
+  await render(
+    <HadithText
+      pieces={pieces}
+      fontSize={24}
+      termLinks={[{ ...word('جَمَاعَةٍ'), seq: 2 }]}
+      narratorLinks={[{ ...word('رَسُولُ اللَّهِ'), narratorId: 7, name: 'ر' }]}
+      onSelect={onSelect}
+    />,
+  );
+  const term = screen.getByText('جَمَاعَةٍ');
+  expect(background(term)).toBe(tint);
+  fireEvent.press(term);
+  expect(onSelect).toHaveBeenLastCalledWith({ meanings: [2], narrators: [] });
+  fireEvent.press(screen.getByText('رَسُولُ اللَّهِ'));
+  expect(onSelect).toHaveBeenLastCalledWith({ meanings: [], narrators: [7] });
+  // The rest of the text is plain.
+  expect(background(screen.getByText(/صَلَاةُ الرَّجُلِ/))).toBeUndefined();
 });

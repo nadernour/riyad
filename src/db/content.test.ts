@@ -1,11 +1,16 @@
 /**
  * @jest-environment node
  */
+import fs from 'fs';
+import os from 'os';
 import path from 'path';
 
 import {
   checkSchema,
+  ensureSearchIndex,
   getHadith,
+  getNarrator,
+  hadithText,
   getHadithCount,
   getInfo,
   listBooks,
@@ -17,9 +22,10 @@ import {
 } from './content';
 import { simplify } from '@/search/simplify';
 
-import { openContentDb } from './testing';
+import { openContentDb, openWritableContentDb } from './testing';
 
-const db = openContentDb(path.join(__dirname, '../../database/riyad.db'));
+const DATABASE = path.join(__dirname, '../../database/riyad.db');
+const db = openContentDb(DATABASE);
 
 test('the database has the schema the app is written for', async () => {
   await expect(checkSchema(db)).resolves.toBeUndefined();
@@ -207,4 +213,67 @@ describe('suggest', () => {
     expect(await suggest(db, '12')).toBeNull();
     expect(await suggest(db, 'كمبيوتر')).toBeNull();
   });
+});
+
+test('a word meaning links to where its term is in the text, and one that explains no word of it has no link', async () => {
+  const hadith = (await getHadith(db, 1))!;
+  const text = hadithText(hadith.pieces);
+  // h. 1's «الهجرة» explains «هجرته» (database/README.md).
+  const hijra = hadith.meanings.find((meaning) => meaning.term === 'الهجرة')!;
+  const link = hadith.termLinks.find((l) => l.seq === hijra.seq)!;
+  expect(simplify(text.slice(link.start, link.end))).toBe('هجرته');
+  // Every link is inside the text, and names one of its meanings.
+  for (const l of hadith.termLinks) {
+    expect(l.end).toBeLessThanOrEqual(text.length);
+    expect(hadith.meanings.map((m) => m.seq)).toContain(l.seq);
+  }
+  expect(hadith.meanings.some((m) => !hadith.termLinks.some((l) => l.seq === m.seq))).toBe(true);
+});
+
+test('the narrators the isnad names link to their biographies', async () => {
+  const hadith = (await getHadith(db, 1))!;
+  const umar = hadith.narratorLinks.find((link) => link.name === 'عمر بن الخطاب')!;
+  expect(simplify(hadithText(hadith.pieces).slice(umar.start, umar.end))).toContain('عمر');
+  const narrator = await getNarrator(db, umar.narratorId);
+  expect(narrator).toMatchObject({ id: umar.narratorId, name: 'عمر بن الخطاب' });
+  expect(narrator!.biography.length).toBeGreaterThan(20);
+});
+
+test("a cross-reference among the biographies opens the one it names", async () => {
+  const pointer = (await db.getFirstAsync<{ id: number; see: number }>(
+    'SELECT id, see_id AS see FROM narrators WHERE see_id IS NOT NULL ORDER BY id LIMIT 1',
+    [],
+  ))!;
+  expect((await getNarrator(db, pointer.id))!.id).toBe(pointer.see);
+});
+
+test('a hadith that shares its benefits shows its own first, then the shared ones', async () => {
+  const shared = await db.getAllAsync<{ text: string }>('SELECT text FROM benefits WHERE hadith_id = 14 ORDER BY seq', []);
+  const own = await db.getAllAsync<{ text: string }>('SELECT text FROM benefits WHERE hadith_id = 13 ORDER BY seq', []);
+  expect(own.length).toBeGreaterThan(0);
+  expect((await getHadith(db, 13))!.benefits).toEqual([...own, ...shared].map((b) => b.text));
+});
+
+test('a cross-reference names the hadith it sends the reader to', async () => {
+  const hadith = (await getHadith(db, 246))!;
+  expect(hadith.crossRef).toEqual({ text: expect.stringContaining('تقدم شرح الحديث'), targets: [235] });
+  expect((await getHadith(db, 1))!.crossRef).toBeNull();
+});
+
+test('a database without the search index gets it again, and finds the same hadith', async () => {
+  const copy = path.join(fs.mkdtempSync(path.join(os.tmpdir(), 'riyad-')), 'riyad.db');
+  fs.copyFileSync(DATABASE, copy);
+  const writable = openWritableContentDb(copy);
+  try {
+    expect(await ensureSearchIndex(writable)).toBe(false);
+    await writable.execAsync('DROP TABLE hadith_search');
+    expect(await ensureSearchIndex(writable)).toBe(true);
+    for (const order of ['relevance', 'book'] as const) {
+      const ids = async (from: typeof db) => (await search(from, 'الصلاة الزكاة', order)).hadith.map((h) => h.id);
+      expect(await ids(writable)).toEqual(await ids(db));
+    }
+  } finally {
+    writable.close();
+    fs.rmSync(path.dirname(copy), { recursive: true });
+  }
 });

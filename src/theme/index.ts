@@ -46,6 +46,9 @@ export interface Colors {
   speech: string;
   // Behind the words a search found.
   highlight: string;
+  // Behind the words of the hadith a tap explains: a word with its meaning, a narrator with a biography. A quiet tint
+  // rather than an underline, which cuts through the letters' tails and marks.
+  tappable: string;
 }
 
 // The first palette, and the default: green and grey-green. Its dark highlight is slate rather than the first amber
@@ -61,6 +64,7 @@ const green: Record<'light' | 'dark', Colors> = {
     prophet: '#0B6E5F',
     speech: '#3D4F6B',
     highlight: '#F9E3A0',
+    tappable: '#E5EFEC',
   },
   dark: {
     background: '#0F1615',
@@ -72,6 +76,7 @@ const green: Record<'light' | 'dark', Colors> = {
     prophet: '#5CC9B4',
     speech: '#A9B9D6',
     highlight: '#3A3F55',
+    tappable: '#1D2B29',
   },
 };
 
@@ -88,6 +93,7 @@ const gold: Record<'light' | 'dark', Colors> = {
     prophet: '#7A5600',
     speech: '#3F4C66',
     highlight: '#FBE7B0',
+    tappable: '#EFE7D4',
   },
   dark: {
     background: '#111318',
@@ -99,6 +105,7 @@ const gold: Record<'light' | 'dark', Colors> = {
     prophet: '#F2CF5B',
     speech: '#AEBBD3',
     highlight: '#3A3F55',
+    tappable: '#232730',
   },
 };
 

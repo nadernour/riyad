@@ -20,8 +20,28 @@ export interface Piece {
 }
 
 export interface Meaning {
+  // Its place in the hadith's list of meanings, which its term links name.
+  seq: number;
   term: string;
   meaning: string;
+}
+
+// Ranges of the hadith's text are of its pieces joined (hadithText), in UTF-16 offsets, as database/README.md gives
+// them. Where a meaning's term is in the text, for tap-a-word. A term can have two ranges, or none, and ranges can overlap.
+export interface TermLink extends Range {
+  seq: number;
+}
+
+// Where the isnad names a narrator who has a biography, for tap-a-narrator. One range can name two («وعنهما»).
+export interface NarratorLink extends Range {
+  narratorId: number;
+  name: string;
+}
+
+// Where the commentary sends the reader to the hadith's earlier place: the sentence as printed, and the hadith it names.
+export interface CrossRef {
+  text: string;
+  targets: number[];
 }
 
 export interface Hadith {
@@ -33,9 +53,21 @@ export interface Hadith {
   chapterId: number;
   chapter: string;
   pieces: Piece[];
-  // Empty until content step 5 transcribes them: a screen shows nothing for them then.
+  // A hadith with none shows nothing for them.
   meanings: Meaning[];
+  termLinks: TermLink[];
+  narratorLinks: NarratorLink[];
+  // Its own benefits, then those it shares with the hadith they are printed after.
   benefits: string[];
+  crossRef: CrossRef | null;
+}
+
+// A narrator's biography, from the end of Nuzhat al-Muttaqin.
+export interface Narrator {
+  id: number;
+  name: string;
+  biography: string;
+  page: number;
 }
 
 export interface Book {
@@ -87,7 +119,9 @@ export async function getHadithCount(db: ContentDb): Promise<number> {
 }
 
 export async function getHadith(db: ContentDb, id: number): Promise<Hadith | null> {
-  const row = await db.getFirstAsync<Omit<Hadith, 'pieces' | 'meanings' | 'benefits'>>(
+  const row = await db.getFirstAsync<
+    Omit<Hadith, 'pieces' | 'meanings' | 'termLinks' | 'narratorLinks' | 'benefits' | 'crossRef'>
+  >(
     `SELECT h.id, h.title, h.page, h.book_id AS bookId, b.title AS book, h.chapter_id AS chapterId, c.title AS chapter
      FROM hadith h JOIN books b ON b.id = h.book_id JOIN chapters c ON c.id = h.chapter_id
      WHERE h.id = ?`,
@@ -95,12 +129,70 @@ export async function getHadith(db: ContentDb, id: number): Promise<Hadith | nul
   );
   if (!row) return null;
 
-  const [pieces, meanings, benefits] = await Promise.all([
+  const [pieces, meanings, termLinks, narratorLinks, benefits, crossRefs] = await Promise.all([
     db.getAllAsync<Piece>('SELECT role, text FROM matn_pieces WHERE hadith_id = ? ORDER BY seq', [id]),
-    db.getAllAsync<Meaning>('SELECT term, meaning FROM meanings WHERE hadith_id = ? ORDER BY seq', [id]),
-    db.getAllAsync<{ text: string }>('SELECT text FROM benefits WHERE hadith_id = ? ORDER BY seq', [id]),
+    db.getAllAsync<Meaning>('SELECT seq, term, meaning FROM meanings WHERE hadith_id = ? ORDER BY seq', [id]),
+    db.getAllAsync<TermLink>(
+      'SELECT seq, start, start + length AS "end" FROM term_links WHERE hadith_id = ? ORDER BY start, seq',
+      [id],
+    ),
+    db.getAllAsync<NarratorLink>(
+      `SELECT l.start, l.start + l.length AS "end", n.id AS narratorId, n.name
+       FROM narrator_links l JOIN narrators n ON n.id = l.narrator_id WHERE l.hadith_id = ? ORDER BY l.start, n.id`,
+      [id],
+    ),
+    // Its own, then any it shares with the hadith they are printed after (database/README.md).
+    db.getAllAsync<{ text: string }>(
+      `SELECT text FROM (
+         SELECT 0 AS shared, seq, text FROM benefits WHERE hadith_id = ?1
+         UNION ALL
+         SELECT 1, b.seq, b.text FROM shared_benefits s JOIN benefits b ON b.hadith_id = s.benefits_of
+         WHERE s.hadith_id = ?1
+       ) ORDER BY shared, seq`,
+      [id],
+    ),
+    db.getAllAsync<{ text: string; target: number | null }>(
+      `SELECT r.text, t.target_id AS target FROM cross_refs r LEFT JOIN cross_ref_targets t USING (hadith_id)
+       WHERE r.hadith_id = ? ORDER BY t.seq`,
+      [id],
+    ),
   ]);
-  return { ...row, pieces, meanings, benefits: benefits.map((benefit) => benefit.text) };
+  const crossRef =
+    crossRefs.length > 0
+      ? { text: crossRefs[0].text, targets: crossRefs.flatMap((ref) => (ref.target === null ? [] : [ref.target])) }
+      : null;
+  return { ...row, pieces, meanings, termLinks, narratorLinks, benefits: benefits.map((b) => b.text), crossRef };
+}
+
+// A narrator's biography. A cross-reference («ابو هريرة»), whose biography is only the book's pointer, leads on to
+// the entry it names.
+export function getNarrator(db: ContentDb, id: number): Promise<Narrator | null> {
+  return db.getFirstAsync<Narrator>(
+    `SELECT id, name, biography, page FROM narrators
+     WHERE id = coalesce((SELECT see_id FROM narrators WHERE id = ?1), ?1)`,
+    [id],
+  );
+}
+
+// The search index, hadith_search, is part of the database as built, but database/README.md says a later build may
+// drop it. It is SQLite's own FTS5 table over hadith.search_text, which expo-sqlite has on Android and iPhone, so the
+// app makes it again where it is missing: in the copy on the phone, once, in milliseconds for 1,898 hadith.
+export interface IndexableDb extends ContentDb {
+  execAsync(source: string): Promise<void>;
+}
+
+export async function ensureSearchIndex(db: IndexableDb): Promise<boolean> {
+  const found = await db.getFirstAsync<{ name: string }>(
+    "SELECT name FROM sqlite_master WHERE type = 'table' AND name = 'hadith_search'",
+    [],
+  );
+  if (found) return false;
+  await db.execAsync(
+    `CREATE VIRTUAL TABLE hadith_search USING fts5 (search_text, content = 'hadith', content_rowid = 'id',
+                                                     tokenize = 'trigram');
+     INSERT INTO hadith_search (hadith_search) VALUES ('rebuild');`,
+  );
+  return true;
 }
 
 export function listBooks(db: ContentDb): Promise<Book[]> {

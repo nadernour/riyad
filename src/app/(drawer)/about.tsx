@@ -3,7 +3,6 @@ import { Linking, Pressable, ScrollView, StyleSheet, View } from 'react-native';
 
 import { Icon, type IconName } from '@/components/Icon';
 import { Text } from '@/components/Text';
-import { usePreviewCommentary } from '@/db/ContentProvider';
 import { fonts, useColors } from '@/theme';
 
 // v1's contact details and email subject.
@@ -45,7 +44,6 @@ const SECTIONS = [
 export default function AboutScreen() {
   const colors = useColors();
   const version = Constants.expoConfig?.version;
-  const previewDb = usePreviewCommentary();
 
   return (
     <ScrollView style={{ backgroundColor: colors.background }} contentContainerStyle={styles.content}>
@@ -61,12 +59,6 @@ export default function AboutScreen() {
         </View>
       ))}
 
-      {/* A test build may show v1's commentary meanwhile (CLAUDE.md): About says so, as the reader does. */}
-      {previewDb && (
-        <Text style={[styles.note, { color: colors.muted }]}>
-          نسخة اختبار: المعاني والفوائد فيها من شرح الإصدار الأول، غير مراجَعة، لا من «نزهة المتقين».
-        </Text>
-      )}
 
       <Text style={[styles.heading, { color: colors.accent }]}>التواصل مع المطور</Text>
       <View style={[styles.card, { borderColor: colors.border }]}>
