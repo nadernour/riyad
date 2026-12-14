@@ -70,6 +70,10 @@ Every build but the release is a test build, «رياض الصالحين (تجر
 - `src/db/content.ts` reads `riyad.db`. Its tests run the same SQL against the real file with Node's own SQLite, so `npm test` checks them whenever the database is rebuilt.
 - On the phone, the copy of `riyad.db` is named after the bundled file's hash (`src/db/ContentProvider.tsx`). An app version with a new `riyad.db` copies it afresh and deletes the old copy, with no version number to raise by hand.
 - At startup the app checks the database's `user_version`. A database with a schema the code isn't written for stops the app with an error, rather than showing wrong data.
+- A new copy of `riyad.db` is checked whole (`PRAGMA quick_check`) the first time it opens. One cut short as it was made (no room left, or the app closed on its first launch) is copied again, once, rather than kept and failing at every launch.
+- `user.db` failing never stops the book from opening: the copy's name is kept there only for tidying up.
+- On Android, v1's own 15 MB copy of its database (`databases/riyad_salheen.db`), which v2 doesn't read, is deleted at startup.
+- A search query's Persian and Urdu keyboard letters (ی، ک، ہ، ۃ) are read as the Arabic ones (`src/search/simplify.ts`).
 - The user's bookmarks and settings are in their own `user.db` (`src/db/user.ts`), which content updates never touch. Its tables change only through a new entry at the end of `MIGRATIONS`.
 - Screens see the bookmarks through `src/db/bookmarks.ts`, so the reader's button, the bookmarks screen and the side menu change together. The settings (font size, theme) work the same way, through `src/db/settings.ts`.
 - The theme setting is applied twice: `useColors()` (`src/theme`) reads it for the app's own views, and `Appearance.setColorScheme` (`src/app/_layout.tsx`) for the phone's (alerts, the keyboard, the share sheet).

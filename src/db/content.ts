@@ -187,12 +187,33 @@ export async function ensureSearchIndex(db: IndexableDb): Promise<boolean> {
     [],
   );
   if (found) return false;
-  await db.execAsync(
-    `CREATE VIRTUAL TABLE hadith_search USING fts5 (search_text, content = 'hadith', content_rowid = 'id',
-                                                     tokenize = 'trigram');
-     INSERT INTO hadith_search (hadith_search) VALUES ('rebuild');`,
-  );
+  // In one transaction, so the table is there only once it is filled: an empty one, left by a rebuild that failed or
+  // was cut short, would be taken for the index, and every search would find nothing.
+  try {
+    await db.execAsync(
+      `BEGIN;
+       CREATE VIRTUAL TABLE hadith_search USING fts5 (search_text, content = 'hadith', content_rowid = 'id',
+                                                       tokenize = 'trigram');
+       INSERT INTO hadith_search (hadith_search) VALUES ('rebuild');
+       COMMIT;`,
+    );
+  } catch (error) {
+    await db.execAsync('ROLLBACK').catch(() => {});
+    throw error;
+  }
   return true;
+}
+
+// Whether the copy of riyad.db on the phone is whole. It is copied from the app's bundle when there is none, and a
+// copy cut short (no room left, or the app closed during its first launch) would otherwise be kept, and fail at every
+// launch. PRAGMA quick_check reads the whole file, a moment for 7 MB, so it runs only when a copy is new.
+export async function checkCopy(db: ContentDb): Promise<boolean> {
+  try {
+    const row = await db.getFirstAsync<{ quick_check: string }>('PRAGMA quick_check', []);
+    return row?.quick_check === 'ok';
+  } catch {
+    return false;
+  }
 }
 
 export function listBooks(db: ContentDb): Promise<Book[]> {

@@ -1,4 +1,4 @@
-import { searchWords, simplify } from './simplify';
+import { foldKeyboardLetters, searchWords, simplify } from './simplify';
 
 // Where a search matched in a text as it is shown, with its tashkeel. Search matches the simplified text, which has
 // fewer characters (database/README.md, "Search"), so the text is simplified here one character at a time, keeping
@@ -13,7 +13,8 @@ export const MARK = /[\u0610-\u061A\u064B-\u065F\u0670\u06D6-\u06ED\u0640]/; // 
 export const LETTER = /[\u0621-\u064A]/;
 const SALUTATION = ' صلي الله عليه وسلم '; // ﷺ written out, as simplify() writes it, with ى as ي
 
-function normalize(char: string): string {
+function normalize(typed: string): string {
+  const char = foldKeyboardLetters(typed);
   if (/[أإآٱ]/.test(char)) return 'ا';
   if (char === 'ى') return 'ي';
   if (char === 'ة') return 'ه';
