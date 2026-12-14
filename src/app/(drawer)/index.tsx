@@ -8,6 +8,8 @@ import { useSharedValue, withTiming } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { ErrorView } from '@/components/ErrorView';
+import { UndoBar, useRemovedBookmark } from '@/components/UndoBar';
+import { restoreBookmark } from '@/db/bookmarks';
 import { getHadithCount } from '@/db/content';
 import { useHadith, useQuery } from '@/db/hooks';
 import { useFontSize } from '@/db/settings';
@@ -29,6 +31,8 @@ export default function ReaderScreen() {
 
   const { requested, highlight, turnTo } = useReaderPosition(params);
   const [fullScreen, setFullScreen] = useState(false);
+  // A bookmark the header's button removed, with «تراجع» to put it back in its place, as the bookmarks screen offers.
+  const [removed, setRemoved] = useRemovedBookmark();
 
   useEffect(() => {
     if (params.id) router.setParams({ id: undefined, q: undefined });
@@ -126,7 +130,23 @@ export default function ReaderScreen() {
   return (
     <View style={[styles.fill, { backgroundColor: colors.background }]}>
       <Pager count={last} index={index} onIndexChange={turnTo} renderPage={renderPage} onTap={toggleFullScreen} />
-      <ReaderHeader title={title} hadithId={index} hadith={hadith} insetTop={margins.top} hidden={fullScreen} />
+      <ReaderHeader
+        title={title}
+        hadithId={index}
+        hadith={hadith}
+        insetTop={margins.top}
+        hidden={fullScreen}
+        onBookmarkRemoved={setRemoved}
+      />
+      {removed && (
+        <UndoBar
+          hadithId={removed.hadithId}
+          onUndo={() => {
+            restoreBookmark(removed);
+            setRemoved(null);
+          }}
+        />
+      )}
       <StatusBar hidden={fullScreen} animated />
       <NavigationBar hidden={fullScreen} />
     </View>

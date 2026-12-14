@@ -35,3 +35,19 @@ appId: com.nad.riyadalsalheen.dev
 - extendedWaitUntil:
     notVisible: 'تراجع عن الإزالة'
     timeout: 10000
+# The reader's button removes one at once too, with «تراجع» to put it back; adding it again hides the offer.
+- tapOn: 'القائمة'
+- tapOn: 'القراءة'
+- extendedWaitUntil:
+    visible: 'الحديث رقم 1 من 1898'
+    timeout: 5000
+- tapOn: 'إضافة إلى المفضلة'
+- tapOn: 'إزالة من المفضلة'
+- assertVisible: 'أزيل الحديث رقم 1 من المفضلة'
+- tapOn: 'تراجع عن الإزالة'
+- assertVisible: 'إزالة من المفضلة'
+- assertNotVisible: 'تراجع عن الإزالة'
+- tapOn: 'إزالة من المفضلة'
+- assertVisible: 'تراجع عن الإزالة'
+- tapOn: 'إضافة إلى المفضلة'
+- assertNotVisible: 'تراجع عن الإزالة'

@@ -34,7 +34,7 @@ The owner's content moved on after the app's P5. Where it stands (2026-12-14):
 Choices made while building it (the collaborator's, 2026-11-04 to 2026-11-10):
 
 - **Full screen:** a tap on the page, but not on a tinted word or name, slides the header and the phone's bars away and the text rises into their place (a page already scrolled down stays where it is).
-- **Bookmarks:** removing one happens at once, with «تراجع» (undo) for a few seconds; v1 asks first.
+- **Bookmarks:** removing one happens at once, on the bookmarks screen or with the reader's button, with «تراجع» (undo) for a few seconds (`src/components/UndoBar.tsx`); v1 asks first.
 - **Sharing is the way to copy a hadith:** the text isn't selectable, which would compete with the swipes and the tap for full screen.
 - **The Prophet's words** are shown in colour and in bold.
 - **Three palettes**, in the settings: the first, green one; «ذهبي», gold on the icon's near-black, with a deeper bronze-gold in light mode; and «مخطوطة», the gold one with the Prophet's words in a rubric red, as printed hadith books mark them. Each has light and dark, and `src/theme/index.test.ts` checks every text colour's contrast.
@@ -75,7 +75,7 @@ Every build but the release is a test build, «رياض الصالحين (تجر
 - On Android, v1's own 15 MB copy of its database (`databases/riyad_salheen.db`), which v2 doesn't read, is deleted at startup.
 - A search query's Persian and Urdu keyboard letters (ی، ک، ہ، ۃ) are read as the Arabic ones (`src/search/simplify.ts`).
 - The user's bookmarks and settings are in their own `user.db` (`src/db/user.ts`), which content updates never touch. Its tables change only through a new entry at the end of `MIGRATIONS`.
-- Screens see the bookmarks through `src/db/bookmarks.ts`, so the reader's button, the bookmarks screen and the side menu change together. The settings (font size, theme) work the same way, through `src/db/settings.ts`.
+- Screens see the bookmarks through `src/db/bookmarks.ts`, so the reader's button, the bookmarks screen and the side menu change together. The settings (font size, theme) work the same way, through `src/db/settings.ts`. Both are built on `src/db/userDbStore.ts`: a bookmark change re-reads `user.db`, so screens show what was saved; a settings change shows at once, even if saving it fails.
 - The theme setting is applied twice: `useColors()` (`src/theme`) reads it for the app's own views, and `Appearance.setColorScheme` (`src/app/_layout.tsx`) for the phone's (alerts, the keyboard, the share sheet).
 - Icons come from `expo-symbols`, named by meaning in `src/components/Icon.tsx`: SF Symbols on iPhone, Material Symbols on Android. On Android they are font glyphs, which `Icon` keeps from growing with the phone's text size.
 - Screens use `Text` from `src/components/Text.tsx`, not React Native's: the phone's text size enlarges it at most 1.5 times, the reader's text 2 times and the bars' titles 1.3 times (`MAX_SCALE` in `src/theme`). Without a limit, iPhone's largest accessibility size (about 3 times) left a letter or two of a title on a line.
