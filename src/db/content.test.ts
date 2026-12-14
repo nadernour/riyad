@@ -32,7 +32,7 @@ test('info and count agree', async () => {
 
 test('hadith 1, with its titles and text', async () => {
   const hadith = await getHadith(db, 1);
-  expect(hadith).toMatchObject({ id: 1, bookId: 1, book: 'الكتاب الأول', chapterId: 1 });
+  expect(hadith).toMatchObject({ id: 1, bookId: 1, book: 'المقدمات', chapterId: 1 });
   expect(hadith!.page).toBeGreaterThan(0);
   expect(hadith!.pieces.map((piece) => piece.role)).toContain('prophet');
   // Its short title is a phrase of its text, with the text's marks.
@@ -53,7 +53,7 @@ test('a hadith that does not exist', async () => {
 test('books and chapters, each with its first hadith', async () => {
   const books = await listBooks(db);
   expect(books).toHaveLength(20);
-  expect(books[0]).toMatchObject({ id: 1, title: 'الكتاب الأول', firstHadith: 1 });
+  expect(books[0]).toMatchObject({ id: 1, title: 'المقدمات', firstHadith: 1 });
 
   const chapters = await listChapters(db, 1);
   expect(books[0].chapterCount).toBe(chapters.length);
@@ -64,7 +64,7 @@ test('books and chapters, each with its first hadith', async () => {
 test('a list of hadith, in the order asked, without numbers that have none', async () => {
   const list = await listHadith(db, [12, 3, 99999, 7]);
   expect(list.map((hadith) => hadith.id)).toEqual([12, 3, 7]);
-  expect(list[0]).toMatchObject({ id: 12, book: 'الكتاب الأول' });
+  expect(list[0]).toMatchObject({ id: 12, book: 'المقدمات' });
   expect(list[0].title.length).toBeGreaterThan(0);
   expect(await listHadith(db, [])).toEqual([]);
 });

@@ -8,8 +8,8 @@ appId: com.nad.riyadalsalheen.dev
     timeout: 15000
 - tapOn: 'القائمة'
 - tapOn: '.*الكتب والأبواب'
-- assertVisible: 'الإخلاص و إحضار النية.*'
-- tapOn: 'الكتاب الأول،.*'
+- assertVisible: 'باب الإخلاص وإحضار النية.*'
+- tapOn: 'المقدمات،.*'
 - tapOn: 'كتاب الأدب،.*'
 - tapOn: 'باب الحياء وفضله والحث على التخلق به'
 - extendedWaitUntil:

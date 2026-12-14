@@ -10,7 +10,7 @@ export interface ContentDb {
 }
 
 // PRAGMA user_version of the database this code is written for. It rises whenever the tables change.
-export const SCHEMA_VERSION = 2;
+export const SCHEMA_VERSION = 5;
 
 export type Role = 'narration' | 'prophet' | 'speech' | 'gloss';
 
