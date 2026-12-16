@@ -12,7 +12,7 @@ The app shows only the book's text. v1's additions to the commentary (extra word
 
 ### Sources
 
-- **The v1 database** (`../v1/app/src/main/assets/databases/riyad_salheen.db`) has 20 books, 366 chapters and 1,893 hadith. The hadith text is vocalized, though about one word in eight has no mark at all, and the commentary is one text field per hadith. Its tags come from the colors of the HTML the text was stored as:
+- **The v1 database** (`../android/app/src/main/assets/databases/riyad_salheen.db`) has 20 books, 366 chapters and 1,893 hadith. The hadith text is vocalized, though about one word in eight has no mark at all, and the commentary is one text field per hadith. Its tags come from the colors of the HTML the text was stored as:
 
   | Tag | In the hadith text | In the commentary |
   |---|---|---|
@@ -36,35 +36,16 @@ The app shows only the book's text. v1's additions to the commentary (extra word
 
 ### Steps
 
-1. **Audit the v1 text** (done; see [docs/audit.md](docs/audit.md)). 30 random v1 hadith were checked against the scans.
-   - **Matn:** 7 have a v1 mistake, nearly all a single wrong tashkeel mark.
-   - **Commentary:** 26 differ from the book, and 6 of those change what it says.
-   - **Numbers:** only 2 have the book's number.
+All done. Each step's rules, results and the owner's reviews are in its doc:
 
-   The book's text for those 30 hadith is in `content/audit/`, as the test set for the steps below.
-2. **Convert the v1 database** into the new format (below), as the base for steps 3 and 4 (done; `tools/convert_v1.py` writes `content/hadith/`). It brings over:
-   - the matn, as pieces with speaker roles taken from v1's tags;
-   - the short titles, the books and chapters, and v1's ids.
-
-   v1's commentary isn't brought over. The salutation becomes the glyph ﷺ, as the book prints it, in each of v1's spellings, «صلى الله عليه وآله وسلم» too (the owner's decision, 2026-10-25). The tool checks that every word of v1's matn survives the conversion.
-3. **Number the hadith as printed** (done; see [docs/numbering.md](docs/numbering.md)). Every hadith now has the book's number (1–1,898) and page, and every chapter the book's number. The places where v1 and the book don't line up one to one are in `content/numbering.json`: cross-references the book numbers, two merged v1 entries, a repeated text, and chapter 261, which v1 lacks. The mapping agrees with every number the OCR kept above a hadith, every numbered chapter heading, and the 30 audited hadith. v1's ids are kept in `old_id`. v1's short titles had slipped one entry out of step in places, so they were paired with their hadith again, and 8 titles were written for hadith without one.
-4. **Check the hadith text** (done, 2026-11-17: the review rounds finished on 2026-11-13 with all 1,898 hadith checked, and a review settled the questions they left the same day. A second reading of every hadith against the scan, which judges the rounds' decisions, ran from 2026-11-15 to 2026-11-17 and changed 174 hadith ([docs/matn-review.md](docs/matn-review.md)). The book and chapter titles were checked against the headings on the scan, and the owner reviewed the second reading's changes and ruled that where the print is in dispute, Riyad al-Salihin itself (al-Fahl's edition) decides; the print gave way too wherever it stands alone against al-Fahl and v1 or sunnah.com (rule 8). Last, every short title became a phrase of its hadith, and the speaker roles were checked against al-Fahl's «»; see [docs/matn.md](docs/matn.md)). It isn't transcribed, because v1 already has it with tashkeel. Instead, every hadith is read against its matn on the scan, and v1's text is corrected to the book's:
-   - **Doubts first.** `tools/matn.py` compares each matn with the OCR text of its pages, sunnah.com and the collections, and lists the words in doubt: other letters in the OCR text, marks no collection agrees with, words vocalized as nowhere in the collections, and text the book prints after v1's last word, such as Nawawi's explanation of a word, which v1 sometimes lacks. Before the rounds there were 5,775, in 1,559 of the 1,868 hadith left.
-   - **Then the whole matn.** In short Claude Code rounds (`tools/long_run.sh`), each hadith is read against a crop of its matn on the scan, starting with its doubts, and every word changed is read on a zoom. The pilot on the audit's 30 hadith showed this is needed: the doubts missed 4 of the audit's differences, all case endings or wordings that no source contradicts.
-   - **The book's wording is kept** where v1 follows another edition (e.g. «إلى الإسلام» for the book's «للإسلام»), unless it's a misprint. The book's single kasra where the grammar needs tanween («بن قيسِ») is a printing habit, so v1's tanween stays. So is the sukun it sometimes sets before a connecting alif («مِنْ ٱلْحَجَّاجِ»): the vowel the words run on with is written («مِنَ الْحَجَّاجِ»; the owner's decision, 2026-10-25). A word written as printed gets a plain alif for the wasla («ٱ»), which the print sets unevenly, and none of the stretching the print uses to fill a line. Spelling that doesn't change the reading (مائة / مئة) stays as v1 has it.
-   - **Words v1 leaves without tashkeel get the book's** (the owner's decision, 2026-10-22): 12,637 words, in 1,371 hadith. A word v1 marks in part keeps its marks unless one conflicts with the book's, but gets the book's shaddas, which change the reading («أَن» / «أَنَّ»; the owner's decision, 2026-10-23).
-   - **Not every mark of the book.** Writing every word with all of the book's marks, and its spelling and punctuation, was weighed and dropped (the owner's decision, 2026-10-25). Measured against the vocalized collections, v1 marks about a third of its words only in part. Nearly all the marks it leaves out are vowels a reader supplies; about 1.7 per hadith are case endings. Adding them all would roughly double the usage per hadith, for fuller vocalization rather than a more correct text.
-   - **The ordinals are left out.** In some chapters the book numbers the hadith in words («فالأول:», «الثاني:»). v1 keeps 29 of them, but the app shows every hadith's number, so `tools/convert_v1.py` removes them (the owner's decision, 2026-10-23).
-   - **Every decision is kept** in `content/matn/`, one file per book, so the step can be applied again after rebuilding `content/hadith/`.
-   - **Then the speaker roles.** The app sets the Prophet's words apart, but v1's roles aren't checked yet, and some are wrong: a piece tagged as the Prophet's words can take in the narrator's «فقال رسول الله ﷺ:» (h. 8) or a Companion's report (h. 1617), and his words can be left untagged (h. 37). A pass of its own settles them after the rounds (see [docs/matn.md](docs/matn.md)).
-5. **Transcribe the word meanings and benefits** (done, 2026-11-27: 391 rounds transcribed all 1,898 hadith; its follow-ups are done, and the database has the commentary since 2026-11-28: [docs/transcription.md](docs/transcription.md), "The result") from the scans, page by page, in short Claude Code sessions, with a pipeline adapted from the owner's azkar project. That project isn't in this repo. It transcribed a 470-page scanned book in rounds of 5 pages at low effort, with chapter reviews at xhigh. A round cost about $0.9 at API prices (4–10% of the 5-hour limit, under 1% of the weekly one), and a chapter review about $1.7.
-   - The OCR text of each page is the draft. It is proofread against the scan, with doubtful words zoomed, and split into word meanings and benefits, including commentary shared by several hadith (`shared_with`). v1's commentary isn't used, even as a cross-check, because the audit showed it is a different text.
-   - A pilot on the audit's pages came first, scored against the book's text in `content/audit/`: done on 2026-11-18, one word misread in 1,800 once each difference was settled on the scan, at about $0.11 a hadith ([docs/transcription.md](docs/transcription.md), "The pilot").
-   - The rules are in [docs/transcription.md](docs/transcription.md). `tools/commentary.py` cuts each hadith's commentary out of the OCR text (from the end of its matn to the start of the next), splits it at its headings into a draft, and crops the same part of the scan at 300 dpi. A round corrects the drafts against the crops. aljam3's OCR text has 95% of the audit's commentary words right; Tesseract only 75%, too few to serve as a second reading.
-   - **Explained words:** every word under لغة الحديث should be found in the hadith. One that isn't gets checked: either the printed text differs from ours there, or the word has to be matched by hand (e.g. «الهجرة» explains «هجرته»).
-6. **Transcribe the narrator biographies** from the end of the book the same way (done on 2026-11-29; the rules and the results are in [docs/narrators.md](docs/narrators.md)): chapter 373, p. 1297–1341, 323 entries in four sections (names, kunyas, those known as «ابن فلان», and the compilers of the collections). 15 rounds of 3 pages corrected aljam3's draft against crops of the scan (`tools/narrators.py`, `NARRATORS=1 tools/long_run.sh`). v1 doesn't have them, so aljam3's reading was the only cross-check. 97 misprints are recorded; 18 names the rounds kept for want of a source were corrected afterwards from the collections, Nawawi's isnad, the book's other pages or a classical biography. `tools/narrator_links.py` then linked every hadith's isnad to the biographies: by name, by the collections' isnad where a name fits several (a bare «جابر»), by «رضي الله عنه» ruling out a Tabi'i, by the narrator's student in the collections, and the pronoun of «وعنه» by the hadith before. It linked 1,923 names in 1,893 hadith, 22 of them by hand, each with its reason. The owner's review of the decisions (`tools/narrator_review.py`): https://claude.ai/artifact/Wv471AttVQ2Sszzpxu4wZ8.
-7. **The chapter introductions** (the pilot on chapters 1–10 is done and reviewed, and round 2, chapters 11–20; round 3, chapters 21–30; round 4, chapters 31–40; round 5, chapters 41–50; chapters 51–372 in one go, reviewed, 2026-11-29; [docs/introductions.md](docs/introductions.md); the owner's decision, 2026-11-29). Nawawi's text between a chapter's heading and its first hadith (the verses he quotes, his lead-ins and notes, his own opening words) goes into `content/introductions.json`, with the chapters that have an introduction but no numbered hadith. A verse's words are copied from a verified Qur'an text, never read off the scan: the scan, the OCR and al-Fahl settle only which words he quotes and their reference, and a tool matches each quotation to its exact span. The pilot on chapters 1–10 came first; on its review the owner chose the dictation script for the verses.
-8. **Owner review** (closed on 2026-11-29). The plan was to list the questions the checks couldn't settle per book (كتاب), for the owner to decide. Instead each step put its questions to the owner on its own review page as it went, and all of them are answered, so the owner closed this step.
+1. Audit 30 v1 hadith against the scans: [docs/audit.md](docs/audit.md)
+2. Convert the v1 database into `content/hadith/` (`tools/convert_v1.py`)
+3. Number the hadith and chapters as printed: [docs/numbering.md](docs/numbering.md)
+4. Check the hadith text against the scan: [docs/matn.md](docs/matn.md), [docs/matn-review.md](docs/matn-review.md)
+5. Transcribe the word meanings and benefits: [docs/transcription.md](docs/transcription.md)
+6. Transcribe the narrator biographies and link them to the hadith: [docs/narrators.md](docs/narrators.md)
+7. The chapter introductions: [docs/introductions.md](docs/introductions.md)
+8. The owner's review: each step put its open questions to the owner on its own review page
 
 ### Format
 
@@ -185,23 +166,9 @@ The first `compare` takes a while, because Tesseract reads the 1,278 hadith page
 .venv/bin/python tools/build_db.py                   # build the app's database, ../database/riyad.db
 ```
 
-## The matn check's long run
+## The rounds' long run
 
-Step 4's review is done in rounds (see [docs/matn.md](docs/matn.md)). `tools/long_run.sh` starts a fresh Claude Code session for each round (up to 12 hadith and 800 words of matn), on the owner's Claude subscription, and waits out the usage limits between rounds: a round starts only while the 5-hour window is under 85% (start the run with `START=…` to change it), and when the weekly limit is reached the run waits until it resets:
-
-```sh
-nohup tools/long_run.sh >> .cache/long-run.log 2>&1 &     # start it; it keeps going after the terminal closes
-tail -F .cache/long-run.log                                # follow it: each round's cost, limits used, fixes, zooms and summary
-pkill -f '[t]ools/long_run.sh'; pkill -f '[c]laude -p Do one round'   # stop it
-```
-
-The rounds run at medium effort. The first rounds, at low, often skipped the zooms the rules ask for: h. 21's round zoomed 4 spots for 103 words it gave marks to. So the 123 hadith they checked were checked again at medium (the owner's decision, 2026-10-23). Each round's line in the log gives its fixes and the zooms it read, and how many of those were too wide to read marks on, so the rounds can be compared. From 2026-10-27 to 11-03, a round checked about 11 hadith and used about 16% of the 5-hour window and 1.2% of the weekly limit (≈ $2.30 at API prices). To go back to low, start the run with `EFFORT=low nohup tools/long_run.sh ...`.
-
-The second reading runs on the same script, started with `REVIEW=1` ([docs/matn-review.md](docs/matn-review.md), "Running it"). So does step 5's transcription, started with `COMMENTARY=1`, and its pilot with `COMMENTARY=1 PILOT=1` ([docs/transcription.md](docs/transcription.md)), and step 6's, started with `NARRATORS=1` ([docs/narrators.md](docs/narrators.md)). A transcription round that stops before `done` leaves `content/commentary/inbox.json`, and the next round finishes it.
-
-Look at the first rounds' changes (`git diff content/`) before leaving it unattended. The rounds don't commit, so commit `content/` now and then. If a round was stopped before applying its decisions, `content/matn/inbox.json` is left (it isn't in git): run `.venv/bin/python tools/matn.py apply` before committing. A round that finds a rule or a tool wrong says so in its summary in the log. The log isn't in git, so act on it in `docs/` or `tools/`.
-
-The rounds' sessions are saved under `~/.claude/projects/` (in the folder for `book_data`), and one can be opened from this folder with `claude --resume <its session id in the log>`.
+Steps 4–6 ran their rounds with `tools/long_run.sh`, a fresh Claude Code session per round that waits out the usage limits (`REVIEW=1`, `COMMENTARY=1` or `NARRATORS=1` picks the step). How each step used it is in its doc.
 
 ## Building the app's database
 
