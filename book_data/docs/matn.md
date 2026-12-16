@@ -62,6 +62,9 @@ Not listed, though the full read still covers them: a `dots` difference where su
 
 ## The rules
 
+**What the text keeps of v1** (the owner's decisions, 2026-10-25). The hadith text is v1's, corrected to the book's: every letter, and every mark that conflicts with the book's, is the book's, and the words v1 leaves bare get the book's marks; v1's other marks, its spelling and its punctuation stay. Writing every word with all of the book's marks, spelling and punctuation was weighed and dropped: measured against the vocalized collections, v1 marks about a third of its words only in part, nearly all the marks it leaves out are vowels a reader supplies (about 1.7 per hadith are case endings), and adding them all would roughly double the usage per hadith, for fuller vocalization rather than a more correct text. The salutation is the glyph ﷺ, as the book prints it, in each of v1's spellings, «صلى الله عليه وآله وسلم» too (`tools/convert_v1.py`).
+
+
 The book is the reference. v1's text stays wherever the book agrees with it.
 
 1. **Letters.** Where the book's words differ from v1's, put the book's.
