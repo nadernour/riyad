@@ -2,6 +2,10 @@
 # Keep the matn check going (content step 4, docs/matn.md): a fresh Claude Code session for each
 # round of up to 12 hadith, waiting out usage-limit resets in between. Taken from the owner's azkar project.
 #
+# Steps 4-6 are done, and the docs no longer hold the round instructions the prompts below follow: they are
+# at commit f327d67 (git show f327d67:book_data/docs/matn.md, matn-review.md, transcription.md,
+# narrators.md). Restore the doc a prompt names before running a round again.
+#
 # It runs on the owner's Debian machine only. Start it from book_data/ in the background, so it keeps
 # going after the terminal closes:
 #     nohup tools/long_run.sh >> .cache/long-run.log 2>&1 &
@@ -20,7 +24,7 @@ OUT=.cache/long-run-round.jsonl
 PROBE=.cache/long-run-limits.jsonl
 BEFORE=.cache/long-run-checked.txt
 PROMPT="Do one round of the matn check: follow docs/matn.md exactly."
-# REVIEW=1 runs the second reading instead (docs/matn-review.md): the same loop, on tools/review.py.
+# REVIEW=1 runs the second reading instead (docs/matn-review.md, at commit f327d67): the same loop, on tools/review.py.
 if [ -n "$REVIEW" ]; then
     export REVIEW
     PROMPT="Do one round of the second reading: follow docs/matn-review.md exactly."

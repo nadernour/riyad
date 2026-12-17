@@ -34,7 +34,7 @@ import pymupdf
 from matn import CHECKED, checked as checked_ids, hadiths, todo
 from sources import pdf_path
 
-REVIEW = os.environ.get("REVIEW")  # the second reading (tools/review.py, docs/matn-review.md)
+REVIEW = os.environ.get("REVIEW")  # the second reading (tools/review.py, docs/matn.md, "The second reading")
 INBOX = "content/matn/review-inbox.json" if REVIEW else "content/matn/inbox.json"
 if REVIEW:  # its progress is content/matn/review.json: the hadith read again
     def checked_ids() -> set[int]:  # noqa: F811
