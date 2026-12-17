@@ -1,147 +1,149 @@
-"""Build the app's database, ../database/riyad.db, from content/ (../database/README.md has its schema).
+"""Build the app's database, ../database/riyad.db, from content/ (../database/README.md has its schema, schema 6).
 
 Usage: python tools/build_db.py
 
-The app reads only this database. It holds the books, chapters and hadith of content/hadith/; a book
-with no title (content/titles.json; none now) would go on in the book before. Each
-hadith's text as pieces with their speaker roles (the text is kept only there: a second copy of it
-whole would add a third to the file), and a copy simplified for search (arabic.simplify,
-whose test cases in ../database/simplify.json the app's own simplify must pass too), indexed with
-SQLite's full-text search. A hadith's short title is a phrase of its text, taken from the text with
-its spelling and marks (title_text).
+The app reads only this database, and the database holds only what the app shows:
 
-The commentary (content/commentary/, step 5) as the app shows it, its misprints corrected, with the
-printed words and the reasons in corrections: the word meanings, each term linked to its words in the
-hadith's text (commentary.term_links), the benefits, stored once with the hadith they are printed
-after and shared with the hadith before it that they cover too, and the cross-references with the
-hadith they name.
+- The books, and all 372 chapters: those of content/hadith/, and the five with an introduction but no numbered
+  hadith (content/numbering.json's chapters_missing), each in the book of the chapter before it, as the print
+  sets them (book 5's heading opens p. 644, after chapter 126 on p. 643), with their titles from
+  content/titles.json, weighed under rule 8 like the others. A book with no title would go on in
+  the book before (none now: content/titles.json).
+- Each hadith's text as pieces with their roles, `speech` (other people's words) shown as `narration`, since the
+  app sets apart only the Prophet's words; its short title as a phrase of its text, with the text's spelling and
+  marks (title_text); and a copy simplified for search (arabic.simplify, whose test cases in
+  ../database/simplify.json the app's own simplify must pass too).
+- The commentary (content/commentary/) as the app shows it, its misprints corrected: the word meanings, the
+  benefits, the hadith whose benefits list a hadith shares (benefits_of), and the cross-reference's text.
+- The narrator biographies a hadith links to (content/narrators.json, corrected), and each hadith's links to them
+  (content/narrator_links.json) in the order its text names them.
+- The chapter introductions (content/introductions.json): Nawawi's words, and the verses with their surah and
+  ayahs; the names of the surahs they quote come from Tanzil's metadata (introductions.suras()).
+- v1's hadith ids as ranges of book numbers (from old_id), so v1's bookmarks carry over.
+- The view `pages`: the reading order.
 
-The narrator biographies (content/narrators.json, step 6) as the app shows them, their misprints corrected, with
-the printed words and the reasons in narrator_corrections; a cross-reference (a kunya, «ابن فلان») with the
-biography it sends the reader to. And each hadith's links to the biographies of the narrators its isnad names
-(content/narrator_links.json), as ranges of its text like the terms'.
-
-The database is made anew each time, and the same content makes the same file. It is committed, so
-the app can be built without the content tools: build it again when the app should get the latest
-content (each commit of it adds its whole size to the repository).
+It checks what the app relies on as it goes, and stops on the first thing wrong. The database is made anew each
+time, and the same content makes the same file. It is committed, so the app can be built without the content
+tools: build it again when the app should get the latest content (each commit of it adds its whole size to the
+repository). tests/test_db.py checks the finished file.
 """
 
 import hashlib
 import json
 import re
 import sqlite3
+import xml.etree.ElementTree as ET
 
 from arabic import simplify, words
-from commentary import corrected, kept, term_links
+from commentary import corrected, kept
+import introductions
 import narrators as narrator_entries
 from sources import REPO, ROOT
 
 CONTENT = ROOT / "content"
 OUT = REPO / "database" / "riyad.db"
 CASES = REPO / "database" / "simplify.json"
-SCHEMA_VERSION = 5   # raise it whenever the tables change, so the app can tell
+V1_LAST = 1893   # v1's last hadith id
 WORD = re.compile(r"[ء-يٱً-ْٰ]+|ﷺ")  # a word of the text, its marks included, without the punctuation around it
 
-SCHEMA = f"""
-PRAGMA user_version = {SCHEMA_VERSION};
-CREATE TABLE info (key TEXT PRIMARY KEY, value TEXT NOT NULL);
+# As ../database/README.md has it, without the comments; tests/test_db.py checks that the two agree.
+SCHEMA = """
 CREATE TABLE books (
-    id INTEGER PRIMARY KEY,
-    title TEXT
-);
-CREATE TABLE chapters (
-    id INTEGER PRIMARY KEY,
-    book_id INTEGER NOT NULL REFERENCES books (id),
+    id    INTEGER PRIMARY KEY,
     title TEXT NOT NULL
 );
-CREATE INDEX chapters_book ON chapters (book_id);
-CREATE TABLE hadith (
-    id INTEGER PRIMARY KEY,
+
+CREATE TABLE chapters (
+    id      INTEGER PRIMARY KEY,
     book_id INTEGER NOT NULL REFERENCES books (id),
-    chapter_id INTEGER NOT NULL REFERENCES chapters (id),
-    title TEXT NOT NULL,
-    page INTEGER NOT NULL,
-    search_text TEXT NOT NULL
+    title   TEXT NOT NULL
 );
-CREATE INDEX hadith_book ON hadith (book_id);
+CREATE INDEX chapters_book ON chapters (book_id);
+
+CREATE TABLE hadith (
+    id          INTEGER PRIMARY KEY,
+    chapter_id  INTEGER NOT NULL REFERENCES chapters (id),
+    title       TEXT NOT NULL,
+    search_text TEXT NOT NULL,
+    benefits_of INTEGER REFERENCES hadith (id),
+    cross_ref   TEXT
+);
 CREATE INDEX hadith_chapter ON hadith (chapter_id);
+CREATE INDEX hadith_benefits_of ON hadith (benefits_of) WHERE benefits_of IS NOT NULL;
+
 CREATE TABLE matn_pieces (
     hadith_id INTEGER NOT NULL REFERENCES hadith (id),
-    seq INTEGER NOT NULL,
-    role TEXT NOT NULL CHECK (role IN ('narration', 'prophet', 'speech', 'gloss')),
-    text TEXT NOT NULL,
+    seq       INTEGER NOT NULL,
+    role      TEXT NOT NULL CHECK (role IN ('narration', 'prophet', 'gloss')),
+    text      TEXT NOT NULL,
     PRIMARY KEY (hadith_id, seq)
 ) WITHOUT ROWID;
+
 CREATE TABLE meanings (
     hadith_id INTEGER NOT NULL REFERENCES hadith (id),
-    seq INTEGER NOT NULL,
-    term TEXT NOT NULL,
-    meaning TEXT NOT NULL,
+    seq       INTEGER NOT NULL,
+    term      TEXT NOT NULL,
+    meaning   TEXT NOT NULL,
     PRIMARY KEY (hadith_id, seq)
 ) WITHOUT ROWID;
-CREATE TABLE term_links (
-    hadith_id INTEGER NOT NULL,
-    seq INTEGER NOT NULL,
-    start INTEGER NOT NULL,
-    length INTEGER NOT NULL,
-    PRIMARY KEY (hadith_id, seq, start),
-    FOREIGN KEY (hadith_id, seq) REFERENCES meanings (hadith_id, seq)
-) WITHOUT ROWID;
+
 CREATE TABLE benefits (
     hadith_id INTEGER NOT NULL REFERENCES hadith (id),
-    seq INTEGER NOT NULL,
-    text TEXT NOT NULL,
+    seq       INTEGER NOT NULL,
+    text      TEXT NOT NULL,
     PRIMARY KEY (hadith_id, seq)
 ) WITHOUT ROWID;
-CREATE TABLE shared_benefits (
-    hadith_id INTEGER PRIMARY KEY REFERENCES hadith (id),
-    benefits_of INTEGER NOT NULL REFERENCES hadith (id)
-);
-CREATE TABLE cross_refs (
-    hadith_id INTEGER PRIMARY KEY REFERENCES hadith (id),
-    text TEXT NOT NULL
-);
-CREATE TABLE cross_ref_targets (
-    hadith_id INTEGER NOT NULL REFERENCES cross_refs (hadith_id),
-    seq INTEGER NOT NULL,
-    target_id INTEGER NOT NULL REFERENCES hadith (id),
-    PRIMARY KEY (hadith_id, seq)
-) WITHOUT ROWID;
-CREATE TABLE corrections (
-    hadith_id INTEGER NOT NULL REFERENCES hadith (id),
-    part TEXT NOT NULL CHECK (part IN ('cross_ref', 'term', 'meaning', 'benefit')),
-    seq INTEGER,
-    printed TEXT NOT NULL,
-    correction TEXT NOT NULL,
-    reason TEXT NOT NULL
-);
-CREATE INDEX corrections_hadith ON corrections (hadith_id);
+
 CREATE TABLE narrators (
-    id INTEGER PRIMARY KEY,
-    section INTEGER NOT NULL CHECK (section BETWEEN 1 AND 4),
-    name TEXT NOT NULL,
-    biography TEXT NOT NULL,
-    page INTEGER NOT NULL,
-    see_id INTEGER REFERENCES narrators (id)
+    id        INTEGER PRIMARY KEY,
+    name      TEXT NOT NULL,
+    biography TEXT NOT NULL
 );
-CREATE TABLE narrator_corrections (
-    narrator_id INTEGER NOT NULL REFERENCES narrators (id),
-    part TEXT NOT NULL CHECK (part IN ('name', 'biography')),
-    printed TEXT NOT NULL,
-    correction TEXT NOT NULL,
-    reason TEXT NOT NULL
-);
+
 CREATE TABLE narrator_links (
-    hadith_id INTEGER NOT NULL REFERENCES hadith (id),
-    start INTEGER NOT NULL,
-    length INTEGER NOT NULL,
+    hadith_id   INTEGER NOT NULL REFERENCES hadith (id),
+    seq         INTEGER NOT NULL,
     narrator_id INTEGER NOT NULL REFERENCES narrators (id),
-    PRIMARY KEY (hadith_id, start, narrator_id)
+    PRIMARY KEY (hadith_id, seq)
 ) WITHOUT ROWID;
-CREATE INDEX narrator_links_narrator ON narrator_links (narrator_id);
-CREATE VIRTUAL TABLE hadith_search USING fts5 (search_text, content = 'hadith', content_rowid = 'id',
-                                               tokenize = 'trigram');
+
+CREATE TABLE intro_pieces (
+    chapter_id INTEGER NOT NULL REFERENCES chapters (id),
+    seq        INTEGER NOT NULL,
+    text       TEXT NOT NULL,
+    surah      INTEGER REFERENCES surahs (number),
+    ayah_from  INTEGER,
+    ayah_to    INTEGER,
+    PRIMARY KEY (chapter_id, seq),
+    CHECK ((surah IS NULL) = (ayah_from IS NULL) AND (surah IS NULL) = (ayah_to IS NULL))
+) WITHOUT ROWID;
+
+CREATE TABLE surahs (
+    number INTEGER PRIMARY KEY,
+    name   TEXT NOT NULL
+);
+
+CREATE TABLE v1_ids (
+    v1_from INTEGER PRIMARY KEY,
+    shift   INTEGER NOT NULL
+);
+
+CREATE VIEW pages AS
+    SELECT id AS chapter_id, NULL AS hadith_id FROM chapters c
+        WHERE EXISTS (SELECT 1 FROM intro_pieces i WHERE i.chapter_id = c.id)
+    UNION ALL
+    SELECT chapter_id, id FROM hadith;
 """
+
+ROLES = {"narration": "narration", "speech": "narration", "prophet": "prophet", "gloss": "gloss"}
+
+
+def fail(message: str) -> None:
+    raise SystemExit(f"build_db: {message}")
+
+
+def read(name: str):
+    return json.loads((CONTENT / name).read_text(encoding="utf-8"))
 
 
 def check_simplify() -> None:
@@ -149,7 +151,7 @@ def check_simplify() -> None:
     cases = json.loads(CASES.read_text(encoding="utf-8"))["cases"]
     wrong = [f"«{text}» gives «{simplify(text)}», not «{want}»" for text, want in cases if simplify(text) != want]
     if wrong:
-        raise SystemExit(f"simplify() fails {CASES.relative_to(REPO)}: " + "; ".join(wrong))
+        fail(f"simplify() fails {CASES.relative_to(REPO)}: " + "; ".join(wrong))
 
 
 def joined(found: list[tuple[str, int, int]]) -> list[tuple[str, int, int]]:
@@ -180,66 +182,183 @@ def title_text(title: str, matn: str) -> str | None:
 def content_version() -> str:
     """A short hash of the content the database is built from."""
     digest = hashlib.sha256()
-    extra = [f for f in (CONTENT / "narrators.json", CONTENT / "narrator_links.json") if f.exists()]
-    for f in sorted((CONTENT / "hadith").glob("*.json")) + sorted((CONTENT / "commentary").glob("[0-9][0-9].json")) + extra:
+    files = (sorted((CONTENT / "hadith").glob("*.json")) + sorted((CONTENT / "commentary").glob("[0-9][0-9].json"))
+             + [CONTENT / n for n in ("numbering.json", "titles.json", "narrators.json", "narrator_links.json",
+                                    "introductions.json")])
+    for f in files:
         digest.update(f.read_bytes())
     return digest.hexdigest()[:12]
 
 
-PARTS = {"see": "cross_ref", "term": "term", "meaning": "meaning", "benefits": "benefit"}
+def chapter_title(titles: dict, n: int) -> str:
+    """A chapter's title as content/titles.json settles it: the editions' where they outvote the print (rule 8),
+    else the heading as read on the scan (a misprint already corrected), as titles.apply gives content/hadith/."""
+    key = str(n)
+    if key in titles.get("editions", {}):
+        return titles["editions"][key][1]
+    if key not in titles["chapters"]:
+        fail(f"chapter {n} has no title in content/titles.json")
+    return titles["chapters"][key]
 
 
-def add_commentary(db: sqlite3.Connection, i: int, matn: str, entry: dict) -> None:
-    """A hadith's commentary as the app shows it: corrected, the terms linked to the text (character offsets into
-    the hadith's text, its pieces joined; all of it is in the BMP, so they are UTF-16 offsets too)."""
-    e = corrected(entry)
-    db.executemany("INSERT INTO meanings VALUES (?, ?, ?, ?)",
-                   [(i, k, m["term"], m["meaning"]) for k, m in enumerate(e["meanings"], 1)])
-    for k, links in enumerate(term_links(e["meanings"], matn), 1):
-        if links is None:
-            raise SystemExit(f"h. {i}: meaning {k}'s term isn't in the hadith's text (commentary.py check)")
-        db.executemany("INSERT INTO term_links VALUES (?, ?, ?, ?)", [(i, k, a, b - a) for a, b in links])
-    db.executemany("INSERT INTO benefits VALUES (?, ?, ?)", [(i, k, b) for k, b in enumerate(e["benefits"], 1)])
-    db.executemany("INSERT INTO shared_benefits VALUES (?, ?)", [(j, i) for j in e["shared_with"]])
-    if e["see"]:
-        db.execute("INSERT INTO cross_refs VALUES (?, ?)", (i, e["see"]))
-        db.executemany("INSERT INTO cross_ref_targets VALUES (?, ?, ?)",
-                       [(i, k, j) for k, j in enumerate(e["see_ids"], 1)])
-    for c in entry["corrections"]:
-        where = c["part"].split(".")
-        part = PARTS[where[-1] if where[0] == "meanings" else where[0]]
-        db.execute("INSERT INTO corrections VALUES (?, ?, ?, ?, ?, ?)",
-                   (i, part, None if part == "cross_ref" else int(where[1]) + 1, c["printed"], c["correction"],
-                    c["reason"]))
+def add_books(db: sqlite3.Connection) -> dict[int, dict]:
+    """The books, chapters and hadith of content/hadith/, and the chapters with no hadith. Returns the hadith by id,
+    each with its chapter's number and its text as one string."""
+    hadith, book_of, book_id = {}, {}, 0
+    for f in sorted((CONTENT / "hadith").glob("*.json")):
+        book = json.loads(f.read_text(encoding="utf-8"))
+        # The files follow v1's books. A book with no title goes on in the book before (none now: book 20,
+        # which the print gives no كتاب heading, has the editions' «كتاب الاستغفار», content/titles.json).
+        if book["title"] is not None or book_id == 0:
+            if not book["title"]:
+                fail(f"{f.name}: the first book has no title")
+            book_id += 1
+            db.execute("INSERT INTO books VALUES (?, ?)", (book_id, book["title"]))
+        for c in book["chapters"]:
+            book_of[c["number"]] = book_id
+            db.execute("INSERT INTO chapters VALUES (?, ?, ?)", (c["number"], book_id, c["title"]))
+            for h in c["hadith"]:
+                hadith[h["id"]] = {**h, "chapter": c["number"], "text": "".join(p["text"] for p in h["matn"])}
+    if list(hadith) != list(range(1, len(hadith) + 1)):
+        fail("the hadith aren't numbered 1, 2, 3, … in the book's order")
+    titles = read("titles.json")
+    for c in read("numbering.json")["chapters_missing"]:
+        n = c["number"]
+        if n in book_of:
+            continue   # in the content since step 3 (261, which holds hadith 1548)
+        if n - 1 not in book_of:
+            fail(f"chapter {n} has no hadith and no chapter before it to take the book of")
+        book_of[n] = book_of[n - 1]
+        db.execute("INSERT INTO chapters VALUES (?, ?, ?)", (n, book_of[n], chapter_title(titles, n)))
+    if sorted(book_of) != list(range(1, len(book_of) + 1)):
+        fail("the chapters aren't numbered 1, 2, 3, … with none missing")
+    if [book_of[n] for n in sorted(book_of)] != sorted(book_of.values()):
+        fail("a chapter's book comes before the book of the chapter before it")
+    return hadith
 
 
-def add_narrators(db: sqlite3.Connection, texts: dict[int, str]) -> None:
-    """The biographies as the app shows them (corrected), and each hadith's links to them: the n-th occurrence of
-    the linked words in the hadith's text, as character offsets (UTF-16 offsets too, as for the terms)."""
-    path = CONTENT / "narrators.json"
-    if not path.exists():
-        return
-    data = json.loads(path.read_text(encoding="utf-8"))
-    for e in data["narrators"]:
-        c = narrator_entries.corrected(e)
-        db.execute("INSERT INTO narrators VALUES (?, ?, ?, ?, ?, ?)",
-                   (e["id"], e["section"], c["name"], c["biography"], e["pages"][0], e.get("see")))
-        db.executemany("INSERT INTO narrator_corrections VALUES (?, ?, ?, ?, ?)",
-                       [(e["id"], x["part"], x["printed"], x["correction"], x["reason"]) for x in e["corrections"]])
-    links = CONTENT / "narrator_links.json"
-    if not links.exists():
-        return
-    for i, items in json.loads(links.read_text(encoding="utf-8")).items():
-        text = texts[int(i)]
-        for x in items:
+def add_hadith(db: sqlite3.Connection, hadith: dict[int, dict]) -> int:
+    """Each hadith's row, its text in pieces, and its commentary. Returns how many short titles are still v1's."""
+    commentary = {i: corrected(e) for i, e in kept().items()}
+    if set(commentary) != set(hadith):
+        fail(f"hadith with no commentary entry: {sorted(set(hadith) - set(commentary))[:5]}, "
+             f"entries with no hadith: {sorted(set(commentary) - set(hadith))[:5]}")
+    benefits_of = {}
+    for i, e in commentary.items():
+        for j in e["shared_with"]:
+            if j in benefits_of or j == i or j not in hadith:
+                fail(f"h. {i}: shared_with names {j}, which is itself, not a hadith, or shares another list")
+            if not e["benefits"]:
+                fail(f"h. {i}: shares its benefits with {j}, but has none")
+            benefits_of[j] = i
+    from_v1 = 0
+    for i, h in hadith.items():
+        title = title_text(h["title"], h["text"])
+        from_v1 += title is None
+        e = commentary[i]
+        db.execute("INSERT INTO hadith VALUES (?, ?, ?, ?, ?, ?)",
+                   (i, h["chapter"], title or h["title"], simplify(h["text"]), benefits_of.get(i), e["see"]))
+        if not h["matn"]:
+            fail(f"h. {i} has no text")
+        for k, p in enumerate(h["matn"], 1):
+            if p["role"] not in ROLES:
+                fail(f"h. {i}: piece {k} has the role «{p['role']}»")
+            db.execute("INSERT INTO matn_pieces VALUES (?, ?, ?, ?)", (i, k, ROLES[p["role"]], p["text"]))
+        db.executemany("INSERT INTO meanings VALUES (?, ?, ?, ?)",
+                       [(i, k, m["term"], m["meaning"]) for k, m in enumerate(e["meanings"], 1)])
+        db.executemany("INSERT INTO benefits VALUES (?, ?, ?)", [(i, k, b) for k, b in enumerate(e["benefits"], 1)])
+    return from_v1
+
+
+def add_narrators(db: sqlite3.Connection, hadith: dict[int, dict]) -> None:
+    """Each hadith's links to the biographies, in the order its text names them (the n-th occurrence of the
+    linked words), and the biographies they link to, as the app shows them (corrected)."""
+    entries = {e["id"]: e for e in read("narrators.json")["narrators"]}
+    linked = set()
+    for i, items in read("narrator_links.json").items():
+        i, text, found = int(i), hadith[int(i)]["text"], []
+        for k, x in enumerate(items):
             if x["narrator"] is None:
                 continue
             at = -1
             for _ in range(x["n"]):
                 at = text.find(x["text"], at + 1)
             if at < 0:
-                raise SystemExit(f"h. {i}: «{x['text']}» ({x['n']}) isn't in the hadith's text (run narrator_links.py propose)")
-            db.execute("INSERT INTO narrator_links VALUES (?, ?, ?, ?)", (int(i), at, len(x["text"]), x["narrator"]))
+                fail(f"h. {i}: «{x['text']}» ({x['n']}) isn't in the hadith's text (run narrator_links.py propose)")
+            if x["narrator"] not in entries or entries[x["narrator"]].get("see"):
+                fail(f"h. {i}: links to {x['narrator']}, which isn't a biography")
+            found.append((at, k, x["narrator"]))
+        ids = [n for _, _, n in sorted(found)]
+        if len(set(ids)) != len(ids):
+            fail(f"h. {i} links to the same narrator twice")
+        db.executemany("INSERT INTO narrator_links VALUES (?, ?, ?)", [(i, k, n) for k, n in enumerate(ids, 1)])
+        linked.update(ids)
+    for n in sorted(linked):
+        c = narrator_entries.corrected(entries[n])
+        db.execute("INSERT INTO narrators VALUES (?, ?, ?)", (n, c["name"], c["biography"]))
+
+
+def add_introductions(db: sqlite3.Connection) -> None:
+    """The chapter introductions' pieces, and the surahs their verses quote, by Tanzil's names."""
+    meta = ET.fromstring(introductions._get(introductions.QURAN / "quran-data.xml", introductions.META))
+    surahs = {int(s.get("index")): (s.get("name"), int(s.get("ayas"))) for s in meta.iter("sura")}
+    chapters = {n for (n,) in db.execute("SELECT id FROM chapters")}
+    quoted = set()
+    for c, intro in read("introductions.json").items():
+        c = int(c)
+        if c not in chapters:
+            fail(f"content/introductions.json has chapter {c}, which isn't a chapter")
+        for k, p in enumerate(intro["pieces"], 1):
+            if "lead" in p:
+                db.execute("INSERT INTO intro_pieces VALUES (?, ?, ?, NULL, NULL, NULL)", (c, k, p["lead"]))
+                continue
+            v = p["verse"]
+            s, first, last = v["surah"], v["from"][0], v["to"][0]
+            if s not in surahs or not 1 <= first <= last <= surahs[s][1]:
+                fail(f"chapter {c}, piece {k}: surah {s}, ayahs {first}–{last} aren't in the Qur'an")
+            db.execute("INSERT INTO intro_pieces VALUES (?, ?, ?, ?, ?, ?)", (c, k, p["text"], s, first, last))
+            quoted.add(s)
+    db.executemany("INSERT INTO surahs VALUES (?, ?)", [(s, surahs[s][0]) for s in sorted(quoted)])
+
+
+def add_v1_ids(db: sqlite3.Connection, hadith: dict[int, dict]) -> None:
+    """v1's hadith ids as ranges with the shift to add: a v1 id opens the first hadith of its entry (v1 merged two
+    hadith in two entries), and an id with no hadith opens the one before it (v1 454, a cross-reference the book
+    doesn't number, opens 456, v1 453's)."""
+    first = {}
+    for i, h in hadith.items():
+        if h["old_id"] is not None:
+            first[h["old_id"]] = min(first.get(h["old_id"], i), i)
+    opens, ranges = {}, []
+    for v in range(1, V1_LAST + 1):
+        opens[v] = first.get(v, opens.get(v - 1))
+        if opens[v] is None:
+            fail(f"v1 {v} opens no hadith")
+        if not ranges or ranges[-1][1] != opens[v] - v:
+            ranges.append((v, opens[v] - v))
+    if max(first) != V1_LAST:
+        fail(f"v1's last hadith id is {max(first)}, not {V1_LAST}")
+    db.executemany("INSERT INTO v1_ids VALUES (?, ?)", ranges)
+    query = "SELECT ? + shift FROM v1_ids WHERE v1_from <= ? ORDER BY v1_from DESC LIMIT 1"
+    wrong = [v for v in opens if db.execute(query, (v, v)).fetchone()[0] != opens[v]]
+    if wrong:
+        fail(f"the ranges map v1 {wrong[:5]} to the wrong hadith")
+
+
+def check_pages(db: sqlite3.Connection, hadith: dict[int, dict]) -> int:
+    """The reading order: every chapter has a page, the hadith come in the book's order, and a chapter's introduction
+    just before its first hadith. Returns how many pages there are."""
+    pages = db.execute("SELECT chapter_id, hadith_id FROM pages ORDER BY chapter_id, hadith_id").fetchall()
+    ids = [h for _, h in pages if h is not None]
+    if ids != list(hadith):
+        fail("the reading order doesn't list the hadith in the book's order")
+    chapters = {n for (n,) in db.execute("SELECT id FROM chapters")}
+    if {c for c, _ in pages} != chapters:
+        fail(f"chapters with no page: {sorted(chapters - {c for c, _ in pages})}")
+    for k, (c, h) in enumerate(pages):
+        if h is None and k + 1 < len(pages) and pages[k + 1][0] == c and pages[k + 1][1] is None:
+            fail(f"chapter {c} has two introduction pages")
+    return len(pages)
 
 
 def main() -> None:
@@ -249,53 +368,28 @@ def main() -> None:
     tmp.unlink(missing_ok=True)
     db = sqlite3.connect(tmp)
     db.executescript(SCHEMA)
-    ids, from_v1, book_id, texts = [], 0, 0, {}
-    commentary = kept()
-    for f in sorted((CONTENT / "hadith").glob("*.json")):
-        book = json.loads(f.read_text(encoding="utf-8"))
-        # The files follow v1's books. A book with no title goes on in the book before (none now: book 20,
-        # which the print gives no كتاب heading, has the editions' «كتاب الاستغفار», content/titles.json).
-        if book["title"] is not None or book_id == 0:
-            book_id += 1
-            db.execute("INSERT INTO books VALUES (?, ?)", (book_id, book["title"]))
-        for c in book["chapters"]:
-            db.execute("INSERT INTO chapters VALUES (?, ?, ?)", (c["number"], book_id, c["title"]))
-            for h in c["hadith"]:
-                matn = "".join(p["text"] for p in h["matn"])
-                title = title_text(h["title"], matn)
-                from_v1 += title is None
-                db.execute("INSERT INTO hadith VALUES (?, ?, ?, ?, ?, ?)",
-                           (h["id"], book_id, c["number"], title or h["title"], h["page"], simplify(matn)))
-                db.executemany("INSERT INTO matn_pieces VALUES (?, ?, ?, ?)",
-                               [(h["id"], k, p["role"], p["text"]) for k, p in enumerate(h["matn"], 1)])
-                if any(ord(ch) > 0xFFFF for ch in matn):
-                    raise SystemExit(f"h. {h['id']}: a character outside the BMP, so offsets in it differ in UTF-16")
-                if h["id"] in commentary:
-                    add_commentary(db, h["id"], matn, commentary[h["id"]])
-                ids.append(h["id"])
-                texts[h["id"]] = matn
-    if ids != list(range(1, len(ids) + 1)):
-        raise SystemExit("the hadith aren't numbered 1, 2, 3, … in the book's order")
-    add_narrators(db, texts)
-    db.execute("INSERT INTO hadith_search (hadith_search) VALUES ('rebuild')")
-    checked = sum(len(json.loads(f.read_text(encoding="utf-8"))) for f in (CONTENT / "matn").glob("[0-9][0-9].json"))
-    info = {"schema": SCHEMA_VERSION, "content": content_version(), "hadith": len(ids), "matn_checked": checked}
-    db.executemany("INSERT INTO info VALUES (?, ?)", [(k, str(v)) for k, v in info.items()])
+    hadith = add_books(db)
+    from_v1 = add_hadith(db, hadith)
+    add_narrators(db, hadith)
+    add_introductions(db)
+    add_v1_ids(db, hadith)
+    pages = check_pages(db, hadith)
     broken = db.execute("PRAGMA foreign_key_check").fetchall()
     if broken:
-        raise SystemExit(f"rows that refer to nothing: {broken[:5]}")
+        fail(f"rows that refer to nothing: {broken[:5]}")
     db.commit()
     db.execute("VACUUM")
     db.close()
     tmp.replace(OUT)
-    counts = {t: sqlite3.connect(OUT).execute(f"SELECT count(*) FROM {t}").fetchone()[0]
-              for t in ("books", "chapters", "hadith", "matn_pieces", "meanings", "term_links", "benefits",
-                        "shared_benefits", "cross_refs", "cross_ref_targets", "corrections", "narrators",
-                        "narrator_corrections", "narrator_links")}
-    print(f"{OUT.relative_to(REPO)}: {OUT.stat().st_size / 1e6:.1f} MB, content {info['content']},"
-          f" matn checked in {checked} of {len(ids)} hadith")
+    with sqlite3.connect(OUT) as out:
+        counts = {t: out.execute(f"SELECT count(*) FROM {t}").fetchone()[0]
+                  for t in ("books", "chapters", "hadith", "matn_pieces", "meanings", "benefits", "narrators",
+                            "narrator_links", "intro_pieces", "surahs", "v1_ids")}
+    out.close()
+    print(f"{OUT.relative_to(REPO)}: {OUT.stat().st_size / 1e6:.1f} MB, content {content_version()}, {pages} pages")
     print(", ".join(f"{t} {n}" for t, n in counts.items()))
     print(f"short titles that aren't a phrase of their hadith, so still v1's: {from_v1}")
+    print("now run the tests: .venv/bin/python -m pytest tests")
 
 
 if __name__ == "__main__":

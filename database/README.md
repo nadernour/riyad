@@ -1,10 +1,10 @@
 # The app's database
 
-`riyad.db` holds everything the app shows. `book_data/tools/build_db.py` builds it from `book_data/content/` (run from `book_data/`: `.venv/bin/python tools/build_db.py`); it is never edited by hand. It is committed, and each commit adds its whole size to the repository, so rebuild it when the app needs the latest content.
+`riyad.db` holds everything the app shows. `book_data/tools/build_db.py` builds it from `book_data/content/` (run from `book_data/`: `.venv/bin/python tools/build_db.py`); it is never edited by hand. `book_data/tests/test_db.py` tests the finished file (from `book_data/`: `.venv/bin/python -m pytest tests`); run it after each build and before each commit of the file. It is committed, and each commit adds its whole size to the repository, so rebuild it when the app needs the latest content.
 
 ## Schema 6
 
-Decided with the owner table by table against v1's database (2026-12-16). Not built yet: today's file is schema 5.
+Decided with the owner table by table against v1's database (2026-12-16), and built (2026-12-17): 5.1 MB.
 
 ```sql
 CREATE TABLE books (
@@ -28,6 +28,7 @@ CREATE TABLE hadith (                          -- v1's hadiths
     cross_ref   TEXT                           -- "explained at hadith N", shown as plain text (94 hadith)
 );
 CREATE INDEX hadith_chapter ON hadith (chapter_id);
+CREATE INDEX hadith_benefits_of ON hadith (benefits_of) WHERE benefits_of IS NOT NULL;  -- the 106 that share: is a list shared?
 
 CREATE TABLE matn_pieces (                     -- the hadith text, in pieces; v1 used tags in one text
     hadith_id INTEGER NOT NULL REFERENCES hadith (id),
@@ -86,7 +87,7 @@ CREATE TABLE v1_ids (                          -- v1 hadith id -> book number, a
     shift   INTEGER NOT NULL                   -- book number = v1 id + shift
 );
 
-CREATE VIEW reading_order AS                   -- each chapter's introduction, then its hadith
+CREATE VIEW pages AS                           -- the reading order: each chapter's introduction, then its hadith
     SELECT id AS chapter_id, NULL AS hadith_id FROM chapters c
         WHERE EXISTS (SELECT 1 FROM intro_pieces i WHERE i.chapter_id = c.id)
     UNION ALL
@@ -95,12 +96,14 @@ CREATE VIEW reading_order AS                   -- each chapter's introduction, t
 
 No `PRAGMA user_version`: the version that tells the app to copy the database again is a number in the app's code, raised by hand, as in v1.
 
-**What the build checks:** every hadith, chapter and verse it writes is in the content; every verse's surah is in `surahs`; every v1 id from 1 to 1,893 maps to a hadith (a merged v1 entry opens its first hadith; v1 454 opens 456); `speech` in the content's roles becomes `narration`.
+**What the build does and checks:** every hadith, chapter and verse it writes is in the content; a chapter with no hadith goes in the book of the chapter before it, as the print sets them (book 5's heading opens p. 644, after chapter 126), with its title from `content/titles.json`; every verse's surah and ayahs are in the Qur'an (Tanzil's metadata, which also gives the surahs' names); every v1 id from 1 to 1,893 maps to a hadith (a merged v1 entry opens its first hadith; v1 454 opens 456); `speech` in the content's roles becomes `narration`; a hadith links to a narrator once; `pages` lists every chapter, and the hadith in the book's order.
+
+**What the tests check** (`book_data/tests/test_db.py`), on the file itself: its schema is the SQL above; SQLite finds it sound, with no reference to a missing row; Android 7's SQLite can open it; the figures above; every chapter title is the one `content/titles.json` settles; every query below but the reading order, the book list and search finds its rows through an index (`EXPLAIN QUERY PLAN`); every row against `content/` (the text and its roles, the commentary as corrected, the narrators in order, the introductions); the reading order; every v1 id; search, with `simplify.json`'s cases.
 
 ## How the app uses it
 
-- **Reading order:** at launch, `SELECT chapter_id, hadith_id FROM reading_order ORDER BY chapter_id, hadith_id` (the introduction, with no hadith, sorts first); next and previous are neighbours in that list.
-- **A hadith's page:** its row, its chapter and book; `matn_pieces` in `seq` order (`prophet` set apart, `gloss` as Nawawi's note); `meanings`; `benefits` (its own, then those of `benefits_of`, under a note naming the hadith that share them); `cross_ref`; the narrators of `narrator_links`, at the end.
+- **Reading order:** at launch, `SELECT chapter_id, hadith_id FROM pages ORDER BY chapter_id, hadith_id` (the introduction, with no hadith, sorts first); next and previous are neighbours in that list. Bookmarks never store a position in it: a rebuild can shift it.
+- **A hadith's page:** its row, its chapter and book; `matn_pieces` in `seq` order (`prophet` set apart, `gloss` as Nawawi's note); `meanings`; `benefits` (its own, then those of `benefits_of`, under a note that they are shared with other hadith: the owner, 2026-12-17); the same note on the page of a hadith whose own list others share, found by `SELECT EXISTS (SELECT 1 FROM hadith WHERE benefits_of = ?)`; `cross_ref`; the narrators of `narrator_links`, at the end.
 - **An introduction's page:** `intro_pieces` in `seq` order, each verse followed by its surah's name and ayahs.
 - **Bookmarks and the last page read** are kept in the app's own settings, never here: a hadith's number, or `c` and a chapter number for an introduction.
 - **v1's bookmarks**, on the first launch after the update: `SELECT shift FROM v1_ids WHERE v1_from <= ? ORDER BY v1_from DESC LIMIT 1`.
