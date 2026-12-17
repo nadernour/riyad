@@ -5,7 +5,7 @@ A free, offline Android app for reading Imam al-Nawawi's *Riyad al-Salihin* (Ø±Ù
 ## Plan
 
 - [x] **The content** ([book_data/](book_data/README.md)): the hadith text, commentary, narrator biographies and chapter introductions, all checked against the printed book and reviewed by the owner (2026-11-29).
-- [ ] **The database, schema 6** ([database/README.md](database/README.md)): reviewed table by table with the owner (2026-12-16); next, `build_db.py` builds it.
+- [x] **The database, schema 6** ([database/README.md](database/README.md)): reviewed table by table with the owner (2026-12-16), built and tested (`book_data/tests/test_db.py`, 2026-12-17).
 - [ ] **The app**: upgrade v1's project in `android/` (moved from `v1/` on 2026-12-16), code and design, into v2. When it switches to `riyad.db`, v1's database (`app/src/main/assets/databases/riyad_salheen.db`, a source of `book_data/tools/sources.py`) moves into `book_data/`.
 - [ ] **The release**: internal testers, then a staged rollout.
 

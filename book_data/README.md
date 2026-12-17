@@ -2,7 +2,7 @@
 
 The content of v2: the text of *Riyad al-Salihin* and *Nuzhat al-Muttaqin*'s word meanings and benefits, checked against the printed book, with the tools that check it and the record of each step. The plan for the whole project is in the [root README](../README.md).
 
-This folder is the owner's: the content is checked on the owner's Debian machine, and the tools aren't meant to run elsewhere (the owner's decision, 2026-10-25). The app doesn't read anything here: it reads `../database/riyad.db`, which `tools/build_db.py` builds from `content/` (see [its README](../database/README.md)). Everything below runs from this folder.
+This folder is the owner's. The content was checked on the owner's Debian machine, and the tools that check it (Tesseract from Debian packages, the long run) are kept working there only: the owner's decision, 2026-10-25, when the macOS setup was dropped. `tools/build_db.py` and `tests/test_db.py` need only Python 3.10 or newer, and run anywhere (built and tested on Windows, 2026-12-17). The app doesn't read anything here: it reads `../database/riyad.db`, which `tools/build_db.py` builds from `content/` (see [its README](../database/README.md)). Everything below runs from this folder.
 
 ## Content
 
@@ -49,7 +49,7 @@ All done. Each step's rules, results and the owner's reviews are in its doc:
 
 ### Format
 
-The source of truth is JSON in `content/hadith/`, one file per book (كتاب), so every change can be reviewed in git. Each file holds the book's `title` and its `chapters`. Each chapter has the book's chapter `number`, its `title`, v1's `old_id`, and its `hadith`. `tools/build_db.py` turns it into the SQLite database the app reads, with full-text search ([../database/README.md](../database/README.md)).
+The source of truth is JSON in `content/hadith/`, one file per book (كتاب), so every change can be reviewed in git. Each file holds the book's `title` and its `chapters`. Each chapter has the book's chapter `number`, its `title`, v1's `old_id`, and its `hadith`. `tools/build_db.py` turns it into the SQLite database the app reads ([../database/README.md](../database/README.md)).
 
 Each hadith has these fields:
 
@@ -61,7 +61,7 @@ Each hadith has these fields:
 | `page` | The PDF page where it starts. The PDF holds both volumes, and its pages match the printed page numbers |
 | `title` | The short title shown above it, from v1 (paired again in step 3; the book has none). The app shows it as a phrase of the hadith: `tools/build_db.py` takes its words from the hadith's text. Titles written in step 3 say so in `notes`, and the ones that aren't a phrase of their hadith are replaced after step 4 ([docs/matn.md](docs/matn.md)) |
 | `matn` | The hadith text as a list of pieces, each with a role: `narration`, `prophet` (the Prophet's words), `speech` (other people's words) or `gloss` (a word Nawawi explains) |
-| `meanings` | Empty: the word meanings are in `content/commentary/` ([docs/transcription.md](docs/transcription.md), "The entry"), and `tools/build_db.py` links each term to its words in the hadith for the tap feature |
+| `meanings` | Empty: the word meanings are in `content/commentary/` ([docs/transcription.md](docs/transcription.md), "The entry"). `tools/commentary.py` links each term to its words in the hadith, for the tap-a-word feature on the wishlist |
 | `narrators` | Not used: the links from each hadith's isnad to the biographies are in `content/narrator_links.json` ([docs/narrators.md](docs/narrators.md), "Linking") |
 | `benefits` | Empty: the benefits are in `content/commentary/` |
 | `shared_with` | Empty: where one list of benefits is printed for several hadith (e.g. «أفاد الحديثان»), `content/commentary/` has the hadith it covers |
@@ -94,6 +94,7 @@ docs/transcription.md  step 5: the rules for transcribing the commentary, and ho
 docs/narrators.md      step 6: the rules for transcribing the narrator biographies, how a round works, the linking, and the results
 docs/introductions.md  step 7: the chapter introductions: what is taken, where the verses' text comes from, the format and the pilot
 tools/                 the Python scripts (setup below)
+tests/test_db.py       tests of the app's database, ../database/riyad.db
 .venv/                 their Python environment (not in git)
 .cache/                downloads and files the tools make again (not in git); nothing that can't be remade
 .cache/book/nuzhat.pdf    the book's scans
@@ -111,6 +112,8 @@ Both files come from the [waqfeya-library dataset](https://huggingface.co/datase
 ## Setting up
 
 On Debian (or Ubuntu), the system Python will do (3.10 or newer). Tesseract can be installed with apt; if it isn't, `tools/ocr.py` unpacks it into `.cache/ocr/` on first use, without installing anything system-wide. The matn check's long run also needs Claude Code, logged in to the owner's Claude subscription.
+
+On Windows, for the build and the tests only: `python -m venv .venv && .venv/Scripts/pip install -r tools/requirements.txt`, then `.venv/Scripts/python` wherever this README has `.venv/bin/python`.
 
 ```sh
 python3 -m venv .venv && .venv/bin/pip install -r tools/requirements.txt
@@ -164,6 +167,7 @@ The first `compare` takes a while, because Tesseract reads the 1,278 hadith page
 .venv/bin/python tools/introductions.py show 3       # step 7: a chapter's introduction in both editions, the print's OCR, and each quotation matched to the Qur'an
 .venv/bin/python tools/introductions.py check        # every verse in content/introductions.json is the Qur'an's words over its span
 .venv/bin/python tools/build_db.py                   # build the app's database, ../database/riyad.db
+.venv/bin/python -m pytest tests                     # test it
 ```
 
 ## The rounds' long run
@@ -172,4 +176,4 @@ Steps 4–6 ran their rounds with `tools/long_run.sh`, a fresh Claude Code sessi
 
 ## Building the app's database
 
-`tools/build_db.py` builds `../database/riyad.db` from `content/`, and checks the search simplification against `../database/simplify.json` first. The same content makes the same file. It is committed, so that the app can be built without these tools, and each commit of it adds its whole size to the repository: build it again when the app should get the latest content, not after every change. [../database/README.md](../database/README.md) describes its tables.
+`tools/build_db.py` builds `../database/riyad.db` from `content/`, and checks the search simplification against `../database/simplify.json` first. The same content makes the same file. It is committed, so that the app can be built without these tools, and each commit of it adds its whole size to the repository: build it again when the app should get the latest content, not after every change. `tests/test_db.py` then tests the finished file against its plan and `content/` (`.venv/bin/python -m pytest tests`): run it after each build and before each commit of the file. [../database/README.md](../database/README.md) describes its tables and what the build and the tests check.

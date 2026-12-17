@@ -52,7 +52,7 @@ The four hadith v1 lacks were transcribed from the scan in this step, and step 4
 | 261 | باب بيان ما يجوز من الكذب | Holds hadith 1548; added to the content |
 | 265 | باب جواز لعن أصحاب المعاصي غير المعينين | No numbered hadith |
 
-The chapters with no hadith aren't in the content yet: step 7 adds those that print verses or Nawawi's words as their introductions ([introductions.md](introductions.md)).
+The chapters with no hadith come in with their introductions (step 7, [introductions.md](introductions.md)): `tools/build_db.py` puts each in the book of the chapter before it, as the print sets them, with its title from `content/titles.json`, read on the scan and weighed under rule 8 like the others (2026-12-17, [matn.md](matn.md)); the titles in `content/numbering.json` are step 3's first reading, which missed the lines the headings of 9 and 70 run on over. Only chapter 126 is at a book's edge: it ends p. 643, and book 5's heading («كتاب آداب النوم») opens p. 644, so it is book 4's last chapter (read on the scan, 2026-12-17).
 
 ### Titles
 

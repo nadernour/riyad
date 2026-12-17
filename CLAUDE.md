@@ -7,7 +7,7 @@
 
 ## The content (`book_data/`)
 
-- `book_data/README.md` has the sources, steps, format and tools; each step's rules and results are in `book_data/docs/`. Run the tools from `book_data/` with `.venv/bin/python tools/...`.
+- `book_data/README.md` has the sources, steps, format and tools; each step's rules and results are in `book_data/docs/`. Run the tools from `book_data/` with `.venv/bin/python tools/...` (`.venv/Scripts/python` on Windows, for the build and the tests only).
 - Read words from the scans (`tools/render_pages.py`, `tools/zoom.py`), never from memory. A misprint is never fixed silently: it is stored with the printed words and the reason.
 - Compare Arabic through `arabic.normalize_word` and `matn.find`: texts store a letter's marks in different orders, so plain string comparison misses matches.
 - Decisions go in git, under `content/` or in `docs/`; `.cache/` holds only what the tools can remake.
