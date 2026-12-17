@@ -1,8 +1,8 @@
 .DS_Store
 .idea/
-GEMINI.md
+*.iml
 
-# the passwords of the signing key v1/riyad_keystore.jks: never in git
+# the passwords of the signing key android/riyad_keystore.jks: never in git
 local.properties
 
 # the content pipeline's downloads, scans, page images, OCR and Python environment (book_data/README.md)
@@ -13,3 +13,11 @@ __pycache__/
 # a review round's decisions until tools/matn.py apply takes them (book_data/docs/matn.md)
 book_data/content/matn/inbox.json
 book_data/content/matn/review-inbox.json
+
+# the Android build's caches and outputs
+android/.gradle/
+android/build/
+android/app/build/
+android/captures/
+.externalNativeBuild/
+.cxx/
