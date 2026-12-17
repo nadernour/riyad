@@ -1,12 +1,12 @@
-# Numbering the hadith as printed
+# Step 3: numbering the hadith as printed
 
-Content step 3 (see the README): every hadith gets the book's number and page, and every chapter the book's chapter number. The result is in `content/hadith/`, built by `tools/convert_v1.py`. The places where v1 doesn't map one to one onto the book are in `content/numbering.json`.
+Every hadith gets the book's number and page, and every chapter the book's chapter number. The result is in `content/hadith/`, built by `tools/convert_v1.py`; the places where v1 doesn't map one to one onto the book are in `content/numbering.json`, and the app's database turns them into `v1_ids`, so v1's bookmarks open the right hadith.
 
 ## Result
 
 - **Hadith:** the book numbers 1,898 hadith; v1 has 1,893 entries. Every one of the book's numbers is used exactly once.
 - **Pages:** each hadith's page is the PDF page where its matn starts, and pages rise with the numbers.
-- **Chapters:** the book numbers 372 chapters (373 is the narrator biographies). v1 has 366; the six it lacks are listed below. Only one of them holds a hadith, so the content has 367 chapters.
+- **Chapters:** the book numbers 372 chapters (373 is the narrator biographies). v1 has 366; the six it lacks are listed below. Only one of them holds a hadith, so `content/hadith/` has 367 chapters; the other five come in with their introductions.
 - **Titles:** every hadith has a short title. 48 of v1's titles were moved to the hadith they belong to, and 8 were written in this step (listed below).
 
 ## How it was checked
@@ -43,14 +43,14 @@ The four hadith v1 lacks were transcribed from the scan in this step, and step 4
 
 ### Chapters v1 lacks
 
-| Chapter | Title | Why |
-|---|---|---|
-| 9 | باب التفكر في عظيم مخلوقات الله تعالى | Verses only, no numbered hadith |
-| 70 | باب فضل الاختلاط بالناس | No numbered hadith |
-| 126 | باب استحباب الابتداء باليمين في اللباس | No numbered hadith |
-| 202 | باب سنة العشاء بعدها وقبلها | A cross-reference only |
-| 261 | باب بيان ما يجوز من الكذب | Holds hadith 1548; added to the content |
-| 265 | باب جواز لعن أصحاب المعاصي غير المعينين | No numbered hadith |
+| Chapter | Why |
+|---|---|
+| 9 | Verses only, no numbered hadith |
+| 70 | Nawawi's words and a verse, no numbered hadith |
+| 126 | One sentence of Nawawi's, no numbered hadith |
+| 202 | A cross-reference only |
+| 261 | Holds hadith 1548; added to the content |
+| 265 | Verses and Nawawi's words, no numbered hadith |
 
 The chapters with no hadith come in with their introductions (step 7, [introductions.md](introductions.md)): `tools/build_db.py` puts each in the book of the chapter before it, as the print sets them, with its title from `content/titles.json`, read on the scan and weighed under rule 8 like the others (2026-12-17, [matn.md](matn.md)); the titles in `content/numbering.json` are step 3's first reading, which missed the lines the headings of 9 and 70 run on over. Only chapter 126 is at a book's edge: it ends p. 643, and book 5's heading («كتاب آداب النوم») opens p. 644, so it is book 4's last chapter (read on the scan, 2026-12-17).
 
@@ -64,7 +64,7 @@ The short titles aren't in the book; v1 has them, and the app shows them above e
   - the second half of each merged entry;
   - two whose title was lost to the slip.
 
-  Step 3 wrote these titles from the hadith's own words, for the owner to review:
+  Step 3 wrote these titles from the hadith's own words, and the owner agreed (2026-11-17):
 
 | Book | Title |
 |---|---|
@@ -76,9 +76,3 @@ The short titles aren't in the book; v1 has them, and the app shows them above e
 | 1548 | ليس الكذاب الذي يصلح بين الناس |
 | 1575 | إياكم والظن فإن الظن أكذب الحديث |
 | 1603 | لعن من اتخذ شيئاً فيه الروح غرضاً |
-
-## For step 4
-
-- **Poorly matched entries.** 29 v1 entries matched the OCR text poorly (under half their words found): 97, 244, 245, 357, 454, 478, 506, 530, 726, 744, 745, 773, 803, 807, 808, 829, 860, 1149, 1178, 1181, 1272, 1273, 1326, 1327, 1336, 1341, 1347, 1364 and 1579 (`.venv/bin/python tools/numbering.py` lists them). Their numbers are confirmed by the markers around them, but their matn may differ from the print more than usual.
-- **The four added hadith** need their tashkeel checked at high zoom.
-- **Chapter titles** are v1's for now. They are checked against the headings in step 4.
