@@ -87,7 +87,7 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
         val maxId = (currentId + 3).coerceIn(1, hadithCount)
 
         // Remove unneeded items first for efficiency
-        cachedHadiths.entries.removeIf { kotlin.math.abs(it.key - currentId) > 3 }
+        cachedHadiths.keys.removeAll { kotlin.math.abs(it - currentId) > 3 }
 
         (minId..maxId).forEach { idx ->
             loadHadithDetails(idx)

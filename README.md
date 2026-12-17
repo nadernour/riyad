@@ -6,7 +6,7 @@ A free, offline Android app for reading Imam al-Nawawi's *Riyad al-Salihin* (Ø±Ù
 
 - [x] **The content** ([book_data/](book_data/README.md)): the hadith text, commentary, narrator biographies and chapter introductions, all checked against the printed book and reviewed by the owner (2026-11-29).
 - [x] **The database, schema 6** ([database/README.md](database/README.md)): reviewed table by table with the owner (2026-12-16), built and tested (`book_data/tests/test_db.py`, 2026-12-17).
-- [ ] **The app**: upgrade v1's project in `android/` (moved from `v1/` on 2026-12-16), code and design, into v2. When it switches to `riyad.db`, v1's database (`app/src/main/assets/databases/riyad_salheen.db`, a source of `book_data/tools/sources.py`) moves into `book_data/`.
+- [ ] **The app**: upgrade v1's project in `android/` (moved from `v1/` on 2026-12-16), code and design, into v2. When it switches to `riyad.db`, v1's database (`app/src/main/assets/databases/riyad_salheen.db`, a source of `book_data/tools/sources.py`) moves into `book_data/`. v1's screens before any change, on the three test emulators in light and dark: [v1 baseline](https://claude.ai/artifact/RpPpDMZWZrTtVx4PDC4izu) (2026-12-17); `android/tools/screenshots.py` takes the same screenshots of any build, to compare.
 - [ ] **The release**: internal testers, then a staged rollout.
 
 ## The app
@@ -17,7 +17,7 @@ A free, offline Android app for reading Imam al-Nawawi's *Riyad al-Salihin* (Ø±Ù
 - **Small download, many devices:** any part of the stack can change if that makes the download smaller or lets the app run on more devices.
 - **Arabic only, right to left:** Amiri for the text, Cairo for the interface, with line height enough for the tashkeel.
 
-**Features.** Everything v1 does: one hadith per page with swiping, full-screen reading, book and chapter titles above each hadith, bookmarks, search by word (ignoring tashkeel) or number, browsing by book and chapter, font size, dark mode, reopening at the last page read, sharing, an About screen. Fixes: a System/Light/Dark theme setting; the Prophet's words set apart; the hadith number in shared text. New: the narrator's biography, in a section at the end of the page; a page for each chapter's introduction (Nawawi's lead-ins and the verses he quotes, with surah and verse), before its first hadith.
+**Features.** Everything v1 does: one hadith per page with swiping, full-screen reading, book and chapter titles above each hadith, bookmarks, search by word (ignoring tashkeel) or number, browsing by book and chapter, font size, dark mode, reopening at the last page read, sharing, an About screen. Fixes: a System/Light/Dark theme setting; the Prophet's words set apart; the hadith number in shared text; Back with the menu open closes the menu, not the app; on tablets, lines short enough to read; on Android 6.0, no text under the navigation bar (all three found on 2026-12-17). New: the narrator's biography, in a section at the end of the page; a page for each chapter's introduction (Nawawi's lead-ins and the verses he quotes, with surah and verse), before its first hadith.
 
 **What it shows** is only the book's text: none of v1's commentary, and none of *Nuzhat*'s footnotes on the verses. Search covers the hadith text only.
 
