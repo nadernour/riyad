@@ -50,7 +50,6 @@ class DatabaseHelper(context: Context)
     private fun copyDatabase(context: Context) {
         Log.d("databaseLogs", "copyDatabase")
         val input = context.assets.open("databases/$DATABASE_NAME")
-        File(databasePath).parentFile?.mkdirs()
         val output = FileOutputStream(databasePath)
         input.copyTo(output)
         input.close()

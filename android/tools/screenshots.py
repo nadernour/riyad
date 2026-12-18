@@ -6,17 +6,18 @@ SERIAL is a device from `adb devices`, such as emulator-5554. The script
 installs APK, clears the app's data, bookmarks the first hadith, then saves
 OUTDIR/{light,dark}-N-NAME.png for 7 screens: hadith, menu, chapters, search
 (for hadith 12), bookmarks, about and font size. Dark uses the app's own theme
-button in its menu, since Android 6.0 has no system dark mode.
+button in its menu, since Android before 10 has no system dark mode.
 
 It finds buttons by their labels in a uiautomator dump, so it follows the
 app's labels: change the constants below when the app's labels change.
 
 The test devices (emulators, in ~/.android/avd):
-    Old_Phone_API_23        Android 6.0, 1080x1920
+    Old_Phone_API_24        Android 7.0, 1080x1920
     Medium_Phone_API_37.0   Android API 37, 1080x2400
     Tablet_API_36           Android 16, 2560x1600
-Start one without a window:
-    emulator -avd Medium_Phone_API_37.0 -port 5554 -no-window -no-audio -no-boot-anim
+`python3 tools/dev.py screenshots DEVICE` builds the app, starts the emulator and
+runs this script. To start one by hand, without a window:
+    android emulator start --headless Medium_Phone_API_37.0
 """
 import os
 import re
