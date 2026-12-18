@@ -1,0 +1,305 @@
+"""Build, run and screenshot the app with one short command each.
+
+    python3 tools/dev.py build [debug|release]
+    python3 tools/dev.py run [old|phone|tablet|pixel] [debug|release]
+    python3 tools/dev.py screenshots [old|phone|tablet|pixel]
+    python3 tools/dev.py test [all|old|phone|tablet|pixel]
+
+Leave out a choice and the command lists them, and in a terminal asks which.
+
+Google's Android CLI (`android`, in the SDK's cmdline-tools/latest/bin) does the
+work; this script only adds the short device names and the project's own steps:
+    build        android build :app@VARIANT
+    run          starts the emulator (with a window) if it is off, then
+                 android run --device=SERIAL :app@VARIANT (builds, installs, opens)
+    screenshots  builds debug, starts the emulator without a window if it is off,
+                 runs tools/screenshots.py into build/screenshots/DEVICE/, then
+                 stops the emulator again if this command started it
+    test         on one device, or on the three emulators at the same time (all):
+                 starts each without a window if it is off, runs the instrumented
+                 tests with one gradlew connectedDebugAndroidTest, keeps the
+                 report in build/test-reports/DEVICE/ (all: one report for the
+                 three, in build/test-reports/all/), stops what it started, then
+                 prints each device's passes, failures and the v2 targets
+                 (tests marked @V2Target) it does not meet yet
+Emulators start and stop through `android emulator start|stop`, which waits until
+the device is ready. The CLI's docs: `android docs search "..."`, or
+https://developer.android.com/tools/agents/android-cli.
+
+The SDK is found through ANDROID_HOME, then sdk.dir in local.properties.
+Python 3.10 or newer, standard library only, so it runs on Windows too.
+"""
+import os
+import re
+import shutil
+import subprocess
+import sys
+import time
+import xml.etree.ElementTree as ET
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+
+ANDROID = Path(__file__).resolve().parent.parent   # the Gradle project, android/
+PACKAGE = "com.nad.riyadalsalheen"
+APK = "app/build/outputs/apk/{0}/app-{0}.apk"   # in android/
+VARIANTS = [("debug", "for testing, signed with the debug key"),
+            ("release", "minified and signed with the Play key, as uploaded")]
+DEVICES = {   # short name: (AVD id, or None for a phone over USB; what it is)
+    "old": ("Old_Phone_API_24", "Android 7.0, 1080x1920: the oldest the app supports"),
+    "phone": ("Medium_Phone_API_37.0", "API 37, 1080x2400"),
+    "tablet": ("Tablet_API_36", "Android 16, 2560x1600, landscape"),
+    "pixel": (None, "the owner's Pixel 8, over USB"),
+}
+
+
+def sdk():
+    """The Android SDK: ANDROID_HOME, else sdk.dir in local.properties (escaped as Java properties are)."""
+    home = os.environ.get("ANDROID_HOME")
+    props = ANDROID / "local.properties"
+    if not home and props.exists():
+        m = re.search(r"^sdk\.dir=(.*)$", props.read_text(), re.M)
+        if m:
+            home = m.group(1).strip().replace("\\:", ":").replace("\\\\", "\\")
+    if not home or not Path(home).is_dir():
+        sys.exit("The Android SDK wasn't found: set ANDROID_HOME, or sdk.dir in android/local.properties.")
+    return Path(home)
+
+
+def tool(*parts):
+    """A tool in the SDK, with the extension Windows gives it."""
+    base = sdk().joinpath(*parts)
+    for ext in ("", ".exe", ".bat", ".cmd"):
+        if Path(str(base) + ext).exists():
+            return str(base) + ext
+    sys.exit(f"{base} wasn't found: install it with the SDK Manager.")
+
+
+def android(*args, **kw):
+    return subprocess.run([tool("cmdline-tools", "latest", "bin", "android"), *args], cwd=ANDROID, **kw)
+
+
+def call(*args):
+    """Run the Android CLI and stop this script if it fails."""
+    if android(*args).returncode:
+        sys.exit(1)
+
+
+def emulators():
+    """AVD id -> its adb serial while running, else None (from `android emulator list --long`)."""
+    out = android("emulator", "list", "--long", capture_output=True, text=True).stdout
+    found = {}
+    for line in out.splitlines()[1:]:   # columns: AVD ID, AVD Name, API Level, Status, Serial
+        columns = re.split(r"\s{2,}", line.strip())   # names hold single spaces
+        if len(columns) < 4:
+            continue
+        avd, status = columns[0], columns[3]
+        serial = columns[4] if len(columns) > 4 else None
+        found[avd] = serial if status == "Online" else None
+    return found
+
+
+def adb_devices():
+    """(serial, state) for each device adb lists; the state is "device" once it is ready."""
+    out = subprocess.run([tool("platform-tools", "adb"), "devices"], capture_output=True, text=True).stdout
+    return [tuple(line.split("\t")[:2]) for line in out.splitlines()[1:] if "\t" in line]
+
+
+def usb_phone():
+    """The serial of a phone connected over USB, or None."""
+    phones = [serial for serial, state in adb_devices() if state == "device" and not serial.startswith("emulator-")]
+    return phones[0] if phones else None
+
+
+def choose(what, options):
+    """Ask for one of options, [(value, description)]; outside a terminal, list them and stop."""
+    print(f"Choose a {what}:")
+    for i, (value, desc) in enumerate(options, 1):
+        print(f"  {i}. {value:12}{desc}")
+    if not sys.stdin.isatty():
+        sys.exit(2)
+    answer = input("Number or name: ").strip()
+    for i, (value, _) in enumerate(options, 1):
+        if answer in (str(i), value):
+            return value
+    sys.exit(f"Not a choice: {answer}")
+
+
+def pick(args, what, options):
+    """The next argument if given (and valid), else a choice."""
+    if args:
+        value = args.pop(0)
+        if value not in [v for v, _ in options]:
+            sys.exit(f"No {what} called {value}. Choices: {', '.join(v for v, _ in options)}")
+        return value
+    return choose(what, options)
+
+
+def device_options():
+    running = emulators()
+    phone = usb_phone()
+    status = {name: ("connected" if phone else "not connected") if avd is None
+              else ("running" if running.get(avd) else "off") for name, (avd, _) in DEVICES.items()}
+    return [(name, f"{desc} ({status[name]})") for name, (_, desc) in DEVICES.items()]
+
+
+def start(name, window):
+    """The device's serial, starting its emulator if it is off; and whether this call started it."""
+    avd = DEVICES[name][0]
+    if avd is None:
+        serial = usb_phone()
+        if not serial:
+            sys.exit("No phone is connected over USB (adb devices lists none).")
+        return serial, False
+    serial = emulators().get(avd)
+    if serial:
+        return serial, False
+    call("emulator", "start", *([] if window else ["--headless"]), avd)
+    serial = emulators().get(avd)
+    if not serial:
+        sys.exit(f"{avd} started, but `android emulator list --long` shows no serial for it.")
+    return serial, True
+
+
+def stop(avds):
+    """Stop these emulators (AVD ids), each even if another won't stop; return the ones found.
+
+    One still booting, after Ctrl+C, isn't running yet for `android emulator stop`. But adb
+    lists it as soon as its console is open, and through `adb emu` the console answers
+    `avd name` and `kill` (the emulator console docs)."""
+    adb = tool("platform-tools", "adb")
+    found = set()
+    for serial, state in adb_devices():
+        if not serial.startswith("emulator-"):
+            continue
+        name = subprocess.run([adb, "-s", serial, "emu", "avd", "name"], capture_output=True, text=True).stdout.split()
+        if name and name[0] in avds:
+            found.add(name[0])
+            if state == "device":
+                android("emulator", "stop", serial)
+            else:
+                subprocess.run([adb, "-s", serial, "emu", "kill"], capture_output=True)
+    return found
+
+
+def build(args):
+    variant = pick(args, "variant", VARIANTS)
+    call("build", f":app@{variant}")
+    print(ANDROID / APK.format(variant))
+
+
+def run(args):
+    name = pick(args, "device", device_options())
+    variant = pick(args, "variant", VARIANTS)
+    serial, _ = start(name, window=True)
+    call("run", f"--device={serial}", f":app@{variant}")
+
+
+def screenshots(args):
+    name = pick(args, "device", device_options())
+    call("build", ":app@debug")
+    serial, started = start(name, window=False)
+    out = ANDROID / "build" / "screenshots" / name
+    try:
+        done = subprocess.run([sys.executable, str(ANDROID / "tools" / "screenshots.py"),
+                               serial, str(ANDROID / APK.format("debug")), str(out)]).returncode == 0
+    finally:
+        if started:
+            call("emulator", "stop", serial)
+    if not done:
+        sys.exit(1)
+    print(out)
+
+
+def gradle(*args, env=None):
+    wrapper = ANDROID / ("gradlew.bat" if os.name == "nt" else "gradlew")
+    return subprocess.run([str(wrapper), *args], cwd=ANDROID, env=env).returncode
+
+
+def test_on(name):
+    """Run the instrumented tests on one device, or on the three emulators at once (all), in one
+    Gradle call: ({device: (passed, failed tests, v2 targets not met), or None if they didn't run}, {device: serial})."""
+    names = [n for n, (avd, _) in DEVICES.items() if avd] if name == "all" else [name]
+    already = {avd for avd, serial in emulators().items() if serial}   # left running at the end
+    serials = {}
+    results = ANDROID / "app/build/outputs/androidTest-results/connected"
+    report = ANDROID / "app/build/reports/androidTests/connected"
+    try:
+        with ThreadPoolExecutor() as pool:   # the emulators boot at the same time
+            jobs = {n: pool.submit(start, n, False) for n in names}
+        for n, job in jobs.items():
+            serials[n] = job.result()[0]   # a device that didn't start stops the script here, with its message
+        for d in (results, report):
+            shutil.rmtree(d, ignore_errors=True)
+        adb = tool("platform-tools", "adb")
+        for serial in serials.values():   # a clean start; Android 7.0 won't install over another copy
+            for package in (PACKAGE, PACKAGE + ".test"):
+                subprocess.run([adb, "-s", serial, "uninstall", package], capture_output=True)
+            for key in ("KEYCODE_WAKEUP", "KEYCODE_MENU"):   # screen on and unlocked, or the app can't open
+                subprocess.run([adb, "-s", serial, "shell", "input", "keyevent", key], capture_output=True)
+        # ANDROID_SERIAL limits the run to these devices when others are connected too. AGP takes a
+        # comma-separated list (AGP 1.5.0 release notes) and tests the devices in parallel.
+        gradle("connectedDebugAndroidTest", env={**os.environ, "ANDROID_SERIAL": ",".join(serials.values())})
+    finally:   # also after a failure or Ctrl+C
+        ours = {DEVICES[n][0] for n in names} - {None} - already
+        for _ in range(15):   # cut short while booting, an emulator takes a few seconds to show in adb
+            ours -= stop(ours)
+            if not ours or len(serials) == len(names):
+                break
+            time.sleep(1)
+    device = {serial: n for n, serial in serials.items()}
+    passed, failed, targets = {n: 0 for n in names}, {n: [] for n in names}, {n: [] for n in names}
+    for x in results.rglob("TEST-*.xml"):   # one file per device, whose suites give its serial
+        root = ET.parse(x).getroot()
+        prop = root.find(".//property[@name='device']")
+        n = device.get(prop.get("value")) if prop is not None else None
+        if n is None:   # not one of these devices
+            continue
+        for case in root.iter("testcase"):
+            test = f"{case.get('classname').rsplit('.', 1)[-1]}.{case.get('name')}"
+            if case.find("failure") is not None or case.find("error") is not None:
+                failed[n].append(test)
+            elif case.find("skipped") is not None:   # a @V2Target test that v1 doesn't pass yet
+                targets[n].append(test)
+            else:
+                passed[n] += 1
+    summary = {}   # None for a device whose tests didn't run
+    for n in names:
+        ran = passed[n] or failed[n] or targets[n]
+        summary[n] = (passed[n], failed[n], targets[n]) if ran else None
+    if any(summary.values()):
+        keep = ANDROID / "build" / "test-reports" / name
+        shutil.rmtree(keep, ignore_errors=True)
+        if report.exists():
+            shutil.copytree(report, keep)
+    return summary, serials
+
+
+def test(args):
+    name = pick(args, "device", [("all", "the three emulators, at the same time")] + device_options())
+    summary, serials = test_on(name)
+    print()
+    for n, result in summary.items():
+        if result is None:
+            print(f"{n:8} no tests ran: see the Gradle output above")
+            continue
+        passed, failed, targets = result
+        seen_as = f" (as {serials[n]})" if name == "all" else ""   # the shared report gives serials
+        print(f"{n:8} {passed} passed, {len(failed)} failed, {len(targets)} v2 targets not met yet   "
+              f"report: build/test-reports/{name}/debug/index.html{seen_as}")
+        for f in failed:
+            print(f"         FAILED {f}")
+        for t in targets:
+            print(f"         v2 target {t}")
+    if any(r is None or r[1] for r in summary.values()):
+        sys.exit(1)
+
+
+COMMANDS = {"build": (build, "build the app"),
+            "run": (run, "build, install and open the app on a device"),
+            "screenshots": (screenshots, "the 7 main screens, light and dark, on a device"),
+            "test": (test, "the instrumented tests, on one device or all three emulators")}
+
+if __name__ == "__main__":
+    argv = sys.argv[1:]
+    command = pick(argv, "command", [(c, d) for c, (_, d) in COMMANDS.items()])
+    COMMANDS[command][0](argv)

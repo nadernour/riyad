@@ -1,0 +1,138 @@
+package com.nad.riyadalsalheen
+
+import androidx.compose.ui.test.assertIsDisplayed
+import androidx.compose.ui.test.onAllNodesWithText
+import androidx.compose.ui.test.onNodeWithContentDescription
+import androidx.compose.ui.test.onNodeWithText
+import androidx.compose.ui.test.performClick
+import androidx.datastore.preferences.core.booleanPreferencesKey
+import androidx.datastore.preferences.core.floatPreferencesKey
+import androidx.datastore.preferences.core.intPreferencesKey
+import androidx.datastore.preferences.core.stringPreferencesKey
+import androidx.test.ext.junit.runners.AndroidJUnit4
+import org.junit.Assert.assertTrue
+import org.junit.Test
+import org.junit.runner.RunWith
+import java.io.File
+
+/**
+ * v1's saved settings, in the exact form v1 stores them: what v2 must read to carry a user's
+ * settings over. The keys and the file are spelled out here, not taken from the app's code, so
+ * renaming one in the app fails this test.
+ *
+ * v1 keeps them in the Preferences DataStore "settings" (files/datastore/settings.preferences_pb):
+ *   SYSTEM_THEME      Boolean  true: follow the system; false: the opposite of it. Missing: true.
+ *   font_size         Float    14 to 30. Missing: 24.
+ *   bookmarks         String   v1 hadith ids, newest first, comma-separated: "12,7,300". Missing: none.
+ *   reading_progress  Int      the v1 hadith id read last. Missing: 1.
+ *
+ * v1's hadith ids are v2's numbers up to 152, and differ from 153 on (153 is v2's 154; 300 is
+ * 303; 1893 is 1898), so the tests use ids on both sides of that line.
+ *
+ * Each test writes the settings, starts the app and reads them back off the screen.
+ */
+@RunWith(AndroidJUnit4::class)
+class V1SettingsFormatTest : AppTest() {
+
+    private val systemTheme = booleanPreferencesKey("SYSTEM_THEME")
+    private val fontSize = floatPreferencesKey("font_size")
+    private val bookmarks = stringPreferencesKey("bookmarks")
+    private val readingProgress = intPreferencesKey("reading_progress")
+
+    // Each check reads the open menu.
+
+    /** The font size the dialog shows (this closes the menu). */
+    private fun assertFontSize(size: Int) {
+        rule.onNodeWithContentDescription("حجم الخط").performClick()
+        rule.onNodeWithText("الحجم: $size").assertIsDisplayed()
+    }
+
+    /** The menu lists these bookmarks, in this order (it shows the three newest). */
+    private fun assertMenuBookmarks(vararg ids: Int) {
+        val tops = ids.map { rule.onNodeWithText("$it").fetchSemanticsNode().boundsInRoot.top }
+        assertTrue("bookmarks ${ids.toList()} at $tops", tops.zipWithNext().all { (a, b) -> a < b })
+    }
+
+    private fun assertNotListed(text: String) =
+        assertTrue("$text is not listed", rule.onAllNodesWithText(text).fetchSemanticsNodes().isEmpty())
+
+    /** The theme button offers the other theme, so it tells which one is shown. */
+    private fun assertDark(dark: Boolean) =
+        rule.onNodeWithContentDescription(if (dark) "Switch to Light Mode" else "Switch to Dark Mode")
+            .assertIsDisplayed()
+
+    @Test
+    fun theSettingsAreInFilesDatastoreSettings() {
+        seed { it[fontSize] = 18f }
+        val file = File(context.filesDir, "datastore/settings.preferences_pb")
+        assertTrue("$file exists", file.exists())
+        assertTrue("$file holds font_size", String(file.readBytes(), Charsets.ISO_8859_1).contains("font_size"))
+    }
+
+    @Test
+    fun readsTheLastHadithRead() {
+        seed { it[readingProgress] = 153 }
+        reopenAt(153).close()
+    }
+
+    @Test
+    fun readsTheFontSize() {
+        seed { it[fontSize] = 18f }
+        launchAt(1).use { openMenu(); assertFontSize(18) }
+    }
+
+    @Test
+    fun readsTheBookmarksNewestFirst() {
+        seed { it[bookmarks] = "1893,152,153" }
+        launchAt(1).use { openMenu(); assertMenuBookmarks(1893, 152, 153) }
+    }
+
+    @Test
+    fun skipsBookmarksThatAreNotHadiths() {
+        seed { it[bookmarks] = "300,abc,99999,152" }
+        launchAt(1).use {
+            openMenu()
+            assertMenuBookmarks(300, 152)
+            assertNotListed("99999")
+            assertNotListed("abc")
+        }
+    }
+
+    @Test
+    fun followsTheSystemThemeWhenSystemThemeIsTrue() {
+        seed { it[systemTheme] = true }
+        launchAt(1).use { openMenu(); assertDark(systemIsDark) }
+    }
+
+    @Test
+    fun showsTheOppositeOfTheSystemThemeWhenSystemThemeIsFalse() {
+        seed { it[systemTheme] = false }
+        launchAt(1).use { openMenu(); assertDark(!systemIsDark) }
+    }
+
+    @Test
+    fun withNothingSaved_startsAtHadith1InSize24FollowingTheSystem() {
+        seed()
+        reopenAt(1).use {
+            openMenu()
+            assertDark(systemIsDark)
+            assertFontSize(24)
+        }
+    }
+
+    @Test
+    fun readsAllFourTogether() {
+        seed {
+            it[readingProgress] = 300
+            it[fontSize] = 28f
+            it[bookmarks] = "300,152"
+            it[systemTheme] = false
+        }
+        reopenAt(300).use {
+            openMenu()
+            assertDark(!systemIsDark)
+            assertMenuBookmarks(300, 152)
+            assertFontSize(28)
+        }
+    }
+}

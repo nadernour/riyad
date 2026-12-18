@@ -1,0 +1,169 @@
+package com.nad.riyadalsalheen
+
+import android.content.Context
+import android.content.res.Configuration
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.semantics.SemanticsActions
+import androidx.compose.ui.semantics.getOrNull
+import androidx.compose.ui.test.ExperimentalTestApi
+import androidx.compose.ui.test.SemanticsMatcher
+import androidx.compose.ui.test.SemanticsNodeInteractionCollection
+import androidx.compose.ui.test.assertIsDisplayed
+import androidx.compose.ui.test.assertIsNotDisplayed
+import androidx.compose.ui.test.hasSetTextAction
+import androidx.compose.ui.test.hasText
+import androidx.compose.ui.test.junit4.v2.createEmptyComposeRule
+import androidx.compose.ui.test.onAllNodesWithContentDescription
+import androidx.compose.ui.test.onNodeWithContentDescription
+import androidx.compose.ui.test.onNodeWithText
+import androidx.compose.ui.test.onRoot
+import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performTextInput
+import androidx.compose.ui.test.performTouchInput
+import androidx.compose.ui.text.TextLayoutResult
+import androidx.datastore.preferences.core.MutablePreferences
+import androidx.datastore.preferences.core.Preferences
+import androidx.datastore.preferences.core.edit
+import androidx.datastore.preferences.core.intPreferencesKey
+import androidx.datastore.preferences.core.stringPreferencesKey
+import androidx.test.core.app.ActivityScenario
+import androidx.test.core.app.ApplicationProvider
+import com.nad.riyadalsalheen.data.dataStore
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.runBlocking
+import org.junit.After
+import org.junit.AssumptionViolatedException
+import org.junit.Rule
+import org.junit.rules.TestRule
+import org.junit.runners.model.Statement
+import kotlin.math.abs
+
+/**
+ * A behaviour v1 gets wrong and v2 must fix (README, "Fixes"). While it fails, the test is
+ * reported as skipped with the reason, not as a failure, so a new failure can't hide among these;
+ * `dev.py test` lists them as v2 targets. Once v2 passes it, remove the mark.
+ */
+@Target(AnnotationTarget.FUNCTION)
+annotation class V2Target
+
+/**
+ * What the tests that run the whole app share: the saved settings, starting the app at a
+ * hadith, swiping, the menu, search. Each test starts from the settings it writes, and clears them after.
+ */
+@OptIn(ExperimentalTestApi::class)
+abstract class AppTest {
+
+    @get:Rule(order = 0)
+    val v2Targets = TestRule { base, description ->
+        if (description.getAnnotation(V2Target::class.java) == null) base
+        else object : Statement() {
+            override fun evaluate() {
+                try {
+                    base.evaluate()
+                } catch (e: Throwable) {
+                    throw AssumptionViolatedException("v2 target, not met yet: ${e.message}", e)
+                }
+            }
+        }
+    }
+
+    @get:Rule(order = 1)
+    val rule = createEmptyComposeRule()
+
+    val context: Context = ApplicationProvider.getApplicationContext()
+
+    val bookmarksKey = stringPreferencesKey("bookmarks")
+    val readingKey = intPreferencesKey("reading_progress")
+
+    fun seed(block: (MutablePreferences) -> Unit = {}) = runBlocking {
+        context.dataStore.edit { it.clear(); block(it) }
+    }
+
+    @After
+    fun clearSettings() = runBlocking { context.dataStore.edit { it.clear() }; Unit }
+
+    fun stored(): Preferences = runBlocking { context.dataStore.data.first() }
+
+    /** Wait until the app has saved what [check] looks for. */
+    fun waitStored(check: (Preferences) -> Boolean) =
+        rule.waitUntil(timeoutMillis = 10_000) { check(stored()) }
+
+    fun waitForHadith(n: Int) {
+        rule.waitUntilAtLeastOneExists(hasText("الحديث رقم $n"), timeoutMillis = 15_000)
+        rule.onNodeWithText("الحديث رقم $n").assertIsDisplayed()
+    }
+
+    /**
+     * Save hadith [n] as the last one read (keeping the other settings), start the app, and wait
+     * for it: the tests don't rely on where a fresh app opens.
+     */
+    fun launchAt(n: Int): ActivityScenario<MainActivity> {
+        runBlocking { context.dataStore.edit { it[readingKey] = n } }
+        return reopenAt(n)
+    }
+
+    /** Start the app with the settings as they are, and wait until it shows hadith [n]. */
+    fun reopenAt(n: Int): ActivityScenario<MainActivity> =
+        ActivityScenario.launch(MainActivity::class.java).also { waitForHadith(n) }
+
+    /**
+     * A slow drag from the middle of the screen across 0.4 of its width: right to left, a finger
+     * moving right goes forward. The page must then settle on the next hadith, the old one gone.
+     */
+    fun swipe(from: Int, forward: Boolean = true) {
+        rule.onRoot().performTouchInput {
+            val step = width * 0.4f / 20 * (if (forward) 1 else -1)
+            down(center)
+            repeat(20) { moveBy(Offset(step, 0f), 20) }
+            up()
+        }
+        waitForHadith(if (forward) from + 1 else from - 1)
+        assertNotShown(rule.onAllNodes(hasText("الحديث رقم $from")))
+    }
+
+    /** None of these nodes is on screen (they may not exist at all). */
+    fun assertNotShown(nodes: SemanticsNodeInteractionCollection) {
+        if (nodes.fetchSemanticsNodes().isNotEmpty()) nodes[0].assertIsNotDisplayed()
+    }
+
+    fun openMenu() {
+        rule.onNodeWithContentDescription("القائمة").performClick()
+        rule.waitForIdle()
+    }
+
+    /** The menu is closed: its font-size button is not on screen. */
+    fun assertMenuClosed() = assertNotShown(rule.onAllNodesWithContentDescription("حجم الخط"))
+
+    /** Open a screen from the menu, which closes. */
+    fun openFromMenu(label: String) {
+        openMenu()
+        rule.onNodeWithText(label).performClick()
+        rule.waitForIdle()
+        assertMenuClosed()
+    }
+
+    fun openSearch() {
+        rule.onNodeWithContentDescription("Search").performClick()
+        rule.waitForIdle()
+    }
+
+    fun type(text: String) {
+        rule.onNode(hasSetTextAction()).performTextInput(text)
+        rule.waitForIdle()
+    }
+
+    val systemIsDark
+        get() = context.resources.configuration.uiMode and Configuration.UI_MODE_NIGHT_MASK ==
+                Configuration.UI_MODE_NIGHT_YES
+
+    /**
+     * The hadith's own text, in [size] sp: the page draws it with a line height of 1.8 times its
+     * size (the commentary 1.6), which tells it from every other text.
+     */
+    fun hadithTextIn(size: Float) = SemanticsMatcher("the hadith text in $size sp") { node ->
+        val layouts = mutableListOf<TextLayoutResult>()
+        node.config.getOrNull(SemanticsActions.GetTextLayoutResult)?.action?.invoke(layouts)
+        val style = layouts.firstOrNull()?.layoutInput?.style
+        style != null && style.fontSize.value == size && abs(style.lineHeight.value - size * 1.8f) < 0.01f
+    }
+}

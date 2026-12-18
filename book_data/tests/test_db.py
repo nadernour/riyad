@@ -128,8 +128,8 @@ def test_file_is_sound(db):
 
 
 def test_android_can_open_it(db):
-    """Nothing newer than Android 6.0's SQLite (3.8.10; the app's minSdk is 23): no WAL, no STRICT tables or
-    generated columns, UTF-8 text. On 2026-12-17 Android 6.0's own sqlite3 opened the file and ran every APP query."""
+    """Nothing newer than Android 7's SQLite (3.9.2; the app's minSdk is 24): no WAL, no STRICT tables or
+    generated columns, UTF-8 text."""
     header = DB.read_bytes()[:100]
     assert header[18:20] == b"\x01\x01"   # the rollback journal, not WAL
     assert db.execute("PRAGMA encoding").fetchone()[0] == "UTF-8"
