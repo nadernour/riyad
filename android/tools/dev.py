@@ -21,7 +21,11 @@ work; this script only adds the short device names and the project's own steps:
                  report in build/test-reports/DEVICE/ (all: one report for the
                  three, in build/test-reports/all/), stops what it started, then
                  prints each device's passes, failures and the v2 targets
-                 (tests marked @V2Target) it does not meet yet
+                 (tests marked @V2Target) it does not meet yet; then on each device
+                 the upgrade test: installs v1, uses it (tools/upgrade/V1UseTest.kt),
+                 installs this build over it as Play would, and checks that v1's
+                 settings came through (UpgradeFromV1Test). v1 is built once, from
+                 commit V1_COMMIT, into android/.cache/ (git ignores it)
 Emulators start and stop through `android emulator start|stop`, which waits until
 the device is ready. The CLI's docs: `android docs search "..."`, or
 https://developer.android.com/tools/agents/android-cli.
@@ -31,9 +35,11 @@ Python 3.10 or newer, standard library only, so it runs on Windows too.
 """
 import os
 import re
+import hashlib
 import shutil
 import subprocess
 import sys
+import tempfile
 import time
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
@@ -41,6 +47,10 @@ from pathlib import Path
 
 ANDROID = Path(__file__).resolve().parent.parent   # the Gradle project, android/
 PACKAGE = "com.nad.riyadalsalheen"
+RUNNER = f"{PACKAGE}.test/androidx.test.runner.AndroidJUnitRunner"
+V1_COMMIT = "6e0b63b5e7988474f9744c0e62a178a180392d71"   # v1's app as on Play, with v2's build tools
+V1_USE = ANDROID / "tools" / "upgrade" / "V1UseTest.kt"
+TEST_APK = "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk"
 APK = "app/build/outputs/apk/{0}/app-{0}.apk"   # in android/
 VARIANTS = [("debug", "for testing, signed with the debug key"),
             ("release", "minified and signed with the Play key, as uploaded")]
@@ -215,12 +225,85 @@ def gradle(*args, env=None):
     return subprocess.run([str(wrapper), *args], cwd=ANDROID, env=env).returncode
 
 
+def v1_apks():
+    """v1's debug APK and its test APK with V1UseTest, built once from V1_COMMIT and kept in
+    android/.cache/ under a name that changes with V1UseTest.kt, so editing it rebuilds them."""
+    key = hashlib.sha256(V1_COMMIT.encode() + V1_USE.read_bytes()).hexdigest()[:12]
+    cache = ANDROID / ".cache" / f"v1-{key}"
+    app, tests = cache / "app.apk", cache / "tests.apk"
+    if app.exists() and tests.exists():
+        return app, tests
+    print(f"Building v1 from {V1_COMMIT[:7]} for the upgrade test (once)...")
+    repo = ANDROID.parent
+    tmp = Path(tempfile.mkdtemp()) / "v1"
+    subprocess.run(["git", "worktree", "add", "--detach", str(tmp), V1_COMMIT], cwd=repo, check=True)
+    try:
+        v1 = tmp / "android"
+        shutil.copy(ANDROID / "local.properties", v1 / "local.properties")   # sdk.dir
+        shutil.copy(V1_USE, v1 / "app/src/androidTest/java/com/nad/riyadalsalheen" / V1_USE.name)
+        wrapper = v1 / ("gradlew.bat" if os.name == "nt" else "gradlew")
+        if subprocess.run([str(wrapper), "assembleDebug", "assembleDebugAndroidTest"], cwd=v1).returncode:
+            sys.exit("v1 didn't build for the upgrade test: see the Gradle output above.")
+        cache.mkdir(parents=True, exist_ok=True)
+        shutil.copy(v1 / APK.format("debug"), app)
+        shutil.copy(v1 / TEST_APK, tests)
+    finally:
+        subprocess.run(["git", "worktree", "remove", "--force", str(tmp)], cwd=repo)
+        shutil.rmtree(tmp.parent, ignore_errors=True)
+    return app, tests
+
+
+def upgrade_on(serial, v1_app, v1_tests):
+    """The upgrade test on one device: (passed, what each step printed)."""
+    adb = [tool("platform-tools", "adb"), "-s", serial]
+    log = []
+
+    def step(*args):
+        r = subprocess.run([*adb, *args], capture_output=True, text=True)
+        log.append(f"$ adb {' '.join(args)}\n{r.stdout}{r.stderr}")
+        return r.stdout + r.stderr
+
+    def instrument(cls, *extra):
+        out = step("shell", "am", "instrument", "-w", "-e", "class", f"{PACKAGE}.{cls}", *extra, RUNNER)
+        return re.search(r"^OK \(1 test\)", out, re.M) is not None
+
+    def installed(apk, *flags):
+        return "Success" in step("install", *flags, str(apk))
+
+    def version():
+        m = re.search(r"versionCode=(\d+)", step("shell", "dumpsys", "package", PACKAGE))
+        return int(m.group(1)) if m else None
+
+    for package in (PACKAGE, PACKAGE + ".test"):
+        step("uninstall", package)
+    for key in ("KEYCODE_WAKEUP", "KEYCODE_MENU"):
+        step("shell", "input", "keyevent", key)
+    def steps():   # each must pass for the next to run
+        yield installed(v1_app) and installed(v1_tests)
+        yield instrument("V1UseTest")
+        step("uninstall", PACKAGE + ".test")   # v1's tests; the app and its data stay
+        yield installed(ANDROID / APK.format("debug"), "-r")   # over v1, as Play updates it
+        yield (version() or 0) > 1   # really this build, not v1 left in place
+        yield installed(ANDROID / TEST_APK)
+        yield instrument("UpgradeFromV1Test", "-e", "upgrade", "after")
+
+    ok = all(steps())
+    for package in (PACKAGE, PACKAGE + ".test"):
+        step("uninstall", package)
+    return ok, "\n".join(log)
+
+
 def test_on(name):
     """Run the instrumented tests on one device, or on the three emulators at once (all), in one
-    Gradle call: ({device: (passed, failed tests, v2 targets not met), or None if they didn't run}, {device: serial})."""
+    Gradle call, then the upgrade test on each: ({device: (passed, failed tests, v2 targets not
+    met, upgrade passed), or None if they didn't run}, {device: serial})."""
     names = [n for n, (avd, _) in DEVICES.items() if avd] if name == "all" else [name]
     already = {avd for avd, serial in emulators().items() if serial}   # left running at the end
-    serials = {}
+    serials, upgraded = {}, {}
+    v1_app, v1_tests = v1_apks()
+    # The upgrade test installs these APKs itself, so build them first; the run below reuses them.
+    if gradle("assembleDebug", "assembleDebugAndroidTest"):
+        sys.exit("The app didn't build: see the Gradle output above.")
     results = ANDROID / "app/build/outputs/androidTest-results/connected"
     report = ANDROID / "app/build/reports/androidTests/connected"
     try:
@@ -238,7 +321,13 @@ def test_on(name):
                 subprocess.run([adb, "-s", serial, "shell", "input", "keyevent", key], capture_output=True)
         # ANDROID_SERIAL limits the run to these devices when others are connected too. AGP takes a
         # comma-separated list (AGP 1.5.0 release notes) and tests the devices in parallel.
-        gradle("connectedDebugAndroidTest", env={**os.environ, "ANDROID_SERIAL": ",".join(serials.values())})
+        # UpgradeFromV1Test needs v1 installed first: it runs below, on its own.
+        gradle("connectedDebugAndroidTest",
+               f"-Pandroid.testInstrumentationRunnerArguments.notClass={PACKAGE}.UpgradeFromV1Test",
+               env={**os.environ, "ANDROID_SERIAL": ",".join(serials.values())})
+        with ThreadPoolExecutor() as pool:
+            jobs = {n: pool.submit(upgrade_on, s, v1_app, v1_tests) for n, s in serials.items()}
+        upgraded = {n: job.result() for n, job in jobs.items()}
     finally:   # also after a failure or Ctrl+C
         ours = {DEVICES[n][0] for n in names} - {None} - already
         for _ in range(15):   # cut short while booting, an emulator takes a few seconds to show in adb
@@ -265,12 +354,15 @@ def test_on(name):
     summary = {}   # None for a device whose tests didn't run
     for n in names:
         ran = passed[n] or failed[n] or targets[n]
-        summary[n] = (passed[n], failed[n], targets[n]) if ran else None
+        summary[n] = (passed[n], failed[n], targets[n], upgraded.get(n, (False,))[0]) if ran else None
+    keep = ANDROID / "build" / "test-reports" / name
     if any(summary.values()):
-        keep = ANDROID / "build" / "test-reports" / name
         shutil.rmtree(keep, ignore_errors=True)
         if report.exists():
             shutil.copytree(report, keep)
+    for n, (_, log) in upgraded.items():
+        keep.mkdir(parents=True, exist_ok=True)
+        (keep / f"upgrade-{n}.txt").write_text(log, encoding="utf-8")
     return summary, serials
 
 
@@ -282,7 +374,7 @@ def test(args):
         if result is None:
             print(f"{n:8} no tests ran: see the Gradle output above")
             continue
-        passed, failed, targets = result
+        passed, failed, targets, upgraded = result
         seen_as = f" (as {serials[n]})" if name == "all" else ""   # the shared report gives serials
         print(f"{n:8} {passed} passed, {len(failed)} failed, {len(targets)} v2 targets not met yet   "
               f"report: build/test-reports/{name}/debug/index.html{seen_as}")
@@ -290,7 +382,9 @@ def test(args):
             print(f"         FAILED {f}")
         for t in targets:
             print(f"         v2 target {t}")
-    if any(r is None or r[1] for r in summary.values()):
+        print(f"         upgrade from v1: " + ("passed" if upgraded else
+              f"FAILED, see build/test-reports/{name}/upgrade-{n}.txt"))
+    if any(r is None or r[1] or not r[3] for r in summary.values()):
         sys.exit(1)
 
 

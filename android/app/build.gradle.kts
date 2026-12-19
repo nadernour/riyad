@@ -20,7 +20,7 @@ android {
         applicationId = "com.nad.riyadalsalheen"
         minSdk = 24
         targetSdk = 36
-        versionCode = 1
+        versionCode = 2   // v1 on Play is 1: an update must be higher
         versionName = "1.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
