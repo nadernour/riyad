@@ -3,7 +3,7 @@
     python3 tools/dev.py build [debug|release]
     python3 tools/dev.py run [old|phone|tablet|pixel] [debug|release]
     python3 tools/dev.py screenshots [old|phone|tablet|pixel]
-    python3 tools/dev.py test [all|old|phone|tablet|pixel]
+    python3 tools/dev.py test [all|old|phone|tablet|pixel] [debug|release]
 
 Leave out a choice and the command lists them, and in a terminal asks which.
 
@@ -25,7 +25,11 @@ work; this script only adds the short device names and the project's own steps:
                  the upgrade test: installs v1, uses it (tools/upgrade/V1UseTest.kt),
                  installs this build over it as Play would, and checks that v1's
                  settings came through (UpgradeFromV1Test). v1 is built once, from
-                 commit V1_COMMIT, into android/.cache/ (git ignores it)
+                 commit V1_COMMIT, into android/.cache/ (git ignores it).
+                 test ... release instead installs the release APK, minified and signed
+                 with the Play key, as uploaded, and runs the main journeys on it with
+                 UI Automator, from outside the app (releasetest/): before an upload,
+                 and after adding or upgrading a library
 Emulators start and stop through `android emulator start|stop`, which waits until
 the device is ready. The CLI's docs: `android docs search "..."`, or
 https://developer.android.com/tools/agents/android-cli.
@@ -40,9 +44,11 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import threading
 import time
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
+from contextlib import contextmanager
 from pathlib import Path
 
 ANDROID = Path(__file__).resolve().parent.parent   # the Gradle project, android/
@@ -51,6 +57,8 @@ RUNNER = f"{PACKAGE}.test/androidx.test.runner.AndroidJUnitRunner"
 V1_COMMIT = "6e0b63b5e7988474f9744c0e62a178a180392d71"   # v1's app as on Play, with v2's build tools
 V1_USE = ANDROID / "tools" / "upgrade" / "V1UseTest.kt"
 TEST_APK = "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk"
+RELEASE_TESTS = "releasetest/build/outputs/apk/debug/releasetest-debug.apk"   # the release run's UI Automator tests
+RELEASE_PACKAGE = PACKAGE + ".releasetest"
 APK = "app/build/outputs/apk/{0}/app-{0}.apk"   # in android/
 VARIANTS = [("debug", "for testing, signed with the debug key"),
             ("release", "minified and signed with the Play key, as uploaded")]
@@ -293,48 +301,63 @@ def upgrade_on(serial, v1_app, v1_tests):
     return ok, "\n".join(log)
 
 
-def test_on(name):
-    """Run the instrumented tests on one device, or on the three emulators at once (all), in one
-    Gradle call, then the upgrade test on each: ({device: (passed, failed tests, v2 targets not
-    met, upgrade passed), or None if they didn't run}, {device: serial})."""
-    names = [n for n, (avd, _) in DEVICES.items() if avd] if name == "all" else [name]
+def device_names(name):
+    """The devices a test command runs on: the three emulators for all, else the one named."""
+    return [n for n, (avd, _) in DEVICES.items() if avd] if name == "all" else [name]
+
+
+@contextmanager
+def booted(names):
+    """{device: serial} for these devices, starting the emulators that are off, at the same time,
+    without a window, each woken with the app and its tests uninstalled; on leaving, also after a
+    failure or Ctrl+C, it stops the emulators it started."""
     already = {avd for avd, serial in emulators().items() if serial}   # left running at the end
-    serials, upgraded = {}, {}
-    v1_app, v1_tests = v1_apks()
-    # The upgrade test installs these APKs itself, so build them first; the run below reuses them.
-    if gradle("assembleDebug", "assembleDebugAndroidTest"):
-        sys.exit("The app didn't build: see the Gradle output above.")
-    results = ANDROID / "app/build/outputs/androidTest-results/connected"
-    report = ANDROID / "app/build/reports/androidTests/connected"
+    serials = {}
     try:
-        with ThreadPoolExecutor() as pool:   # the emulators boot at the same time
+        with ThreadPoolExecutor() as pool:
             jobs = {n: pool.submit(start, n, False) for n in names}
         for n, job in jobs.items():
             serials[n] = job.result()[0]   # a device that didn't start stops the script here, with its message
-        for d in (results, report):
-            shutil.rmtree(d, ignore_errors=True)
         adb = tool("platform-tools", "adb")
         for serial in serials.values():   # a clean start; Android 7.0 won't install over another copy
-            for package in (PACKAGE, PACKAGE + ".test"):
+            for package in (PACKAGE, PACKAGE + ".test", RELEASE_PACKAGE):
                 subprocess.run([adb, "-s", serial, "uninstall", package], capture_output=True)
             for key in ("KEYCODE_WAKEUP", "KEYCODE_MENU"):   # screen on and unlocked, or the app can't open
                 subprocess.run([adb, "-s", serial, "shell", "input", "keyevent", key], capture_output=True)
-        # ANDROID_SERIAL limits the run to these devices when others are connected too. AGP takes a
-        # comma-separated list (AGP 1.5.0 release notes) and tests the devices in parallel.
-        # UpgradeFromV1Test needs v1 installed first: it runs below, on its own.
-        gradle("connectedDebugAndroidTest",
-               f"-Pandroid.testInstrumentationRunnerArguments.notClass={PACKAGE}.UpgradeFromV1Test",
-               env={**os.environ, "ANDROID_SERIAL": ",".join(serials.values())})
-        with ThreadPoolExecutor() as pool:
-            jobs = {n: pool.submit(upgrade_on, s, v1_app, v1_tests) for n, s in serials.items()}
-        upgraded = {n: job.result() for n, job in jobs.items()}
-    finally:   # also after a failure or Ctrl+C
+        yield serials
+    finally:
         ours = {DEVICES[n][0] for n in names} - {None} - already
         for _ in range(15):   # cut short while booting, an emulator takes a few seconds to show in adb
             ours -= stop(ours)
             if not ours or len(serials) == len(names):
                 break
             time.sleep(1)
+
+
+def test_on(name):
+    """Run the instrumented tests on one device, or on the three emulators at once (all), in one
+    Gradle call, then the upgrade test on each: ({device: (passed, failed tests, v2 targets not
+    met, upgrade passed), or None if they didn't run}, {device: serial})."""
+    names = device_names(name)
+    upgraded = {}
+    v1_app, v1_tests = v1_apks()
+    # The upgrade test installs these APKs itself, so build them first; the run below reuses them.
+    if gradle(":app:assembleDebug", ":app:assembleDebugAndroidTest"):
+        sys.exit("The app didn't build: see the Gradle output above.")
+    results = ANDROID / "app/build/outputs/androidTest-results/connected"
+    report = ANDROID / "app/build/reports/androidTests/connected"
+    for d in (results, report):
+        shutil.rmtree(d, ignore_errors=True)
+    with booted(names) as serials:
+        # ANDROID_SERIAL limits the run to these devices when others are connected too. AGP takes a
+        # comma-separated list (AGP 1.5.0 release notes) and tests the devices in parallel.
+        # UpgradeFromV1Test needs v1 installed first: it runs below, on its own.
+        gradle(":app:connectedDebugAndroidTest",   # the app's tests only, not releasetest's
+               f"-Pandroid.testInstrumentationRunnerArguments.notClass={PACKAGE}.UpgradeFromV1Test",
+               env={**os.environ, "ANDROID_SERIAL": ",".join(serials.values())})
+        with ThreadPoolExecutor() as pool:
+            jobs = {n: pool.submit(upgrade_on, s, v1_app, v1_tests) for n, s in serials.items()}
+        upgraded = {n: job.result() for n, job in jobs.items()}
     device = {serial: n for n, serial in serials.items()}
     passed, failed, targets = {n: 0 for n in names}, {n: [] for n in names}, {n: [] for n in names}
     for x in results.rglob("TEST-*.xml"):   # one file per device, whose suites give its serial
@@ -366,8 +389,93 @@ def test_on(name):
     return summary, serials
 
 
+def release_on(serial):
+    """The release run on one device: ({test: "passed", "failed" or "v2 target"}, what adb printed)."""
+    adb = [tool("platform-tools", "adb"), "-s", serial]
+    log = []
+
+    def step(*args):
+        r = subprocess.run([*adb, *args], capture_output=True, text=True)
+        log.append(f"$ adb {' '.join(args)}\n{r.stdout}{r.stderr}")
+        return r.stdout + r.stderr
+
+    def instrument(*args, limit=600):
+        """`am instrument -r`, read as it prints, until its last line, INSTRUMENTATION_CODE. On
+        Android 7.0 it prints that line and then never exits (seen on 2026-12-19), so waiting for it
+        to exit would hang; the time limit is a backstop for a run that never gets there."""
+        p = subprocess.Popen([*adb, "shell", "am", "instrument", *args], stdout=subprocess.PIPE,
+                             stderr=subprocess.STDOUT, text=True, encoding="utf-8", errors="replace")
+        timer = threading.Timer(limit, p.kill)
+        timer.start()
+        lines = []
+        try:
+            for line in p.stdout:
+                lines.append(line)
+                if line.startswith("INSTRUMENTATION_CODE:"):
+                    break
+        finally:
+            timer.cancel()
+            p.kill()
+            p.wait()
+        out = "".join(lines)
+        if not any(line.startswith("INSTRUMENTATION_CODE:") for line in lines):
+            out += f"\n(no INSTRUMENTATION_CODE: stopped after at most {limit} s)\n"
+        log.append(f"$ adb shell am instrument {' '.join(args)}\n{out}")
+        return out
+
+    results = {}
+    if "Success" in step("install", str(ANDROID / APK.format("release"))) and \
+            "Success" in step("install", str(ANDROID / RELEASE_TESTS)):
+        # -r prints each test's start (status 1) and end: 0 passed, -2 failed, -3 ignored, -4
+        # skipped (an assumption: a v2 target not met yet); a test cut short counts as failed.
+        out = instrument("-w", "-r", f"{RELEASE_PACKAGE}/androidx.test.runner.AndroidJUnitRunner")
+        test = None
+        for line in out.splitlines():
+            if line.startswith("INSTRUMENTATION_STATUS: test="):
+                test = line.split("=", 1)[1].strip()
+            elif line.startswith("INSTRUMENTATION_STATUS_CODE:") and test:
+                code = int(line.split(":", 1)[1])
+                results[test] = {1: "failed", 0: "passed", -4: "v2 target"}.get(code, "failed")
+    for package in (PACKAGE, RELEASE_PACKAGE):
+        step("uninstall", package)
+    return results, "\n".join(log)
+
+
+def test_release(name):
+    """The release run: the release APK and its UI Automator tests on each device at once."""
+    if gradle(":app:assembleRelease", ":releasetest:assembleDebug"):
+        sys.exit("The release build or its tests didn't build: see the Gradle output above.")
+    names = device_names(name)
+    with booted(names) as serials:
+        with ThreadPoolExecutor() as pool:
+            jobs = {n: pool.submit(release_on, s) for n, s in serials.items()}
+        done = {n: job.result() for n, job in jobs.items()}
+    keep = ANDROID / "build" / "test-reports" / name / "release"
+    shutil.rmtree(keep, ignore_errors=True)
+    keep.mkdir(parents=True)
+    print()
+    bad = False
+    for n, (results, log) in done.items():
+        (keep / f"{n}.txt").write_text(log, encoding="utf-8")
+        failed = [t for t, r in results.items() if r == "failed"]
+        targets = [t for t, r in results.items() if r == "v2 target"]
+        passed = len(results) - len(failed) - len(targets)
+        bad = bad or not results or failed
+        print(f"{n:8} release: {passed} passed, {len(failed)} failed, {len(targets)} v2 targets not met yet   "
+              f"log: build/test-reports/{name}/release/{n}.txt" + ("" if results else "   NO TESTS RAN"))
+        for t in failed:
+            print(f"         FAILED {t}")
+        for t in targets:
+            print(f"         v2 target {t}")
+    if bad:
+        sys.exit(1)
+
+
 def test(args):
     name = pick(args, "device", [("all", "the three emulators, at the same time")] + device_options())
+    variant = pick(args, "variant", VARIANTS) if args else "debug"
+    if variant == "release":
+        return test_release(name)
     summary, serials = test_on(name)
     print()
     for n, result in summary.items():
@@ -391,7 +499,7 @@ def test(args):
 COMMANDS = {"build": (build, "build the app"),
             "run": (run, "build, install and open the app on a device"),
             "screenshots": (screenshots, "the 7 main screens, light and dark, on a device"),
-            "test": (test, "the instrumented tests, on one device or all three emulators")}
+            "test": (test, "the instrumented tests, on one device or all three emulators (release: the release APK's main journeys)")}
 
 if __name__ == "__main__":
     argv = sys.argv[1:]
