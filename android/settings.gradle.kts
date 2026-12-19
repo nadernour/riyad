@@ -21,4 +21,5 @@ dependencyResolutionManagement {
 
 rootProject.name = "riyadalsalheen"
 include(":app")
+include(":releasetest")
  

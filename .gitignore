@@ -18,6 +18,7 @@ book_data/content/matn/review-inbox.json
 android/.gradle/
 android/build/
 android/app/build/
+android/releasetest/build/
 android/captures/
 .externalNativeBuild/
 .cxx/

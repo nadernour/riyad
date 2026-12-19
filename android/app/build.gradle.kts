@@ -5,6 +5,13 @@ plugins {
     alias(libs.plugins.kotlin.compose)
 }
 
+// The app's version: the one place to change it. versionName shows it in the menu; versionCode,
+// which Android and Play compare (v1 on Play is 1), is computed from it: 2.0.0 is 20000, 2.1.3 is
+// 20103, so each part must stay below 100.
+val appVersion = "2.0.0"
+val (major, minor, patch) = appVersion.split(".").map { it.toInt() }
+check(minor < 100 && patch < 100) { "appVersion $appVersion: minor and patch must be below 100" }
+
 val localProperties = Properties()
 val localPropertiesFile = rootProject.file("local.properties")
 if (localPropertiesFile.exists()) {
@@ -20,16 +27,16 @@ android {
         applicationId = "com.nad.riyadalsalheen"
         minSdk = 24
         targetSdk = 36
-        versionCode = 2   // v1 on Play is 1: an update must be higher
-        versionName = "1.0"
+        versionCode = major * 10000 + minor * 100 + patch
+        versionName = appVersion
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
     signingConfigs {
         create("release") {
-            val storeFileProperty = localProperties.getProperty("signing.storeFile")
-            storeFile = if (storeFileProperty != null) rootProject.file(storeFileProperty) else rootProject.file("riyad_keystore")
+            // All four from local.properties, which git ignores (the passwords mustn't be in git).
+            storeFile = localProperties.getProperty("signing.storeFile")?.let { rootProject.file(it) }
             storePassword = localProperties.getProperty("signing.storePassword")
             keyAlias = localProperties.getProperty("signing.keyAlias")
             keyPassword = localProperties.getProperty("signing.keyPassword")
@@ -69,7 +76,6 @@ dependencies {
     implementation(libs.androidx.navigation.compose)
     implementation(libs.androidx.datastore.preferences)
     implementation(libs.androidx.compose.animation)
-    testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)
     androidTestImplementation(platform(libs.androidx.compose.bom))
