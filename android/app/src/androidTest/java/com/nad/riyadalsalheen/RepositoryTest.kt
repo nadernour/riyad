@@ -2,7 +2,7 @@ package com.nad.riyadalsalheen
 
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
-import com.nad.riyadalsalheen.data.repository.RiyadSalheenRepository
+import com.nad.riyadalsalheen.data.repository.BookRepository
 import com.nad.riyadalsalheen.data.simplify
 import com.nad.riyadalsalheen.data.simplifyMapped
 import com.nad.riyadalsalheen.model.IntroPage
@@ -17,7 +17,7 @@ import org.junit.runner.RunWith
 @RunWith(AndroidJUnit4::class)
 class RepositoryTest {
 
-    private val repository = RiyadSalheenRepository(ApplicationProvider.getApplicationContext())
+    private val repository = BookRepository(ApplicationProvider.getApplicationContext())
 
     @After
     fun close() = repository.close()

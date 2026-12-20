@@ -50,7 +50,7 @@ import com.nad.riyadalsalheen.model.Page
 import com.nad.riyadalsalheen.ui.components.LoadingContent
 
 @Composable
-fun NavigationScreen(
+fun ChaptersScreen(
     books: List<Book>,
     chapters: List<Chapter>,
     currentPage: Page?,
@@ -91,7 +91,7 @@ fun NavigationScreen(
             verticalArrangement = Arrangement.spacedBy(8.dp)
         ) {
             items(books) { book ->
-                NavigationBookItem(
+                BookItem(
                     book = book,
                     chapters = chapters.filter { it.bookId == book.id },
                     isExpanded = expandedBookId == book.id,
@@ -108,7 +108,7 @@ fun NavigationScreen(
 }
 
 @Composable
-fun NavigationBookItem(
+fun BookItem(
     book: Book,
     chapters: List<Chapter>,
     isExpanded: Boolean,
@@ -192,7 +192,7 @@ fun NavigationBookItem(
                     )
 
                     chapters.forEach { chapter ->
-                        NavigationChapterItem(
+                        ChapterItem(
                             chapter = chapter,
                             isSelected = chapter.id == currentChapterId,
                             onClick = { onChapterClick(chapter.id) }
@@ -205,7 +205,7 @@ fun NavigationBookItem(
 }
 
 @Composable
-fun NavigationChapterItem(
+fun ChapterItem(
     chapter: Chapter,
     isSelected: Boolean,
     onClick: () -> Unit

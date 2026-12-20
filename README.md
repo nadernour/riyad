@@ -9,17 +9,10 @@ A free, offline Android app for reading Imam al-Nawawi's *Riyad al-Salihin* (Ø±Ù
 - [ ] **The app** ([android/](android/README.md)): v1's project, code and design, upgraded into v2.
   - Groundwork (2026-12-19): the build upgraded, v1's screens taken as a baseline, the emulator tests written against v1, the upgrade test from v1 and the release run.
   - Switched to `riyad.db` (2026-12-19): the reading order with the chapter introductions, the text in its pieces, the commentary and the narrators, search through `simplify`. The new pages' look awaits the owner's review.
-  - v1's saved settings carried over (2026-12-19): the last hadith read and the bookmarks mapped to the book's numbers through `v1_ids`, once, by the settings upgrade (`app_version`).
-  - Next, each in a commit of its own so its diff stays readable: rename `NavigationScreen` to `ChaptersScreen`, and `RiyadSalheenRepository` to a name still to be chosen.
+  - v1's saved settings carried over (2026-12-19).
 - [ ] **The release**: internal testers, then a staged rollout.
-- [ ] **Tidy the .md files**: `CLAUDE.md` made concise, with only what is needed; points of this README that belong in `CLAUDE.md` or a small skill moved there (such as the review workflow: a batch of changes, questions, a review, the next round); what the code shows dropped (such as the app's design, and the line on v1's saved data).
 
 ## The app
-
-- **The same listing:** package `com.nad.riyadalsalheen`, signed with v1's key (`riyad_keystore.jks`, passwords in `local.properties`, not in git), so v1's users get v2 as an update; its version is set once, as `appVersion` in `android/app/build.gradle.kts` (2.0.0), and its `versionCode`, computed from it (20000), is above v1's 1 (2026-12-19).
-- **v1's saved data carries over:** font size, theme (v1's switch mapped to System, Light or Dark), bookmarks and the last hadith read, their v1 ids mapped to the book's numbers through `old_id` in `book_data/content/hadith/`.
-- **Small download, many devices:** any part of the stack can change if that makes the download smaller or lets the app run on more devices.
-- **Arabic only, right to left:** Amiri for the text, Cairo for the interface, with line height enough for the tashkeel.
 
 **Features.** Everything v1 does: one hadith per page with swiping, full-screen reading, book and chapter titles above each hadith, bookmarks, search by word (ignoring tashkeel) or number, browsing by book and chapter, font size, dark mode, reopening at the last page read, sharing, an About screen.
 
@@ -48,7 +41,7 @@ The owner's, with their dates; any can be revisited.
 - Build changes follow the official docs and release notes; the build uses Android Studio's own Java (2026-12-18).
 - Tests are instrumented tests only, run on the emulators (2026-12-18).
 - Back: swiping adds no step; a search result opens on top of the page, so Back returns to the results, then to the page before; bookmarks (the menu's and the screen's) and the chapters move the page itself, so Back then leaves the app (2026-12-19).
-- The database is built into `book_data/output/`, not in git; the app keeps its own copy, committed, under v1's name, and its version in the code, 2 now, is raised by hand with each new copy (2026-12-19).
+- The database is built into `book_data/output/`, not in git; the app keeps its own copy, committed, under v1's name, and its version in the code is raised by hand with each new copy (2026-12-19).
 - The release run tests the exact APK uploaded to Play, through AGP's experimental self-instrumenting setting, from Google's Macrobenchmark template and not in the docs; if an AGP upgrade drops it, the documented route is a copy of the release build signed with the debug key (2026-12-19).
 
 ## Wishlist
