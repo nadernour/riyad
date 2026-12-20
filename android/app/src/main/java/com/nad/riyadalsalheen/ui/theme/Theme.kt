@@ -140,7 +140,7 @@ fun RiyadalsalheenTheme(
         Surface(modifier = Modifier.fillMaxSize()) {
             MaterialTheme(
                 colorScheme = colorScheme,
-                typography = Typography2,
+                typography = Typography,
                 content = content
             )
         }
