@@ -18,7 +18,6 @@ A free, offline Android app for reading Imam al-Nawawi's *Riyad al-Salihin* (Ø±Ù
 **Fixes** (what v2 still has to fix in v1):
 
 - A System/Light/Dark theme setting.
-- The hadith page's touch handled by the pager and the scroll themselves, not by v1's own touch layer over the page, which hides the page from TalkBack and from the release run's checks (found on 2026-12-19).
 
 **What it shows** is only the book's text: none of v1's commentary, and none of *Nuzhat*'s footnotes on the verses. Search covers the hadith text only.
 
@@ -26,12 +25,9 @@ A free, offline Android app for reading Imam al-Nawawi's *Riyad al-Salihin* (Ø±Ù
 
 The owner's, with their dates; any can be revisited.
 
-- Bookmarks and the last page read are saved, as in v1, as one comma-separated text: a hadith by its number, a chapter's introduction as `c` and the chapter's number (`"87,c9,12"`), so every page, introductions too, can be bookmarked; never by a page's position in `pages`, which a rebuild can shift (2026-12-16).
 - Android 7.0 and up (`minSdk` 24), as v1, with every library at its latest: their latest versions need Android 7, and Android 6.0, tried on 2026-12-17, would have held them at their September 2026 versions (2026-12-18).
 - Build changes follow the official docs and release notes; the build uses Android Studio's own Java (2026-12-18).
 - Tests are instrumented tests only, run on the emulators (2026-12-18).
-- Back: swiping adds no step; a search result opens on top of the page, so Back returns to the results, then to the page before; bookmarks (the menu's and the screen's) and the chapters move the page itself, so Back then leaves the app (2026-12-19).
-- The database is built into `book_data/output/`, not in git; the app keeps its own copy, committed, under v1's name, and its version in the code is raised by hand with each new copy (2026-12-19).
 - The release run tests the exact APK uploaded to Play, through AGP's experimental self-instrumenting setting, from Google's Macrobenchmark template and not in the docs; if an AGP upgrade drops it, the documented route is a copy of the release build signed with the debug key (2026-12-19).
 
 ## Wishlist

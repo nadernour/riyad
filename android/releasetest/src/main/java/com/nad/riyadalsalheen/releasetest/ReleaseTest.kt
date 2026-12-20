@@ -10,7 +10,6 @@ import androidx.test.uiautomator.textAsString
 import androidx.test.uiautomator.uiAutomator
 import org.junit.Assert.assertNull
 import org.junit.Assert.fail
-import org.junit.AssumptionViolatedException
 import org.junit.Before
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -22,10 +21,6 @@ import org.junit.runner.RunWith
  * behaviour in detail on the debug build; these only show that minifying broke none of them.
  *
  * Each test starts the app with its data cleared, as on a first install.
- *
- * v1 hides the hadith page from accessibility (AccessibilityTest, a v2 target): only the top bar
- * can be read. Until v2 fixes it, a check of which hadith is open ends its test as skipped, which
- * `dev.py test ... release` reports as a v2 target, and the steps before it still count.
  */
 @RunWith(AndroidJUnit4::class)
 class ReleaseTest {
@@ -47,16 +42,13 @@ class ReleaseTest {
         open()
     }
 
-    /** The page shows hadith [n]; while the page is hidden from accessibility, a v2 target. */
     private fun UiAutomatorTestScope.hadith(n: Int) {
-        // Once the screen has settled: while a page slides in, Android 7.0 can show its text for a
-        // moment before the touch layer covers it, and the check would pass by chance.
         waitForStableInActiveWindow()
-        if (onElementOrNull(15_000) { textAsString()?.contains("الحديث رقم $n") == true } != null) return
-        if (onElementOrNull(0) { textAsString()?.contains("الحديث رقم") == true } == null)
-            throw AssumptionViolatedException("v2 target, not met yet: the hadith page is hidden from accessibility")
-        fail("the page doesn't show hadith $n")
+        if (onElementOrNull(15_000) { textAsString()?.startsWith("${n.arabic()} ") == true } == null)
+            fail("the page doesn't show hadith $n")
     }
+
+    private fun Int.arabic() = toString().map { '٠' + (it - '0') }.joinToString("")
 
     private fun UiAutomatorTestScope.text(t: String) = onElement { textAsString() == t }
 
@@ -74,10 +66,8 @@ class ReleaseTest {
     /** Chapter [n]'s introduction is on screen. */
     private fun UiAutomatorTestScope.intro(n: Int) {
         waitForStableInActiveWindow()
-        if (onElementOrNull(15_000) { textAsString()?.contains("الباب رقم $n") == true } != null) return
-        if (onElementOrNull(0) { textAsString()?.contains("الباب رقم") == true } == null)
-            throw AssumptionViolatedException("v2 target, not met yet: the page is hidden from accessibility")
-        fail("the page doesn't show chapter $n's introduction")
+        if (onElementOrNull(15_000) { textAsString()?.contains("الباب رقم ${n.arabic()}") == true } == null)
+            fail("the page doesn't show chapter $n's introduction")
     }
 
     @Test
@@ -109,7 +99,7 @@ class ReleaseTest {
         button("Search").click()
         // Into the search field once it is on screen, not typed blind as key presses.
         onElement { className == "android.widget.EditText" }.text = "12"
-        text("الحديث 12").click()
+        text("الحديث ١٢").click()
         hadith(12)
     }
 
@@ -124,16 +114,16 @@ class ReleaseTest {
         button(offered).click()
         button(other)
         button("حجم الخط").click()   // closes the menu, opens the dialog
-        text("الحجم: 24")
+        text("الحجم: ٢٤")
         setSlider(18f)
-        text("الحجم: 18")
+        text("الحجم: ١٨")
         pressBack()   // closes the dialog
         restart()
         openMenu()
         button(other)
         assertNull("the theme came back as before", onElementOrNull(2_000) { contentDescription?.toString() == offered })
         button("حجم الخط").click()
-        text("الحجم: 18")
+        text("الحجم: ١٨")
     }
 
     /** The font dialog's slider, set as accessibility services set one (it is the only one on screen). */
@@ -150,7 +140,7 @@ class ReleaseTest {
         open()
         openMenu()
         text("التنقل بين الأبواب").click()
-        text("83 باب").click()   // the first book
+        text("٨٣ باب").click()   // the first book
         text("باب التوبة").click()   // its second chapter, which opens with its introduction
         intro(2)
     }

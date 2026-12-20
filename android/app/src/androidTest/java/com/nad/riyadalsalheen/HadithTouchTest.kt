@@ -22,6 +22,7 @@ import com.nad.riyadalsalheen.model.Role
 import com.nad.riyadalsalheen.ui.screens.HadithDetailContent
 import com.nad.riyadalsalheen.ui.screens.HadithDetailUiState
 import com.nad.riyadalsalheen.ui.theme.RiyadalsalheenTheme
+import com.nad.riyadalsalheen.model.arabic
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Rule
@@ -30,12 +31,13 @@ import org.junit.runner.RunWith
 import kotlin.math.abs
 
 /**
- * The hadith screen's own touch layer (HadithDetailScreen.kt): one finger moves the pages
+ * The hadith screen's own touch handling (HadithDetailScreen.kt): one finger moves the pages
  * sideways and the text up and down. Each test plays an exact finger movement, with its timing,
  * on the real screen in the app's theme (right to left), filled with 10 made-up hadiths.
  *
  * The page shown is read from the top bar, which shows the current hadith's book ("Book N");
- * how far a page has scrolled, from where its title ("Title N") sits on screen.
+ * how far a page has scrolled, from where its heading ("N Title N", the number before the title)
+ * sits on screen.
  *
  * These tests say how the screen should behave. Right to left, the next hadith comes in from
  * the left, so a finger moving right goes forward.
@@ -82,9 +84,11 @@ class HadithTouchTest {
         } ?: 0
     }
 
+    private fun heading(n: Int) = "${n.arabic()} Title $n"
+
     private fun titleX(n: Int): Dp {
         rule.waitForIdle()
-        val node = rule.onNodeWithText("Title $n").fetchSemanticsNode()
+        val node = rule.onNodeWithText(heading(n)).fetchSemanticsNode()
         return with(rule.density) { (node.positionInRoot.x + node.size.width).toDp() }
     }
 
@@ -96,7 +100,7 @@ class HadithTouchTest {
         assertEquals("the page shown", n, page())
         assertNear(titleRight, titleX(n), slack = 1.dp, what = "hadith $n's title across the screen")
         for (m in listOf(n - 1, n + 1).filter { it in 1..count }) {
-            val nodes = rule.onAllNodesWithText("Title $m")
+            val nodes = rule.onAllNodesWithText(heading(m))
             if (nodes.fetchSemanticsNodes().isNotEmpty()) nodes[0].assertIsNotDisplayed()
         }
     }
@@ -107,7 +111,7 @@ class HadithTouchTest {
      */
     private fun titleTop(n: Int): Dp {
         rule.waitForIdle()
-        val y = rule.onNodeWithText("Title $n").fetchSemanticsNode().positionInRoot.y
+        val y = rule.onNodeWithText(heading(n)).fetchSemanticsNode().positionInRoot.y
         return with(rule.density) { y.toDp() }
     }
 
@@ -323,6 +327,69 @@ class HadithTouchTest {
             up()
         }
         assertSettledOn(2)
+    }
+
+    // Past half the width: stock turns the page there, so only the scroll keeping the finger fails these.
+
+    @Test
+    fun aLittleUpThenFarSideways_turnsThePage() {
+        show(1)
+        rule.onRoot().performTouchInput {
+            down(center)
+            moves(0f, -0.05f, steps = 5, stepMs = 30)
+            moves(0.7f, 0f, steps = 20, stepMs = 30)
+            up()
+        }
+        assertSettledOn(2)
+    }
+
+    @Test
+    fun scrollUpThenFarSideways_turnsThePage() {
+        show(1)
+        rule.onRoot().performTouchInput {
+            down(center)
+            moves(0f, -0.2f, steps = 10, stepMs = 30)
+            moves(0.7f, 0f, steps = 20, stepMs = 30)
+            up()
+        }
+        assertSettledOn(2)
+    }
+
+    @Test
+    fun swipeWhileTheTextStillGlides_turnsThePage() {
+        show(1)
+        rule.mainClock.autoAdvance = false
+        drag(0f, -0.2f, steps = 4, stepMs = 10)
+        rule.mainClock.advanceTimeBy(100)
+        val gliding = titleTop(1)
+        rule.mainClock.advanceTimeBy(50)
+        assertTrue("the text still glides when the swipe starts", titleTop(1) < gliding)
+        drag(0.7f, 0f, steps = 20, stepMs = 30)
+        rule.mainClock.autoAdvance = true
+        assertSettledOn(2)
+    }
+
+    // Cancelled by Android: nothing the finger did counts.
+
+    @Test
+    fun dragPastAThirdThenCancelled_staysOnTheSameHadith() {
+        show(1)
+        rule.onRoot().performTouchInput {
+            down(center)
+            moves(0.4f, 0f, steps = 20, stepMs = 30)
+            cancel()
+        }
+        assertSettledOn(1)
+    }
+
+    @Test
+    fun pressThenCancelled_doesNotSwitchFullScreen() {
+        show(1)
+        rule.onRoot().performTouchInput {
+            down(center)
+            cancel()
+        }
+        assertEquals("top bar still shown", 1, page())
     }
 
     // Taps

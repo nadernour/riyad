@@ -10,6 +10,7 @@ import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.style.TextAlign
+import com.nad.riyadalsalheen.model.arabic
 
 
 @Composable
@@ -30,7 +31,7 @@ fun FontSizeDialog(
                     steps = 7
                 )
                 Text(
-                    text = "الحجم: ${fontSize.toInt()}",
+                    text = "الحجم: ${fontSize.toInt().arabic()}",
                     style = MaterialTheme.typography.bodyMedium,
                     textAlign = TextAlign.Center,
                     modifier = Modifier.fillMaxWidth()

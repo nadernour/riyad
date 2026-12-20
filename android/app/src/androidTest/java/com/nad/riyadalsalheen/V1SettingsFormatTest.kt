@@ -15,6 +15,7 @@ import org.junit.Assert.assertTrue
 import org.junit.Test
 import org.junit.runner.RunWith
 import java.io.File
+import com.nad.riyadalsalheen.model.arabic
 
 /**
  * v1's saved settings, in the exact form v1 stores them: what v2 must read to carry a user's
@@ -46,12 +47,12 @@ class V1SettingsFormatTest : AppTest() {
     /** The font size the dialog shows (this closes the menu). */
     private fun assertFontSize(size: Int) {
         rule.onNodeWithContentDescription("حجم الخط").performClick()
-        rule.onNodeWithText("الحجم: $size").assertIsDisplayed()
+        rule.onNodeWithText("الحجم: ${size.arabic()}").assertIsDisplayed()
     }
 
     /** The menu lists these bookmarks, in this order (it shows the three newest). */
     private fun assertMenuBookmarks(vararg ids: Int) {
-        val tops = ids.map { rule.onNodeWithText("$it").fetchSemanticsNode().boundsInRoot.top }
+        val tops = ids.map { rule.onNodeWithText(it.arabic()).fetchSemanticsNode().boundsInRoot.top }
         assertTrue("bookmarks ${ids.toList()} at $tops", tops.zipWithNext().all { (a, b) -> a < b })
     }
 
@@ -95,8 +96,8 @@ class V1SettingsFormatTest : AppTest() {
         launchAt(1).use {
             openMenu()
             assertMenuBookmarks(303, 152)
-            assertNotListed("300")
-            assertNotListed("99999")
+            assertNotListed("٣٠٠")
+            assertNotListed("٩٩٩٩٩")
             assertNotListed("abc")
         }
     }

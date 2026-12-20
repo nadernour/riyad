@@ -39,6 +39,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.nad.riyadalsalheen.R
 import com.nad.riyadalsalheen.model.PageSummary
+import com.nad.riyadalsalheen.model.arabic
 import com.nad.riyadalsalheen.ui.viewmodel.MainViewModel
 
 @Composable
@@ -213,7 +214,7 @@ fun BookmarkItem(
                     horizontalArrangement = Arrangement.SpaceBetween
                 ) {
                     Text(
-                        text = page.hadithId?.let { "الحديث $it" } ?: "مقدمة الباب",
+                        text = page.hadithId?.let { "الحديث ${it.arabic()}" } ?: "مقدمة الباب",
                         style = MaterialTheme.typography.labelSmall,
                         color = MaterialTheme.colorScheme.primary
                     )
