@@ -18,7 +18,7 @@ REPO = ROOT.parent
 CACHE = ROOT / ".cache"
 PDF_PATH = CACHE / "book" / "nuzhat.pdf"
 OCR_PATH = CACHE / "aljam3" / "nuzhat.txt"
-V1_DB = REPO / "android" / "app" / "src" / "main" / "assets" / "databases" / "riyad_salheen.db"
+V1_DB = ROOT / "sources" / "riyad_salheen.db"   # v1 database, as on Play (tag v1.0.0)
 
 DATASET = "https://huggingface.co/datasets/ieasybooks-org/waqfeya-library/resolve/main"
 FOLDER = ("2ـ 213.6 (230) المسانيد الأخرى والجوامع/01433ـ نزهة المتقين شرح رياض الصالحين --- "

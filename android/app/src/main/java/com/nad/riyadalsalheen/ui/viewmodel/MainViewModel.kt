@@ -1,120 +1,112 @@
 package com.nad.riyadalsalheen.ui.viewmodel
 
 import android.app.Application
-import android.util.Log
 import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.mutableStateOf
+import androidx.core.content.pm.PackageInfoCompat
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
 import com.nad.riyadalsalheen.data.AppPreferences
 import com.nad.riyadalsalheen.data.DEFAULT_FONT_SIZE
 import com.nad.riyadalsalheen.data.repository.RiyadSalheenRepository
+import com.nad.riyadalsalheen.data.simplify
 import com.nad.riyadalsalheen.model.Book
-import com.nad.riyadalsalheen.model.Door
+import com.nad.riyadalsalheen.model.Chapter
 import com.nad.riyadalsalheen.model.Hadith
-import com.nad.riyadalsalheen.model.HadithDetails
+import com.nad.riyadalsalheen.model.Page
+import com.nad.riyadalsalheen.model.PageRef
+import com.nad.riyadalsalheen.model.PageSummary
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
 
 const val MIN_SEARCH_LENGTH = 3
+
+/** How many pages either side of the current one are kept loaded. */
+private const val CACHED_AROUND = 3
 
 class MainViewModel(application: Application) : AndroidViewModel(application) {
     private val repository = RiyadSalheenRepository(application)
     private val preferences = AppPreferences(application)
     val packageInfo = application.packageManager.getPackageInfo(application.packageName, 0)
 
-    // UI States
-    var books = emptyList<Book>()
-    var doors = emptyList<Door>()
+    val books: List<Book> get() = repository.books
+    val chapters: List<Chapter> get() = repository.chapters
     var hadithCount = 0
 
-    val cachedHadiths: MutableMap<Int, HadithDetails> = mutableMapOf()
+    /** The reading order, and each page's place in it by its key. */
+    var pages = emptyList<PageRef>()
+    private var pageIndex = emptyMap<String, Int>()
 
-    var currentHadithId = 0
+    val cachedPages: MutableMap<Int, Page> = mutableMapOf()
+
+    /** The page shown, as its place in [pages]. */
+    var currentPage = 0
     val searchResults = mutableStateOf(emptyList<Hadith>())
     val searchQuery = mutableStateOf("")
     val systemTheme = mutableStateOf(true)
     val fontSize = mutableFloatStateOf(DEFAULT_FONT_SIZE)
-    val bookmarks = mutableStateOf(emptyList<Hadith>())
+    val bookmarks = mutableStateOf(emptyList<PageSummary>())
 
-    // Loading states
     val isInitialDataLoaded = mutableStateOf(false)
     val isSearching = mutableStateOf(false)
 
     init {
         viewModelScope.launch {
-            books = repository.getAllBooks()
-            doors = repository.getAllDoors()
-            hadithCount = repository.getHadithsCount()
+            preferences.initialize(PackageInfoCompat.getLongVersionCode(packageInfo), repository::hadithV1ToV2)
+            hadithCount = repository.hadithCount()
+            pages = repository.pages()
+            pageIndex = pages.withIndex().associate { (i, page) -> page.key to i }
 
             fontSize.floatValue = preferences.fontSize.first()
             systemTheme.value = preferences.systemTheme.first()
             updateBookmarks()
 
-            currentHadithId = preferences.readingProgress.first()
-            updateCachedHadiths()
+            currentPage = preferences.readingProgress.first()?.let { pageIndex[it] } ?: 0
+            updateCachedPages()
 
             isInitialDataLoaded.value = true
         }
     }
 
-    private fun loadHadithDetails(hadithId: Int): HadithDetails? {
-        if(hadithId < 1 || hadithId > hadithCount) {
-            return null
-        }
+    /** The place in [pages] of the page saved as [key], or null if no page has that key. */
+    fun indexOf(key: String): Int? = pageIndex[key]
 
-        if (cachedHadiths.containsKey(hadithId)) {
-            return cachedHadiths[hadithId]
-        }
+    fun keyAt(index: Int): String = pages[index].key
 
-        val hadith = repository.getHadithById(hadithId)
-        if (hadith != null) {
-            val newHadith = HadithDetails(
-                hadith = hadith,
-                door = doors[hadith.doorId - 1], // convert door/book id from 1 based to zero based
-                book = books[hadith.bookId - 1]
-            )
-            cachedHadiths[hadithId] = newHadith
-            return newHadith
-        }
-        Log.e("Riad", "Hadith $hadithId doesn't exist in database")
-        return null
+    private fun loadPage(index: Int): Page? {
+        cachedPages[index]?.let { return it }
+        val ref = pages.getOrNull(index) ?: return null
+        val page = ref.hadithId?.let { repository.hadithPage(it) } ?: repository.introPage(ref.chapterId)
+        page?.let { cachedPages[index] = it }
+        return page
     }
 
-    private fun updateCachedHadiths() {
-        val currentId = currentHadithId
-        val minId = (currentId - 3).coerceIn(1, hadithCount)
-        val maxId = (currentId + 3).coerceIn(1, hadithCount)
-
-        // Remove unneeded items first for efficiency
-        cachedHadiths.entries.removeIf { kotlin.math.abs(it.key - currentId) > 3 }
-
-        (minId..maxId).forEach { idx ->
-            loadHadithDetails(idx)
-        }
+    private fun updateCachedPages() {
+        val current = currentPage
+        cachedPages.keys.removeIf { kotlin.math.abs(it - current) > CACHED_AROUND }
+        val range = (current - CACHED_AROUND).coerceAtLeast(0)..(current + CACHED_AROUND).coerceAtMost(pages.lastIndex)
+        range.forEach { loadPage(it) }
     }
 
-    fun getCurrentHadith(): HadithDetails? {
-        return cachedHadiths[currentHadithId]
-    }
+    fun getCurrentPage(): Page? = cachedPages[currentPage]
 
-    fun loadAndGetHadith(hadithId: Int): HadithDetails? {
-        if(currentHadithId != hadithId) {
-            currentHadithId = hadithId
-            updateCachedHadiths()
+    fun loadAndGetPage(index: Int): Page? {
+        if (currentPage != index) {
+            currentPage = index
+            updateCachedPages()
+            val key = keyAt(index)
             viewModelScope.launch {
-                preferences.saveReadingProgress(hadithId)
+                preferences.saveReadingProgress(key)
             }
         }
-        return cachedHadiths[hadithId]
+        return cachedPages[index]
     }
 
-    fun getFirstHadithIdInDoor(doorId: Int): Int?{
-        return repository.getFirstHadithIdInDoor(doorId)
-    }
+    /** The key of the chapter's first page: its introduction, or else its first hadith. */
+    fun firstPageOfChapter(chapterId: Int): String? = pages.firstOrNull { it.chapterId == chapterId }?.key
 
     fun searchHadiths(query: String) {
-        if(searchQuery.value == query){
+        if (searchQuery.value == query) {
             return
         }
 
@@ -128,12 +120,12 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
             isSearching.value = true
             val trimmedQuery = query.trim()
             val hadithId = trimmedQuery.toIntOrNull()
+            val simplified = simplify(trimmedQuery)
 
             searchResults.value = if (hadithId != null) {
-                val hadith = repository.getHadithById(hadithId)
-                hadith?.let { listOf(it) } ?: repository.searchHadiths(trimmedQuery)
-            } else if (trimmedQuery.length >= MIN_SEARCH_LENGTH) {
-                repository.searchHadiths(trimmedQuery)
+                listOfNotNull(repository.getHadith(hadithId))
+            } else if (simplified.length >= MIN_SEARCH_LENGTH) {
+                repository.searchHadiths(simplified)
             } else {
                 emptyList()
             }
@@ -142,15 +134,19 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
     }
 
     private suspend fun updateBookmarks() {
-        val initialBookmarks = preferences.bookmarks.first()
-        val bookmarkIds = initialBookmarks.mapNotNull { it.toIntOrNull() }
-        bookmarks.value = repository.getHadithsByIds(bookmarkIds)
-            .sortedBy { hadith -> bookmarkIds.indexOf(hadith.id) }
+        bookmarks.value = repository.summaries(preferences.bookmarks.first())
     }
 
-    fun toggleBookmark(hadithId: Int) {
+    fun toggleBookmark(key: String) {
         viewModelScope.launch {
-            preferences.toggleBookmark(hadithId)
+            preferences.toggleBookmark(key)
+            updateBookmarks()
+        }
+    }
+
+    fun clearBookmarks() {
+        viewModelScope.launch {
+            preferences.clearBookmarks()
             updateBookmarks()
         }
     }
@@ -173,5 +169,4 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
         super.onCleared()
         repository.close()
     }
-
 }

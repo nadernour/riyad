@@ -11,4 +11,4 @@
 - Read words from the scans (`tools/render_pages.py`, `tools/zoom.py`), never from memory. A misprint is never fixed silently: it is stored with the printed words and the reason.
 - Compare Arabic through `arabic.normalize_word` and `matn.find`: texts store a letter's marks in different orders, so plain string comparison misses matches.
 - Decisions go in git, under `content/` or in `docs/`; `.cache/` holds only what the tools can remake.
-- **`database/riyad.db`** is built from `content/` by `tools/build_db.py`, never edited by hand. It is committed and each commit adds its whole size to the repository, so rebuild it when the app needs the latest content, not after every change.
+- **The app's database** is built from `content/` by `tools/build_db.py` into `output/riyad.db` (not in git), never edited by hand. The app keeps its own copy, committed (`android/README.md`), and each commit adds its whole size to the repository, so copy it in when the app needs the latest content, not after every change.

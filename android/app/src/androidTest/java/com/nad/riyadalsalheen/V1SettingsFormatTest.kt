@@ -9,6 +9,7 @@ import androidx.datastore.preferences.core.booleanPreferencesKey
 import androidx.datastore.preferences.core.floatPreferencesKey
 import androidx.datastore.preferences.core.intPreferencesKey
 import androidx.datastore.preferences.core.stringPreferencesKey
+import androidx.test.core.app.ActivityScenario
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import org.junit.Assert.assertTrue
 import org.junit.Test
@@ -29,7 +30,8 @@ import java.io.File
  * v1's hadith ids are v2's numbers up to 152, and differ from 153 on (153 is v2's 154; 300 is
  * 303; 1893 is 1898), so the tests use ids on both sides of that line.
  *
- * Each test writes the settings, starts the app and reads them back off the screen.
+ * Each test writes the settings as v1 would, starts the app and reads them back off the screen,
+ * where v2 shows the book's numbers: v1's 153 must open hadith 154 and be listed as 154.
  */
 @RunWith(AndroidJUnit4::class)
 class V1SettingsFormatTest : AppTest() {
@@ -63,7 +65,7 @@ class V1SettingsFormatTest : AppTest() {
 
     @Test
     fun theSettingsAreInFilesDatastoreSettings() {
-        seed { it[fontSize] = 18f }
+        seed(v1 = true) { it[fontSize] = 18f }
         val file = File(context.filesDir, "datastore/settings.preferences_pb")
         assertTrue("$file exists", file.exists())
         assertTrue("$file holds font_size", String(file.readBytes(), Charsets.ISO_8859_1).contains("font_size"))
@@ -71,28 +73,29 @@ class V1SettingsFormatTest : AppTest() {
 
     @Test
     fun readsTheLastHadithRead() {
-        seed { it[readingProgress] = 153 }
-        reopenAt(153).close()
+        seed(v1 = true) { it[readingProgress] = 153 }
+        reopenAt(154).close()
     }
 
     @Test
     fun readsTheFontSize() {
-        seed { it[fontSize] = 18f }
+        seed(v1 = true) { it[fontSize] = 18f }
         launchAt(1).use { openMenu(); assertFontSize(18) }
     }
 
     @Test
     fun readsTheBookmarksNewestFirst() {
-        seed { it[bookmarks] = "1893,152,153" }
-        launchAt(1).use { openMenu(); assertMenuBookmarks(1893, 152, 153) }
+        seed(v1 = true) { it[bookmarks] = "1893,152,153" }
+        launchAt(1).use { openMenu(); assertMenuBookmarks(1898, 152, 154) }
     }
 
     @Test
     fun skipsBookmarksThatAreNotHadiths() {
-        seed { it[bookmarks] = "300,abc,99999,152" }
+        seed(v1 = true) { it[bookmarks] = "300,abc,99999,152" }
         launchAt(1).use {
             openMenu()
-            assertMenuBookmarks(300, 152)
+            assertMenuBookmarks(303, 152)
+            assertNotListed("300")
             assertNotListed("99999")
             assertNotListed("abc")
         }
@@ -100,20 +103,21 @@ class V1SettingsFormatTest : AppTest() {
 
     @Test
     fun followsTheSystemThemeWhenSystemThemeIsTrue() {
-        seed { it[systemTheme] = true }
+        seed(v1 = true) { it[systemTheme] = true }
         launchAt(1).use { openMenu(); assertDark(systemIsDark) }
     }
 
     @Test
     fun showsTheOppositeOfTheSystemThemeWhenSystemThemeIsFalse() {
-        seed { it[systemTheme] = false }
+        seed(v1 = true) { it[systemTheme] = false }
         launchAt(1).use { openMenu(); assertDark(!systemIsDark) }
     }
 
     @Test
-    fun withNothingSaved_startsAtHadith1InSize24FollowingTheSystem() {
-        seed()
-        reopenAt(1).use {
+    fun withNothingSaved_startsAtChapter1sIntroductionInSize24FollowingTheSystem() {
+        seed(v1 = true)
+        ActivityScenario.launch(MainActivity::class.java).use {
+            waitForIntro(1)
             openMenu()
             assertDark(systemIsDark)
             assertFontSize(24)
@@ -122,16 +126,16 @@ class V1SettingsFormatTest : AppTest() {
 
     @Test
     fun readsAllFourTogether() {
-        seed {
+        seed(v1 = true) {
             it[readingProgress] = 300
             it[fontSize] = 28f
             it[bookmarks] = "300,152"
             it[systemTheme] = false
         }
-        reopenAt(300).use {
+        reopenAt(303).use {
             openMenu()
             assertDark(!systemIsDark)
-            assertMenuBookmarks(300, 152)
+            assertMenuBookmarks(303, 152)
             assertFontSize(28)
         }
     }

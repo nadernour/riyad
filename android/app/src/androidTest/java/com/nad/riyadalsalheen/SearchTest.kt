@@ -26,7 +26,7 @@ class SearchTest : AppTest() {
     private fun wordOf(n: Int): String {
         val repository = RiyadSalheenRepository(context)
         try {
-            return repository.getHadithById(n)!!.matn_normal.split(Regex("\\s+"))
+            return repository.getHadith(n)!!.searchText.split(Regex("\\s+"))
                 .filter { it.length >= 4 }
                 .first { repository.searchHadiths(it).firstOrNull()?.id == n }
         } finally {
@@ -58,7 +58,6 @@ class SearchTest : AppTest() {
     }
 
     @Test
-    @V2Target
     fun aWordTypedWithTashkeel_findsItToo() {
         // Search ignores tashkeel (README): a fatha typed after the word's first letter changes nothing.
         seed()

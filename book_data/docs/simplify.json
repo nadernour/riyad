@@ -1,5 +1,5 @@
 {
- "about": "Test cases for simplify(), which turns a text into the form the app searches: the build script simplifies each hadith's text this way (hadith.search_text), and the app must simplify the search query the same way. Each case is [input, expected]. See database/README.md.",
+ "about": "Test cases for simplify(), which turns a text into the form the app searches: the build script simplifies each hadith's text this way (hadith.search_text), and the app must simplify the search query the same way. Each case is [input, expected]. See database.md.",
  "cases": [
   [
    "قَالَ رَسُولُ اللَّهِ ﷺ: «إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ»",

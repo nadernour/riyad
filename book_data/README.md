@@ -1,6 +1,6 @@
 # Book data
 
-The content of v2: the text of *Riyad al-Salihin* and *Nuzhat al-Muttaqin*'s word meanings, benefits, narrator biographies and chapter introductions, checked against the printed book, with the tools that checked it and the record of each step. The plan for the whole project is in the [root README](../README.md). The app doesn't read anything here: it reads `../database/riyad.db`, which `tools/build_db.py` builds from `content/` ([its README](../database/README.md)). Everything below runs from this folder.
+The content of v2: the text of *Riyad al-Salihin* and *Nuzhat al-Muttaqin*'s word meanings, benefits, narrator biographies and chapter introductions, checked against the printed book, with the tools that checked it and the record of each step. The plan for the whole project is in the [root README](../README.md). The app doesn't read anything here: `tools/build_db.py` builds its database from `content/` into `output/riyad.db` ([its schema and use](docs/database.md)), and the app keeps its own copy of it. Everything below runs from this folder.
 
 The content was checked on the owner's Debian machine, and the tools that check it (Tesseract from Debian packages, the long run) are kept working there only: the owner's decision, 2026-10-25, when the macOS setup was dropped. `tools/build_db.py` and `tests/test_db.py` need only Python 3.10 or newer, and run anywhere (built and tested on Windows, 2026-12-17).
 
@@ -10,7 +10,7 @@ The printed book is the reference. Every word in the app is either confirmed by 
 
 ### Sources
 
-- **The v1 database** (`../android/app/src/main/assets/databases/riyad_salheen.db`): 20 books, 366 chapters, 1,893 hadith. Its matn is a good base; its commentary is an edited version of Nuzhat's, and its numbering drifts up to 5 behind the book's ([docs/audit.md](docs/audit.md)). Its tags in the text: `<p0>` the Prophet's words, `<p1>` other people's, `<p2>` a word Nawawi explains.
+- **The v1 database** (`sources/riyad_salheen.db`, as v1 ships it): 20 books, 366 chapters, 1,893 hadith. Its matn is a good base; its commentary is an edited version of Nuzhat's, and its numbering drifts up to 5 behind the book's ([docs/audit.md](docs/audit.md)). Its tags in the text: `<p0>` the Prophet's words, `<p1>` other people's, `<p2>` a word Nawawi explains.
 - **The scans of *Nuzhat al-Muttaqin*** (Mu'assasat al-Risala, Beirut, 14th edition, 1407 AH / 1987): one PDF of 1,433 pages holding both volumes, its pages matching the printed page numbers.
 - **Machine-OCR text of the same PDF** ([aljam3.com](https://aljam3.com/6507/17722/1)), one page per `PAGE_SEPARATOR`: close to the print for the commentary, but it misreads the ﷺ glyph and digits, and its tashkeel on the matn is unreliable. **Tesseract** reads the pages again with each word's position, so a matn can be cropped from the scan.
 - **sunnah.com's Riyad al-Salihin**, through [hadith-json](https://github.com/AhmedBaset/hadith-json): a check on the letters only (almost no tashkeel, its own numbering).
@@ -45,7 +45,7 @@ All done. Each step's rules, decisions and the owner's reviews are in its doc; h
 | `notes` | English notes from the checking |
 | `meanings`, `benefits`, `shared_with`, `narrators` | Empty or unused: the commentary is in `content/commentary/`, the narrator links in `content/narrator_links.json` |
 
-The other steps' formats are in their docs. **Search** covers the hadith text only, as in v1 (the owner's decision, 2026-10-17); the app simplifies the query exactly as the build simplifies the text, and `../database/simplify.json` holds the test cases both must pass.
+The other steps' formats are in their docs. **Search** covers the hadith text only, as in v1 (the owner's decision, 2026-10-17); the app simplifies the query exactly as the build simplifies the text, and `docs/simplify.json` holds the test cases both must pass.
 
 ## Layout
 
@@ -61,7 +61,9 @@ content/narrators.json      step 6: the narrator biographies, in printed order
 content/narrator_links.json step 6: each hadith's isnad linked to the biographies
 content/introductions.json  step 7: the chapter introductions
 content/audit/              step 1: the book's text for 30 v1 hadith (the test set)
-docs/                       each step's rules, decisions and results
+sources/riyad_salheen.db    v1's database, as v1 ships it: a source of steps 1 to 4
+docs/                       each step's rules, decisions and results; database.md, the app's database
+output/riyad.db             the app's database as built (not in git)
 tools/                      the Python scripts
 tests/test_db.py            tests of the app's database
 .venv/                      the Python environment (not in git)
@@ -83,7 +85,7 @@ The book's scans and OCR text come from the [waqfeya-library dataset](https://hu
 ## Tools
 
 ```sh
-.venv/bin/python tools/build_db.py                   # build the app's database, ../database/riyad.db
+.venv/bin/python tools/build_db.py                   # build the app's database, output/riyad.db
 .venv/bin/python -m pytest tests                     # test it: after each build and before each commit of it
 .venv/bin/python tools/render_pages.py 440 442       # page images of the scan, in .cache/pages/
 .venv/bin/python tools/zoom.py 441 0.30 0.35         # a closer look at part of a page
@@ -99,4 +101,4 @@ The book's scans and OCR text come from the [waqfeya-library dataset](https://hu
 
 Each tool's other commands are in its docstring. Steps 4–6 ran their rounds with `tools/long_run.sh`, a fresh Claude Code session per round.
 
-`tools/build_db.py` builds `../database/riyad.db` from `content/`, checking the search simplification against `../database/simplify.json` first; the same content makes the same file. It is committed, so the app can be built without these tools, and each commit of it adds its whole size to the repository: build it again when the app should get the latest content, not after every change.
+`tools/build_db.py` builds `output/riyad.db` from `content/`, checking the search simplification against `docs/simplify.json` first; the same content makes the same file. `output/` is not in git: each app keeps its own copy, committed, so it can be built without these tools, and each commit of that copy adds its whole size to the repository: copy it in again when the app should get the latest content, not after every change.

@@ -23,10 +23,15 @@ import androidx.test.espresso.Espresso
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
 import com.nad.riyadalsalheen.model.Book
-import com.nad.riyadalsalheen.model.Door
+import com.nad.riyadalsalheen.model.Chapter
+import com.nad.riyadalsalheen.model.MatnPiece
+import com.nad.riyadalsalheen.model.Role
 import com.nad.riyadalsalheen.model.Hadith
-import com.nad.riyadalsalheen.model.HadithDetails
-import com.nad.riyadalsalheen.ui.screens.shareHadith
+import com.nad.riyadalsalheen.model.HadithPage
+import com.nad.riyadalsalheen.model.Verse
+import com.nad.riyadalsalheen.model.IntroPiece
+import com.nad.riyadalsalheen.model.IntroPage
+import com.nad.riyadalsalheen.ui.screens.sharePage
 import org.junit.Assert.assertEquals
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -43,20 +48,20 @@ class ScreensTest : AppTest() {
         seed()
         launchAt(5).use {
             openFromMenu("التنقل بين الأبواب")
-            rule.onNodeWithText("81 باب").assertIsDisplayed()   // the first book's card, with its chapter count
+            rule.onNodeWithText("83 باب").assertIsDisplayed()   // the first book's card, with its chapter count
             rule.onNodeWithContentDescription("رجوع").performClick()
             waitForHadith(5)
         }
     }
 
     @Test
-    fun chaptersScreen_aChapterOpensItsFirstHadith() {
+    fun chaptersScreen_aChapterOpensItsFirstPage() {
         seed()
         launchAt(5).use {
             openFromMenu("التنقل بين الأبواب")
-            rule.onNodeWithText("81 باب").performClick()   // opens the first book's chapters
-            rule.onNodeWithText("التوبة").performClick()   // its second chapter, which starts at hadith 13
-            waitForHadith(13)
+            rule.onNodeWithText("83 باب").performClick()   // opens the first book's chapters
+            rule.onNodeWithText("باب التوبة").performClick()   // its second chapter, which opens with its introduction
+            waitForIntro(2)
         }
     }
 
@@ -163,20 +168,46 @@ class ScreensTest : AppTest() {
     // Sharing
 
     @Test
-    fun share_sendsTheTitleAsSubjectAndTheTextWithoutMarkup() {
+    fun share_sendsTheTitleAsSubjectAndTheNumberAndText() {
         var sent: Intent? = null
         val catcher = object : ContextWrapper(context) {
             override fun startActivity(intent: Intent) { sent = intent }
         }
-        val details = HadithDetails(
-            Hadith(7, 1, 1, "The title", "<p0>Words</p0> and <p1>more</p1>", "Commentary", ""),
-            Door(1, 1, "Chapter"), Book(1, "Book")
+        val page = HadithPage(
+            Hadith(7, 1, "The title", "", ""), Chapter(1, 1, "Chapter"), Book(1, "Book"),
+            matn = listOf(MatnPiece(Role.NARRATION, " Words "), MatnPiece(Role.PROPHET, "and more ")),
+            meanings = emptyList(), benefits = emptyList(), sharedBenefits = emptyList(),
+            benefitsShared = false, crossRef = null, narrators = emptyList()
         )
-        shareHadith(catcher as Context, details)
+        sharePage(catcher as Context, page)
         val share = IntentCompat.getParcelableExtra(sent!!, Intent.EXTRA_INTENT, Intent::class.java)!!
         assertEquals(Intent.ACTION_SEND, share.action)
         assertEquals("text/plain", share.type)
         assertEquals("The title", share.getStringExtra(Intent.EXTRA_SUBJECT))
-        assertEquals("Words and more", share.getStringExtra(Intent.EXTRA_TEXT))
+        assertEquals("الحديث رقم 7\n\nWords and more", share.getStringExtra(Intent.EXTRA_TEXT))
+    }
+
+    @Test
+    fun share_anIntroduction_sendsItAsThePageShowsIt() {
+        var sent: Intent? = null
+        val catcher = object : ContextWrapper(context) {
+            override fun startActivity(intent: Intent) { sent = intent }
+        }
+        val page = IntroPage(
+            Chapter(9, 1, "The chapter"), Book(1, "Book"),
+            listOf(
+                IntroPiece(" Nawawi said: ", null),
+                IntroPiece(" One verse ", Verse("Surah A", 5, 5)),
+                IntroPiece("And he said:", null),
+                IntroPiece("Three verses", Verse("Surah B", 7, 9))
+            )
+        )
+        sharePage(catcher as Context, page)
+        val share = IntentCompat.getParcelableExtra(sent!!, Intent.EXTRA_INTENT, Intent::class.java)!!
+        assertEquals("The chapter", share.getStringExtra(Intent.EXTRA_SUBJECT))
+        assertEquals(
+            "The chapter\n\nNawawi said: ﴿One verse﴾ [Surah A: 5]\nAnd he said: ﴿Three verses﴾ [Surah B: 7–9]",
+            share.getStringExtra(Intent.EXTRA_TEXT)
+        )
     }
 }

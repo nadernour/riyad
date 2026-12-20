@@ -10,6 +10,9 @@ local.properties
 .venv/
 __pycache__/
 
+# the app's database as built: each app keeps its own copy (book_data/docs/database.md)
+book_data/output/
+
 # a review round's decisions until tools/matn.py apply takes them (book_data/docs/matn.md)
 book_data/content/matn/inbox.json
 book_data/content/matn/review-inbox.json

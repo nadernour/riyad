@@ -16,7 +16,6 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
-import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
@@ -39,32 +38,33 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.nad.riyadalsalheen.R
-import com.nad.riyadalsalheen.model.Hadith
+import com.nad.riyadalsalheen.model.PageSummary
 import com.nad.riyadalsalheen.ui.viewmodel.MainViewModel
 
 @Composable
 fun BookmarksScreen(
     viewModel: MainViewModel,
-    onHadithSelected: (Int) -> Unit,
+    onPageSelected: (String) -> Unit,
     onBackPressed: () -> Unit
 )
 {
     BookmarksScreenContent(
         bookmarks = viewModel.bookmarks.value,
-        onHadithSelected = onHadithSelected,
-        onRemoveBookmark = { hadithId ->
-            viewModel.toggleBookmark(hadithId = hadithId)
+        onPageSelected = onPageSelected,
+        onRemoveBookmark = { key ->
+            viewModel.toggleBookmark(key)
         },
+        onClearAll = viewModel::clearBookmarks,
         onBackPressed = onBackPressed
     )
 }
 
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun BookmarksScreenContent(
-    bookmarks: List<Hadith>,
-    onHadithSelected: (Int) -> Unit = {},
-    onRemoveBookmark: (Int) -> Unit = {},
+    bookmarks: List<PageSummary>,
+    onPageSelected: (String) -> Unit = {},
+    onRemoveBookmark: (String) -> Unit = {},
+    onClearAll: () -> Unit = {},
     onBackPressed: () -> Unit = {}
 )
 {
@@ -73,22 +73,12 @@ fun BookmarksScreenContent(
             TopAppBar(
                 expandedHeight = 80.dp,
                 title = {
-                    Column {
-                        Text(
-                            text = "المفضلة",
-                            style = MaterialTheme.typography.titleLarge,
-                            color = MaterialTheme.colorScheme.onSurface,
-                            fontWeight = FontWeight.Bold
-                        )
-                        if (bookmarks.isNotEmpty()) {
-                            Text(
-                                text = "${bookmarks.size} حديث",
-                                style = MaterialTheme.typography.titleSmall,
-                                color = MaterialTheme.colorScheme.onSurfaceVariant,
-                                fontWeight = FontWeight.SemiBold
-                            )
-                        }
-                    }
+                    Text(
+                        text = "المفضلة",
+                        style = MaterialTheme.typography.titleLarge,
+                        color = MaterialTheme.colorScheme.onSurface,
+                        fontWeight = FontWeight.Bold
+                    )
                 },
                 navigationIcon = {
                     IconButton(onClick = onBackPressed) {
@@ -117,9 +107,7 @@ fun BookmarksScreenContent(
                                 confirmButton = {
                                     TextButton(
                                         onClick = {
-                                            bookmarks.forEach { hadith ->
-                                                onRemoveBookmark(hadith.id)
-                                            }
+                                            onClearAll()
                                             showClearDialog = false
                                         }
                                     ) {
@@ -182,12 +170,12 @@ fun BookmarksScreenContent(
             ) {
                 items(
                     items = bookmarks,
-                    key = { it.id }
-                ) { hadith ->
+                    key = { it.key }
+                ) { page ->
                     BookmarkItem(
-                        hadith = hadith,
-                        onItemClick = { onHadithSelected(hadith.id) },
-                        onRemoveBookmark = { onRemoveBookmark(hadith.id) }
+                        page = page,
+                        onItemClick = { onPageSelected(page.key) },
+                        onRemoveBookmark = { onRemoveBookmark(page.key) }
                     )
                 }
             }
@@ -197,7 +185,7 @@ fun BookmarksScreenContent(
 
 @Composable
 fun BookmarkItem(
-    hadith: Hadith,
+    page: PageSummary,
     onItemClick: () -> Unit,
     onRemoveBookmark: () -> Unit
 ) {
@@ -225,12 +213,12 @@ fun BookmarkItem(
                     horizontalArrangement = Arrangement.SpaceBetween
                 ) {
                     Text(
-                        text = "الحديث ${hadith.id}",
+                        text = page.hadithId?.let { "الحديث $it" } ?: "مقدمة الباب",
                         style = MaterialTheme.typography.labelSmall,
                         color = MaterialTheme.colorScheme.primary
                     )
                     Text(
-                        text = hadith.title,
+                        text = page.title,
                         style = MaterialTheme.typography.titleSmall,
                         modifier = Modifier.weight(1f),
                         textAlign = TextAlign.End,
@@ -241,15 +229,8 @@ fun BookmarkItem(
 
                 Spacer(modifier = Modifier.height(8.dp))
 
-                val cleanHadithText = hadith.matn.replace(Regex("<[^>]*>"), "")
-                val displayText = if (cleanHadithText.length > 150) {
-                    cleanHadithText.substring(0, 150) + "..."
-                } else {
-                    cleanHadithText
-                }
-
                 Text(
-                    text = displayText,
+                    text = page.text,
                     style = MaterialTheme.typography.bodyMedium,
                     lineHeight = 22.sp,
                     maxLines = 3,

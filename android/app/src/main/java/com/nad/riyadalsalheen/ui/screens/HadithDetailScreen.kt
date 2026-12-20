@@ -27,7 +27,6 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
-import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
@@ -52,93 +51,87 @@ import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.res.vectorResource
+import androidx.compose.ui.text.AnnotatedString
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Velocity
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.nad.riyadalsalheen.R
-import com.nad.riyadalsalheen.model.Book
-import com.nad.riyadalsalheen.model.Door
-import com.nad.riyadalsalheen.model.Hadith
-import com.nad.riyadalsalheen.model.HadithDetails
+import com.nad.riyadalsalheen.model.HadithPage
+import com.nad.riyadalsalheen.model.IntroPage
+import com.nad.riyadalsalheen.model.Page
 import com.nad.riyadalsalheen.ui.components.HideSystemBars
-import com.nad.riyadalsalheen.ui.components.HtmlText
 import com.nad.riyadalsalheen.ui.components.LoadingContent
-import com.nad.riyadalsalheen.ui.components.TextType
+import com.nad.riyadalsalheen.ui.components.commentaryText
+import com.nad.riyadalsalheen.ui.components.introText
+import com.nad.riyadalsalheen.ui.components.matnText
+import com.nad.riyadalsalheen.ui.components.narratorsText
 import com.nad.riyadalsalheen.ui.viewmodel.MainViewModel
 import kotlinx.coroutines.launch
 
-fun shareHadith(context: Context, hadithDetails: HadithDetails) {
-    val shareText = hadithDetails.hadith.matn.replace(Regex("<[^>]*>"), "")
-
+fun sharePage(context: Context, page: Page) {
     val intent = Intent(Intent.ACTION_SEND).apply {
         type = "text/plain"
-        putExtra(Intent.EXTRA_SUBJECT, hadithDetails.hadith.title)
-        putExtra(Intent.EXTRA_TEXT, shareText)
+        putExtra(Intent.EXTRA_SUBJECT, page.title)
+        putExtra(Intent.EXTRA_TEXT, page.shareText)
     }
 
     // Use the Android Sharesheet
-    context.startActivity(Intent.createChooser(intent, "Share Hadith"))
+    context.startActivity(Intent.createChooser(intent, "Share"))
 }
 
 data class HadithDetailUiState(
-    val books: List<Book> = emptyList(),
-    val doors: List<Door> = emptyList(),
-    val initHadithID: Int = 0,
-    val hadithCount: Int = 0,
+    val initPage: Int = 0,
+    val pageCount: Int = 0,
     val fontSize: Float = 18f,
-    val bookmarks: List<Hadith> = emptyList()
+    val bookmarks: Set<String> = emptySet()
 )
 
 @Composable
 fun HadithDetailScreen(
-    initHadithID: Int,
+    initPage: Int,
     viewModel: MainViewModel,
     onOpenDrawer: () -> Unit,
 	onNavigateToSearch: () -> Unit,
 ) {
     val uiState = HadithDetailUiState(
-        books = viewModel.books,
-        doors = viewModel.doors,
-        initHadithID = initHadithID,
-        hadithCount = viewModel.hadithCount,
+        initPage = initPage,
+        pageCount = viewModel.pages.size,
         fontSize = viewModel.fontSize.floatValue,
-        bookmarks = viewModel.bookmarks.value
+        bookmarks = viewModel.bookmarks.value.map { it.key }.toSet()
     )
 
     HadithDetailContent(
         uiState = uiState,
-        getHadith = { viewModel.cachedHadiths[it] },
+        getPage = { viewModel.cachedPages[it] },
         onOpenDrawer = onOpenDrawer,
-        loadAndGetHadith = { viewModel.loadAndGetHadith(it) },
+        loadAndGetPage = { viewModel.loadAndGetPage(it) },
         onToggleBookmark = { viewModel.toggleBookmark(it) },
 		onNavigateToSearch = onNavigateToSearch
     )
 }
 
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun HadithDetailContent(
     uiState : HadithDetailUiState,
-    getHadith: (Int) -> HadithDetails?,
-    loadAndGetHadith: (Int) -> HadithDetails?,
+    getPage: (Int) -> Page?,
+    loadAndGetPage: (Int) -> Page?,
     onOpenDrawer: () -> Unit = {},
     onNavigateToSearch: () -> Unit = {},
-    onToggleBookmark: (Int) -> Unit = {}
+    onToggleBookmark: (String) -> Unit = {}
 ) {
     // Pager state for swipe navigation
     val pagerState = rememberPagerState(
-        initialPage = uiState.initHadithID - 1,
-        pageCount = { uiState.hadithCount }
+        initialPage = uiState.initPage,
+        pageCount = { uiState.pageCount }
     )
 
-    val currentHadithId = pagerState.currentPage + 1
-    val currentHadith = loadAndGetHadith(currentHadithId) ?: return LoadingContent()
+    val currentPage = loadAndGetPage(pagerState.currentPage) ?: return LoadingContent()
 
     val context = LocalContext.current
 
-    val isBookmarked = uiState.bookmarks.any { currentHadith.hadith.id == it.id }
+    val isBookmarked = currentPage.key in uiState.bookmarks
     val snackbarHostState = remember { SnackbarHostState() }
     val coroutineScope = rememberCoroutineScope()
 
@@ -157,19 +150,19 @@ fun HadithDetailContent(
                 exit = slideOutVertically(targetOffsetY = { -it })
             ) {
                 TopAppBarContent(
-                    currentHadith = currentHadith,
+                    currentPage = currentPage,
                     isBookmarked = isBookmarked,
                     onMenuClick = onOpenDrawer,
                     onSearchClick = onNavigateToSearch,
                     onBookmarkClick = {
-                        onToggleBookmark(currentHadith.hadith.id)
+                        onToggleBookmark(currentPage.key)
                         coroutineScope.launch {
                             val message =
-                                if (isBookmarked) "تم إزالة الحديث من المفضلة" else "تم إضافة الحديث إلى المفضلة"
+                                if (isBookmarked) "تم إزالة ${currentPage.kind} من المفضلة" else "تم إضافة ${currentPage.kind} إلى المفضلة"
                             snackbarHostState.showSnackbar(message)
                         }
                     },
-                    onShareClick = { shareHadith(context, currentHadith) }
+                    onShareClick = { sharePage(context, currentPage) }
                 )
             }
         }
@@ -198,7 +191,7 @@ fun HadithDetailContent(
             ) { page ->
                 // Show current hadith content or placeholder while loading
                 HadithPageContent(
-                    currentHadith = getHadith(page + 1),
+                    currentPage = getPage(page),
                     fontSize = uiState.fontSize,
                     scrollState = scrollStates.getOrPut(page) { ScrollState(0) }
                 )
@@ -288,10 +281,9 @@ fun HadithDetailContent(
     }
 }
 
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun TopAppBarContent(
-    currentHadith: HadithDetails,
+    currentPage: Page,
     isBookmarked: Boolean,
     onMenuClick: () -> Unit,
     onSearchClick: () -> Unit,
@@ -310,7 +302,7 @@ fun TopAppBarContent(
         },
         title = {
             Text(
-                text = currentHadith.book.title,
+                text = currentPage.book.title,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                 style = MaterialTheme.typography.titleLarge,
                 fontWeight = FontWeight.Bold,
@@ -357,11 +349,11 @@ fun TopAppBarContent(
 
 @Composable
 fun HadithPageContent(
-    currentHadith: HadithDetails?,
+    currentPage: Page?,
     fontSize: Float,
     scrollState: ScrollState
 ) {
-    if(currentHadith == null) {
+    if(currentPage == null) {
         return LoadingContent()
     }
 
@@ -371,7 +363,7 @@ fun HadithPageContent(
             .padding(horizontal = 16.dp)
             .verticalScroll(scrollState)
     ) {
-        // Hadith Header
+        // Page header: the chapter and the hadith's number, then its title
         Column(
             modifier = Modifier
                 .fillMaxWidth()
@@ -382,7 +374,7 @@ fun HadithPageContent(
                 verticalAlignment = Alignment.Top
             ) {
                 Text(
-                    text = currentHadith.door.title,
+                    text = currentPage.subtitle,
                     style = MaterialTheme.typography.titleSmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                     modifier = Modifier
@@ -391,13 +383,13 @@ fun HadithPageContent(
                 )
 
                 Text(
-                    text = "الحديث رقم ${currentHadith.hadith.id}",
+                    text = currentPage.numberLine,
                     style = MaterialTheme.typography.titleSmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant
                 )
             }
             Text(
-                text = currentHadith.hadith.title,
+                text = currentPage.title,
                 style = MaterialTheme.typography.titleLarge,
                 fontWeight = FontWeight.Bold,
                 modifier = Modifier.padding(top = 4.dp)
@@ -415,29 +407,46 @@ fun HadithPageContent(
             elevation = CardDefaults.cardElevation(2.dp)
         ) {
             Column(modifier = Modifier.padding(16.dp)) {
-                HtmlText(
-                    htmlText = currentHadith.hadith.matn,
-                    textType = TextType.HADITH,
+                // The book's own text in 1.8 line height, the commentary in 1.6 (AppTest.hadithTextIn)
+                Text(
+                    text = when (currentPage) {
+                        is HadithPage -> matnText(currentPage.matn)
+                        is IntroPage -> introText(currentPage.pieces)
+                    },
+                    modifier = Modifier.fillMaxWidth(),
                     fontSize = fontSize.sp,
                     lineHeight = (fontSize * 1.8f).sp,
+                    color = MaterialTheme.colorScheme.onSurface,
                     style = MaterialTheme.typography.bodyLarge
                 )
 
-                Spacer(modifier = Modifier.height(16.dp))
-                HorizontalDivider()
-                Spacer(modifier = Modifier.height(16.dp))
-
-                HtmlText(
-                    htmlText = currentHadith.hadith.sharh,
-                    textType = TextType.SHARH,
-                    fontSize = fontSize.sp,
-                    lineHeight = (fontSize * 1.6f).sp,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant,
-                    style = MaterialTheme.typography.bodyMedium
-                )
+                if (currentPage is HadithPage) {
+                    val commentary = commentaryText(currentPage)
+                    if (commentary.isNotEmpty()) {
+                        CommentarySection(commentary, fontSize)
+                    }
+                    if (currentPage.narrators.isNotEmpty()) {
+                        CommentarySection(narratorsText(currentPage), fontSize)
+                    }
+                }
             }
         }
 
         Spacer(modifier = Modifier.height(16.dp))
     }
+}
+
+@Composable
+private fun CommentarySection(text: AnnotatedString, fontSize: Float) {
+    Spacer(modifier = Modifier.height(16.dp))
+    HorizontalDivider()
+    Spacer(modifier = Modifier.height(16.dp))
+    Text(
+        text = text,
+        modifier = Modifier.fillMaxWidth(),
+        fontSize = fontSize.sp,
+        lineHeight = (fontSize * 1.6f).sp,
+        color = MaterialTheme.colorScheme.onSurfaceVariant,
+        style = MaterialTheme.typography.bodyMedium
+    )
 }

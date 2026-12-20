@@ -1,101 +1,122 @@
 package com.nad.riyadalsalheen
 
-import android.util.Log
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.nad.riyadalsalheen.data.repository.RiyadSalheenRepository
-import org.junit.Assert.*
-import org.junit.Before
+import com.nad.riyadalsalheen.data.simplify
+import com.nad.riyadalsalheen.data.simplifyMapped
+import com.nad.riyadalsalheen.model.IntroPage
+import com.nad.riyadalsalheen.model.Role
+import org.junit.After
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertTrue
 import org.junit.Test
 import org.junit.runner.RunWith
 
-/**
- * Instrumented test, which will execute on an Android device.
- *
- * See [testing documentation](http://d.android.com/tools/testing).
- */
+/** riyad.db as the app reads it: the figures are book_data/docs/database.md's. */
 @RunWith(AndroidJUnit4::class)
 class RepositoryTest {
 
-    private lateinit var repository: RiyadSalheenRepository
+    private val repository = RiyadSalheenRepository(ApplicationProvider.getApplicationContext())
 
-    companion object {
-        private const val TAG = "RepositoryTest"
-    }
+    @After
+    fun close() = repository.close()
 
-    @Before
-    fun setup() {
-        Log.d(TAG, "Setting up test...")
-        val context = ApplicationProvider.getApplicationContext<android.content.Context>()
-        repository = RiyadSalheenRepository(context)
-        Log.d(TAG, "Repository initialized")
+    @Test
+    fun theBook_hasItsBooksChaptersAndHadith() {
+        assertEquals((1..20).toList(), repository.books.map { it.id })
+        assertEquals((1..372).toList(), repository.chapters.map { it.id })
+        assertEquals(1898, repository.hadithCount())
     }
 
     @Test
-    fun testAllBookDoors_returnsNonEmptyList() {
-        Log.d(TAG, "Starting test: testGetFirstBookDoors_returnsNonEmptyList")
-
-        // When
-        val doors = repository.getAllDoors()
-        val books = repository.getAllBooks()
-        Log.d(TAG, "Retrieved books ${books.size} books")
-        Log.d(TAG, "Retrieved doors ${doors.size} doors")
-
-        // Then
-        assertTrue("Books list should not be empty", books.isNotEmpty())
-        assertTrue("Doors list should not be empty", doors.isNotEmpty())
-        Log.d(TAG, "Test passed: door and book list is not empty")
-
-        // Log door details for debugging
-        var allDoorIndicesExist = true
-        for(i in 1..doors.size) {
-            if(doors[i - 1].id != i) {
-                allDoorIndicesExist = false
-                Log.d(TAG, "Could not find door with index: $i")
-                break
-            }
+    fun theReadingOrder_isEachIntroductionThenItsHadith() {
+        val pages = repository.pages()
+        assertEquals("every hadith, in the book's order", (1..1898).toList(), pages.mapNotNull { it.hadithId })
+        assertEquals("every chapter", (1..372).toList(), pages.map { it.chapterId }.distinct())
+        pages.zipWithNext().forEach { (a, b) ->
+            assertTrue("an introduction opens its chapter: $a, $b", b.hadithId != null || b.chapterId != a.chapterId)
         }
-
-        assertTrue("Some doors are missing", allDoorIndicesExist)
-        Log.d(TAG, "Test passed: no doors are missing")
-
-
-        // Log book details for debugging
-        var allBookIndicesExist = true
-        for(i in 1..books.size) {
-            if(books[i - 1].id != i) {
-                allBookIndicesExist = false
-                Log.d(TAG, "Could not find book with index: $i")
-                break
-            }
-        }
-
-        assertTrue("Some books are missing", allBookIndicesExist)
-        Log.d(TAG, "Test passed: no books are missing")
     }
 
     @Test
-    fun testGetAllHadithsAvailable_returnNonEmptyTitle() {
-        Log.d(TAG, "Starting test: testGetFirstAndLastHadith_returnNonEmptyTitle")
-
-        val count = repository.getHadithsCount()
-        Log.d(TAG, "Retrieved hadiths count ${count} hadiths")
-
-        // Then
-        assertTrue("Hadiths list should not be empty", count > 0)
-        Log.d(TAG, "Test passed: hadith count retrieved $count")
-
-        // When
-        var allHadithIndicesExist = true
-        for(i in 1..count) {
-            val hadith = repository.getHadithById(i)
-            if(hadith == null) {
-                allHadithIndicesExist = false
-                Log.d(TAG, "Could not find hadith with index: $i")
+    fun everyPage_loads() {
+        for (ref in repository.pages()) {
+            if (ref.hadithId != null) {
+                val page = repository.hadithPage(ref.hadithId)!!
+                assertEquals(ref.chapterId, page.chapter.id)
+                assertTrue("hadith ${ref.hadithId} has its text", page.text.isNotBlank())
+            } else {
+                assertTrue("chapter ${ref.chapterId}'s introduction", repository.introPage(ref.chapterId)!!.pieces.isNotEmpty())
             }
         }
+    }
 
-        assertTrue("Some hadiths are missing", allHadithIndicesExist)
-        Log.d(TAG, "Test passed: no hadiths are missing")
+    @Test
+    fun hadith1_hasItsPiecesCommentaryAndNarrator() {
+        val page = repository.hadithPage(1)!!
+        assertEquals(listOf(Role.NARRATION, Role.PROPHET, Role.NARRATION), page.matn.map { it.role })
+        assertTrue(simplify(page.matn[1].text).contains("انما الاعمال بالنيات"))
+        assertEquals("الحفص", page.meanings.first().term)
+        assertTrue(page.benefits.isNotEmpty())
+        assertEquals(listOf("عمر بن الخطاب"), page.narrators.map { it.name })
+    }
+
+    @Test
+    fun sharedBenefits_showOnBothHadith() {
+        val sharer = repository.hadithPage(13)!!   // shares hadith 14's list (benefits_of)
+        assertEquals(repository.hadithPage(14)!!.benefits, sharer.sharedBenefits)
+        assertTrue(repository.hadithPage(14)!!.benefitsShared)
+    }
+
+    @Test
+    fun anIntroduction_hasNawawisWordsAndVerses() {
+        val page: IntroPage = repository.introPage(1)!!
+        assertEquals("قَالَ اللهُ تَعَالَى:", page.pieces[0].text)
+        val verse = page.pieces[1].verse!!
+        assertEquals(5, verse.from)
+        assertEquals(5, verse.to)
+    }
+
+    @Test
+    fun bookmarkSummaries_keepTheirOrder_andSkipWhatIsNoPage() {
+        val summaries = repository.summaries(listOf("12", "c2", "99999", "x"))
+        assertEquals(listOf("12", "c2"), summaries.map { it.key })
+        assertEquals(12, summaries[0].hadithId)
+        assertEquals(null, summaries[1].hadithId)
+    }
+
+    @Test
+    fun search_findsAHadithByItsSimplifiedText() {
+        val results = repository.searchHadiths(simplify("إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ"))
+        assertEquals(1, results.first().id)
+    }
+
+    /**
+     * The build stores each hadith's text simplified by its own simplify (book_data/tools/arabic.py)
+     * as search_text: the app's must give the same for every hadith, or a query typed as printed
+     * would miss.
+     */
+    @Test
+    fun simplify_isTheBuilds_onEveryHadith() {
+        val wrong = (1..repository.hadithCount()).filter { id ->
+            val page = repository.hadithPage(id)!!
+            simplify(page.text) != page.hadith.searchText
+        }
+        assertEquals("hadith whose simplified text differs from search_text", emptyList<Int>(), wrong)
+    }
+
+    /** Search results show the text as written and mark the query in it through simplifyMapped. */
+    @Test
+    fun simplifyMapped_isSimplify_andPointsIntoTheText_onEveryHadith() {
+        val wrong = (1..repository.hadithCount()).filter { id ->
+            val hadith = repository.getHadith(id)!!
+            val text = hadith.text
+            val (simplified, from) = simplifyMapped(text)
+            hadith.text != repository.hadithPage(id)!!.matn.joinToString("") { it.text } ||
+                simplified != hadith.searchText || from.size != simplified.length ||
+                from.any { it !in text.indices } || from.toList() != from.sorted()
+        }
+        assertEquals("hadith whose mapped simplification is wrong", emptyList<Int>(), wrong)
     }
 }

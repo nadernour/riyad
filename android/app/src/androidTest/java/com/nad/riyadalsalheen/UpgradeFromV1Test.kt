@@ -19,8 +19,8 @@ import org.junit.runner.RunWith
  * It runs only when dev.py passes the instrumentation argument upgrade=after; on its own it is
  * skipped, and `dev.py test` leaves it out of the main run.
  *
- * The numbers are v1's ids, as v1 showed them: 152, and 153, which is the book's 154. Once v2
- * reads v1's ids through old_id, it shows the book's numbers, and this test changes with it.
+ * v1 saved its own ids: 152, and 153, which is the book's 154. v2 shows the book's numbers, so
+ * what v1 saved as 153 must open hadith 154 and be listed as 154 (book_data/docs/database.md, v1_ids).
  */
 @RunWith(AndroidJUnit4::class)
 class UpgradeFromV1Test : AppTest() {
@@ -29,15 +29,15 @@ class UpgradeFromV1Test : AppTest() {
     fun v1sSettingsComeThrough() {
         assumeTrue("run by dev.py after installing over v1",
             InstrumentationRegistry.getArguments().getString("upgrade") == "after")
-        reopenAt(153).use {
+        reopenAt(154).use {
             rule.waitForIdle()
             assertTrue("the hadith text in 28 sp", rule.onAllNodes(hadithTextIn(28f)).fetchSemanticsNodes().isNotEmpty())
             openMenu()
             // The theme button offers the other theme: v1 was switched away from the system's.
             rule.onNodeWithContentDescription(if (systemIsDark) "Switch to Dark Mode" else "Switch to Light Mode")
                 .assertIsDisplayed()
-            val tops = listOf(153, 152).map { rule.onNodeWithText("$it").fetchSemanticsNode().boundsInRoot.top }
-            assertTrue("bookmarks 153 then 152, at $tops", tops[0] < tops[1])
+            val tops = listOf(154, 152).map { rule.onNodeWithText("$it").fetchSemanticsNode().boundsInRoot.top }
+            assertTrue("bookmarks 154 then 152, at $tops", tops[0] < tops[1])
             rule.onNodeWithContentDescription("حجم الخط").performClick()
             rule.onNodeWithText("الحجم: 28").assertIsDisplayed()
         }

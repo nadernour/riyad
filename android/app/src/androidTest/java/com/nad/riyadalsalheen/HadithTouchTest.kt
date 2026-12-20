@@ -14,9 +14,11 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.nad.riyadalsalheen.model.Book
-import com.nad.riyadalsalheen.model.Door
+import com.nad.riyadalsalheen.model.Chapter
 import com.nad.riyadalsalheen.model.Hadith
-import com.nad.riyadalsalheen.model.HadithDetails
+import com.nad.riyadalsalheen.model.HadithPage
+import com.nad.riyadalsalheen.model.MatnPiece
+import com.nad.riyadalsalheen.model.Role
 import com.nad.riyadalsalheen.ui.screens.HadithDetailContent
 import com.nad.riyadalsalheen.ui.screens.HadithDetailUiState
 import com.nad.riyadalsalheen.ui.theme.RiyadalsalheenTheme
@@ -46,14 +48,14 @@ class HadithTouchTest {
 
     private val count = 10
 
-    private fun details(n: Int) = HadithDetails(
-        Hadith(
-            id = n, doorId = n, bookId = n, title = "Title $n",
-            matn = (1..80).joinToString("\n") { "Hadith $n, line $it" },
-            sharh = "Sharh $n", matn_normal = ""
-        ),
-        Door(n, n, "Door $n"),
-        Book(n, "Book $n")
+    /** Hadith [n], on the pager's page n - 1. */
+    private fun details(n: Int) = HadithPage(
+        Hadith(id = n, chapterId = n, title = "Title $n", searchText = "", text = ""),
+        Chapter(n, n, "Chapter $n"),
+        Book(n, "Book $n"),
+        matn = listOf(MatnPiece(Role.NARRATION, (1..80).joinToString("\n") { "Hadith $n, line $it" })),
+        meanings = emptyList(), benefits = listOf("Benefit $n"), sharedBenefits = emptyList(),
+        benefitsShared = false, crossRef = null, narrators = emptyList()
     )
 
     /** Where a settled page's title ends on the right (right to left, where it starts), measured when the screen first shows. */
@@ -63,9 +65,9 @@ class HadithTouchTest {
         rule.setContent {
             RiyadalsalheenTheme(darkTheme = false) {
                 HadithDetailContent(
-                    uiState = HadithDetailUiState(initHadithID = start, hadithCount = count),
-                    getHadith = { details(it) },
-                    loadAndGetHadith = { details(it) }
+                    uiState = HadithDetailUiState(initPage = start - 1, pageCount = count),
+                    getPage = { details(it + 1) },
+                    loadAndGetPage = { details(it + 1) }
                 )
             }
         }

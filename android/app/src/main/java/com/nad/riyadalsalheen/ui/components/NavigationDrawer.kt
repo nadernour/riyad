@@ -30,16 +30,16 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.nad.riyadalsalheen.R
-import com.nad.riyadalsalheen.model.Hadith
+import com.nad.riyadalsalheen.model.PageSummary
 import com.nad.riyadalsalheen.ui.theme.LocalDarkTheme
 
 @Composable
 fun NavigationDrawer(
-    bookmarks: List<Hadith>,
+    bookmarks: List<PageSummary>,
     hadithCount: Int,
     versionName: String,
     onNavigateToBookmarks: () -> Unit = {},
-    onNavigateToHadith: (Int) -> Unit = {},
+    onNavigateToPage: (String) -> Unit = {},
     onNavigateToAbout: () -> Unit = {},
     onNavigateToNavigation: () -> Unit = {},
     onFontSizeChange: () -> Unit = {},
@@ -165,13 +165,13 @@ fun NavigationDrawer(
                                 .fillMaxWidth()
                                 .padding(start = 0.dp, end = 12.dp, top = 8.dp, bottom = 8.dp)
                                 .clickable {
-                                    onNavigateToHadith(bookmark.id)
+                                    onNavigateToPage(bookmark.key)
                                     onClose()
                                 },
                             verticalAlignment = Alignment.CenterVertically
                         ) {
                             Text(
-                                text = "${bookmark.id}",
+                                text = bookmark.hadithId?.toString() ?: "باب",
                                 style = MaterialTheme.typography.bodyLarge,
                                 fontWeight = FontWeight.SemiBold,
                                 color = MaterialTheme.colorScheme.primary,

@@ -39,6 +39,6 @@ def simplify(text: str) -> str:
     """A text as the app searches it: the salutation ﷺ written out, the tashkeel and tatweel removed,
     أ إ آ ٱ written ا, ى written ي and ة written ه, and anything else but letters (punctuation,
     digits, line breaks) one space. The app simplifies the search query the same way:
-    database/simplify.json has the test cases both must pass (database/README.md)."""
+    docs/simplify.json has the test cases both must pass (docs/database.md)."""
     text = TASHKEEL.sub("", expand_salutation(text)).translate(SIMPLE_LETTERS)
     return NOT_A_LETTER.sub(" ", text).strip()
