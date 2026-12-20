@@ -7,13 +7,11 @@ import androidx.compose.animation.core.animateDpAsState
 import androidx.compose.animation.slideInVertically
 import androidx.compose.animation.slideOutVertically
 import androidx.compose.foundation.ScrollState
-import androidx.compose.foundation.clickable
 import androidx.compose.foundation.gestures.ScrollableDefaults
-import androidx.compose.foundation.gestures.detectDragGestures
-import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.gestures.awaitEachGesture
+import androidx.compose.foundation.gestures.awaitFirstDown
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.calculateEndPadding
 import androidx.compose.foundation.layout.calculateStartPadding
@@ -44,10 +42,12 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
-import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.input.pointer.PointerEventPass
 import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.input.pointer.positionChange
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.res.vectorResource
@@ -68,6 +68,7 @@ import com.nad.riyadalsalheen.ui.components.introText
 import com.nad.riyadalsalheen.ui.components.matnText
 import com.nad.riyadalsalheen.ui.components.narratorsText
 import com.nad.riyadalsalheen.ui.viewmodel.MainViewModel
+import kotlin.math.abs
 import kotlinx.coroutines.launch
 
 fun sharePage(context: Context, page: Page) {
@@ -175,6 +176,36 @@ fun HadithDetailContent(
         val scrollStates = remember { mutableStateMapOf<Int, ScrollState>() }
         val flingBehavior = ScrollableDefaults.flingBehavior()
 
+        fun endDrag(initialPage: Int, velocity: Velocity) {
+            // making sure we don't use offset fraction if the page already changed
+            val targetPage = when {
+                pagerState.currentPageOffsetFraction > 0.3f &&
+                        initialPage == pagerState.currentPage -> pagerState.currentPage + 1
+                pagerState.currentPageOffsetFraction < -0.3f &&
+                        initialPage == pagerState.currentPage -> pagerState.currentPage - 1
+                velocity.x > 2000 && pagerState.currentPageOffsetFraction > 0.1f -> pagerState.currentPage + 1  // Fast swipe right
+                velocity.x < -2000 && pagerState.currentPageOffsetFraction < -0.1f -> pagerState.currentPage - 1 // Fast swipe left
+                else -> pagerState.currentPage
+            }
+
+            // make sure we fling only with a higher velocity in vertical axis
+            // and a page is mostly visible
+            if (abs(velocity.y) > abs(velocity.x) && abs(pagerState.currentPageOffsetFraction) < .1) {
+                val currentPage = pagerState.currentPage
+                coroutineScope.launch {
+                    scrollStates[currentPage]?.scroll {
+                        with(flingBehavior) {
+                            performFling(-velocity.y)
+                        }
+                    }
+                }
+            }
+
+            coroutineScope.launch {
+                pagerState.animateScrollToPage(targetPage.coerceIn(0, pagerState.pageCount - 1))
+            }
+        }
+
         Box(modifier = Modifier
             .fillMaxSize()
             .padding(
@@ -182,7 +213,51 @@ fun HadithDetailContent(
                 start = paddingValues.calculateStartPadding(LocalLayoutDirection.current),
                 end = paddingValues.calculateEndPadding(LocalLayoutDirection.current),
                 bottom = 0.dp
-            )) {
+            )
+            .pointerInput(Unit) {
+                // Initial pass: sees the finger before the pager and the scroll, so neither takes the drag.
+                awaitEachGesture {
+                    val down = awaitFirstDown(requireUnconsumed = false, pass = PointerEventPass.Initial)
+                    val initialPage = pagerState.currentPage
+                    var velocity = Velocity.Zero
+                    var dragging = false
+                    var moved = Offset.Zero
+                    while (true) {
+                        val change = awaitPointerEvent(PointerEventPass.Initial).changes
+                            .firstOrNull { it.id == down.id }
+                        // Compose sends a cancel as a lift already consumed.
+                        if (change == null || (!change.pressed && change.isConsumed)) {
+                            if (dragging) coroutineScope.launch { pagerState.animateScrollToPage(pagerState.currentPage) }
+                            break
+                        }
+                        if (!change.pressed) {
+                            if (dragging) {
+                                change.consume()
+                                endDrag(initialPage, velocity)
+                            } else {
+                                isFullScreen = !isFullScreen
+                            }
+                            break
+                        }
+                        val dragAmount = change.positionChange()
+                        if (!dragging) {
+                            moved += dragAmount
+                            if (moved.getDistance() <= viewConfiguration.touchSlop) continue
+                            dragging = true
+                        }
+                        change.consume()
+                        val deltaTime = (change.uptimeMillis - change.previousUptimeMillis).coerceAtLeast(1L)
+                        val speed = dragAmount * 1000f / deltaTime.toFloat()
+                        velocity = Velocity(speed.x, speed.y)
+                        val (dx, dy) = dragAmount
+                        if (abs(dx) > abs(dy)) {
+                            pagerState.dispatchRawDelta(dx)
+                        } else if (abs(pagerState.currentPageOffsetFraction) < .1) {
+                            scrollStates[pagerState.currentPage]?.dispatchRawDelta(-dy)
+                        }
+                    }
+                }
+            }) {
             HorizontalPager(
                 state = pagerState,
                 modifier = Modifier
@@ -196,87 +271,6 @@ fun HadithDetailContent(
                     scrollState = scrollStates.getOrPut(page) { ScrollState(0) }
                 )
             }
-
-            Box(
-                modifier = Modifier
-                    .fillMaxSize()
-                    .clickable(
-                        interactionSource = null,
-                        indication = null, // No ripple for the background tap
-                        onClick = { isFullScreen = !isFullScreen }
-                    )
-                    .pointerInput(Unit) {
-                        var velocity = Velocity.Zero
-                        var initialPage = pagerState.currentPage
-                        detectDragGestures(
-                            onDragStart = {
-                                velocity = Velocity.Zero
-                                initialPage = pagerState.currentPage
-                            },
-                            onDrag = { change, dragAmount ->
-                                change.consume() // We consume the touch
-                                val deltaTime =
-                                    (change.uptimeMillis - change.previousUptimeMillis).coerceAtLeast(
-                                        1L
-                                    )
-                                val drag = dragAmount * 1000f / deltaTime.toFloat()
-                                velocity = Velocity(drag.x, drag.y)
-                                val (dx, dy) = dragAmount
-
-                                // Determine intention (Locking logic)
-                                val isHorizontalDrag = kotlin.math.abs(dx) > kotlin.math.abs(dy)
-
-                                if (isHorizontalDrag) {
-                                    pagerState.dispatchRawDelta(dx)
-                                } else if(kotlin.math.abs(pagerState.currentPageOffsetFraction) < .1){
-                                    scrollStates[pagerState.currentPage]?.dispatchRawDelta(-dy)
-                                }
-                            },
-                            onDragEnd = {
-
-                                // making sure we don't use offset fraction if the page already changed
-                                val targetPage = when {
-                                    pagerState.currentPageOffsetFraction > 0.3f &&
-                                            initialPage == pagerState.currentPage -> pagerState.currentPage + 1
-                                    pagerState.currentPageOffsetFraction < -0.3f &&
-                                            initialPage == pagerState.currentPage-> pagerState.currentPage - 1
-                                    velocity.x > 2000 && pagerState.currentPageOffsetFraction > 0.1f -> pagerState.currentPage + 1  // Fast swipe right
-                                    velocity.x < -2000 && pagerState.currentPageOffsetFraction < -0.1f -> pagerState.currentPage - 1 // Fast swipe left
-                                    else -> pagerState.currentPage
-                                }
-
-                                // make sure we fling only with a higher velocity in vertical axis
-                                // and a page is mostly visible
-                                if (kotlin.math.abs(velocity.y) > kotlin.math.abs(velocity.x) &&
-                                    kotlin.math.abs(pagerState.currentPageOffsetFraction) < .1) {
-                                    
-                                    val currentPage = pagerState.currentPage
-                                    coroutineScope.launch {
-                                        scrollStates[currentPage]?.scroll {
-                                            with(flingBehavior) {
-                                                performFling(-velocity.y)
-                                            }
-                                        }
-                                    }
-                                }
-
-                                coroutineScope.launch {
-                                    pagerState.animateScrollToPage(
-                                        targetPage.coerceIn(
-                                            0,
-                                            pagerState.pageCount - 1
-                                        )
-                                    )
-                                }
-                            },
-                            onDragCancel = {
-                                coroutineScope.launch {
-                                    pagerState.animateScrollToPage(pagerState.currentPage)
-                                }
-                            }
-                        )
-                    }
-            )
         }
     }
 }
@@ -363,38 +357,21 @@ fun HadithPageContent(
             .padding(horizontal = 16.dp)
             .verticalScroll(scrollState)
     ) {
-        // Page header: the chapter and the hadith's number, then its title
         Column(
             modifier = Modifier
                 .fillMaxWidth()
         ) {
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.SpaceBetween, // Pushes items to edges
-                verticalAlignment = Alignment.Top
-            ) {
-                Text(
-                    text = currentPage.subtitle,
-                    style = MaterialTheme.typography.titleSmall,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant,
-                    modifier = Modifier
-                        .weight(1f)
-                        .padding(end = 8.dp)
-                )
-
-                Text(
-                    text = currentPage.numberLine,
-                    style = MaterialTheme.typography.titleSmall,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant
-                )
-            }
             Text(
-                text = currentPage.title,
+                text = currentPage.subtitle,
+                style = MaterialTheme.typography.titleSmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant
+            )
+            Text(
+                text = currentPage.heading,
                 style = MaterialTheme.typography.titleLarge,
                 fontWeight = FontWeight.Bold,
                 modifier = Modifier.padding(top = 4.dp)
             )
-
         }
 
         Spacer(modifier = Modifier.height(8.dp))

@@ -15,6 +15,7 @@ import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test
 import org.junit.runner.RunWith
+import com.nad.riyadalsalheen.model.arabic
 
 /**
  * The reading position and the bookmarks, through the app's own screens, and what each saves
@@ -69,9 +70,9 @@ class ReadingAndBookmarksTest : AppTest() {
         seed { it[bookmarksKey] = "5,4,3,2,1" }
         launchAt(1).use {
             openMenu()
-            val tops = listOf(5, 4, 3).map { rule.onNodeWithText("$it").fetchSemanticsNode().boundsInRoot.top }
+            val tops = listOf(5, 4, 3).map { rule.onNodeWithText(it.arabic()).fetchSemanticsNode().boundsInRoot.top }
             assertTrue("5, 4, 3 at $tops", tops.zipWithNext().all { (a, b) -> a < b })
-            assertTrue("the fourth newest is not listed", rule.onAllNodesWithText("2").fetchSemanticsNodes().isEmpty())
+            assertTrue("the fourth newest is not listed", rule.onAllNodesWithText("٢").fetchSemanticsNodes().isEmpty())
         }
     }
 
@@ -80,7 +81,7 @@ class ReadingAndBookmarksTest : AppTest() {
         seed { it[bookmarksKey] = "57" }
         launchAt(1).use {
             openMenu()
-            rule.onNodeWithText("57").performClick()
+            rule.onNodeWithText("٥٧").performClick()
             waitForHadith(57)
             assertMenuClosed()
         }
@@ -97,9 +98,9 @@ class ReadingAndBookmarksTest : AppTest() {
             openBookmarksScreen()
             // the list of five, not the reader behind it
             val list = rule.onNode(SemanticsMatcher("a list of 5") { it.config.getOrNull(SemanticsProperties.CollectionInfo)?.rowCount == 5 })
-            for (n in listOf(57, 12, 5, 4, 3)) list.performScrollToNode(hasText("الحديث $n"))
-            list.performScrollToNode(hasText("الحديث 12"))
-            rule.onNodeWithText("الحديث 12").performClick()
+            for (n in listOf(57, 12, 5, 4, 3)) list.performScrollToNode(hasText("الحديث ${n.arabic()}"))
+            list.performScrollToNode(hasText("الحديث ١٢"))
+            rule.onNodeWithText("الحديث ١٢").performClick()
             waitForHadith(12)
         }
     }

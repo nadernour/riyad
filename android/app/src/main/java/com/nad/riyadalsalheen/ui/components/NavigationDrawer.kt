@@ -32,6 +32,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.nad.riyadalsalheen.R
 import com.nad.riyadalsalheen.model.PageSummary
+import com.nad.riyadalsalheen.model.arabic
 import com.nad.riyadalsalheen.ui.theme.LocalDarkTheme
 
 @Composable
@@ -75,7 +76,7 @@ fun NavigationDrawer(
                         fontWeight = FontWeight.Bold
                     )
                     Text(
-                        text = "$hadithCount حديث",
+                        text = "${hadithCount.arabic()} حديث",
                         style = MaterialTheme.typography.titleMedium,
                         fontWeight = FontWeight.SemiBold,
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
@@ -174,7 +175,7 @@ fun NavigationDrawer(
                             verticalAlignment = Alignment.CenterVertically
                         ) {
                             Text(
-                                text = bookmark.hadithId?.toString() ?: "باب",
+                                text = bookmark.hadithId?.arabic() ?: "باب",
                                 style = MaterialTheme.typography.bodyLarge,
                                 fontWeight = FontWeight.SemiBold,
                                 color = MaterialTheme.colorScheme.primary,
@@ -251,6 +252,7 @@ fun NavigationDrawer(
             )
 
             Text(
+                // 0–9, as Play shows the version.
                 text = "الإصدار $versionName",
                 style = MaterialTheme.typography.bodySmall,
                 fontWeight = FontWeight.Normal,

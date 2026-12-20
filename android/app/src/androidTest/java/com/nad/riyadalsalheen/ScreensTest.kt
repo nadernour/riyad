@@ -48,7 +48,7 @@ class ScreensTest : AppTest() {
         seed()
         launchAt(5).use {
             openFromMenu("التنقل بين الأبواب")
-            rule.onNodeWithText("83 باب").assertIsDisplayed()   // the first book's card, with its chapter count
+            rule.onNodeWithText("٨٣ باب").assertIsDisplayed()   // the first book's card, with its chapter count
             rule.onNodeWithContentDescription("رجوع").performClick()
             waitForHadith(5)
         }
@@ -59,7 +59,7 @@ class ScreensTest : AppTest() {
         seed()
         launchAt(5).use {
             openFromMenu("التنقل بين الأبواب")
-            rule.onNodeWithText("83 باب").performClick()   // opens the first book's chapters
+            rule.onNodeWithText("٨٣ باب").performClick()   // opens the first book's chapters
             rule.onNodeWithText("باب التوبة").performClick()   // its second chapter, which opens with its introduction
             waitForIntro(2)
         }
@@ -93,7 +93,7 @@ class ScreensTest : AppTest() {
         seed { it[bookmarksKey] = "3" }
         launchAt(5).use {
             openFromMenu("عرض جميع المفضلة")
-            rule.onNodeWithText("الحديث 3").assertIsDisplayed()
+            rule.onNodeWithText("الحديث ٣").assertIsDisplayed()
             Espresso.pressBack()
             waitForHadith(5)
         }
@@ -157,9 +157,9 @@ class ScreensTest : AppTest() {
         launchAt(1).use { scenario ->
             openSearch()
             type("12")
-            rule.waitUntilAtLeastOneExists(hasText("الحديث 12"), timeoutMillis = 10_000)
+            rule.waitUntilAtLeastOneExists(hasText("الحديث ١٢"), timeoutMillis = 10_000)
             scenario.recreate()
-            rule.waitUntilAtLeastOneExists(hasText("الحديث 12"), timeoutMillis = 10_000)
+            rule.waitUntilAtLeastOneExists(hasText("الحديث ١٢"), timeoutMillis = 10_000)
             rule.onNode(hasSetTextAction()).assert(hasText("12"))
         }
     }
@@ -205,7 +205,7 @@ class ScreensTest : AppTest() {
         val share = IntentCompat.getParcelableExtra(sent!!, Intent.EXTRA_INTENT, Intent::class.java)!!
         assertEquals("The chapter", share.getStringExtra(Intent.EXTRA_SUBJECT))
         assertEquals(
-            "Nawawi said: ﴿One verse﴾ [Surah A: 5]\nAnd he said: ﴿Three verses﴾ [Surah B: 7–9]",
+            "Nawawi said: ﴿One verse﴾ [Surah A: ٥]\nAnd he said: ﴿Three verses﴾ [Surah B: ٧–٩]",
             share.getStringExtra(Intent.EXTRA_TEXT)
         )
     }

@@ -6,7 +6,6 @@ import androidx.compose.ui.semantics.SemanticsNode
 import androidx.compose.ui.semantics.SemanticsProperties
 import androidx.compose.ui.test.SemanticsMatcher
 import androidx.compose.ui.test.hasAnyDescendant
-import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.onFirst
 import androidx.compose.ui.test.onRoot
 import androidx.compose.ui.test.performSemanticsAction
@@ -44,7 +43,7 @@ class LayoutTest : AppTest() {
         launchAt(1).use { scenario ->
             rule.onAllNodes(
                 SemanticsMatcher.keyIsDefined(SemanticsProperties.VerticalScrollAxisRange) and
-                        hasAnyDescendant(hasText("الحديث رقم 1"))
+                        hasAnyDescendant(hadithHeading(1))
             ).onFirst().performSemanticsAction(SemanticsActions.ScrollBy) { it(0f, 1_000_000f) }
             rule.waitForIdle()
             var bar = 0

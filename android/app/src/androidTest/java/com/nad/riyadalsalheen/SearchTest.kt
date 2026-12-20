@@ -40,9 +40,19 @@ class SearchTest : AppTest() {
         launchAt(1).use {
             openSearch()
             type("12")
-            waitFor("الحديث 12")
-            rule.onNodeWithText("الحديث 12").performClick()
+            waitFor("الحديث ١٢")
+            rule.onNodeWithText("الحديث ١٢").performClick()
             waitForHadith(12)
+        }
+    }
+
+    @Test
+    fun aHadithNumberInArabicNumerals_findsThatHadith() {
+        seed()
+        launchAt(1).use {
+            openSearch()
+            type("١٢")
+            waitFor("الحديث ١٢")
         }
     }
 
@@ -53,7 +63,7 @@ class SearchTest : AppTest() {
         launchAt(1).use {
             openSearch()
             type(word)
-            waitFor("الحديث 40")
+            waitFor("الحديث ٤٠")
         }
     }
 
@@ -65,7 +75,7 @@ class SearchTest : AppTest() {
         launchAt(1).use {
             openSearch()
             type(word.first() + "\u064E" + word.drop(1))
-            waitFor("الحديث 40")
+            waitFor("الحديث ٤٠")
         }
     }
 

@@ -47,7 +47,7 @@ class SettingsTest : AppTest() {
             assertHadithTextIn(24f, not = 18f)
             openFontDialog()
             setSlider(18f)
-            rule.onNodeWithText("الحجم: 18").assertIsDisplayed()
+            rule.onNodeWithText("الحجم: ١٨").assertIsDisplayed()
             waitStored { it[fontKey] == 18f }
             Espresso.pressBack()   // closes the dialog
             assertHadithTextIn(18f, not = 24f)
@@ -55,7 +55,7 @@ class SettingsTest : AppTest() {
         reopenAt(1).use {
             assertHadithTextIn(18f, not = 24f)
             openFontDialog()
-            rule.onNodeWithText("الحجم: 18").assertIsDisplayed()
+            rule.onNodeWithText("الحجم: ١٨").assertIsDisplayed()
         }
     }
 

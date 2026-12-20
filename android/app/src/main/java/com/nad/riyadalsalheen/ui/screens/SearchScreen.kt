@@ -49,6 +49,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.nad.riyadalsalheen.R
 import com.nad.riyadalsalheen.model.Hadith
+import com.nad.riyadalsalheen.model.arabic
 import com.nad.riyadalsalheen.data.simplify
 import com.nad.riyadalsalheen.data.simplifyMapped
 import com.nad.riyadalsalheen.data.isMark
@@ -276,7 +277,7 @@ fun SearchScreenContent(
                                 )
                             ) {
                                 Text(
-                                    text = "عدد النتائج: ${searchResults.size}",
+                                    text = "عدد النتائج: ${searchResults.size.arabic()}",
                                     modifier = Modifier.padding(12.dp),
                                     style = MaterialTheme.typography.bodyMedium,
                                     color = MaterialTheme.colorScheme.onSecondaryContainer
@@ -327,7 +328,7 @@ fun SearchResultItem(
                 verticalAlignment = Alignment.CenterVertically
             ) {
                 Text(
-                    text = "الحديث ${hadith.id}",
+                    text = "الحديث ${hadith.id.arabic()}",
                     style = MaterialTheme.typography.labelSmall,
                     color = MaterialTheme.colorScheme.primary
                 )

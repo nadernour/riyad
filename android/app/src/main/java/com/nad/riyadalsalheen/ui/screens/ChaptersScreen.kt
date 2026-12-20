@@ -47,6 +47,7 @@ import com.nad.riyadalsalheen.R
 import com.nad.riyadalsalheen.model.Book
 import com.nad.riyadalsalheen.model.Chapter
 import com.nad.riyadalsalheen.model.Page
+import com.nad.riyadalsalheen.model.arabic
 import com.nad.riyadalsalheen.ui.components.LoadingContent
 
 @Composable
@@ -159,7 +160,7 @@ fun BookItem(
                     )
 
                     Text(
-                        text = "${chapters.size} باب",
+                        text = "${chapters.size.arabic()} باب",
                         style = MaterialTheme.typography.titleSmall,
                         fontWeight = FontWeight.Medium,
                         color = MaterialTheme.colorScheme.onSurfaceVariant,

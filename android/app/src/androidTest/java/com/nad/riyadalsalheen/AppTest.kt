@@ -4,6 +4,7 @@ import android.content.Context
 import android.content.res.Configuration
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.semantics.SemanticsActions
+import androidx.compose.ui.semantics.SemanticsProperties
 import androidx.compose.ui.semantics.getOrNull
 import androidx.compose.ui.test.ExperimentalTestApi
 import androidx.compose.ui.test.SemanticsMatcher
@@ -30,6 +31,7 @@ import androidx.datastore.preferences.core.stringPreferencesKey
 import androidx.test.core.app.ActivityScenario
 import androidx.test.core.app.ApplicationProvider
 import com.nad.riyadalsalheen.data.dataStore
+import com.nad.riyadalsalheen.model.arabic
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.runBlocking
 import org.junit.After
@@ -97,15 +99,19 @@ abstract class AppTest {
     fun waitStored(check: (Preferences) -> Boolean) =
         rule.waitUntil(timeoutMillis = 10_000) { check(stored()) }
 
+    fun hadithHeading(n: Int) = SemanticsMatcher("hadith $n's heading") { node ->
+        node.config.getOrNull(SemanticsProperties.Text).orEmpty().any { it.text.startsWith("${n.arabic()} ") }
+    }
+
     fun waitForHadith(n: Int) {
-        rule.waitUntilAtLeastOneExists(hasText("الحديث رقم $n"), timeoutMillis = 15_000)
-        rule.onNodeWithText("الحديث رقم $n").assertIsDisplayed()
+        rule.waitUntilAtLeastOneExists(hadithHeading(n), timeoutMillis = 15_000)
+        rule.onNode(hadithHeading(n)).assertIsDisplayed()
     }
 
     /** Chapter [n]'s introduction is on screen. */
     fun waitForIntro(n: Int) {
-        rule.waitUntilAtLeastOneExists(hasText("الباب رقم $n"), timeoutMillis = 15_000)
-        rule.onNodeWithText("الباب رقم $n").assertIsDisplayed()
+        rule.waitUntilAtLeastOneExists(hasText("الباب رقم ${n.arabic()}"), timeoutMillis = 15_000)
+        rule.onNodeWithText("الباب رقم ${n.arabic()}").assertIsDisplayed()
     }
 
     /**
@@ -133,7 +139,7 @@ abstract class AppTest {
             up()
         }
         waitForHadith(if (forward) from + 1 else from - 1)
-        assertNotShown(rule.onAllNodes(hasText("الحديث رقم $from")))
+        assertNotShown(rule.onAllNodes(hadithHeading(from)))
     }
 
     /** None of these nodes is on screen (they may not exist at all). */

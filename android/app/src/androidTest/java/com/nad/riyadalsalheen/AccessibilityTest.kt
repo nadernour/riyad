@@ -1,5 +1,6 @@
 package com.nad.riyadalsalheen
 
+import android.view.accessibility.AccessibilityNodeInfo
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
 import org.junit.Assert.assertTrue
@@ -13,21 +14,28 @@ import org.junit.runner.RunWith
 @RunWith(AndroidJUnit4::class)
 class AccessibilityTest : AppTest() {
 
-    /**
-     * v1 lays a clickable layer over the whole hadith page to handle swipes and taps itself
-     * (HadithDetailScreen), and Android reports everything under it as not visible: only the top
-     * bar can be read (found on 2026-12-19). The fix must keep HadithTouchTest passing.
-     */
+    // v1's touch layer hid the page from accessibility.
     @Test
-    @V2Target
     fun theHadithPage_isVisibleToAccessibility() {
         seed()
         launchAt(5).use {
-            rule.waitForIdle()
-            val root = InstrumentationRegistry.getInstrumentation().uiAutomation.rootInActiveWindow
-            val nodes = root?.findAccessibilityNodeInfosByText("الحديث رقم 5").orEmpty()
-            assertTrue("the hadith number is visible to accessibility (found ${nodes.size}, " +
+            // Compose builds its accessibility tree only once a service connects.
+            val automation = InstrumentationRegistry.getInstrumentation().uiAutomation
+            var nodes = emptyList<AccessibilityNodeInfo>()
+            for (attempt in 1..50) {
+                rule.waitForIdle()
+                nodes = withText(automation.rootInActiveWindow) { it.startsWith("٥ ") }
+                if (nodes.any { it.isVisibleToUser }) break
+                Thread.sleep(100)
+            }
+            assertTrue("hadith 5's heading is visible to accessibility (found ${nodes.size}, " +
                     "visible ${nodes.count { it.isVisibleToUser }})", nodes.any { it.isVisibleToUser })
         }
     }
+
+    // Compose doesn't answer findAccessibilityNodeInfosByText.
+    private fun withText(node: AccessibilityNodeInfo?, check: (String) -> Boolean): List<AccessibilityNodeInfo> =
+        if (node == null) emptyList()
+        else (if (node.text?.toString()?.let(check) == true) listOf(node) else emptyList()) +
+                (0 until node.childCount).flatMap { withText(node.getChild(it), check) }
 }

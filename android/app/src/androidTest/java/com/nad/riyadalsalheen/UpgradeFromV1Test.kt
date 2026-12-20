@@ -10,6 +10,7 @@ import org.junit.Assert.assertTrue
 import org.junit.Assume.assumeTrue
 import org.junit.Test
 import org.junit.runner.RunWith
+import com.nad.riyadalsalheen.model.arabic
 
 /**
  * The second half of the upgrade test (`dev.py test`): v1 was installed and used (V1UseTest, in
@@ -36,10 +37,10 @@ class UpgradeFromV1Test : AppTest() {
             // The theme button offers the other theme: v1 was switched away from the system's.
             rule.onNodeWithContentDescription(if (systemIsDark) "Switch to Dark Mode" else "Switch to Light Mode")
                 .assertIsDisplayed()
-            val tops = listOf(154, 152).map { rule.onNodeWithText("$it").fetchSemanticsNode().boundsInRoot.top }
+            val tops = listOf(154, 152).map { rule.onNodeWithText(it.arabic()).fetchSemanticsNode().boundsInRoot.top }
             assertTrue("bookmarks 154 then 152, at $tops", tops[0] < tops[1])
             rule.onNodeWithContentDescription("حجم الخط").performClick()
-            rule.onNodeWithText("الحجم: 28").assertIsDisplayed()
+            rule.onNodeWithText("الحجم: ٢٨").assertIsDisplayed()
         }
     }
 }

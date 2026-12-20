@@ -5,6 +5,7 @@ package com.nad.riyadalsalheen.model
  * introduction, if it has one, then its hadith. A page is saved (bookmarks, the last page read)
  * by its key: a hadith's number ("87"), or "c" and the chapter's number for an introduction ("c9").
  */
+// Saved pages go by number, never by position in pages: a rebuild can shift positions.
 object PageKey {
     fun hadith(id: Int) = id.toString()
     fun intro(chapterId: Int) = "c$chapterId"
@@ -54,7 +55,7 @@ fun introParts(pieces: List<IntroPiece>): List<Pair<IntroPart, String>> = buildL
             add(IntroPart.WORDS to piece.text.trim())
         } else {
             add(IntroPart.VERSE to "﴿${piece.text.trim()}﴾")
-            add(IntroPart.REFERENCE to " [${v.surah}: ${if (v.from == v.to) "${v.from}" else "${v.from}–${v.to}"}]")
+            add(IntroPart.REFERENCE to " [${v.surah}: ${if (v.from == v.to) v.from.arabic() else "${v.from.arabic()}–${v.to.arabic()}"}]")
         }
     }
 }
@@ -65,11 +66,9 @@ sealed interface Page {
     val book: Book
     /** What the page is, for messages: "الحديث" or "مقدمة الباب". */
     val kind: String
-    /** The header's small line, above the title. */
     val subtitle: String
-    /** The header's number: the hadith's, or the chapter's for an introduction. */
-    val numberLine: String
     val title: String
+    val heading: String
     /** The page as plain text, for sharing. */
     val shareText: String
 }
@@ -91,8 +90,8 @@ data class HadithPage(
     override val key get() = PageKey.hadith(hadith.id)
     override val kind get() = "الحديث"
     override val subtitle get() = chapter.title
-    override val numberLine get() = "الحديث رقم ${hadith.id}"
     override val title get() = hadith.title
+    override val heading get() = "${hadith.id.arabic()} ${hadith.title}"
     override val shareText get() = text
     val text get() = matn.joinToString("") { it.text }.trim()
 }
@@ -104,9 +103,9 @@ data class IntroPage(
 ) : Page {
     override val key get() = PageKey.intro(chapter.id)
     override val kind get() = "مقدمة الباب"
-    override val subtitle get() = kind
-    override val numberLine get() = "الباب رقم ${chapter.id}"
+    override val subtitle get() = "الباب رقم ${chapter.id.arabic()}"
     override val title get() = chapter.title
+    override val heading get() = title
     override val shareText get() = introParts(pieces).joinToString("") { it.second }
 }
 
