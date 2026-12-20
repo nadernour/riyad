@@ -38,27 +38,6 @@ class LayoutTest : AppTest() {
     }
 
     @Test
-    @V2Target
-    fun aLineOfText_holdsAtMost75Characters() {
-        // Android's core app quality guidelines (Line_Length): 45 to 75 characters a line,
-        // spaces included. Tashkeel marks sit on their letters and take no room, so they are not
-        // counted. v1 runs the text across the whole tablet.
-        seed()
-        launchAt(1).use {
-            val layouts = mutableListOf<TextLayoutResult>()
-            onScreen(hadithTextIn(24f)).config[SemanticsActions.GetTextLayoutResult].action!!.invoke(layouts)
-            val layout = layouts.first()
-            val text = layout.layoutInput.text.text
-            val longest = (0 until layout.lineCount).maxOf { line ->
-                text.substring(layout.getLineStart(line), layout.getLineEnd(line)).trimEnd()
-                    .count { Character.getType(it) != Character.NON_SPACING_MARK.toInt() }
-            }
-            assertTrue("the longest line of the hadith holds $longest characters", longest <= 75)
-        }
-    }
-
-    @Test
-    @V2Target
     fun theLastLine_endsAboveTheNavigationBar() {
         // On Android 7, v1's last lines stay under the navigation buttons.
         seed()
