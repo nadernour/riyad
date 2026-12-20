@@ -5,7 +5,7 @@ import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 import androidx.test.ext.junit.runners.AndroidJUnit4
-import com.nad.riyadalsalheen.data.repository.RiyadSalheenRepository
+import com.nad.riyadalsalheen.data.repository.BookRepository
 import org.junit.Test
 import org.junit.runner.RunWith
 
@@ -24,7 +24,7 @@ class SearchTest : AppTest() {
      * that no earlier hadith holds: results come in hadith order, so [n] is listed first, on screen.
      */
     private fun wordOf(n: Int): String {
-        val repository = RiyadSalheenRepository(context)
+        val repository = BookRepository(context)
         try {
             return repository.getHadith(n)!!.searchText.split(Regex("\\s+"))
                 .filter { it.length >= 4 }

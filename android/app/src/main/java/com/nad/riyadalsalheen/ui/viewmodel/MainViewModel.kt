@@ -8,7 +8,7 @@ import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
 import com.nad.riyadalsalheen.data.AppPreferences
 import com.nad.riyadalsalheen.data.DEFAULT_FONT_SIZE
-import com.nad.riyadalsalheen.data.repository.RiyadSalheenRepository
+import com.nad.riyadalsalheen.data.repository.BookRepository
 import com.nad.riyadalsalheen.data.simplify
 import com.nad.riyadalsalheen.model.Book
 import com.nad.riyadalsalheen.model.Chapter
@@ -25,7 +25,7 @@ const val MIN_SEARCH_LENGTH = 3
 private const val CACHED_AROUND = 3
 
 class MainViewModel(application: Application) : AndroidViewModel(application) {
-    private val repository = RiyadSalheenRepository(application)
+    private val repository = BookRepository(application)
     private val preferences = AppPreferences(application)
     val packageInfo = application.packageManager.getPackageInfo(application.packageName, 0)
 

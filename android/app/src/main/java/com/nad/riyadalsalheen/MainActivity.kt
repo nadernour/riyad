@@ -27,7 +27,7 @@ import com.nad.riyadalsalheen.ui.screens.AboutScreen
 import com.nad.riyadalsalheen.ui.screens.BookmarksScreen
 import com.nad.riyadalsalheen.ui.screens.HadithDetailScreen
 import com.nad.riyadalsalheen.ui.screens.SearchScreen
-import com.nad.riyadalsalheen.ui.screens.NavigationScreen
+import com.nad.riyadalsalheen.ui.screens.ChaptersScreen
 import com.nad.riyadalsalheen.ui.theme.RiyadalsalheenTheme
 import com.nad.riyadalsalheen.ui.viewmodel.MainViewModel
 import kotlinx.coroutines.launch
@@ -77,7 +77,7 @@ fun MainActivityComposable(viewModel: MainViewModel) {
                 versionName = viewModel.packageInfo.versionName ?: "1.0.0",
                 onNavigateToAbout = { navController.navigate("about") },
                 onNavigateToBookmarks = { navController.navigate("bookmarks") },
-                onNavigateToNavigation = { navController.navigate("navigation") },
+                onOpenChapters = { navController.navigate("chapters") },
                 onNavigateToPage = { moveReaderTo(it) },
                 onFontSizeChange = { showFontSizeDialog = true },
                 onClose = { coroutineScope.launch { drawerState.close() } },
@@ -128,8 +128,8 @@ fun MainActivityComposable(viewModel: MainViewModel) {
                     }
                 )
             }
-            composable("navigation") {
-                NavigationScreen(
+            composable("chapters") {
+                ChaptersScreen(
                     books = viewModel.books,
                     chapters = viewModel.chapters,
                     currentPage = viewModel.getCurrentPage(),

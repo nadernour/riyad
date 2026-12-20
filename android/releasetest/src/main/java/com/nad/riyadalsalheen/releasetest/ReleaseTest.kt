@@ -94,14 +94,13 @@ class ReleaseTest {
 
     @Test
     fun aBookmark_isListedInTheMenu_andKeptAfterARestart() = uiAutomator {
-        open()
-        swipeForward()
+        open()   // at chapter 1's introduction: no swipe, so the tap can't land mid-swipe
         button("المفضلة").click()
         restart()
         openMenu()
-        text("1")   // the menu lists the newest bookmarks by number
+        text("باب")   // the menu lists an introduction as باب, a hadith by its number
         text("عرض جميع المفضلة").click()
-        text("الحديث 1")
+        text("مقدمة الباب")
     }
 
     @Test

@@ -18,7 +18,7 @@ import com.nad.riyadalsalheen.model.Role
 import com.nad.riyadalsalheen.model.Verse
 
 /** riyad.db, read as book_data/docs/database.md describes ("How the app uses it"). */
-class RiyadSalheenRepository(context: Context) {
+class BookRepository(context: Context) {
     private val dbHelper = DatabaseHelper(context)
     private val database by lazy { dbHelper.readableDatabase }
 

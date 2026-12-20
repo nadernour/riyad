@@ -41,7 +41,7 @@ fun NavigationDrawer(
     onNavigateToBookmarks: () -> Unit = {},
     onNavigateToPage: (String) -> Unit = {},
     onNavigateToAbout: () -> Unit = {},
-    onNavigateToNavigation: () -> Unit = {},
+    onOpenChapters: () -> Unit = {},
     onFontSizeChange: () -> Unit = {},
     onToggleDarkMode: () -> Unit = {},
     onClose: () -> Unit = {}
@@ -125,7 +125,7 @@ fun NavigationDrawer(
                         icon = ImageVector.vectorResource(R.drawable.ic_door_front_24),
                         fontWeight = FontWeight.SemiBold,
                         modifier = Modifier.clickable {
-                            onNavigateToNavigation()
+                            onOpenChapters()
                             onClose()
                         }
                     )
