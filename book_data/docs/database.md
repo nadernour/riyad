@@ -1,6 +1,6 @@
 # The app's database
 
-`riyad.db` holds everything the app shows. `book_data/tools/build_db.py` builds it from `book_data/content/` (run from `book_data/`: `.venv/bin/python tools/build_db.py`); it is never edited by hand. `book_data/tests/test_db.py` tests the finished file (from `book_data/`: `.venv/bin/python -m pytest tests`); run it after each build and before each commit of the file. It is committed, and each commit adds its whole size to the repository, so rebuild it when the app needs the latest content.
+`riyad.db` holds everything the app shows. `book_data/tools/build_db.py` builds it from `book_data/content/` into `book_data/output/riyad.db` (run from `book_data/`: `.venv/bin/python tools/build_db.py`); it is never edited by hand. `book_data/tests/test_db.py` tests the finished file (from `book_data/`: `.venv/bin/python -m pytest tests`); run it after each build. `output/` is not in git: each app keeps its own copy, committed, and copies the new file in when it needs the latest content (the Android app: [android/README.md](../../android/README.md)).
 
 ## Schema 6
 

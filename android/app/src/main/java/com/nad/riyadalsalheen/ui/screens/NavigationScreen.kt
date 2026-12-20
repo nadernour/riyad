@@ -24,7 +24,6 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.HorizontalDivider
-import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
@@ -46,27 +45,26 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import com.nad.riyadalsalheen.R
 import com.nad.riyadalsalheen.model.Book
-import com.nad.riyadalsalheen.model.Door
-import com.nad.riyadalsalheen.model.HadithDetails
+import com.nad.riyadalsalheen.model.Chapter
+import com.nad.riyadalsalheen.model.Page
 import com.nad.riyadalsalheen.ui.components.LoadingContent
 
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun NavigationScreen(
     books: List<Book>,
-    doors: List<Door>,
-    currentHadith: HadithDetails?,
-    onNavigateToDoor: (Int) -> Unit,
+    chapters: List<Chapter>,
+    currentPage: Page?,
+    onNavigateToChapter: (Int) -> Unit,
     onBackPressed: () -> Unit,
 ) {
-    if (currentHadith == null) {
+    if (currentPage == null) {
         return LoadingContent()
     }
 
     var expandedBookId by remember { mutableIntStateOf(-1) }
     val lazyListState = rememberLazyListState()
     LaunchedEffect(Unit) {
-        lazyListState.animateScrollToItem(index = currentHadith.book.id - 1)
+        lazyListState.animateScrollToItem(index = currentPage.book.id - 1)
     }
 
     Scaffold(
@@ -95,14 +93,14 @@ fun NavigationScreen(
             items(books) { book ->
                 NavigationBookItem(
                     book = book,
-                    doors = doors.filter { it.bookId == book.id },
+                    chapters = chapters.filter { it.bookId == book.id },
                     isExpanded = expandedBookId == book.id,
-                    isCurrentBook = currentHadith.book.id == book.id,
-                    currentDoorId = currentHadith.door.id,
+                    isCurrentBook = currentPage.book.id == book.id,
+                    currentChapterId = currentPage.chapter.id,
                     onExpandToggle = {
                         expandedBookId = if (expandedBookId == book.id) -1 else book.id
                     },
-                    onDoorClick = onNavigateToDoor
+                    onChapterClick = onNavigateToChapter
                 )
             }
         }
@@ -112,12 +110,12 @@ fun NavigationScreen(
 @Composable
 fun NavigationBookItem(
     book: Book,
-    doors: List<Door>,
+    chapters: List<Chapter>,
     isExpanded: Boolean,
     isCurrentBook: Boolean,
-    currentDoorId: Int,
+    currentChapterId: Int,
     onExpandToggle: () -> Unit,
-    onDoorClick: (Int) -> Unit
+    onChapterClick: (Int) -> Unit
 ) {
     Card(
         modifier = Modifier.fillMaxWidth(),
@@ -161,7 +159,7 @@ fun NavigationBookItem(
                     )
 
                     Text(
-                        text = "${doors.size} باب",
+                        text = "${chapters.size} باب",
                         style = MaterialTheme.typography.titleSmall,
                         fontWeight = FontWeight.Medium,
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
@@ -182,7 +180,7 @@ fun NavigationBookItem(
                 )
             }
 
-            // Doors List
+            // Chapters list
             AnimatedVisibility(
                 visible = isExpanded,
                 enter = expandVertically() + fadeIn(),
@@ -193,11 +191,11 @@ fun NavigationBookItem(
                         color = MaterialTheme.colorScheme.outlineVariant.copy(alpha = 0.3f)
                     )
 
-                    doors.forEach { door ->
-                        NavigationDoorItem(
-                            door = door,
-                            isSelected = door.id == currentDoorId,
-                            onClick = { onDoorClick(door.id) }
+                    chapters.forEach { chapter ->
+                        NavigationChapterItem(
+                            chapter = chapter,
+                            isSelected = chapter.id == currentChapterId,
+                            onClick = { onChapterClick(chapter.id) }
                         )
                     }
                 }
@@ -207,8 +205,8 @@ fun NavigationBookItem(
 }
 
 @Composable
-fun NavigationDoorItem(
-    door: Door,
+fun NavigationChapterItem(
+    chapter: Chapter,
     isSelected: Boolean,
     onClick: () -> Unit
 ) {
@@ -225,7 +223,7 @@ fun NavigationDoorItem(
         verticalAlignment = Alignment.CenterVertically
     ) {
         Text(
-            text = door.title,
+            text = chapter.title,
             style = MaterialTheme.typography.titleSmall,
             fontWeight = if (isSelected) FontWeight.SemiBold else FontWeight.Medium,
             color = if (isSelected)

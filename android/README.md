@@ -1,6 +1,6 @@
 # The Android app
 
-v1's project, being upgraded into v2 ([the plan](../README.md)). `tools/dev.py` builds, runs, screenshots and tests it; its docstring lists the commands and devices. When the app switches to `riyad.db`, v1's database (`app/src/main/assets/databases/riyad_salheen.db`, a source of `book_data/tools/sources.py`) moves into `book_data/`.
+v1's project, being upgraded into v2 ([the plan](../README.md)). `tools/dev.py` builds, runs, screenshots and tests it; its docstring lists the commands and devices. The app reads `app/src/main/assets/databases/riyad_salheen.db`: `book_data/output/riyad.db` ([its schema and use](../book_data/docs/database.md)), copied under v1's name. To give the app new content: rebuild it (`book_data/README.md`), copy it over that file, and raise `DATABASE_VERSION` in `data/DatabaseHelper.kt` (2 now; v1's was 1), so phones replace their copy. v1's database, a source of the content, is in `book_data/sources/`.
 
 ## The tests
 

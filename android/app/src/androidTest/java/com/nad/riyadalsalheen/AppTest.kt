@@ -21,10 +21,11 @@ import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performTextInput
 import androidx.compose.ui.test.performTouchInput
 import androidx.compose.ui.text.TextLayoutResult
+import androidx.core.content.pm.PackageInfoCompat
 import androidx.datastore.preferences.core.MutablePreferences
 import androidx.datastore.preferences.core.Preferences
 import androidx.datastore.preferences.core.edit
-import androidx.datastore.preferences.core.intPreferencesKey
+import androidx.datastore.preferences.core.longPreferencesKey
 import androidx.datastore.preferences.core.stringPreferencesKey
 import androidx.test.core.app.ActivityScenario
 import androidx.test.core.app.ApplicationProvider
@@ -73,10 +74,18 @@ abstract class AppTest {
     val context: Context = ApplicationProvider.getApplicationContext()
 
     val bookmarksKey = stringPreferencesKey("bookmarks")
-    val readingKey = intPreferencesKey("reading_progress")
+    /** The last page read, by its key: "87" for hadith 87, "c9" for chapter 9's introduction. */
+    val lastPageKey = stringPreferencesKey("reading_progress")
 
-    fun seed(block: (MutablePreferences) -> Unit = {}) = runBlocking {
-        context.dataStore.edit { it.clear(); block(it) }
+    val appVersion = PackageInfoCompat.getLongVersionCode(context.packageManager.getPackageInfo(context.packageName, 0))
+
+    /** Replace the settings with [block]'s, as v2 saves them; [v1]: as v1 saved them, to be converted. */
+    fun seed(v1: Boolean = false, block: (MutablePreferences) -> Unit = {}) = runBlocking {
+        context.dataStore.edit {
+            it.clear()
+            if (!v1) it[longPreferencesKey("app_version")] = appVersion
+            block(it)
+        }
     }
 
     @After
@@ -93,12 +102,18 @@ abstract class AppTest {
         rule.onNodeWithText("الحديث رقم $n").assertIsDisplayed()
     }
 
+    /** Chapter [n]'s introduction is on screen. */
+    fun waitForIntro(n: Int) {
+        rule.waitUntilAtLeastOneExists(hasText("الباب رقم $n"), timeoutMillis = 15_000)
+        rule.onNodeWithText("الباب رقم $n").assertIsDisplayed()
+    }
+
     /**
      * Save hadith [n] as the last one read (keeping the other settings), start the app, and wait
      * for it: the tests don't rely on where a fresh app opens.
      */
     fun launchAt(n: Int): ActivityScenario<MainActivity> {
-        runBlocking { context.dataStore.edit { it[readingKey] = n } }
+        runBlocking { context.dataStore.edit { it[lastPageKey] = "$n" } }
         return reopenAt(n)
     }
 

@@ -31,21 +31,21 @@ class DatabaseCopyTest : AppTest() {
         launchAt(5).close()
         assertTrue("$file exists", file.exists())
         open(SQLiteDatabase.OPEN_READONLY) { db ->
-            assertEquals("the version the app ships", 1, db.version)
-            assertTrue("hadiths", db.rawQuery("SELECT count(*) FROM hadiths", null).use { it.moveToFirst(); it.getInt(0) } > 0)
+            assertEquals("the version the app ships", 2, db.version)
+            assertTrue("hadiths", db.rawQuery("SELECT count(*) FROM hadith", null).use { it.moveToFirst(); it.getInt(0) } > 0)
         }
     }
 
     @Test
-    fun anOlderCopy_isReplaced() {
+    fun v1sCopy_isReplaced() {
         seed()
         launchAt(1).close()
-        open(SQLiteDatabase.OPEN_READWRITE) { db ->   // mark the copy, and make it look older
+        open(SQLiteDatabase.OPEN_READWRITE) { db ->   // mark the copy, and give it v1's version
             db.execSQL("CREATE TABLE left_from_before (x)")
-            db.version = 0
+            db.version = 1
         }
         launchAt(5).close()
         assertFalse("the old copy is gone", hasTable("left_from_before"))
-        assertEquals(1, open(SQLiteDatabase.OPEN_READONLY) { it.version })
+        assertEquals(2, open(SQLiteDatabase.OPEN_READONLY) { it.version })
     }
 }

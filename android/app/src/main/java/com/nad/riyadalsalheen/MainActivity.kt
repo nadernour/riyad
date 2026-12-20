@@ -62,6 +62,12 @@ fun MainActivityComposable(viewModel: MainViewModel) {
     var showFontSizeDialog by remember { mutableStateOf(false) }
     val coroutineScope = rememberCoroutineScope()
 
+    // Bookmarks, the menu and the chapters move the reader to the page, so back then leaves the
+    // app; a search result opens on top, so back returns to the results, then to the page before.
+    fun moveReaderTo(key: String) = navController.navigate("hadithDetail/$key") {
+        popUpTo("hadithDetail/{pageKey}") { inclusive = true }
+    }
+
     ModalNavigationDrawer(
         drawerState = drawerState,
         drawerContent = {
@@ -72,9 +78,7 @@ fun MainActivityComposable(viewModel: MainViewModel) {
                 onNavigateToAbout = { navController.navigate("about") },
                 onNavigateToBookmarks = { navController.navigate("bookmarks") },
                 onNavigateToNavigation = { navController.navigate("navigation") },
-                onNavigateToHadith = {
-                    navController.navigate("hadithDetail/$it")
-                },
+                onNavigateToPage = { moveReaderTo(it) },
                 onFontSizeChange = { showFontSizeDialog = true },
                 onClose = { coroutineScope.launch { drawerState.close() } },
                 onToggleDarkMode = { viewModel.toggleSystemTheme() }
@@ -83,14 +87,15 @@ fun MainActivityComposable(viewModel: MainViewModel) {
     ) {
         NavHost(
             navController = navController,
-            startDestination = "hadithDetail/${viewModel.currentHadithId}"
+            startDestination = "hadithDetail/${viewModel.keyAt(viewModel.currentPage)}"
         ) {
-            composable("hadithDetail/{hadithId}") { backStackEntry ->
-                val hadithId =
-                    backStackEntry.arguments?.getString("hadithId")?.toIntOrNull() ?: 0
+            composable("hadithDetail/{pageKey}") { backStackEntry ->
+                // a page's key (Page.kt): "87" for hadith 87, "c9" for chapter 9's introduction
+                val pageIndex = backStackEntry.arguments?.getString("pageKey")
+                    ?.let { viewModel.indexOf(it) } ?: 0
 
                 HadithDetailScreen(
-                    initHadithID = hadithId,
+                    initPage = pageIndex,
                     viewModel = viewModel,
                     onOpenDrawer = { coroutineScope.launch { drawerState.open() } },
                     onNavigateToSearch = { navController.navigate("search") }
@@ -110,9 +115,7 @@ fun MainActivityComposable(viewModel: MainViewModel) {
             composable("bookmarks") {
                 BookmarksScreen(
                     viewModel = viewModel,
-                    onHadithSelected = {
-                        navController.navigate("hadithDetail/$it")
-                    },
+                    onPageSelected = { moveReaderTo(it) },
                     onBackPressed = {
                         navController.navigateUp()
                     }
@@ -128,13 +131,11 @@ fun MainActivityComposable(viewModel: MainViewModel) {
             composable("navigation") {
                 NavigationScreen(
                     books = viewModel.books,
-                    doors = viewModel.doors,
-                    currentHadith = viewModel.getCurrentHadith(),
-                    onNavigateToDoor = { doorId ->
+                    chapters = viewModel.chapters,
+                    currentPage = viewModel.getCurrentPage(),
+                    onNavigateToChapter = { chapterId ->
                         coroutineScope.launch {
-                            viewModel.getFirstHadithIdInDoor(doorId)?.let {
-                                navController.navigate("hadithDetail/$it")
-                            }
+                            viewModel.firstPageOfChapter(chapterId)?.let { moveReaderTo(it) }
                         }
                     },
                     onBackPressed = {

@@ -19,7 +19,6 @@ import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.CircularProgressIndicator
-import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
@@ -50,6 +49,9 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.nad.riyadalsalheen.R
 import com.nad.riyadalsalheen.model.Hadith
+import com.nad.riyadalsalheen.data.simplify
+import com.nad.riyadalsalheen.data.simplifyMapped
+import com.nad.riyadalsalheen.data.isMark
 import com.nad.riyadalsalheen.ui.viewmodel.MIN_SEARCH_LENGTH
 import com.nad.riyadalsalheen.ui.viewmodel.MainViewModel
 import kotlinx.coroutines.delay
@@ -75,7 +77,6 @@ fun SearchScreen(
     )
 }
 
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun SearchScreenContent(
     searchQuery: String,
@@ -172,7 +173,7 @@ fun SearchScreenContent(
                 .fillMaxSize()
                 .padding(paddingValues)
         ) {
-            if (searchQuery.isNotEmpty() && searchQuery.length < MIN_SEARCH_LENGTH) {
+            if (searchQuery.isNotEmpty() && searchLength(searchQuery) < MIN_SEARCH_LENGTH) {
                 Card(
                     modifier = Modifier
                         .fillMaxWidth()
@@ -233,7 +234,7 @@ fun SearchScreenContent(
                     }
                 }
 
-                searchResults.isEmpty() && searchQuery.length >= MIN_SEARCH_LENGTH && !isSearching -> {
+                searchResults.isEmpty() && searchLength(searchQuery) >= MIN_SEARCH_LENGTH && !isSearching -> {
                     Box(
                         modifier = Modifier
                             .fillMaxSize()
@@ -345,38 +346,41 @@ fun SearchResultItem(
 
             Spacer(modifier = Modifier.height(8.dp))
 
-            val isSearchingById = searchQuery.toIntOrNull() == hadith.id
-            val fullText = hadith.matn_normal
-            val indexOfSearch = if (isSearchingById) -1 else fullText.indexOf(searchQuery)
-            val snippet = if (fullText.length > SNIPPET_LENGTH) {
-                if(indexOfSearch == -1) fullText.substring(0, SNIPPET_LENGTH) + "..."
-                else {
-                    val startIndex = (indexOfSearch - SNIPPET_LENGTH / 2).coerceAtLeast(0)
-                    val endIndex = (indexOfSearch + SNIPPET_LENGTH / 2).coerceIn(0,fullText.length)
-                    val startEllipses = if(startIndex == 0) "" else "..."
-                    val endEllipses = if(endIndex == fullText.length) "" else "..."
-                    startEllipses + fullText.substring(startIndex, endIndex) + endEllipses
+            val isSearchingById = searchQuery.trim().toIntOrNull() == hadith.id
+            // the text as written; the query is found in it through simplify
+            val fullText = hadith.text
+            val needle = simplify(searchQuery)
+            var matchStart = -1
+            var matchEnd = -1
+            if (!isSearchingById && needle.isNotEmpty()) {
+                val (simplified, from) = simplifyMapped(fullText)
+                val i = simplified.indexOf(needle)
+                if (i != -1) {
+                    matchStart = from[i]
+                    matchEnd = from[i + needle.length - 1] + 1
+                    while (matchEnd < fullText.length && isMark(fullText[matchEnd])) matchEnd++   // the last letter's marks
                 }
-            } else {
-                fullText
             }
+            var startIndex = if (matchStart == -1) 0 else (matchStart - SNIPPET_LENGTH / 2).coerceAtLeast(0)
+            var endIndex = (startIndex + SNIPPET_LENGTH).coerceAtMost(fullText.length)
+            // never part a letter from its marks
+            while (startIndex > 0 && isMark(fullText[startIndex])) startIndex--
+            while (endIndex < fullText.length && isMark(fullText[endIndex])) endIndex++
+            val startEllipses = if (startIndex == 0) "" else "..."
+            val endEllipses = if (endIndex == fullText.length) "" else "..."
 
             val annotatedText = buildAnnotatedString {
-                append(snippet)
-                if (searchQuery.isNotBlank() && !isSearchingById) {
-                    val startIndex = snippet.indexOf(searchQuery, ignoreCase = true)
-                    if (startIndex != -1) {
-                        val endIndex = startIndex + searchQuery.length
-                        addStyle(
-                            style = SpanStyle(
-                                color = MaterialTheme.colorScheme.onSurface,
-                                background = MaterialTheme.colorScheme.primaryContainer,
-                                fontWeight = FontWeight.Bold
-                            ),
-                            start = startIndex,
-                            end = endIndex
-                        )
-                    }
+                append(startEllipses + fullText.substring(startIndex, endIndex) + endEllipses)
+                if (matchStart != -1) {
+                    addStyle(
+                        style = SpanStyle(
+                            color = MaterialTheme.colorScheme.onSurface,
+                            background = MaterialTheme.colorScheme.primaryContainer,
+                            fontWeight = FontWeight.Bold
+                        ),
+                        start = startEllipses.length + matchStart - startIndex,
+                        end = startEllipses.length + matchEnd.coerceAtMost(endIndex) - startIndex
+                    )
                 }
             }
 
@@ -390,4 +394,13 @@ fun SearchResultItem(
             )
         }
     }
+}
+/**
+ * A number's digits, or else the letters search compares (tashkeel and marks don't count); a query
+ * with no Arabic letter at all counts as typed, so it finds nothing rather than asking for more.
+ */
+private fun searchLength(query: String): Int {
+    val trimmed = query.trim()
+    val simplified = simplify(trimmed)
+    return if (trimmed.toIntOrNull() != null || simplified.isEmpty()) trimmed.length else simplified.length
 }

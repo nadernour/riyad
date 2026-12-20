@@ -1,5 +1,5 @@
-"""Tests of the app's database, ../database/riyad.db: the file the app ships, checked against its plan
-(../database/README.md) and against content/, whatever build made it.
+"""Tests of the app's database, output/riyad.db: the file the apps copy in, checked against its plan
+(docs/database.md) and against content/, whatever build made it.
 
 Usage, from book_data/: .venv/bin/python -m pytest tests
        RIYAD_DB=other.db .venv/bin/python -m pytest tests     another file, e.g. a build not yet copied over
@@ -27,20 +27,19 @@ from arabic import simplify, words  # noqa: E402
 from commentary import corrected, kept  # noqa: E402
 import introductions  # noqa: E402
 import narrators as narrator_entries  # noqa: E402
-from sources import REPO  # noqa: E402
 
-DB = Path(os.environ.get("RIYAD_DB", REPO / "database" / "riyad.db"))
-PLAN = REPO / "database" / "README.md"
+DB = Path(os.environ.get("RIYAD_DB", ROOT / "output" / "riyad.db"))
+PLAN = ROOT / "docs" / "database.md"
 CONTENT = ROOT / "content"
 
-# The figures the plan gives (../database/README.md, the README's artifact): change them there and here together.
+# The figures the plan gives (docs/database.md, the README's artifact): change them there and here together.
 FIGURES = {
     "books": 20, "chapters": 372, "hadith": 1898, "narrators": 258, "surahs": 84, "v1_ids": 8, "intro_pieces": 991,
     "hadith WHERE benefits_of IS NOT NULL": 106, "hadith WHERE cross_ref IS NOT NULL": 94,
     "(SELECT DISTINCT chapter_id FROM intro_pieces)": 180, "pages": 2078,
 }
 
-# The app's queries (../database/README.md, "How the app uses it"). Only those in WHOLE read every row, by design.
+# The app's queries (docs/database.md, "How the app uses it"). Only those in WHOLE read every row, by design.
 APP = {
     "reading order": "SELECT chapter_id, hadith_id FROM pages ORDER BY chapter_id, hadith_id",
     "books": "SELECT id, title FROM books ORDER BY id",
@@ -287,7 +286,7 @@ def test_v1_bookmarks(db):
 
 
 def test_simplify_cases():
-    cases = json.loads((REPO / "database" / "simplify.json").read_text(encoding="utf-8"))["cases"]
+    cases = json.loads((ROOT / "docs" / "simplify.json").read_text(encoding="utf-8"))["cases"]
     assert [simplify(t) for t, _ in cases] == [want for _, want in cases]
 
 

@@ -1,10 +1,15 @@
 package com.nad.riyadalsalheen
 
+import androidx.compose.ui.semantics.SemanticsProperties
+import androidx.compose.ui.semantics.getOrNull
+import androidx.compose.ui.test.SemanticsMatcher
+import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.onAllNodesWithContentDescription
 import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performScrollToNode
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
@@ -27,7 +32,7 @@ class ReadingAndBookmarksTest : AppTest() {
         seed()
         launchAt(1).use {
             swipe(1); swipe(2); swipe(3)
-            waitStored { it[readingKey] == 4 }
+            waitStored { it[lastPageKey] == "4" }
         }
         reopenAt(4).close()
     }
@@ -37,7 +42,7 @@ class ReadingAndBookmarksTest : AppTest() {
         seed()
         launchAt(10).use {
             swipe(10, forward = false)
-            waitStored { it[readingKey] == 9 }
+            waitStored { it[lastPageKey] == "9" }
         }
     }
 
@@ -90,7 +95,10 @@ class ReadingAndBookmarksTest : AppTest() {
         seed { it[bookmarksKey] = "57,12,5,4,3" }
         launchAt(1).use {
             openBookmarksScreen()
-            rule.onNodeWithText("5 حديث").assertExists()
+            // the list of five, not the reader behind it
+            val list = rule.onNode(SemanticsMatcher("a list of 5") { it.config.getOrNull(SemanticsProperties.CollectionInfo)?.rowCount == 5 })
+            for (n in listOf(57, 12, 5, 4, 3)) list.performScrollToNode(hasText("الحديث $n"))
+            list.performScrollToNode(hasText("الحديث 12"))
             rule.onNodeWithText("الحديث 12").performClick()
             waitForHadith(12)
         }

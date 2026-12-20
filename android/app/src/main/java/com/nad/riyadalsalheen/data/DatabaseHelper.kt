@@ -3,7 +3,6 @@ package com.nad.riyadalsalheen.data
 import android.content.Context
 import android.database.sqlite.SQLiteDatabase
 import android.database.sqlite.SQLiteOpenHelper
-import android.util.Log
 import java.io.File
 import java.io.FileOutputStream
 import java.io.IOException
@@ -12,14 +11,14 @@ class DatabaseHelper(context: Context)
     : SQLiteOpenHelper(context, DATABASE_NAME, null, DATABASE_VERSION) {
     companion object {
         private const val DATABASE_NAME = "riyad_salheen.db"
-        private const val DATABASE_VERSION = 1
+        private const val DATABASE_VERSION = 2
     }
 
     private val databasePath by lazy {
         context.getDatabasePath(DATABASE_NAME).path
     }
 
-    init{
+    init {
         if (!checkDatabase()) {
             try {
                 copyDatabase(context)
@@ -35,20 +34,14 @@ class DatabaseHelper(context: Context)
             if (!dbFile.exists() || !dbFile.canRead()  || dbFile.length() == 0L) {
                 return false
             }
-            val dp = SQLiteDatabase.openDatabase(databasePath, null, SQLiteDatabase.OPEN_READONLY)
-            if (dp.version != DATABASE_VERSION) {
-                return false
-            }
-
-            dp.close()
-            return true
+            val version = SQLiteDatabase.openDatabase(databasePath, null, SQLiteDatabase.OPEN_READONLY).use { it.version }
+            return version == DATABASE_VERSION
         } catch (_: Exception) {
             return false
         }
     }
 
     private fun copyDatabase(context: Context) {
-        Log.d("databaseLogs", "copyDatabase")
         val input = context.assets.open("databases/$DATABASE_NAME")
         val output = FileOutputStream(databasePath)
         input.copyTo(output)
@@ -57,7 +50,7 @@ class DatabaseHelper(context: Context)
 
         // Now that the file is copied, open it and set its version
         val db = SQLiteDatabase.openDatabase(databasePath, null, SQLiteDatabase.OPEN_READWRITE)
-        db.version = DATABASE_VERSION // This sets the pragma to 1
+        db.version = DATABASE_VERSION
         db.close()
     }
 

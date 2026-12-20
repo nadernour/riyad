@@ -1,4 +1,4 @@
-"""Build the app's database, ../database/riyad.db, from content/ (../database/README.md has its schema, schema 6).
+"""Build the app's database, output/riyad.db, from content/ (docs/database.md has its schema, schema 6).
 
 Usage: python tools/build_db.py
 
@@ -12,7 +12,7 @@ The app reads only this database, and the database holds only what the app shows
 - Each hadith's text as pieces with their roles, `speech` (other people's words) shown as `narration`, since the
   app sets apart only the Prophet's words; its short title as a phrase of its text, with the text's spelling and
   marks (title_text); and a copy simplified for search (arabic.simplify, whose test cases in
-  ../database/simplify.json the app's own simplify must pass too).
+  docs/simplify.json the app's own simplify must pass too).
 - The commentary (content/commentary/) as the app shows it, its misprints corrected: the word meanings, the
   benefits, the hadith whose benefits list a hadith shares (benefits_of), and the cross-reference's text.
 - The narrator biographies a hadith links to (content/narrators.json, corrected), and each hadith's links to them
@@ -41,12 +41,12 @@ import narrators as narrator_entries
 from sources import REPO, ROOT
 
 CONTENT = ROOT / "content"
-OUT = REPO / "database" / "riyad.db"
-CASES = REPO / "database" / "simplify.json"
+OUT = ROOT / "output" / "riyad.db"   # not in git: each app copies it in (docs/database.md)
+CASES = ROOT / "docs" / "simplify.json"
 V1_LAST = 1893   # v1's last hadith id
 WORD = re.compile(r"[ء-يٱً-ْٰ]+|ﷺ")  # a word of the text, its marks included, without the punctuation around it
 
-# As ../database/README.md has it, without the comments; tests/test_db.py checks that the two agree.
+# As docs/database.md has it, without the comments; tests/test_db.py checks that the two agree.
 SCHEMA = """
 CREATE TABLE books (
     id    INTEGER PRIMARY KEY,
