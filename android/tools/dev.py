@@ -27,7 +27,7 @@ work; this script only adds the short device names and the project's own steps:
                  settings came through (UpgradeFromV1Test). v1 is built once, from
                  commit V1_COMMIT, into android/.cache/ (git ignores it).
                  test ... release instead installs the release APK, minified and signed
-                 with the Play key, as uploaded, and runs the main journeys on it with
+                 with the upload key, as uploaded to Play, and runs the main journeys on it with
                  UI Automator, from outside the app (releasetest/): before an upload,
                  and after adding or upgrading a library
 Emulators start and stop through `android emulator start|stop`, which waits until
@@ -61,7 +61,7 @@ RELEASE_TESTS = "releasetest/build/outputs/apk/debug/releasetest-debug.apk"   # 
 RELEASE_PACKAGE = PACKAGE + ".releasetest"
 APK = "app/build/outputs/apk/{0}/app-{0}.apk"   # in android/
 VARIANTS = [("debug", "for testing, signed with the debug key"),
-            ("release", "minified and signed with the Play key, as uploaded")]
+            ("release", "minified and signed with the upload key, as uploaded to Play")]
 DEVICES = {   # short name: (AVD id, or None for a phone over USB; what it is)
     "old": ("Old_Phone_API_24", "Android 7.0, 1080x1920: the oldest the app supports"),
     "phone": ("Medium_Phone_API_37.0", "API 37, 1080x2400"),

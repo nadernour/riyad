@@ -7,9 +7,6 @@ A free, offline Android app for reading Imam al-Nawawi's *Riyad al-Salihin* (ر�
 - [x] **The content** ([book_data/](book_data/README.md)): the hadith text, commentary, narrator biographies and chapter introductions, all checked against the printed book and reviewed by the owner (2026-11-29).
 - [x] **The database, schema 6** ([book_data/docs/database.md](book_data/docs/database.md)): reviewed table by table with the owner (2026-12-16), built and tested (`book_data/tests/test_db.py`, 2026-12-17).
 - [ ] **The app** ([android/](android/README.md)): v1's project, code and design, upgraded into v2.
-  - Groundwork (2026-12-19): the build upgraded, v1's screens taken as a baseline, the emulator tests written against v1, the upgrade test from v1 and the release run.
-  - Switched to `riyad.db` (2026-12-19): the reading order with the chapter introductions, the text in its pieces, the commentary and the narrators, search through `simplify`. The new pages' look awaits the owner's review.
-  - v1's saved settings carried over (2026-12-19).
 - [ ] **The release**: internal testers, then a staged rollout.
 
 ## The app
@@ -18,17 +15,10 @@ A free, offline Android app for reading Imam al-Nawawi's *Riyad al-Salihin* (ر�
 
 **New:** the narrator's biography, in a section at the end of the page; a page for each chapter's introduction (Nawawi's lead-ins and the verses he quotes, with surah and verse), before its first hadith.
 
-**Fixes** (those marked † are `@V2Target` tests, reported as not met until v2 passes them: see [android/](android/README.md)):
+**Fixes** (what v2 still has to fix in v1):
 
 - A System/Light/Dark theme setting.
-- The Prophet's words set apart.
-- The hadith number in shared text.
-- Opening one bookmark after another no longer stacks pages for Back to go through.
-- Search ignores tashkeel in the word typed too. †
-- Back with the menu open closes the menu, not the app (found on 2026-12-17). †
-- On tablets, lines short enough to read (found on 2026-12-17). †
-- On older Android, no text under the navigation bar (found on 2026-12-17, on Android 6.0 and 7). †
-- The hadith page can be read by screen readers such as TalkBack: v1 covers it with its own touch layer, which hides it from accessibility (found on 2026-12-19). †
+- The hadith page's touch handled by the pager and the scroll themselves, not by v1's own touch layer over the page, which hides the page from TalkBack and from the release run's checks (found on 2026-12-19).
 
 **What it shows** is only the book's text: none of v1's commentary, and none of *Nuzhat*'s footnotes on the verses. Search covers the hadith text only.
 

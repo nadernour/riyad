@@ -14,6 +14,7 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
+import androidx.compose.material3.DrawerState
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
@@ -35,6 +36,7 @@ import com.nad.riyadalsalheen.ui.theme.LocalDarkTheme
 
 @Composable
 fun NavigationDrawer(
+    drawerState: DrawerState,
     bookmarks: List<PageSummary>,
     hadithCount: Int,
     versionName: String,
@@ -48,6 +50,7 @@ fun NavigationDrawer(
 ) {
     val isDarkMode = LocalDarkTheme.current
     ModalDrawerSheet(
+        drawerState = drawerState,
         modifier = Modifier.fillMaxWidth(0.85f),
         drawerContainerColor = MaterialTheme.colorScheme.surface
     ) {

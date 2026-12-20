@@ -100,7 +100,6 @@ class ScreensTest : AppTest() {
     }
 
     @Test
-    @V2Target
     fun backWithTheMenuOpen_closesTheMenuNotTheApp() {
         seed()
         launchAt(5).use { scenario ->
@@ -168,7 +167,7 @@ class ScreensTest : AppTest() {
     // Sharing
 
     @Test
-    fun share_sendsTheTitleAsSubjectAndTheNumberAndText() {
+    fun share_sendsTheTitleAsSubjectAndTheTextAlone() {
         var sent: Intent? = null
         val catcher = object : ContextWrapper(context) {
             override fun startActivity(intent: Intent) { sent = intent }
@@ -184,11 +183,11 @@ class ScreensTest : AppTest() {
         assertEquals(Intent.ACTION_SEND, share.action)
         assertEquals("text/plain", share.type)
         assertEquals("The title", share.getStringExtra(Intent.EXTRA_SUBJECT))
-        assertEquals("الحديث رقم 7\n\nWords and more", share.getStringExtra(Intent.EXTRA_TEXT))
+        assertEquals("Words and more", share.getStringExtra(Intent.EXTRA_TEXT))
     }
 
     @Test
-    fun share_anIntroduction_sendsItAsThePageShowsIt() {
+    fun share_anIntroduction_sendsTheTitleAsSubjectAndTheTextAlone() {
         var sent: Intent? = null
         val catcher = object : ContextWrapper(context) {
             override fun startActivity(intent: Intent) { sent = intent }
@@ -206,7 +205,7 @@ class ScreensTest : AppTest() {
         val share = IntentCompat.getParcelableExtra(sent!!, Intent.EXTRA_INTENT, Intent::class.java)!!
         assertEquals("The chapter", share.getStringExtra(Intent.EXTRA_SUBJECT))
         assertEquals(
-            "The chapter\n\nNawawi said: ﴿One verse﴾ [Surah A: 5]\nAnd he said: ﴿Three verses﴾ [Surah B: 7–9]",
+            "Nawawi said: ﴿One verse﴾ [Surah A: 5]\nAnd he said: ﴿Three verses﴾ [Surah B: 7–9]",
             share.getStringExtra(Intent.EXTRA_TEXT)
         )
     }

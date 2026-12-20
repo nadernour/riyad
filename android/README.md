@@ -4,7 +4,7 @@ v1's project, being upgraded into v2 ([the plan](../README.md)). `tools/dev.py` 
 
 ## The tests
 
-**v2 targets.** What v1 gets wrong and v2 must fix (the README's Fixes marked †) is tested and marked `@V2Target`: reported as not met yet rather than failed, so a new failure shows. Once v2 passes one, remove its mark.
+**v2 targets.** What v1 gets wrong and v2 must fix (some of the README's Fixes) is tested and marked `@V2Target`: reported as not met yet rather than failed, so a new failure shows. Once v2 passes one, remove its mark.
 
 **The upgrade test** (`dev.py test`): v1 installed and used (`tools/upgrade/V1UseTest.kt`), this build installed over it as Play updates, then v1's settings checked (`UpgradeFromV1Test`). v1 is built once from commit `6e0b63b`, whose app is still exactly v1's, into `.cache/`. Its numbers are v1's ids: when v2 shows the book's numbers, 153 becomes 154.
 

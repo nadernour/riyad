@@ -17,7 +17,7 @@ import com.nad.riyadalsalheen.model.Role
 /** The hadith text: the Prophet's words set apart, and Nawawi's own notes in it softer. */
 @Composable
 fun matnText(pieces: List<MatnPiece>): AnnotatedString {
-    val prophet = SpanStyle(fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.primary)
+    val prophet = SpanStyle(color = MaterialTheme.colorScheme.primary)
     val gloss = SpanStyle(color = MaterialTheme.colorScheme.onSurfaceVariant)
     return buildAnnotatedString {
         pieces.forEachIndexed { i, piece ->
@@ -75,7 +75,7 @@ fun narratorsText(page: HadithPage): AnnotatedString = buildAnnotatedString {
         append(if (page.narrators.size == 1) "ترجمة الراوي :" else "تراجم الرواة :")
     }
     page.narrators.forEach {
-        append("\n\n")
+        append("\n")
         withStyle(SpanStyle(fontWeight = FontWeight.Bold)) { append(it.name) }
         append(" ")
         append(it.biography)

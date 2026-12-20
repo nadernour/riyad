@@ -93,7 +93,7 @@ data class HadithPage(
     override val subtitle get() = chapter.title
     override val numberLine get() = "الحديث رقم ${hadith.id}"
     override val title get() = hadith.title
-    override val shareText get() = "$numberLine\n\n$text"
+    override val shareText get() = text
     val text get() = matn.joinToString("") { it.text }.trim()
 }
 
@@ -107,7 +107,7 @@ data class IntroPage(
     override val subtitle get() = kind
     override val numberLine get() = "الباب رقم ${chapter.id}"
     override val title get() = chapter.title
-    override val shareText get() = title + "\n\n" + introParts(pieces).joinToString("") { it.second }
+    override val shareText get() = introParts(pieces).joinToString("") { it.second }
 }
 
 /** A page as the bookmark lists show it: a hadith's number, its title and the start of its text. */

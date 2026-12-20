@@ -19,6 +19,7 @@ book_data/content/matn/review-inbox.json
 
 # the Android build's caches and outputs
 android/.gradle/
+android/.kotlin/
 android/build/
 android/app/build/
 android/releasetest/build/

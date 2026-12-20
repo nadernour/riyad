@@ -72,6 +72,7 @@ fun MainActivityComposable(viewModel: MainViewModel) {
         drawerState = drawerState,
         drawerContent = {
             NavigationDrawer(
+                drawerState = drawerState,
                 bookmarks = viewModel.bookmarks.value,
                 hadithCount = viewModel.hadithCount,
                 versionName = viewModel.packageInfo.versionName ?: "1.0.0",

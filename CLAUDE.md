@@ -3,7 +3,7 @@
 - `README.md` is the plan: its status, the owner's decisions with their dates, and the repository layout. Read it first and keep it current. Decisions can be revisited: when one looks outdated, raise it with the owner rather than follow it blindly.
 - **Show the owner Arabic on an artifact page, never in the terminal**, which doesn't render it well. Answers go back through buttons on the page, and a long review is sorted so the items most likely to need the owner first.
 - **Commit and push only when asked**; a push is its own question.
-- v1 stays on `master` (tag `v1.0.0`, live on Google Play); v2 is on `v2`. v1's signing key `android/riyad_keystore.jks` is committed on purpose: don't suggest removing it. Its passwords are in `android/local.properties`, never in git.
+- v1 stays on `master` (tag `v1.0.0`, live on Google Play); v2 is on `v2`. v1's signing key `android/riyad_keystore.jks` is committed on purpose: don't suggest removing it. Its passwords are in `android/local.properties`, never in git. It is Play's upload key: Play re-signs what it delivers with its own key, so a local build can't install over the app Play installed; to try an update as users get it, go through Play's internal testing.
 - **Small download, many devices:** any part of the app's stack can change if that makes the download smaller or lets the app run on more devices.
 
 ## Reviews
