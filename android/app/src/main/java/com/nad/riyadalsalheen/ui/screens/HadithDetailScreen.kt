@@ -49,7 +49,9 @@ import androidx.compose.ui.input.pointer.PointerEventPass
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.input.pointer.positionChange
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalResources
 import androidx.compose.ui.platform.LocalLayoutDirection
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.res.vectorResource
 import androidx.compose.ui.text.AnnotatedString
 import androidx.compose.ui.text.font.FontWeight
@@ -60,6 +62,7 @@ import androidx.compose.ui.unit.sp
 import com.nad.riyadalsalheen.R
 import com.nad.riyadalsalheen.model.HadithPage
 import com.nad.riyadalsalheen.model.IntroPage
+import com.nad.riyadalsalheen.model.arabic
 import com.nad.riyadalsalheen.model.Page
 import com.nad.riyadalsalheen.ui.components.HideSystemBars
 import com.nad.riyadalsalheen.ui.components.LoadingContent
@@ -79,7 +82,7 @@ fun sharePage(context: Context, page: Page) {
     }
 
     // Use the Android Sharesheet
-    context.startActivity(Intent.createChooser(intent, "Share"))
+    context.startActivity(Intent.createChooser(intent, context.getString(R.string.common_share)))
 }
 
 data class HadithDetailUiState(
@@ -133,6 +136,10 @@ fun HadithDetailContent(
     val context = LocalContext.current
 
     val isBookmarked = currentPage.key in uiState.bookmarks
+    val bookmarkMessage = stringResource(
+        if (isBookmarked) R.string.common_removed_from_bookmarks else R.string.common_added_to_bookmarks,
+        stringResource(if (currentPage is HadithPage) R.string.common_the_hadith else R.string.common_chapter_intro)
+    )
     val snackbarHostState = remember { SnackbarHostState() }
     val coroutineScope = rememberCoroutineScope()
 
@@ -158,9 +165,7 @@ fun HadithDetailContent(
                     onBookmarkClick = {
                         onToggleBookmark(currentPage.key)
                         coroutineScope.launch {
-                            val message =
-                                if (isBookmarked) "تم إزالة ${currentPage.kind} من المفضلة" else "تم إضافة ${currentPage.kind} إلى المفضلة"
-                            snackbarHostState.showSnackbar(message)
+                            snackbarHostState.showSnackbar(bookmarkMessage)
                         }
                     },
                     onShareClick = { sharePage(context, currentPage) }
@@ -289,7 +294,7 @@ fun TopAppBarContent(
             IconButton(onClick = onMenuClick) {
                 Icon(
                     imageVector = ImageVector.vectorResource(R.drawable.ic_menu_24),
-                    contentDescription = "القائمة",
+                    contentDescription = stringResource(R.string.common_menu),
                     tint = MaterialTheme.colorScheme.onSurfaceVariant
                 )
             }
@@ -311,7 +316,7 @@ fun TopAppBarContent(
                         if (isBookmarked) R.drawable.ic_bookmark_filled_24
                         else R.drawable.ic_bookmark_24
                     ),
-                    contentDescription = "المفضلة",
+                    contentDescription = stringResource(R.string.common_bookmarks),
                     tint = if (isBookmarked)
                         MaterialTheme.colorScheme.primary
                     else MaterialTheme.colorScheme.onSurfaceVariant
@@ -321,7 +326,7 @@ fun TopAppBarContent(
             IconButton(onClick = onShareClick) {
                 Icon(
                     imageVector = ImageVector.vectorResource(R.drawable.ic_share_24),
-                    contentDescription = "Share",
+                    contentDescription = stringResource(R.string.common_share),
                     tint = MaterialTheme.colorScheme.onSurfaceVariant
                 )
             }
@@ -329,7 +334,7 @@ fun TopAppBarContent(
             IconButton(onClick = onSearchClick) {
                 Icon(
                     imageVector = ImageVector.vectorResource(R.drawable.ic_search_24),
-                    contentDescription = "Search",
+                    contentDescription = stringResource(R.string.common_search),
                     tint = MaterialTheme.colorScheme.onSurfaceVariant
                 )
             }
@@ -362,7 +367,10 @@ fun HadithPageContent(
                 .fillMaxWidth()
         ) {
             Text(
-                text = currentPage.subtitle,
+                text = when (currentPage) {
+                    is HadithPage -> currentPage.chapter.title
+                    is IntroPage -> stringResource(R.string.common_chapter_number, currentPage.chapter.id.arabic())
+                },
                 style = MaterialTheme.typography.titleSmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant
             )
@@ -398,12 +406,13 @@ fun HadithPageContent(
                 )
 
                 if (currentPage is HadithPage) {
-                    val commentary = commentaryText(currentPage)
+                    val resources = LocalResources.current
+                    val commentary = commentaryText(currentPage, resources)
                     if (commentary.isNotEmpty()) {
                         CommentarySection(commentary, fontSize)
                     }
                     if (currentPage.narrators.isNotEmpty()) {
-                        CommentarySection(narratorsText(currentPage), fontSize)
+                        CommentarySection(narratorsText(currentPage, resources), fontSize)
                     }
                 }
             }

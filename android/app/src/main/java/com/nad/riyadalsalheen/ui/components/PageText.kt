@@ -1,5 +1,6 @@
 package com.nad.riyadalsalheen.ui.components
 
+import android.content.res.Resources
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.text.AnnotatedString
@@ -7,6 +8,7 @@ import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.withStyle
+import com.nad.riyadalsalheen.R
 import com.nad.riyadalsalheen.model.HadithPage
 import com.nad.riyadalsalheen.model.IntroPart
 import com.nad.riyadalsalheen.model.IntroPiece
@@ -36,17 +38,17 @@ fun matnText(pieces: List<MatnPiece>): AnnotatedString {
 }
 
 /** The commentary of Nuzhat al-Muttaqin: word meanings, benefits, and a cross-reference. */
-fun commentaryText(page: HadithPage): AnnotatedString {
+fun commentaryText(page: HadithPage, resources: Resources): AnnotatedString {
     val bold = SpanStyle(fontWeight = FontWeight.Bold)
     return buildAnnotatedString {
-        fun heading(text: String) {
+        fun heading(id: Int) {
             if (length > 0) append("\n\n")
-            withStyle(bold) { append(text) }
+            withStyle(bold) { append(resources.getString(id)) }
         }
         fun bullets(items: List<String>) = items.forEach { append("\n■ "); append(it) }
 
         if (page.meanings.isNotEmpty()) {
-            heading("لغة الحديث :")
+            heading(R.string.hadith_word_meanings_heading)
             page.meanings.forEach {
                 append("\n")
                 withStyle(bold) { append(it.term) }
@@ -55,11 +57,14 @@ fun commentaryText(page: HadithPage): AnnotatedString {
             }
         }
         if (page.benefits.isNotEmpty()) {
-            heading(if (page.benefitsShared) "أفاد الحديث، مع أحاديث أخرى :" else "أفاد الحديث :")
+            heading(
+                if (page.benefitsShared) R.string.hadith_benefits_with_other_hadiths_heading
+                else R.string.hadith_benefits_heading
+            )
             bullets(page.benefits)
         }
         if (page.sharedBenefits.isNotEmpty()) {
-            heading("فوائد مشتركة مع أحاديث أخرى :")
+            heading(R.string.hadith_shared_benefits_heading)
             bullets(page.sharedBenefits)
         }
         page.crossRef?.let {
@@ -70,10 +75,12 @@ fun commentaryText(page: HadithPage): AnnotatedString {
 }
 
 /** The narrators' biographies, in the order they appear in the hadith. */
-fun narratorsText(page: HadithPage): AnnotatedString = buildAnnotatedString {
-    withStyle(SpanStyle(fontWeight = FontWeight.Bold)) {
-        append(if (page.narrators.size == 1) "ترجمة الراوي :" else "تراجم الرواة :")
-    }
+fun narratorsText(page: HadithPage, resources: Resources): AnnotatedString = buildAnnotatedString {
+    val heading = resources.getString(
+        if (page.narrators.size == 1) R.string.hadith_narrator_biography_heading
+        else R.string.hadith_narrators_biographies_heading
+    )
+    withStyle(SpanStyle(fontWeight = FontWeight.Bold)) { append(heading) }
     page.narrators.forEach {
         append("\n")
         withStyle(SpanStyle(fontWeight = FontWeight.Bold)) { append(it.name) }

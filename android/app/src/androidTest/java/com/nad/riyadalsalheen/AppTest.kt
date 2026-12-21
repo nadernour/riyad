@@ -74,6 +74,7 @@ abstract class AppTest {
     val rule = createEmptyComposeRule()
 
     val context: Context = ApplicationProvider.getApplicationContext()
+    fun string(id: Int, vararg args: Any): String = context.getString(id, *args)
 
     val bookmarksKey = stringPreferencesKey("bookmarks")
     /** The last page read, by its key: "87" for hadith 87, "c9" for chapter 9's introduction. */
@@ -110,8 +111,8 @@ abstract class AppTest {
 
     /** Chapter [n]'s introduction is on screen. */
     fun waitForIntro(n: Int) {
-        rule.waitUntilAtLeastOneExists(hasText("الباب رقم ${n.arabic()}"), timeoutMillis = 15_000)
-        rule.onNodeWithText("الباب رقم ${n.arabic()}").assertIsDisplayed()
+        rule.waitUntilAtLeastOneExists(hasText(string(R.string.common_chapter_number, n.arabic())), timeoutMillis = 15_000)
+        rule.onNodeWithText(string(R.string.common_chapter_number, n.arabic())).assertIsDisplayed()
     }
 
     /**
@@ -148,12 +149,12 @@ abstract class AppTest {
     }
 
     fun openMenu() {
-        rule.onNodeWithContentDescription("القائمة").performClick()
+        rule.onNodeWithContentDescription(string(R.string.common_menu)).performClick()
         rule.waitForIdle()
     }
 
     /** The menu is closed: its font-size button is not on screen. */
-    fun assertMenuClosed() = assertNotShown(rule.onAllNodesWithContentDescription("حجم الخط"))
+    fun assertMenuClosed() = assertNotShown(rule.onAllNodesWithContentDescription(string(R.string.common_font_size)))
 
     /** Open a screen from the menu, which closes. */
     fun openFromMenu(label: String) {
@@ -164,7 +165,7 @@ abstract class AppTest {
     }
 
     fun openSearch() {
-        rule.onNodeWithContentDescription("Search").performClick()
+        rule.onNodeWithContentDescription(string(R.string.common_search)).performClick()
         rule.waitForIdle()
     }
 

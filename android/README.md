@@ -10,4 +10,4 @@ v1's project, being upgraded into v2 ([the plan](../README.md)). `tools/dev.py` 
 
 **The release run** (`dev.py test all release`): the release APK, as uploaded to Play, driven from outside the app by UI Automator (`releasetest/`). Run it before an upload and after adding or upgrading a library.
 
-**v1 baseline:** v1's screens before any change, on the three emulators in light and dark: [v1 baseline](https://claude.ai/artifact/RpPpDMZWZrTtVx4PDC4izu) (2026-12-17). `tools/screenshots.py` takes the same screenshots of any build, to compare.
+**v1 baseline:** v1's screens before any change, on the three emulators in light and dark: [v1 baseline](https://claude.ai/artifact/RpPpDMZWZrTtVx4PDC4izu) (2026-12-17). `tools/screenshots.py` takes the same screenshots of a v2 build, to compare.

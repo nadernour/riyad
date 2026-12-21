@@ -40,6 +40,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.res.vectorResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
@@ -71,12 +72,12 @@ fun ChaptersScreen(
     Scaffold(
         topBar = {
             TopAppBar(
-                title = { Text("التنقل بين الأبواب", style = MaterialTheme.typography.titleLarge) },
+                title = { Text(stringResource(R.string.common_browse_chapters), style = MaterialTheme.typography.titleLarge) },
                 navigationIcon = {
                     IconButton(onClick = onBackPressed) {
                         Icon(
                             imageVector = ImageVector.vectorResource(id = R.drawable.ic_arrow_back_24),
-                            contentDescription = "رجوع"
+                            contentDescription = stringResource(R.string.common_back)
                         )
                     }
                 }
@@ -160,7 +161,7 @@ fun BookItem(
                     )
 
                     Text(
-                        text = "${chapters.size.arabic()} باب",
+                        text = stringResource(R.string.common_chapter_count, chapters.size.arabic()),
                         style = MaterialTheme.typography.titleSmall,
                         fontWeight = FontWeight.Medium,
                         color = MaterialTheme.colorScheme.onSurfaceVariant,

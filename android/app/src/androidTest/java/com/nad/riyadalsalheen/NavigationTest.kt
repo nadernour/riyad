@@ -9,6 +9,7 @@ import androidx.lifecycle.Lifecycle
 import androidx.test.core.app.ActivityScenario
 import androidx.test.espresso.Espresso
 import androidx.test.ext.junit.runners.AndroidJUnit4
+import com.nad.riyadalsalheen.model.arabic
 import org.junit.Test
 import org.junit.runner.RunWith
 
@@ -56,11 +57,11 @@ class NavigationTest : AppTest() {
         val scenario = launchAt(5)
         openSearch()
         type("40")
-        rule.onNodeWithText("الحديث ٤٠").performClick()
+        rule.onNodeWithText(string(R.string.common_hadith_number, 40.arabic())).performClick()
         waitForHadith(40)
         swipe(40); swipe(41); swipe(42, forward = false)
         back()
-        rule.onNodeWithText("الحديث ٤٠").assertExists()   // the search screen, its result kept
+        rule.onNodeWithText(string(R.string.common_hadith_number, 40.arabic())).assertExists()   // the search screen, its result kept
         back()
         waitForHadith(5)
         back()
@@ -71,8 +72,8 @@ class NavigationTest : AppTest() {
     fun anIntroductionBookmark_opens_swipesAcrossTheChapter_backLeaves_andTheAppReopensThere() {
         seed { it[bookmarksKey] = "c2,57" }
         val scenario = launchAt(5)
-        openFromMenu("عرض جميع المفضلة")
-        rule.onNodeWithText("مقدمة الباب").performClick()
+        openFromMenu(string(R.string.common_show_all_bookmarks))
+        rule.onNodeWithText(string(R.string.common_chapter_intro)).performClick()
         waitForIntro(2)
         drag(); waitForHadith(13)
         drag(forward = false); waitForIntro(2)
@@ -90,8 +91,8 @@ class NavigationTest : AppTest() {
         rule.onNodeWithText("٥٧").performClick()
         waitForHadith(57)
         swipe(57)
-        openFromMenu("التنقل بين الأبواب")
-        rule.onNodeWithText("٨٣ باب").performClick()
+        openFromMenu(string(R.string.common_browse_chapters))
+        rule.onNodeWithText(string(R.string.common_chapter_count, 83.arabic())).performClick()
         rule.onNodeWithText("باب التوبة").performClick()
         waitForIntro(2)
         back()
@@ -104,13 +105,13 @@ class NavigationTest : AppTest() {
         val scenario = launchAt(5)
         openSearch()
         type("40")
-        rule.onNodeWithText("الحديث ٤٠").performClick()
+        rule.onNodeWithText(string(R.string.common_hadith_number, 40.arabic())).performClick()
         waitForHadith(40)
-        openFromMenu("عرض جميع المفضلة")
-        rule.onNodeWithText("الحديث ٥٧").performClick()
+        openFromMenu(string(R.string.common_show_all_bookmarks))
+        rule.onNodeWithText(string(R.string.common_hadith_number, 57.arabic())).performClick()
         waitForHadith(57)   // the result's page moved to the bookmark, still above the search
         back()
-        rule.onNodeWithText("الحديث ٤٠").assertExists()
+        rule.onNodeWithText(string(R.string.common_hadith_number, 40.arabic())).assertExists()
         back()
         waitForHadith(5)
         back()

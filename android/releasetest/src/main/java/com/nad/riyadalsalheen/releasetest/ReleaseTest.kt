@@ -96,7 +96,7 @@ class ReleaseTest {
     @Test
     fun searchByNumber_findsTheHadith_andATapOpensIt() = uiAutomator {
         open()
-        button("Search").click()
+        button("بحث").click()
         // Into the search field once it is on screen, not typed blind as key presses.
         onElement { className == "android.widget.EditText" }.text = "12"
         text("الحديث ١٢").click()
@@ -108,9 +108,9 @@ class ReleaseTest {
         open()
         openMenu()
         // The theme button offers the other theme; switch to it.
-        val toDark = onElementOrNull(2_000) { contentDescription?.toString() == "Switch to Dark Mode" } != null
-        val offered = if (toDark) "Switch to Dark Mode" else "Switch to Light Mode"
-        val other = if (toDark) "Switch to Light Mode" else "Switch to Dark Mode"
+        val toDark = onElementOrNull(2_000) { contentDescription?.toString() == "التبديل إلى الوضع الليلي" } != null
+        val offered = if (toDark) "التبديل إلى الوضع الليلي" else "التبديل إلى الوضع النهاري"
+        val other = if (toDark) "التبديل إلى الوضع النهاري" else "التبديل إلى الوضع الليلي"
         button(offered).click()
         button(other)
         button("حجم الخط").click()   // closes the menu, opens the dialog

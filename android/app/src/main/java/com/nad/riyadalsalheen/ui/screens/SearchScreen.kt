@@ -36,6 +36,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.res.vectorResource
 import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.text.TextRange
@@ -115,7 +116,7 @@ fun SearchScreenContent(
                             .focusRequester(focusRequester),
                         placeholder = {
                             Text(
-                                text = "ابحث عن كلمة أو رقم الحديث...",
+                                text = stringResource(R.string.search_type_word_or_hadith_number),
                                 style = MaterialTheme.typography.bodyLarge,
                                 color = MaterialTheme.colorScheme.onSurfaceVariant
                             )
@@ -123,7 +124,7 @@ fun SearchScreenContent(
                         leadingIcon = {
                             Icon(
                                 imageVector = ImageVector.vectorResource(R.drawable.ic_search_24),
-                                contentDescription = "بحث",
+                                contentDescription = stringResource(R.string.common_search),
                                 tint = MaterialTheme.colorScheme.onSurfaceVariant
                             )
                         },
@@ -143,7 +144,7 @@ fun SearchScreenContent(
                                     ) {
                                         Icon(
                                             imageVector = ImageVector.vectorResource(R.drawable.ic_clear_24),
-                                            contentDescription = "مسح"
+                                            contentDescription = stringResource(R.string.common_clear)
                                         )
                                     }
                                 }
@@ -162,7 +163,7 @@ fun SearchScreenContent(
                     IconButton(onClick = onBackPressed) {
                         Icon(
                             imageVector = ImageVector.vectorResource(R.drawable.ic_arrow_back_24),
-                            contentDescription = "رجوع"
+                            contentDescription = stringResource(R.string.common_back)
                         )
                     }
                 }
@@ -195,7 +196,7 @@ fun SearchScreenContent(
                         )
                         Spacer(modifier = Modifier.width(8.dp))
                         Text(
-                            text = "اكتب ٣ أحرف على الأقل للبحث",
+                            text = stringResource(R.string.search_type_at_least_n_letters, MIN_SEARCH_LENGTH.arabic()),
                             style = MaterialTheme.typography.bodyMedium,
                             color = MaterialTheme.colorScheme.onTertiaryContainer
                         )
@@ -220,13 +221,13 @@ fun SearchScreenContent(
                             )
                             Spacer(modifier = Modifier.height(16.dp))
                             Text(
-                                text = "ابحث في رياض الصالحين",
+                                text = stringResource(R.string.search_in_riyad),
                                 style = MaterialTheme.typography.titleMedium,
                                 color = MaterialTheme.colorScheme.onSurfaceVariant
                             )
                             Spacer(modifier = Modifier.height(8.dp))
                             Text(
-                                text = "يمكنك البحث في نص الحديث أو الشرح",
+                                text = stringResource(R.string.search_in_hadith_or_by_number),
                                 style = MaterialTheme.typography.bodyMedium,
                                 color = MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.7f),
                                 textAlign = TextAlign.Center
@@ -251,13 +252,13 @@ fun SearchScreenContent(
                             )
                             Spacer(modifier = Modifier.height(16.dp))
                             Text(
-                                text = "لم يتم العثور على نتائج",
+                                text = stringResource(R.string.common_no_results),
                                 style = MaterialTheme.typography.titleMedium,
                                 color = MaterialTheme.colorScheme.onSurfaceVariant
                             )
                             Spacer(modifier = Modifier.height(8.dp))
                             Text(
-                                text = "جرب البحث بكلمات أخرى",
+                                text = stringResource(R.string.search_try_other_words),
                                 style = MaterialTheme.typography.bodyMedium,
                                 color = MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.7f)
                             )
@@ -277,7 +278,7 @@ fun SearchScreenContent(
                                 )
                             ) {
                                 Text(
-                                    text = "عدد النتائج: ${searchResults.size.arabic()}",
+                                    text = stringResource(R.string.common_results_count, searchResults.size.arabic()),
                                     modifier = Modifier.padding(12.dp),
                                     style = MaterialTheme.typography.bodyMedium,
                                     color = MaterialTheme.colorScheme.onSecondaryContainer
@@ -328,7 +329,7 @@ fun SearchResultItem(
                 verticalAlignment = Alignment.CenterVertically
             ) {
                 Text(
-                    text = "الحديث ${hadith.id.arabic()}",
+                    text = stringResource(R.string.common_hadith_number, hadith.id.arabic()),
                     style = MaterialTheme.typography.labelSmall,
                     color = MaterialTheme.colorScheme.primary
                 )

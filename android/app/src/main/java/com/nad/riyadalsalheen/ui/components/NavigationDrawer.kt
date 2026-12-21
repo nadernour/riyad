@@ -25,6 +25,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.res.vectorResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
@@ -70,13 +71,13 @@ fun NavigationDrawer(
                     modifier = Modifier.weight(1f)
                 ) {
                     Text(
-                        text = "رياض الصالحين",
+                        text = stringResource(R.string.app_name),
                         style = MaterialTheme.typography.headlineMedium,
                         color = MaterialTheme.colorScheme.onSurface,
                         fontWeight = FontWeight.Bold
                     )
                     Text(
-                        text = "${hadithCount.arabic()} حديث",
+                        text = stringResource(R.string.common_hadith_count, hadithCount.arabic()),
                         style = MaterialTheme.typography.titleMedium,
                         fontWeight = FontWeight.SemiBold,
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
@@ -93,8 +94,10 @@ fun NavigationDrawer(
                                 if (isDarkMode) R.drawable.ic_dark_mode_24
                                 else R.drawable.ic_light_mode_24
                             ),
-                            contentDescription = if (isDarkMode) "Switch to Light Mode"
-                            else "Switch to Dark Mode",
+                            contentDescription = stringResource(
+                                if (isDarkMode) R.string.common_switch_to_light_mode
+                                else R.string.common_switch_to_dark_mode
+                            ),
                             tint = MaterialTheme.colorScheme.onSurfaceVariant
                         )
                     }
@@ -105,7 +108,7 @@ fun NavigationDrawer(
                     }) {
                         Icon(
                             imageVector = ImageVector.vectorResource(R.drawable.ic_text_fields_24),
-                            contentDescription = "حجم الخط",
+                            contentDescription = stringResource(R.string.common_font_size),
                             tint = MaterialTheme.colorScheme.onSurfaceVariant
                         )
                     }
@@ -125,7 +128,7 @@ fun NavigationDrawer(
             ) {
                 item {
                     DrawerMenuItem(
-                        text = "التنقل بين الأبواب",
+                        text = stringResource(R.string.common_browse_chapters),
                         icon = ImageVector.vectorResource(R.drawable.ic_door_front_24),
                         fontWeight = FontWeight.SemiBold,
                         modifier = Modifier.clickable {
@@ -146,7 +149,7 @@ fun NavigationDrawer(
                 // Bookmarks Section Header
                 item {
                     DrawerMenuItem(
-                        text = "المفضلة",
+                        text = stringResource(R.string.common_bookmarks),
                         icon = ImageVector.vectorResource(R.drawable.ic_bookmark_24),
                         fontWeight = FontWeight.SemiBold
                     )
@@ -156,7 +159,7 @@ fun NavigationDrawer(
                 if (bookmarks.isEmpty()) {
                     item {
                         Text(
-                            text = "لا توجد مفضلة",
+                            text = stringResource(R.string.common_no_bookmarks),
                         )
                     }
                 }
@@ -175,7 +178,7 @@ fun NavigationDrawer(
                             verticalAlignment = Alignment.CenterVertically
                         ) {
                             Text(
-                                text = bookmark.hadithId?.arabic() ?: "باب",
+                                text = bookmark.hadithId?.arabic() ?: stringResource(R.string.common_chapter),
                                 style = MaterialTheme.typography.bodyLarge,
                                 fontWeight = FontWeight.SemiBold,
                                 color = MaterialTheme.colorScheme.primary,
@@ -214,7 +217,7 @@ fun NavigationDrawer(
                             )
                             Spacer(modifier = Modifier.width(12.dp))
                             Text(
-                                text = "عرض جميع المفضلة",
+                                text = stringResource(R.string.common_show_all_bookmarks),
                                 style = MaterialTheme.typography.bodyLarge,
                                 fontWeight = FontWeight.Medium,
                                 color = MaterialTheme.colorScheme.primary
@@ -234,7 +237,7 @@ fun NavigationDrawer(
                 // About
                 item {
                     DrawerMenuItem(
-                        text = "حول التطبيق",
+                        text = stringResource(R.string.common_about_app),
                         icon = ImageVector.vectorResource(R.drawable.ic_info_24),
                         fontWeight = FontWeight.SemiBold,
                         modifier = Modifier.clickable {
@@ -253,7 +256,7 @@ fun NavigationDrawer(
 
             Text(
                 // 0–9, as Play shows the version.
-                text = "الإصدار $versionName",
+                text = stringResource(R.string.common_version, versionName),
                 style = MaterialTheme.typography.bodySmall,
                 fontWeight = FontWeight.Normal,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,

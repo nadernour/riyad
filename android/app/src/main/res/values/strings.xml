@@ -1,7 +1,78 @@
 <resources>
     <string name="app_name">رياض الصالحين</string>
-    <string name="contact_developer">التواصل مع المطور</string>
-    <string name="send_email">مراسلة عبر البريد الإلكتروني</string>
-    <string name="developer_github">مشروع التطبيق على GitHub</string>
-    <string name="email_subject">ملاحظات حول تطبيق رياض الصالحين</string>
+
+    <!-- Labels, usable on any screen -->
+    <string name="common_back">رجوع</string>
+    <string name="common_menu">القائمة</string>
+    <string name="common_search">بحث</string>
+    <string name="common_share">مشاركة</string>
+    <string name="common_ok">حسناً</string>
+    <string name="common_cancel">إلغاء</string>
+    <string name="common_clear">مسح</string>
+    <string name="common_clear_all">مسح الكل</string>
+    <string name="common_remove">إزالة</string>
+    <string name="common_about_app">حول التطبيق</string>
+    <string name="common_version">الإصدار %1$s</string>
+    <string name="common_font_size">حجم الخط</string>
+    <string name="common_size">الحجم: %1$s</string>
+    <string name="common_switch_to_light_mode">التبديل إلى الوضع النهاري</string>
+    <string name="common_switch_to_dark_mode">التبديل إلى الوضع الليلي</string>
+    <string name="common_the_hadith">الحديث</string>
+    <string name="common_hadith_number">الحديث %1$s</string>
+    <string name="common_hadith_count">%1$s حديث</string>
+    <string name="common_chapter">باب</string>
+    <string name="common_chapter_number">الباب رقم %1$s</string>
+    <string name="common_chapter_count">%1$s باب</string>
+    <string name="common_chapter_intro">مقدمة الباب</string>
+    <string name="common_browse_chapters">التنقل بين الأبواب</string>
+    <string name="common_bookmarks">المفضلة</string>
+    <string name="common_no_bookmarks">لا توجد مفضلة</string>
+    <string name="common_show_all_bookmarks">عرض جميع المفضلة</string>
+    <string name="common_clear_all_bookmarks">مسح جميع المفضلات</string>
+    <string name="common_remove_from_bookmarks">إزالة من المفضلة</string>
+    <string name="common_added_to_bookmarks">تم إضافة %1$s إلى المفضلة</string>
+    <string name="common_removed_from_bookmarks">تم إزالة %1$s من المفضلة</string>
+    <string name="common_no_results">لم يتم العثور على نتائج</string>
+    <string name="common_results_count">عدد النتائج: %1$s</string>
+
+    <!-- Hadith page -->
+    <string name="hadith_word_meanings_heading">لغة الحديث :</string>
+    <string name="hadith_benefits_heading">أفاد الحديث :</string>
+    <string name="hadith_benefits_with_other_hadiths_heading">أفاد الحديث، مع أحاديث أخرى :</string>
+    <string name="hadith_shared_benefits_heading">فوائد مشتركة مع أحاديث أخرى :</string>
+    <string name="hadith_narrator_biography_heading">ترجمة الراوي :</string>
+    <string name="hadith_narrators_biographies_heading">تراجم الرواة :</string>
+
+    <!-- Search -->
+    <string name="search_type_word_or_hadith_number">ابحث عن كلمة أو رقم الحديث...</string>
+    <string name="search_type_at_least_n_letters">اكتب %1$s أحرف على الأقل للبحث</string>
+    <string name="search_in_riyad">ابحث في رياض الصالحين</string>
+    <string name="search_in_hadith_or_by_number">يمكنك البحث في نص الحديث أو برقمه</string>
+    <string name="search_try_other_words">جرب البحث بكلمات أخرى</string>
+
+    <!-- Bookmarks -->
+    <string name="bookmarks_clear_all_are_you_sure">هل أنت متأكد من مسح جميع الأحاديث المفضلة؟</string>
+    <string name="bookmarks_no_bookmarked_hadiths">لا توجد أحاديث مفضلة</string>
+    <string name="bookmarks_tap_icon_to_add_hint">اضغط على أيقونة المفضلة في صفحة الحديث لإضافته هنا</string>
+    <string name="bookmarks_remove_this_hadith_question">هل تريد إزالة هذا الحديث من المفضلة؟</string>
+
+    <!-- About -->
+    <string name="about_the_book">عن الكتاب</string>
+    <string name="about_the_book_text">كتاب رياض الصالحين من كلام سيد المرسلين هو كتاب حديث نبوي جليل من تأليف الإمام النووي، جمع فيه الأحاديث الصحيحة المتعلقة بأمور الآخرة وأعمال القلوب والجوارح والأخلاق والآداب والتربية الإسلامية. يعد هذا الكتاب من أشهر كتب الحديث وأكثرها انتشاراً وقراءة في العالم الإسلامي. ويعتمد التطبيق في الشرح على كتاب \"نزهة المتقين شرح رياض الصالحين\".</string>
+    <string name="about_the_author">عن المؤلف</string>
+    <string name="about_the_author_text">الإمام محيي الدين يحيى بن شرف النووي (631-676 هـ) من كبار علماء الحديث والفقه الشافعي، له مؤلفات عديدة منها شرح صحيح مسلم والمجموع شرح المهذب والأذكار. اشتهر بورعه وزهده وتفانيه في طلب العلم.</string>
+    <string name="about_the_app">عن التطبيق</string>
+    <string name="about_the_app_text">تطبيق رياض الصالحين يوفر تجربة قراءة مريحة وسهلة لكتاب رياض الصالحين. يتضمن التطبيق:\n\n• النص الكامل للأحاديث مع الشرح\n• تنظيم الأحاديث حسب الأبواب والكتب\n• إمكانية البحث في الأحاديث\n• حفظ العلامات المرجعية\n• التنقل السلس بين الأحاديث\n• مشاركة الاحاديث\n• تخصيص حجم الخط\n• الوضع الليلي\n\nروجعت نصوص التطبيق على النسخة المطبوعة من الكتاب.</string>
+    <string name="about_save_your_bookmarks">احفظ أحاديثك المفضلة</string>
+    <string name="about_share_hadiths">شارك الأحاديث</string>
+    <string name="about_search_all_hadiths">ابحث في جميع الأحاديث</string>
+    <string name="about_control_font_size">تحكم في حجم الخط</string>
+    <string name="about_night_reading_mode">وضع القراءة الليلي</string>
+    <string name="about_contact_developer">التواصل مع المطور</string>
+    <string name="about_send_email">مراسلة عبر البريد الإلكتروني</string>
+    <string name="about_email_app_picker_title">إرسال بريد إلكتروني</string>
+    <string name="about_github_project">مشروع التطبيق على GitHub</string>
+    <string name="about_email_subject">ملاحظات حول تطبيق رياض الصالحين</string>
+    <string name="about_footer_may_allah_benefit">نسأل الله أن ينفع بهذا العمل</string>
+    <string name="about_footer_teach_us_dua">اللهم علمنا ما ينفعنا وانفعنا بما علمتنا</string>
 </resources>
