@@ -35,12 +35,12 @@ class UpgradeFromV1Test : AppTest() {
             assertTrue("the hadith text in 28 sp", rule.onAllNodes(hadithTextIn(28f)).fetchSemanticsNodes().isNotEmpty())
             openMenu()
             // The theme button offers the other theme: v1 was switched away from the system's.
-            rule.onNodeWithContentDescription(if (systemIsDark) "Switch to Dark Mode" else "Switch to Light Mode")
+            rule.onNodeWithContentDescription(if (systemIsDark) string(R.string.common_switch_to_dark_mode) else string(R.string.common_switch_to_light_mode))
                 .assertIsDisplayed()
             val tops = listOf(154, 152).map { rule.onNodeWithText(it.arabic()).fetchSemanticsNode().boundsInRoot.top }
             assertTrue("bookmarks 154 then 152, at $tops", tops[0] < tops[1])
-            rule.onNodeWithContentDescription("حجم الخط").performClick()
-            rule.onNodeWithText("الحجم: ٢٨").assertIsDisplayed()
+            rule.onNodeWithContentDescription(string(R.string.common_font_size)).performClick()
+            rule.onNodeWithText(string(R.string.common_size, 28.arabic())).assertIsDisplayed()
         }
     }
 }

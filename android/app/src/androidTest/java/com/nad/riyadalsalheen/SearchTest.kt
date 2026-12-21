@@ -6,6 +6,8 @@ import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.nad.riyadalsalheen.data.repository.BookRepository
+import com.nad.riyadalsalheen.model.arabic
+import com.nad.riyadalsalheen.ui.viewmodel.MIN_SEARCH_LENGTH
 import org.junit.Test
 import org.junit.runner.RunWith
 
@@ -40,8 +42,8 @@ class SearchTest : AppTest() {
         launchAt(1).use {
             openSearch()
             type("12")
-            waitFor("الحديث ١٢")
-            rule.onNodeWithText("الحديث ١٢").performClick()
+            waitFor(string(R.string.common_hadith_number, 12.arabic()))
+            rule.onNodeWithText(string(R.string.common_hadith_number, 12.arabic())).performClick()
             waitForHadith(12)
         }
     }
@@ -52,7 +54,7 @@ class SearchTest : AppTest() {
         launchAt(1).use {
             openSearch()
             type("١٢")
-            waitFor("الحديث ١٢")
+            waitFor(string(R.string.common_hadith_number, 12.arabic()))
         }
     }
 
@@ -63,7 +65,7 @@ class SearchTest : AppTest() {
         launchAt(1).use {
             openSearch()
             type(word)
-            waitFor("الحديث ٤٠")
+            waitFor(string(R.string.common_hadith_number, 40.arabic()))
         }
     }
 
@@ -75,7 +77,7 @@ class SearchTest : AppTest() {
         launchAt(1).use {
             openSearch()
             type(word.first() + "\u064E" + word.drop(1))
-            waitFor("الحديث ٤٠")
+            waitFor(string(R.string.common_hadith_number, 40.arabic()))
         }
     }
 
@@ -85,7 +87,7 @@ class SearchTest : AppTest() {
         launchAt(1).use {
             openSearch()
             type("صل")
-            waitFor("اكتب ٣ أحرف على الأقل للبحث")
+            waitFor(string(R.string.search_type_at_least_n_letters, MIN_SEARCH_LENGTH.arabic()))
         }
     }
 
@@ -95,7 +97,7 @@ class SearchTest : AppTest() {
         launchAt(1).use {
             openSearch()
             type("qqqqzzzz")
-            waitFor("لم يتم العثور على نتائج")
+            waitFor(string(R.string.common_no_results))
         }
     }
 }

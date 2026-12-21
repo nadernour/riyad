@@ -31,6 +31,7 @@ import com.nad.riyadalsalheen.model.HadithPage
 import com.nad.riyadalsalheen.model.Verse
 import com.nad.riyadalsalheen.model.IntroPiece
 import com.nad.riyadalsalheen.model.IntroPage
+import com.nad.riyadalsalheen.model.arabic
 import com.nad.riyadalsalheen.ui.screens.sharePage
 import org.junit.Assert.assertEquals
 import org.junit.Test
@@ -47,9 +48,9 @@ class ScreensTest : AppTest() {
     fun chaptersScreen_opensFromTheMenu_andItsBackButtonReturns() {
         seed()
         launchAt(5).use {
-            openFromMenu("التنقل بين الأبواب")
-            rule.onNodeWithText("٨٣ باب").assertIsDisplayed()   // the first book's card, with its chapter count
-            rule.onNodeWithContentDescription("رجوع").performClick()
+            openFromMenu(string(R.string.common_browse_chapters))
+            rule.onNodeWithText(string(R.string.common_chapter_count, 83.arabic())).assertIsDisplayed()   // the first book's card, with its chapter count
+            rule.onNodeWithContentDescription(string(R.string.common_back)).performClick()
             waitForHadith(5)
         }
     }
@@ -58,8 +59,8 @@ class ScreensTest : AppTest() {
     fun chaptersScreen_aChapterOpensItsFirstPage() {
         seed()
         launchAt(5).use {
-            openFromMenu("التنقل بين الأبواب")
-            rule.onNodeWithText("٨٣ باب").performClick()   // opens the first book's chapters
+            openFromMenu(string(R.string.common_browse_chapters))
+            rule.onNodeWithText(string(R.string.common_chapter_count, 83.arabic())).performClick()   // opens the first book's chapters
             rule.onNodeWithText("باب التوبة").performClick()   // its second chapter, which opens with its introduction
             waitForIntro(2)
         }
@@ -69,8 +70,8 @@ class ScreensTest : AppTest() {
     fun aboutScreen_opensFromTheMenu_andBackReturns() {
         seed()
         launchAt(5).use {
-            openFromMenu("حول التطبيق")
-            rule.onNodeWithText("عن الكتاب").assertIsDisplayed()   // its first section, about the book
+            openFromMenu(string(R.string.common_about_app))
+            rule.onNodeWithText(string(R.string.about_the_book)).assertIsDisplayed()   // its first section, about the book
             Espresso.pressBack()
             waitForHadith(5)
         }
@@ -92,8 +93,8 @@ class ScreensTest : AppTest() {
     fun bookmarksScreen_backReturnsToTheHadith() {
         seed { it[bookmarksKey] = "3" }
         launchAt(5).use {
-            openFromMenu("عرض جميع المفضلة")
-            rule.onNodeWithText("الحديث ٣").assertIsDisplayed()
+            openFromMenu(string(R.string.common_show_all_bookmarks))
+            rule.onNodeWithText(string(R.string.common_hadith_number, 3.arabic())).assertIsDisplayed()
             Espresso.pressBack()
             waitForHadith(5)
         }
@@ -104,7 +105,7 @@ class ScreensTest : AppTest() {
         seed()
         launchAt(5).use { scenario ->
             openMenu()
-            rule.onNodeWithText("حول التطبيق").assertIsDisplayed()
+            rule.onNodeWithText(string(R.string.common_about_app)).assertIsDisplayed()
             Espresso.pressBackUnconditionally()
             InstrumentationRegistry.getInstrumentation().waitForIdleSync()
             assertEquals("the app is still open", Lifecycle.State.RESUMED, scenario.state)
@@ -129,12 +130,12 @@ class ScreensTest : AppTest() {
             }
             rule.onRoot().performTouchInput { click(center) }
             rule.waitUntil(timeoutMillis = 5_000) { !systemBarsShown() }
-            rule.onNodeWithContentDescription("القائمة").assertIsNotDisplayed()   // the top bar
+            rule.onNodeWithContentDescription(string(R.string.common_menu)).assertIsNotDisplayed()   // the top bar
             swipe(5)
             rule.onRoot().performTouchInput { click(center) }
             // Not the system bars' return: under test the app's copy of their state stays "hidden"
             // although the system shows them again (seen with dumpsys window on the phone emulator).
-            rule.onNodeWithContentDescription("القائمة").assertIsDisplayed()
+            rule.onNodeWithContentDescription(string(R.string.common_menu)).assertIsDisplayed()
             waitForHadith(6)
         }
     }
@@ -157,9 +158,9 @@ class ScreensTest : AppTest() {
         launchAt(1).use { scenario ->
             openSearch()
             type("12")
-            rule.waitUntilAtLeastOneExists(hasText("الحديث ١٢"), timeoutMillis = 10_000)
+            rule.waitUntilAtLeastOneExists(hasText(string(R.string.common_hadith_number, 12.arabic())), timeoutMillis = 10_000)
             scenario.recreate()
-            rule.waitUntilAtLeastOneExists(hasText("الحديث ١٢"), timeoutMillis = 10_000)
+            rule.waitUntilAtLeastOneExists(hasText(string(R.string.common_hadith_number, 12.arabic())), timeoutMillis = 10_000)
             rule.onNode(hasSetTextAction()).assert(hasText("12"))
         }
     }

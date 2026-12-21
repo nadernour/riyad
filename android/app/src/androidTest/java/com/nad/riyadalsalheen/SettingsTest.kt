@@ -11,6 +11,7 @@ import androidx.datastore.preferences.core.booleanPreferencesKey
 import androidx.datastore.preferences.core.floatPreferencesKey
 import androidx.test.espresso.Espresso
 import androidx.test.ext.junit.runners.AndroidJUnit4
+import com.nad.riyadalsalheen.model.arabic
 import org.junit.Assert.assertTrue
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -24,7 +25,7 @@ class SettingsTest : AppTest() {
 
     private fun openFontDialog() {
         openMenu()
-        rule.onNodeWithContentDescription("حجم الخط").performClick()
+        rule.onNodeWithContentDescription(string(R.string.common_font_size)).performClick()
         rule.waitForIdle()
     }
 
@@ -47,7 +48,7 @@ class SettingsTest : AppTest() {
             assertHadithTextIn(24f, not = 18f)
             openFontDialog()
             setSlider(18f)
-            rule.onNodeWithText("الحجم: ١٨").assertIsDisplayed()
+            rule.onNodeWithText(string(R.string.common_size, 18.arabic())).assertIsDisplayed()
             waitStored { it[fontKey] == 18f }
             Espresso.pressBack()   // closes the dialog
             assertHadithTextIn(18f, not = 24f)
@@ -55,7 +56,7 @@ class SettingsTest : AppTest() {
         reopenAt(1).use {
             assertHadithTextIn(18f, not = 24f)
             openFontDialog()
-            rule.onNodeWithText("الحجم: ١٨").assertIsDisplayed()
+            rule.onNodeWithText(string(R.string.common_size, 18.arabic())).assertIsDisplayed()
         }
     }
 
@@ -64,8 +65,8 @@ class SettingsTest : AppTest() {
         seed()
         launchAt(1).use {
             openMenu()
-            val offered = if (systemIsDark) "Switch to Light Mode" else "Switch to Dark Mode"
-            val other = if (systemIsDark) "Switch to Dark Mode" else "Switch to Light Mode"
+            val offered = if (systemIsDark) string(R.string.common_switch_to_light_mode) else string(R.string.common_switch_to_dark_mode)
+            val other = if (systemIsDark) string(R.string.common_switch_to_dark_mode) else string(R.string.common_switch_to_light_mode)
             rule.onNodeWithContentDescription(offered).performClick()
             waitStored { it[themeKey] == false }
             rule.onNodeWithContentDescription(other).assertIsDisplayed()

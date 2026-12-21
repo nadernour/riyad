@@ -19,7 +19,7 @@ A free, offline Android app for reading Imam al-Nawawi's *Riyad al-Salihin* (Ø±Ù
 
 - A System/Light/Dark theme setting.
 
-**What it shows** is only the book's text: none of v1's commentary, and none of *Nuzhat*'s footnotes on the verses. Search covers the hadith text only.
+**What it shows** is only the book's text: none of v1's commentary, and none of *Nuzhat*'s footnotes on the verses.
 
 ## Decisions
 

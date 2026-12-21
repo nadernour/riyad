@@ -46,8 +46,8 @@ class V1SettingsFormatTest : AppTest() {
 
     /** The font size the dialog shows (this closes the menu). */
     private fun assertFontSize(size: Int) {
-        rule.onNodeWithContentDescription("حجم الخط").performClick()
-        rule.onNodeWithText("الحجم: ${size.arabic()}").assertIsDisplayed()
+        rule.onNodeWithContentDescription(string(R.string.common_font_size)).performClick()
+        rule.onNodeWithText(string(R.string.common_size, size.arabic())).assertIsDisplayed()
     }
 
     /** The menu lists these bookmarks, in this order (it shows the three newest). */
@@ -61,7 +61,7 @@ class V1SettingsFormatTest : AppTest() {
 
     /** The theme button offers the other theme, so it tells which one is shown. */
     private fun assertDark(dark: Boolean) =
-        rule.onNodeWithContentDescription(if (dark) "Switch to Light Mode" else "Switch to Dark Mode")
+        rule.onNodeWithContentDescription(if (dark) string(R.string.common_switch_to_light_mode) else string(R.string.common_switch_to_dark_mode))
             .assertIsDisplayed()
 
     @Test

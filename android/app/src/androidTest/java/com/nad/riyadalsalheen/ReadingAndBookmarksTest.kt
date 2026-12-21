@@ -53,12 +53,12 @@ class ReadingAndBookmarksTest : AppTest() {
     fun bookmarkButton_addsTheNewestFirst_andASecondTapRemoves() {
         seed()
         launchAt(1).use {
-            rule.onNodeWithContentDescription("المفضلة").performClick()
+            rule.onNodeWithContentDescription(string(R.string.common_bookmarks)).performClick()
             bookmarksSaved("1")
             swipe(1)
-            rule.onNodeWithContentDescription("المفضلة").performClick()
+            rule.onNodeWithContentDescription(string(R.string.common_bookmarks)).performClick()
             bookmarksSaved("2,1")
-            rule.onNodeWithContentDescription("المفضلة").performClick()
+            rule.onNodeWithContentDescription(string(R.string.common_bookmarks)).performClick()
             bookmarksSaved("1")
         }
     }
@@ -89,7 +89,7 @@ class ReadingAndBookmarksTest : AppTest() {
 
     // The bookmarks screen
 
-    private fun openBookmarksScreen() = openFromMenu("عرض جميع المفضلة")
+    private fun openBookmarksScreen() = openFromMenu(string(R.string.common_show_all_bookmarks))
 
     @Test
     fun bookmarksScreen_listsAll_andATapOpensThatHadith() {
@@ -98,9 +98,9 @@ class ReadingAndBookmarksTest : AppTest() {
             openBookmarksScreen()
             // the list of five, not the reader behind it
             val list = rule.onNode(SemanticsMatcher("a list of 5") { it.config.getOrNull(SemanticsProperties.CollectionInfo)?.rowCount == 5 })
-            for (n in listOf(57, 12, 5, 4, 3)) list.performScrollToNode(hasText("الحديث ${n.arabic()}"))
-            list.performScrollToNode(hasText("الحديث ١٢"))
-            rule.onNodeWithText("الحديث ١٢").performClick()
+            for (n in listOf(57, 12, 5, 4, 3)) list.performScrollToNode(hasText(string(R.string.common_hadith_number, n.arabic())))
+            list.performScrollToNode(hasText(string(R.string.common_hadith_number, 12.arabic())))
+            rule.onNodeWithText(string(R.string.common_hadith_number, 12.arabic())).performClick()
             waitForHadith(12)
         }
     }
@@ -110,8 +110,8 @@ class ReadingAndBookmarksTest : AppTest() {
         seed { it[bookmarksKey] = "57,12" }
         launchAt(1).use {
             openBookmarksScreen()
-            rule.onAllNodesWithContentDescription("إزالة من المفضلة")[0].performClick()
-            rule.onNodeWithText("إزالة").performClick()
+            rule.onAllNodesWithContentDescription(string(R.string.common_remove_from_bookmarks))[0].performClick()
+            rule.onNodeWithText(string(R.string.common_remove)).performClick()
             bookmarksSaved("12")
         }
     }
@@ -121,10 +121,10 @@ class ReadingAndBookmarksTest : AppTest() {
         seed { it[bookmarksKey] = "57,12,5" }
         launchAt(1).use {
             openBookmarksScreen()
-            rule.onNodeWithContentDescription("مسح الكل").performClick()
-            rule.onNodeWithText("مسح").performClick()
+            rule.onNodeWithContentDescription(string(R.string.common_clear_all)).performClick()
+            rule.onNodeWithText(string(R.string.common_clear)).performClick()
             bookmarksSaved("")
-            rule.onNodeWithText("لا توجد أحاديث مفضلة").assertExists()
+            rule.onNodeWithText(string(R.string.bookmarks_no_bookmarked_hadiths)).assertExists()
         }
         assertEquals("", stored()[bookmarksKey] ?: "")
     }

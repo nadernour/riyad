@@ -31,6 +31,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.res.vectorResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
@@ -75,7 +76,7 @@ fun BookmarksScreenContent(
                 expandedHeight = 80.dp,
                 title = {
                     Text(
-                        text = "المفضلة",
+                        text = stringResource(R.string.common_bookmarks),
                         style = MaterialTheme.typography.titleLarge,
                         color = MaterialTheme.colorScheme.onSurface,
                         fontWeight = FontWeight.Bold
@@ -85,7 +86,7 @@ fun BookmarksScreenContent(
                     IconButton(onClick = onBackPressed) {
                         Icon(
                             imageVector = ImageVector.vectorResource(id = R.drawable.ic_arrow_back_24),
-                            contentDescription = "رجوع"
+                            contentDescription = stringResource(R.string.common_back)
                         )
                     }
                 },
@@ -96,15 +97,15 @@ fun BookmarksScreenContent(
                         IconButton(onClick = { showClearDialog = true }) {
                             Icon(
                                 imageVector = ImageVector.vectorResource(id = R.drawable.ic_delete_sweep_24),
-                                contentDescription = "مسح الكل"
+                                contentDescription = stringResource(R.string.common_clear_all)
                             )
                         }
 
                         if (showClearDialog) {
                             AlertDialog(
                                 onDismissRequest = { showClearDialog = false },
-                                title = { Text("مسح جميع المفضلات", style = MaterialTheme.typography.titleLarge) },
-                                text = { Text("هل أنت متأكد من مسح جميع الأحاديث المفضلة؟", style = MaterialTheme.typography.bodyMedium) },
+                                title = { Text(stringResource(R.string.common_clear_all_bookmarks), style = MaterialTheme.typography.titleLarge) },
+                                text = { Text(stringResource(R.string.bookmarks_clear_all_are_you_sure), style = MaterialTheme.typography.bodyMedium) },
                                 confirmButton = {
                                     TextButton(
                                         onClick = {
@@ -112,12 +113,12 @@ fun BookmarksScreenContent(
                                             showClearDialog = false
                                         }
                                     ) {
-                                        Text("مسح", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.error)
+                                        Text(stringResource(R.string.common_clear), style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.error)
                                     }
                                 },
                                 dismissButton = {
                                     TextButton(onClick = { showClearDialog = false }) {
-                                        Text("إلغاء", style = MaterialTheme.typography.labelLarge)
+                                        Text(stringResource(R.string.common_cancel), style = MaterialTheme.typography.labelLarge)
                                     }
                                 }
                             )
@@ -148,13 +149,13 @@ fun BookmarksScreenContent(
                     )
                     Spacer(modifier = Modifier.height(16.dp))
                     Text(
-                        text = "لا توجد أحاديث مفضلة",
+                        text = stringResource(R.string.bookmarks_no_bookmarked_hadiths),
                         style = MaterialTheme.typography.titleLarge,
                         color = MaterialTheme.colorScheme.onSurfaceVariant
                     )
                     Spacer(modifier = Modifier.height(8.dp))
                     Text(
-                        text = "اضغط على أيقونة المفضلة في صفحة الحديث لإضافته هنا",
+                        text = stringResource(R.string.bookmarks_tap_icon_to_add_hint),
                         style = MaterialTheme.typography.bodyMedium,
                         textAlign = TextAlign.Center,
                         color = MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.7f)
@@ -214,7 +215,7 @@ fun BookmarkItem(
                     horizontalArrangement = Arrangement.SpaceBetween
                 ) {
                     Text(
-                        text = page.hadithId?.let { "الحديث ${it.arabic()}" } ?: "مقدمة الباب",
+                        text = page.hadithId?.let { stringResource(R.string.common_hadith_number, it.arabic()) } ?: stringResource(R.string.common_chapter_intro),
                         style = MaterialTheme.typography.labelSmall,
                         color = MaterialTheme.colorScheme.primary
                     )
@@ -246,7 +247,7 @@ fun BookmarkItem(
             ) {
                 Icon(
                     imageVector = ImageVector.vectorResource(id = R.drawable.ic_bookmark_remove_24),
-                    contentDescription = "إزالة من المفضلة",
+                    contentDescription = stringResource(R.string.common_remove_from_bookmarks),
                     tint = MaterialTheme.colorScheme.error.copy(alpha = 0.7f)
                 )
             }
@@ -256,8 +257,8 @@ fun BookmarkItem(
     if (showRemoveDialog) {
         AlertDialog(
             onDismissRequest = { showRemoveDialog = false },
-            title = { Text("إزالة من المفضلة", style = MaterialTheme.typography.titleLarge) },
-            text = { Text("هل تريد إزالة هذا الحديث من المفضلة؟", style = MaterialTheme.typography.bodyMedium) },
+            title = { Text(stringResource(R.string.common_remove_from_bookmarks), style = MaterialTheme.typography.titleLarge) },
+            text = { Text(stringResource(R.string.bookmarks_remove_this_hadith_question), style = MaterialTheme.typography.bodyMedium) },
             confirmButton = {
                 TextButton(
                     onClick = {
@@ -265,12 +266,12 @@ fun BookmarkItem(
                         showRemoveDialog = false
                     }
                 ) {
-                    Text("إزالة", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.error)
+                    Text(stringResource(R.string.common_remove), style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.error)
                 }
             },
             dismissButton = {
                 TextButton(onClick = { showRemoveDialog = false }) {
-                    Text("إلغاء", style = MaterialTheme.typography.labelLarge)
+                    Text(stringResource(R.string.common_cancel), style = MaterialTheme.typography.labelLarge)
                 }
             }
         )

@@ -33,12 +33,12 @@ PKG = "com.nad.riyadalsalheen"
 # The app's labels (ui/): menu, bookmark, search, then the menu's items
 MENU = "القائمة"
 BOOKMARK = "المفضلة"
-SEARCH = "Search"
+SEARCH = "بحث"
 NAVIGATE = "التنقل بين الأبواب"
 ALL_BOOKMARKS = "عرض جميع المفضلة"
 ABOUT = "حول التطبيق"
 FONT = "حجم الخط"
-THEME = "Switch to"  # the menu's theme button: "Switch to Light/Dark Mode"
+THEME = "التبديل إلى"  # the start of the theme button's label, light or dark
 
 
 def adb(*args, out=False):

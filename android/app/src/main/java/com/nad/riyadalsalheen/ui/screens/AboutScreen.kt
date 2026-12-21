@@ -49,7 +49,7 @@ fun AboutScreen(
             TopAppBar(
                 title = {
                     Text(
-                        text = "حول التطبيق",
+                        text = stringResource(R.string.common_about_app),
                         style = MaterialTheme.typography.titleLarge,
                         fontWeight = FontWeight.Bold
                     )
@@ -58,7 +58,7 @@ fun AboutScreen(
                     IconButton(onClick = onBackPressed) {
                         Icon(
                             imageVector = ImageVector.vectorResource(R.drawable.ic_arrow_back_24),
-                            contentDescription = "رجوع"
+                            contentDescription = stringResource(R.string.common_back)
                         )
                     }
                 },
@@ -105,38 +105,24 @@ fun AboutScreen(
             // About the Book
             item {
                 AboutSection(
-                    title = "عن الكتاب",
-                    content = "كتاب رياض الصالحين من كلام سيد المرسلين هو كتاب حديث نبوي جليل من تأليف الإمام النووي، " +
-                            "جمع فيه الأحاديث الصحيحة المتعلقة بأمور الآخرة وأعمال القلوب والجوارح والأخلاق والآداب والتربية الإسلامية. " +
-                            "يعد هذا الكتاب من أشهر كتب الحديث وأكثرها انتشاراً وقراءة في العالم الإسلامي. " +
-                            "ويعتمد التطبيق في الشرح على كتاب \"نزهة المتقين شرح رياض الصالحين\"."
+                    title = stringResource(R.string.about_the_book),
+                    content = stringResource(R.string.about_the_book_text)
                 )
             }
 
             // About the Author
             item {
                 AboutSection(
-                    title = "عن المؤلف",
-                    content = "الإمام محيي الدين يحيى بن شرف النووي (631-676 هـ) من كبار علماء الحديث والفقه الشافعي، " +
-                            "له مؤلفات عديدة منها شرح صحيح مسلم والمجموع شرح المهذب والأذكار. اشتهر بورعه وزهده وتفانيه في طلب العلم."
+                    title = stringResource(R.string.about_the_author),
+                    content = stringResource(R.string.about_the_author_text)
                 )
             }
 
             // About the App
             item {
                 AboutSection(
-                    title = "عن التطبيق",
-                    content = "تطبيق رياض الصالحين يوفر تجربة قراءة مريحة وسهلة لكتاب رياض الصالحين. " +
-                            "يتضمن التطبيق:\n\n" +
-                            "• النص الكامل للأحاديث مع الشرح\n" +
-                            "• تنظيم الأحاديث حسب الأبواب والكتب\n" +
-                            "• إمكانية البحث في الأحاديث\n" +
-                            "• حفظ العلامات المرجعية\n" +
-                            "• التنقل السلس بين الأحاديث\n" +
-                            "• مشاركة الاحاديث\n" +
-                            "• تخصيص حجم الخط\n" +
-                            "• الوضع الليلي\n\n" +
-                            "تم بناء قاعدة البيانات الخاصة بهذا التطبيق بالاعتماد على قاعدة بيانات تطبيق آخر من تطوير \"مجموعة زاد\"."
+                    title = stringResource(R.string.about_the_app),
+                    content = stringResource(R.string.about_the_app_text)
                 )
             }
 
@@ -154,35 +140,35 @@ fun AboutScreen(
                     ) {
                         FeatureItem(
                             icon = R.drawable.ic_bookmark_24,
-                            text = "احفظ أحاديثك المفضلة"
+                            text = stringResource(R.string.about_save_your_bookmarks)
                         )
 
                         Spacer(modifier = Modifier.height(12.dp))
 
                         FeatureItem(
                             icon = R.drawable.ic_share_24,
-                            text = "شارك الاحاديث (ضغطة طويلة)"
+                            text = stringResource(R.string.about_share_hadiths)
                         )
 
                         Spacer(modifier = Modifier.height(12.dp))
 
                         FeatureItem(
                             icon = R.drawable.ic_search_24,
-                            text = "ابحث في جميع الأحاديث"
+                            text = stringResource(R.string.about_search_all_hadiths)
                         )
 
                         Spacer(modifier = Modifier.height(12.dp))
 
                         FeatureItem(
                             icon = R.drawable.ic_text_fields_24,
-                            text = "تحكم في حجم الخط"
+                            text = stringResource(R.string.about_control_font_size)
                         )
 
                         Spacer(modifier = Modifier.height(12.dp))
 
                         FeatureItem(
                             icon = R.drawable.ic_dark_mode_24,
-                            text = "وضع القراءة الليلي"
+                            text = stringResource(R.string.about_night_reading_mode)
                         )
                     }
                 }
@@ -193,13 +179,14 @@ fun AboutScreen(
                 val context = LocalContext.current
                 val email = "1992please@gmail.com"
                 val githubUrl = "https://github.com/1992please/riyad-alsalheen"
-                val subject = stringResource(R.string.email_subject)
+                val emailSubject = stringResource(R.string.about_email_subject)
+                val emailAppPickerTitle = stringResource(R.string.about_email_app_picker_title)
 
                 Column(
                     modifier = Modifier.fillMaxWidth()
                 ) {
                     Text(
-                        text = stringResource(R.string.contact_developer),
+                        text = stringResource(R.string.about_contact_developer),
                         style = MaterialTheme.typography.titleMedium,
                         fontWeight = FontWeight.Bold,
                         color = MaterialTheme.colorScheme.primary,
@@ -217,19 +204,19 @@ fun AboutScreen(
                         Column {
                             ContactItem(
                                 icon = R.drawable.ic_info_24,
-                                text = stringResource(R.string.send_email),
+                                text = stringResource(R.string.about_send_email),
                                 onClick = {
                                     val intent = Intent(Intent.ACTION_SENDTO).apply {
                                         data = Uri.parse("mailto:$email")
-                                        putExtra(Intent.EXTRA_SUBJECT, subject)
+                                        putExtra(Intent.EXTRA_SUBJECT, emailSubject)
                                     }
-                                    context.startActivity(Intent.createChooser(intent, "إرسال بريد إلكتروني"))
+                                    context.startActivity(Intent.createChooser(intent, emailAppPickerTitle))
                                 }
                             )
 
                             ContactItem(
                                 icon = R.drawable.ic_menu_book_24,
-                                text = stringResource(R.string.developer_github),
+                                text = stringResource(R.string.about_github_project),
                                 onClick = {
                                     val intent = Intent(Intent.ACTION_VIEW, Uri.parse(githubUrl))
                                     context.startActivity(intent)
@@ -249,7 +236,7 @@ fun AboutScreen(
                     horizontalAlignment = Alignment.CenterHorizontally
                 ) {
                     Text(
-                        text = "نسأل الله أن ينفع بهذا العمل",
+                        text = stringResource(R.string.about_footer_may_allah_benefit),
                         style = MaterialTheme.typography.bodyMedium,
                         fontWeight = FontWeight.SemiBold,
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
@@ -259,7 +246,7 @@ fun AboutScreen(
                     Spacer(modifier = Modifier.height(8.dp))
 
                     Text(
-                        text = "اللهم علمنا ما ينفعنا وانفعنا بما علمتنا",
+                        text = stringResource(R.string.about_footer_teach_us_dua),
                         style = MaterialTheme.typography.bodySmall,
                         fontWeight = FontWeight.Normal,
                         color = MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.7f),
