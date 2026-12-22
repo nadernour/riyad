@@ -1,6 +1,8 @@
 package com.nad.riyadalsalheen
 
 import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.test.ComposeTimeoutException
+import androidx.compose.ui.test.hasSetTextAction
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.onRoot
 import androidx.compose.ui.test.performClick
@@ -39,6 +41,20 @@ class NavigationTest : AppTest() {
         rule.waitForIdle()
     }
 
+    /**
+     * Back from the search screen. It opens the keyboard by itself, and while that opens or closes
+     * Android may give it the Back, which then only closes the keyboard: if the screen is still
+     * there, press again, as a reader would.
+     */
+    private fun backFromSearch() {
+        back()
+        try {
+            rule.waitUntil(timeoutMillis = 3_000) { rule.onAllNodes(hasSetTextAction()).fetchSemanticsNodes().isEmpty() }
+        } catch (_: ComposeTimeoutException) {
+            back()
+        }
+    }
+
     private fun assertLeft(scenario: ActivityScenario<MainActivity>) =
         rule.waitUntil(timeoutMillis = 10_000) { scenario.state == Lifecycle.State.DESTROYED }
 
@@ -62,7 +78,7 @@ class NavigationTest : AppTest() {
         swipe(40); swipe(41); swipe(42, forward = false)
         back()
         rule.onNodeWithText(string(R.string.common_hadith_number, 40.arabic())).assertExists()   // the search screen, its result kept
-        back()
+        backFromSearch()
         waitForHadith(5)
         back()
         assertLeft(scenario)
@@ -112,7 +128,7 @@ class NavigationTest : AppTest() {
         waitForHadith(57)   // the result's page moved to the bookmark, still above the search
         back()
         rule.onNodeWithText(string(R.string.common_hadith_number, 40.arabic())).assertExists()
-        back()
+        backFromSearch()
         waitForHadith(5)
         back()
         assertLeft(scenario)

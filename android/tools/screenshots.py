@@ -16,7 +16,8 @@ The test devices (emulators, in ~/.android/avd):
     Medium_Phone_API_37.0   Android API 37, 1080x2400
     Tablet_API_36           Android 16, 2560x1600
 `python3 tools/dev.py screenshots DEVICE` builds the app, starts the emulator and
-runs this script. To start one by hand, without a window:
+runs this script, with ANDROID_HOME set to the SDK's folder: set it yourself to run
+this by hand. To start an emulator by hand, without a window:
     android emulator start --headless Medium_Phone_API_37.0
 """
 import os
@@ -27,7 +28,7 @@ import time
 import xml.etree.ElementTree as ET
 
 SERIAL, APK, OUT = sys.argv[1:4]
-ADB = os.path.join(os.environ.get("ANDROID_HOME", os.path.expanduser("~/.local/share/android-sdk")), "platform-tools", "adb")
+ADB = os.path.join(os.environ["ANDROID_HOME"], "platform-tools", "adb")
 PKG = "com.nad.riyadalsalheen"
 
 # The app's labels (ui/): menu, bookmark, search, then the menu's items

@@ -1,6 +1,6 @@
 # Riyad al-Salihin v2
 
-- `README.md` is the plan: its status, the owner's decisions with their dates, and the repository layout. Read it first and keep it current. Decisions can be revisited: when one looks outdated, raise it with the owner rather than follow it blindly.
+- `README.md` has the plan and the repository layout. Read it first.
 - **Show the owner Arabic on an artifact page, never in the terminal**, which doesn't render it well. Answers go back through buttons on the page, and a long review is sorted so the items most likely to need the owner first.
 - **Commit and push only when asked**; a push is its own question.
 - v1 stays on `master` (tag `v1.0.0`, live on Google Play); v2 is on `v2`. v1's signing key `android/riyad_keystore.jks` is committed on purpose: don't suggest removing it. Its passwords are in `android/local.properties`, never in git. It is Play's upload key: Play re-signs what it delivers with its own key, so a local build can't install over the app Play installed; to try an update as users get it, go through Play's internal testing.
@@ -10,9 +10,7 @@
 
 - Each round: make the batch of changes and run the tests (`android/tools/dev.py test all debug`, and `test phone release` when the release build is touched), then stop. The owner reviews the unstaged changes in WinMerge and stages them.
 - The owner names the file: wait for their questions, don't explain it first. Ask one question at a time.
-- Each change the owner asks for becomes a numbered point on a list; edit only once the owner says go.
-- Clean up your own leftovers (unused code, stale names, comments) without asking.
-- After go: apply the points, run the tests, report, and stop for the next review, never staging, committing or pushing on the way.
+- Each change the owner asks for becomes a numbered point on a list; edit only once the owner says go, then run the tests, report, and stop for the next review. Never stage. Cleaning up your own leftovers (unused code, stale names, comments) needs no go.
 
 ## The content (`book_data/`)
 

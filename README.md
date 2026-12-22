@@ -4,8 +4,8 @@ A free, offline Android app for reading Imam al-Nawawi's *Riyad al-Salihin* (Ø±Ù
 
 ## Plan
 
-- [x] **The content** ([book_data/](book_data/README.md)): the hadith text, commentary, narrator biographies and chapter introductions, all checked against the printed book and reviewed by the owner (2026-11-29).
-- [x] **The database, schema 6** ([book_data/docs/database.md](book_data/docs/database.md)): reviewed table by table with the owner (2026-12-16), built and tested (`book_data/tests/test_db.py`, 2026-12-17).
+- [x] **The content** ([book_data/](book_data/README.md)): the hadith text, commentary, narrator biographies and chapter introductions, all checked against the printed book and reviewed by the owner.
+- [x] **The database, schema 6** ([book_data/docs/database.md](book_data/docs/database.md)): reviewed table by table with the owner, built and tested (`book_data/tests/test_db.py`).
 - [ ] **The app** ([android/](android/README.md)): v1's project, code and design, upgraded into v2.
 - [ ] **The release**: internal testers, then a staged rollout.
 
@@ -23,12 +23,10 @@ A free, offline Android app for reading Imam al-Nawawi's *Riyad al-Salihin* (Ø±Ù
 
 ## Decisions
 
-The owner's, with their dates; any can be revisited.
-
-- Android 7.0 and up (`minSdk` 24), as v1, with every library at its latest: their latest versions need Android 7, and Android 6.0, tried on 2026-12-17, would have held them at their September 2026 versions (2026-12-18).
-- Build changes follow the official docs and release notes; the build uses Android Studio's own Java (2026-12-18).
-- Tests are instrumented tests only, run on the emulators (2026-12-18).
-- The release run tests the exact APK uploaded to Play, through AGP's experimental self-instrumenting setting, from Google's Macrobenchmark template and not in the docs; if an AGP upgrade drops it, the documented route is a copy of the release build signed with the debug key (2026-12-19).
+- Android 7.0 and up (`minSdk` 24), as v1, with every library at its latest: their latest versions need Android 7, and supporting Android 6.0 would hold them at older ones.
+- Build changes follow the official docs and release notes.
+- Tests are instrumented tests only, run on the emulators.
+- The release run tests the exact APK uploaded to Play, through AGP's experimental self-instrumenting setting, from Google's Macrobenchmark template and not in the docs; if an AGP upgrade drops it, the documented route is a copy of the release build signed with the debug key.
 
 ## Wishlist
 
@@ -36,6 +34,16 @@ Dropped for now, possible later; the content already holds what they need:
 
 - Tap an explained word in the hadith to see its meaning.
 - Cross-references as links: "explained at hadith N" opens hadith N (the targets are `see` in `book_data/content/commentary/`).
+
+## How to build
+
+You need Python 3.10+, Java 17+, and the Android SDK with its Command-line Tools, with `ANDROID_HOME` set to the SDK's folder. Then:
+
+```
+python android/tools/dev.py build debug
+```
+
+The same script runs and tests the app: see [android/README.md](android/README.md).
 
 ## Repository layout
 

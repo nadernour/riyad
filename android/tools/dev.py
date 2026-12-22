@@ -34,7 +34,7 @@ Emulators start and stop through `android emulator start|stop`, which waits unti
 the device is ready. The CLI's docs: `android docs search "..."`, or
 https://developer.android.com/tools/agents/android-cli.
 
-The SDK is found through ANDROID_HOME, then sdk.dir in local.properties.
+The SDK is found through ANDROID_HOME.
 Python 3.10 or newer, standard library only, so it runs on Windows too.
 """
 import os
@@ -71,15 +71,10 @@ DEVICES = {   # short name: (AVD id, or None for a phone over USB; what it is)
 
 
 def sdk():
-    """The Android SDK: ANDROID_HOME, else sdk.dir in local.properties (escaped as Java properties are)."""
+    """The Android SDK's folder, from ANDROID_HOME."""
     home = os.environ.get("ANDROID_HOME")
-    props = ANDROID / "local.properties"
-    if not home and props.exists():
-        m = re.search(r"^sdk\.dir=(.*)$", props.read_text(), re.M)
-        if m:
-            home = m.group(1).strip().replace("\\:", ":").replace("\\\\", "\\")
     if not home or not Path(home).is_dir():
-        sys.exit("The Android SDK wasn't found: set ANDROID_HOME, or sdk.dir in android/local.properties.")
+        sys.exit("The Android SDK wasn't found: set ANDROID_HOME to its folder.")
     return Path(home)
 
 
@@ -104,7 +99,9 @@ def call(*args):
 
 def emulators():
     """AVD id -> its adb serial while running, else None (from `android emulator list --long`)."""
-    out = android("emulator", "list", "--long", capture_output=True, text=True).stdout
+    # If the next command starts adb's server itself, reading its output never ends on Windows.
+    subprocess.run([tool("platform-tools", "adb"), "start-server"], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    out = android("emulator", "list", "--long", capture_output=True, encoding="utf-8").stdout
     found = {}
     for line in out.splitlines()[1:]:   # columns: AVD ID, AVD Name, API Level, Status, Serial
         columns = re.split(r"\s{2,}", line.strip())   # names hold single spaces
@@ -118,7 +115,7 @@ def emulators():
 
 def adb_devices():
     """(serial, state) for each device adb lists; the state is "device" once it is ready."""
-    out = subprocess.run([tool("platform-tools", "adb"), "devices"], capture_output=True, text=True).stdout
+    out = subprocess.run([tool("platform-tools", "adb"), "devices"], capture_output=True, encoding="utf-8").stdout
     return [tuple(line.split("\t")[:2]) for line in out.splitlines()[1:] if "\t" in line]
 
 
@@ -189,7 +186,7 @@ def stop(avds):
     for serial, state in adb_devices():
         if not serial.startswith("emulator-"):
             continue
-        name = subprocess.run([adb, "-s", serial, "emu", "avd", "name"], capture_output=True, text=True).stdout.split()
+        name = subprocess.run([adb, "-s", serial, "emu", "avd", "name"], capture_output=True, encoding="utf-8").stdout.split()
         if name and name[0] in avds:
             found.add(name[0])
             if state == "device":
@@ -247,7 +244,6 @@ def v1_apks():
     subprocess.run(["git", "worktree", "add", "--detach", str(tmp), V1_COMMIT], cwd=repo, check=True)
     try:
         v1 = tmp / "android"
-        shutil.copy(ANDROID / "local.properties", v1 / "local.properties")   # sdk.dir
         shutil.copy(V1_USE, v1 / "app/src/androidTest/java/com/nad/riyadalsalheen" / V1_USE.name)
         wrapper = v1 / ("gradlew.bat" if os.name == "nt" else "gradlew")
         if subprocess.run([str(wrapper), "assembleDebug", "assembleDebugAndroidTest"], cwd=v1).returncode:
@@ -267,7 +263,7 @@ def upgrade_on(serial, v1_app, v1_tests):
     log = []
 
     def step(*args):
-        r = subprocess.run([*adb, *args], capture_output=True, text=True)
+        r = subprocess.run([*adb, *args], capture_output=True, encoding="utf-8")
         log.append(f"$ adb {' '.join(args)}\n{r.stdout}{r.stderr}")
         return r.stdout + r.stderr
 
@@ -395,7 +391,7 @@ def release_on(serial):
     log = []
 
     def step(*args):
-        r = subprocess.run([*adb, *args], capture_output=True, text=True)
+        r = subprocess.run([*adb, *args], capture_output=True, encoding="utf-8")
         log.append(f"$ adb {' '.join(args)}\n{r.stdout}{r.stderr}")
         return r.stdout + r.stderr
 
