@@ -26,12 +26,12 @@
   "meanings": [
    {
     "term": "أظهر",
-    "meaning": "لأنها ابعد عن مخالطة الدنس لنقائها .",
+    "meaning": "لأنها أبعد عن مخالطة الدنس لنقائها .",
     "in_text": "أطهر"
    },
    {
     "term": "أطيب",
-    "meaning": "لأنها ابعد عن الخيلاء الذي يكون بلبس الملونات غالباً ."
+    "meaning": "لأنها أبعد عن الخيلاء الذي يكون بلبس الملونات غالباً ."
    }
   ],
   "benefits": [
@@ -52,7 +52,8 @@
   "notes": [
    "Zoomed on the term (p. 625): printed «أظهر» with the dot of ظ.",
    "Both «ابعد» printed without a hamza (zoomed, p. 625); kept as printed.",
-   "Heading «أفاد الحديث : • والذي قبله :»: shared with 779."
+   "Heading «أفاد الحديث : • والذي قبله :»: shared with 779.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.0.meaning «ابعد» → «أبعد» (as printed); meanings.1.meaning «ابعد» → «أبعد» (as printed)."
   ]
  },
  "781": {
@@ -225,7 +226,7 @@
    },
    {
     "term": "الأكوار",
-    "meaning": "جمع كُور وهو الرَحل بأداته . والرحل ما يوضع على البعير ليركب عليه ."
+    "meaning": "جمع كُور وهو الرّحل بأداته . والرحل ما يوضع على البعير ليركب عليه ."
    }
   ],
   "benefits": [
@@ -234,7 +235,8 @@
   "shared_with": [],
   "corrections": [],
   "notes": [
-   "The draft joined the two meanings at «الأكوار». Zoomed: «كُور» (OCR «كشور»), «البُكرَة» and «الرَحل» each carry the marks shown (a damma; a flat fatha on the ra, the same mark in both words)."
+   "The draft joined the two meanings at «الأكوار». Zoomed: «كُور» (OCR «كشور»), «البُكرَة» and «الرَحل» each carry the marks shown (a damma; a flat fatha on the ra, the same mark in both words).",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.1.meaning «الرَحل» → «الرّحل» (the mark as printed)."
   ]
  },
  "788": {
@@ -294,7 +296,7 @@
   "meanings": [
    {
     "term": "القميص",
-    "meaning": "قال في النهاية : ثوب مخيط بكمين غير مفوج يلبس تحت الثياب من القطن غالباً ."
+    "meaning": "قال في النهاية : ثوب مخيط بكمين غير مفرج يلبس تحت الثياب من القطن غالباً ."
    }
   ],
   "benefits": [
@@ -302,16 +304,10 @@
    "الاقتداء برسول الله ﷺ في ملبسه وما يحبه من اللباس ."
   ],
   "shared_with": [],
-  "corrections": [
-   {
-    "part": "meanings.0.meaning",
-    "printed": "غير مفوج",
-    "correction": "غير مفرج",
-    "reason": "a letter misprinted: «مفوج» makes no sense here; al-Nihaya, which the book quotes, has «غير مفرج» (not slit open)"
-   }
-  ],
+  "corrections": [],
   "notes": [
-   "Zoomed on «مفوج» (p. 629, 0.66–0.69): the letter after the fa has a head, so it is a waw, not a ra."
+   "Zoomed on «مفوج» (p. 629, 0.66–0.69): the letter after the fa has a head, so it is a waw, not a ra.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.0.meaning «غير مفوج» → «غير مفرج» (the print is right, the recorded misprint was misread)."
   ]
  },
  "790": {
@@ -459,11 +455,13 @@
   "see": null,
   "meanings": [],
   "benefits": [
-   "تحريم جر الثياب على الأرض خيلاء ، وأن من يفعل ذلك لا ينظر الله له نظرة رحمة يوم القيامة ما لم يتب ، ومن أطال ثوبه لا يقصد الكبر والخيلاء فمكروه ، وإطالته لضرورة مباح من غير كراهة ."
+   "تحريم جر الثياب على الأرض خيلاء ، وأن من يفعل ذلك لا ينظر الله له نظرة رحمة يوم القيامة ما لم يتب ، ومن أطال ثوبه لا بقصد الكبر والخيلاء فمكروه ، وإطالته لضرورة مباح من غير كراهة ."
   ],
   "shared_with": [],
   "corrections": [],
-  "notes": []
+  "notes": [
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.0 «لا يقصد الكبر» → «لا بقصد الكبر» (as printed)."
+  ]
  },
  "796": {
   "id": 796,
@@ -605,7 +603,7 @@
    },
    {
     "term": "جمته",
-    "meaning": "هي الشعر إذا طال وبلغ المنكبين وسقط عليها ."
+    "meaning": "هي الشعر إذا طال وبلغ المنكبين وسقط عليهما ."
    },
    {
     "term": "شفرة",
@@ -617,7 +615,7 @@
    },
    {
     "term": "شامة",
-    "meaning": "قال في النهاية : الشامة هي الحال في الجسد ."
+    "meaning": "قال في النهاية : الشامة هي الخال في الجسد ."
    },
    {
     "term": "التفحش",
@@ -633,12 +631,6 @@
   "shared_with": [],
   "corrections": [
    {
-    "part": "meanings.13.meaning",
-    "printed": "هي الحال في",
-    "correction": "هي الخال في",
-    "reason": "a dot dropped: a «شامة» is a mole, «الخال» (al-Nihaya), not «الحال»"
-   },
-   {
     "part": "benefits.1",
     "printed": "يؤخر",
     "correction": "يؤجر",
@@ -650,7 +642,8 @@
    "«ليبر كن» is printed with a gap inside the word: written as one word «ليبركن».",
    "The benefits run on in one paragraph after the first: the bullets split them into four.",
    "«سرية» (meanings.5.term) is printed with the print's toothless «سـ»; the round read «مرية» and recorded a misprint. Written as printed, with no correction (2026-11-28).",
-   "«سرية» (meanings.5.meaning) is printed with the print's toothless «سـ»; the round read «مرية» and recorded a misprint. Written as printed, with no correction (2026-11-28)."
+   "«سرية» (meanings.5.meaning) is printed with the print's toothless «سـ»; the round read «مرية» and recorded a misprint. Written as printed, with no correction (2026-11-28).",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.10.meaning «المنكبين وسقط عليها» → «المنكبين وسقط عليهما» (the print has the dual «هما»); meanings.13.meaning «هي الحال في» → «هي الخال في» (the print is right, the recorded misprint was misread)."
   ]
  },
  "799": {
@@ -957,11 +950,13 @@
   "see": null,
   "meanings": [],
   "benefits": [
-   "النهي عن افتراش جلود السباع في الركوب وغيره ، وفي دليل الفالحين قال البيهقي : يحتمل أن النهي وقع لما يبقى عليها من الشعر ، لأن الدباغ لا يؤثر فيه ، وقال غيره : يحتمل أن النهي عما لم يدبغ منها ، أو من أجل أنها مواكب أهل السرف والخيلاء ."
+   "النهي عن افتراش جلود السباع في الركوب وغيره ، وفي دليل الفالحين قال البيهقي : يحتمل أن النهي وقع لما يبقى عليها من الشعر ، لأن الدباغ لا يؤثر فيه ، وقال غيره : يحتمل أن النهي عما لم يدبغ منها ، أو من أجل أنها مراكب أهل السرف والخيلاء ."
   ],
   "shared_with": [],
   "corrections": [],
-  "notes": []
+  "notes": [
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.0 «أنها مواكب أهل السرف» → «أنها مراكب أهل السرف» (as printed)."
+  ]
  },
  "813": {
   "id": 813,

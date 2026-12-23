@@ -30,7 +30,7 @@
   "6": "باب التقوى",
   "7": "باب اليقين والتوكل",
   "8": "باب الاستقامة",
-  "9": "باب التفكر في عظيم مخلوقات الله تعالى وفناء الدنيا وأهوال الآخرة وسائر أمورهما وتقصير النفس وتهذيبها وحملها على الاستقامة",
+  "9": "باب التفكير في عظيم مخلوقات الله تعالى وفناء الدنيا وأهوال الآخرة وسائر أمورهما وتقصير النفس وتهذيبها وحملها على الاستقامة",
   "10": "باب المبادرة إلى الخيرات وحث من توجه لخير على الإقبال عليه بالجد من غير تردد",
   "11": "باب المجاهدة",
   "12": "باب الحث على الازدياد من الخير في أواخر العمر",
@@ -59,7 +59,7 @@
   "35": "باب حق الزوج على المرأة",
   "36": "باب النفقة على العيال",
   "37": "باب الإنفاق مما يحب ومن الجيد",
-  "38": "باب وجوب أمره أهله وأولاده المميزين وسائر من في رعيته بطاعة الله تعالى ونهيهم عن المخالفة وتأديبهم ومنعهم من ارتكاب منهي عنه",
+  "38": "باب وجوب أمر أهله وأولاده المميزين وسائر من في رعيته بطاعة الله تعالى ونهيهم عن المخالفة وتأديبهم ومنعهم من ارتكاب منهي عنه",
   "39": "باب حق الجار والوصية به",
   "40": "باب بر الوالدين وصلة الأرحام",
   "41": "باب تحريم العقوق وقطيعة الرحم",
@@ -180,7 +180,7 @@
   "156": "باب استحباب تكثير المصلين على الجنازة وجعل صفوفهم ثلاثة فأكثر",
   "157": "باب ما يقرأ في صلاة الجنازة",
   "158": "باب الإسراع بالجنازة",
-  "159": "باب تعجيل قضاء الدين عن الميت والمبادرة إلى تجهيزه إلا أن يموت فجأة فيترك حتى يتيقن موته",
+  "159": "باب تعجيل قضاء الدين عن الميت والمبادرة إلى تجهيزه إلا أن يموت فجاءة فيترك حتى يتيقن موته",
   "160": "باب الموعظة عند القبر",
   "161": "باب الدعاء للميت بعد دفنه والقعود عند قبره ساعة للدعاء له والاستغفار والقراءة",
   "162": "باب الصدقة عن الميت والدعاء له",
@@ -250,7 +250,7 @@
   "226": "باب فضل الصوم وغيره في العشر الأول من ذي الحجة",
   "227": "باب فضل صوم يوم عرفة وعاشوراء وتاسوعاء",
   "228": "باب استحباب صوم ستة أيام من شوال",
-  "229": "باب استحباب صوم الاثنين والخميس",
+  "229": "باب استحباب صوم الإثنين والخميس",
   "230": "باب استحباب صوم ثلاثة أيام من كل شهر",
   "231": "باب فضل من فطر صائما وفضل الصائم الذي يؤكل عنده ودعاء الآكل للمأكول عنده",
   "232": "باب فضل الاعتكاف",
@@ -350,7 +350,7 @@
   "326": "باب تحريم قوله لمسلم يا كافر",
   "327": "باب النهي عن الفحش وبذاء اللسان",
   "328": "باب كراهة التقعير في الكلام والتشدق فيه وتكلف الفصاحة واستعمال وحشي اللغة ودقائق الإعراب في مخاطبة العوام ونحوهم",
-  "329": "باب كراهة قول خبثت نفسي",
+  "329": "باب كراهة قوله خبثت نفسي",
   "330": "باب كراهة تسمية العنب كرما",
   "331": "باب النهي عن وصف محاسن المرأة لرجل إلا أن يحتاج إلى ذلك لغرض شرعي كنكاحها ونحوه",
   "332": "باب كراهة قول الإنسان اللهم اغفر لي إن شئت بل يجزم بالطلب",
@@ -416,6 +416,16 @@
    "النملة",
    "The chapter's hadith on burning is about an ant colony («قرية نمل», h. 1612), and v1 has «النملة»; the print's «القملة» (a louse) differs by one dot."
   ],
+  "301": [
+   "باب النهي عن التكليف وهو فعل",
+   "باب النهي عن التكلف وهو فعل",
+   "The print's «التكليف» (burdening others) for «التكلف» (affectation), which the heading goes on to explain and the chapter's hadith have (h. 1655); both editions have «التكلف»."
+  ],
+  "364": [
+   "وسائر وجوه والاستعمال",
+   "وسائر وجوه الاستعمال",
+   "The print has a stray «و» before «الاستعمال»; both editions lack it."
+  ],
   "book 3": [
    "كتاب آدب الطعام",
    "كتاب أدب الطعام",
@@ -429,9 +439,9 @@
    "al-Fahl's edition and al-Risala's edition have «والأحوال». Where the print's heading and al-Fahl's differ, the editions of Riyad al-Salihin decide by majority (the print, v1, al-Risala's and al-Fahl's, and sunnah.com's for the books), a tie keeping the print (rule 8, as the owner revised it on 2026-11-28)."
   ],
   "9": [
-   "باب التفكر في عظيم مخلوقات الله تعالى وفناء الدنيا وأهوال الآخرة وسائر أمورهما وتقصير النفس وتهذيبها وحملها على الاستقامة",
+   "باب التفكير في عظيم مخلوقات الله تعالى وفناء الدنيا وأهوال الآخرة وسائر أمورهما وتقصير النفس وتهذيبها وحملها على الاستقامة",
    "باب في التفكر في عظيم مخلوقات الله تعالى وفناء الدنيا وأهوال الآخرة وسائر أمورهما وتقصير النفس وتهذيبها وحملها على الاستقامة",
-   "al-Fahl's edition and al-Risala's edition have «في». Where the print's heading and al-Fahl's differ, the editions of Riyad al-Salihin decide by majority (the print, v1, al-Risala's and al-Fahl's, and sunnah.com's for the books), a tie keeping the print (rule 8, as the owner revised it on 2026-11-28)."
+   "al-Fahl's edition and al-Risala's edition have «في التفكر» for the print's «التفكير». Where the print's heading and al-Fahl's differ, the editions of Riyad al-Salihin decide by majority (the print, v1, al-Risala's and al-Fahl's, and sunnah.com's for the books), a tie keeping the print (rule 8, as the owner revised it on 2026-11-28)."
   ],
   "10": [
    "باب المبادرة إلى الخيرات وحث من توجه لخير على الإقبال عليه بالجد من غير تردد",
@@ -452,6 +462,11 @@
    "باب الدلالة على خير والدعاء إلى هدى أو ضلالة",
    "باب في الدلالة على خير والدعاء إلى هدى أو ضلالة",
    "al-Fahl's edition, v1 and al-Risala's edition have «في». Where the print's heading and al-Fahl's differ, the editions of Riyad al-Salihin decide by majority (the print, v1, al-Risala's and al-Fahl's, and sunnah.com's for the books), a tie keeping the print (rule 8, as the owner revised it on 2026-11-28)."
+  ],
+  "38": [
+   "باب وجوب أمر أهله وأولاده المميزين وسائر من في رعيته بطاعة الله تعالى ونهيهم عن المخالفة وتأديبهم ومنعهم من ارتكاب منهي عنه",
+   "باب وجوب أمره أهله وأولاده المميزين وسائر من في رعيته بطاعة الله تعالى ونهيهم عن المخالفة وتأديبهم ومنعهم من ارتكاب منهي عنه",
+   "al-Fahl's edition and al-Risala's edition have «أمره» for «أمر». Where the print's heading and al-Fahl's differ, the editions of Riyad al-Salihin decide by majority (the print, v1, al-Risala's and al-Fahl's, and sunnah.com's for the books), a tie keeping the print (rule 8, as the owner revised it on 2026-11-28)."
   ],
   "42": [
    "باب بر أصدقاء الأب والأم والأقارب والزوجة وسائر من يندب إكرامه",
@@ -491,11 +506,6 @@
   "320": [
    "باب تحريم قول شاهنشاه للسلطان وغيره لأن معناه ملك الملوك ولا يوصف بذلك غير الله سبحانه وتعالى",
    "باب تحريم قوله شاهنشاه للسلطان وغيره لأن معناه ملك الملوك ولا يوصف بذلك غير الله سبحانه وتعالى",
-   "al-Fahl's edition, v1 and al-Risala's edition have «قوله» for «قول». Where the print's heading and al-Fahl's differ, the editions of Riyad al-Salihin decide by majority (the print, v1, al-Risala's and al-Fahl's, and sunnah.com's for the books), a tie keeping the print (rule 8, as the owner revised it on 2026-11-28)."
-  ],
-  "329": [
-   "باب كراهة قول خبثت نفسي",
-   "باب كراهة قوله خبثت نفسي",
    "al-Fahl's edition, v1 and al-Risala's edition have «قوله» for «قول». Where the print's heading and al-Fahl's differ, the editions of Riyad al-Salihin decide by majority (the print, v1, al-Risala's and al-Fahl's, and sunnah.com's for the books), a tie keeping the print (rule 8, as the owner revised it on 2026-11-28)."
   ],
   "336": [

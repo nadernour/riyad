@@ -131,6 +131,11 @@
     "الرَّجُلِ جَمَاعَةً",
     "الرَّجُلِ في جَمَاعَةً",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 12) has «في» here, as v1 does, and the print lacks it: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "الرَّجُلِ جَمَاعَةً",
+    "الرَّجُلِ في جَمَاعَةٍ",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 12) has «في» here, as v1 does, and the print lacks it: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
    ]
   ],
   "fix": [
@@ -139,7 +144,16 @@
     "الرَّجُلِ في جَمَاعَةً",
     "riyad",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 12) has «في» here, as v1 does, and the print lacks it: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "الرَّجُلِ في جَمَاعَةً",
+    "الرَّجُلِ في جَمَاعَةٍ",
+    "riyad",
+    "The rule-8 change left this: after «في» the word is genitive. (Third reading, 2026-12-23.)"
    ]
+  ],
+  "drop_misprint": [
+   "الرَّجُلِ جَمَاعَةً"
   ]
  },
  "11": {
@@ -165,6 +179,12 @@
     "اللهَ بِصَالِحِ",
     "riyad",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 12): drops «تعالى»; the hadith's source has al-Fahl's words: al-Bukhari (2283), by hadith-api's numbering; the print's are v1's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+   ],
+   [
+    "بَرَقَ الْفَجْرُ",
+    "بَرِقَ الْفَجْرُ",
+    "variant",
+    "The print has the mark (zoomed), and both are good Arabic, so the book's wins (rule 2). (Third reading, 2026-12-23.)"
    ]
   ],
   "misprint": [
@@ -199,7 +219,15 @@
   "read": "2026-11-15"
  },
  "19": {
-  "read": "2026-11-15"
+  "read": "2026-11-15",
+  "fix": [
+   [
+    "ابْتغَاءُ الْعِلْمِ",
+    "ابْتغَاءَ الْعِلْمِ",
+    "v1",
+    "The print has a fatha, as al-Tirmidhi 3535: it answers why he came. (Third reading, 2026-12-23.)"
+   ]
+  ]
  },
  "20": {
   "read": "2026-11-15",
@@ -305,6 +333,12 @@
     "إِيَّاهُ ببشارَته، واللَّه",
     "riyad",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 17): «ببشارته» for «ببشراه»; v1 has al-Fahl's; the hadith's source has al-Fahl's words: Muslim (7017), by hadith-api's numbering; the print's are sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+   ],
+   [
+    "كَذَبُوا، إِن اللهَ",
+    "كَذَبُوا، إِنَّ اللهَ",
+    "riyad",
+    "The rule-8 change left this: the noon lost the shadda the print has. (Third reading, 2026-12-23.)"
    ]
   ],
   "misprint": [
@@ -362,9 +396,17 @@
     "إِيَّاهُ بِبُشْرَاهُ، واللَّه",
     "إِيَّاهُ ببشارَته، واللَّه",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 17): «ببشارته» for «ببشراه»; v1 has al-Fahl's; the hadith's source has al-Fahl's words: Muslim (7017), by hadith-api's numbering; the print's are sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+   ],
+   [
+    "كَذَبُوا، فَإِنَّ اللهَ",
+    "كَذَبُوا، إِنَّ اللهَ",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 17) has «إنَّ», as v1 does; the print's «فَإِنَّ» stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
    ]
   ],
-  "note": ""
+  "note": "",
+  "drop_misprint": [
+   "كَذَبُوا، فَإِنَّ اللهَ"
+  ]
  },
  "22": {
   "read": "2026-11-15"
@@ -410,6 +452,12 @@
     "رِوَايَةٍ: «في «قُلُوبِ",
     "riyad",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 25) has ««فِي» here, as v1 does, and the print lacks it: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "رِوَايَةٍ: «في «قُلُوبِ",
+    "رِوَايَةٍ: «في قُلُوبِ",
+    "riyad",
+    "The rule-8 change left this: a second opening quote. (Third reading, 2026-12-23.)"
    ]
   ],
   "misprint": [
@@ -417,7 +465,15 @@
     "رِوَايَةٍ: «قُلُوبِ",
     "رِوَايَةٍ: «في «قُلُوبِ",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 25) has ««فِي» here, as v1 does, and the print lacks it: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "رِوَايَةٍ: «قُلُوبِ",
+    "رِوَايَةٍ: «في قُلُوبِ",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 25) has ««فِي» here, as v1 does, and the print lacks it: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
    ]
+  ],
+  "drop_misprint": [
+   "رِوَايَةٍ: «قُلُوبِ"
   ]
  },
  "30": {
@@ -458,6 +514,12 @@
     "الشُّقوقُ فِي الأرْضِ",
     "marks",
     "The print has «الشُّقُوقُ فِي الْأَرْضِ» with a kasra under the fa (zoomed, p. 65); the text had a bare «في»."
+   ],
+   [
+    "عَلَي الحَقِّ",
+    "عَلَى الحَقِّ",
+    "v1",
+    "v1 types a final «ي» for «ى» here; the print has «ى». (Third reading, 2026-12-23.)"
    ]
   ]
  },
@@ -531,6 +593,9 @@
     "حَتَّى الشَّوْكَةُ",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 29) has «حَتَّى الشَّوكَةُ», as v1 does; the print's «حَتَّى الشَّوْكَةَ» gives way to it (rule 8, the owner's decision, 2026-11-17)."
    ]
+  ],
+  "drop_misprint": [
+   "حَتَّى الشَّوْكَةَ"
   ]
  },
  "38": {
@@ -548,7 +613,15 @@
   ]
  },
  "40": {
-  "read": "2026-11-15"
+  "read": "2026-11-15",
+  "fix": [
+   [
+    "الْوفاَةُ",
+    "الْوَفَاةُ",
+    "v1",
+    "v1 types the fatha after the alif, so it shows over the alif. (Third reading, 2026-12-23.)"
+   ]
+  ]
  },
  "41": {
   "read": "2026-11-15",
@@ -634,7 +707,15 @@
   "read": "2026-11-15"
  },
  "53": {
-  "read": "2026-11-15"
+  "read": "2026-11-15",
+  "fix": [
+   [
+    "أَبِي أَوْفي",
+    "أَبِي أَوْفى",
+    "v1",
+    "v1 types a final «ي» for «ى» here; the print has «ى». (Third reading, 2026-12-23.)"
+   ]
+  ]
  },
  "54": {
   "read": "2026-11-15"
@@ -698,6 +779,12 @@
     "فَوَاللَّهِ ما أَجْهَدُكَ",
     "riyad",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 40) has «ما», as v1 does; the print's «لا» stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "فَأُنْتجَ هذَانِ",
+    "فَأَنْتَجَ هذَانِ",
+    "v1",
+    "The print sets both a fatha and a damma on the hamza; the fatha is right: the ta has a fatha, and Nawawi's explanation reads «أَنْتَجَ», as v1 and both editions do. (Third reading, 2026-12-23.)"
    ]
   ],
   "misprint": [
@@ -710,6 +797,11 @@
     "فَوَاللَّهِ لا أَجْهَدُكَ",
     "فَوَاللَّهِ ما أَجْهَدُكَ",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 40) has «ما», as v1 does; the print's «لا» stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "فَأَُنْتَجَ",
+    "فَأَنْتَجَ",
+    "The print sets both a damma and a fatha on the hamza (zoomed); the fatha is right."
    ]
   ],
   "note": ""
@@ -948,7 +1040,15 @@
   "read": "2026-11-15"
  },
  "90": {
-  "read": "2026-11-15"
+  "read": "2026-11-15",
+  "fix": [
+   [
+    "أنْ تَصَدَّقَ",
+    "أنْ تَصَّدَّقَ",
+    "v1",
+    "The print doubles the sad, and the commentary explains the merging (from «تتصدق»). (Third reading, 2026-12-23.)"
+   ]
+  ]
  },
  "91": {
   "read": "2026-11-15"
@@ -1017,7 +1117,15 @@
   ]
  },
  "103": {
-  "read": "2026-11-15"
+  "read": "2026-11-15",
+  "fix": [
+   [
+    "النَبِيِّ",
+    "النَّبِيِّ",
+    "marks",
+    "The letter is bare in v1; the print has its mark. (Third reading, 2026-12-23.)"
+   ]
+  ]
  },
  "104": {
   "read": "2026-11-15"
@@ -1124,7 +1232,14 @@
   "read": "2026-11-15"
  },
  "118": {
-  "read": "2026-11-15"
+  "read": "2026-11-15",
+  "misprint": [
+   [
+    "ويُجَزِىءُ",
+    "ويُجْزِئُ",
+    "The print has a fatha on the jim (zoomed), an impossible form; the text's is right."
+   ]
+  ]
  },
  "119": {
   "read": "2026-11-15"
@@ -1269,7 +1384,14 @@
   ]
  },
  "136": {
-  "read": "2026-11-15"
+  "read": "2026-11-15",
+  "misprint": [
+   [
+    "خُطْوَةٍ",
+    "خَطْوةٍ",
+    "v1 and both editions have a fatha, as in h. 122; the print's damma gives way (rule 8)."
+   ]
+  ]
  },
  "137": {
   "read": "2026-11-15",
@@ -1358,7 +1480,7 @@
     "The print has «لٰكِنِّي» with a shadda on the nun (zoomed, p. 167), as al-Bukhari has it; v1's «لكِني» lacks it (rule 2, shadda)."
    ]
   ],
-  "note": ""
+  "note": "The print ends at «فليس مني», without v1's source line «متفق عليه» (p. 167); the line stays, as the editions have it."
  },
  "144": {
   "read": "2026-11-15"
@@ -1371,6 +1493,12 @@
     "عَنْهُ عن النَّبِيَّ",
     "riyad",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 67) has «عن», as v1 does; the print's «أَنَّ» stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "عَنْهُ عن النَّبِيَّ",
+    "عَنْهُ عن النَّبِيِّ",
+    "riyad",
+    "The rule-8 change left this: after «عن» the word is genitive. (Third reading, 2026-12-23.)"
    ]
   ],
   "misprint": [
@@ -1378,7 +1506,15 @@
     "عَنْهُ أَنَّ النَّبِيَّ",
     "عَنْهُ عن النَّبِيَّ",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 67) has «عن», as v1 does; the print's «أَنَّ» stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "عَنْهُ أَنَّ النَّبِيَّ",
+    "عَنْهُ عن النَّبِيِّ",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 67) has «عن», as v1 does; the print's «أَنَّ» stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
    ]
+  ],
+  "drop_misprint": [
+   "عَنْهُ أَنَّ النَّبِيَّ"
   ]
  },
  "146": {
@@ -1406,6 +1542,12 @@
     "النَّوْمُ، فإِن أَحدَكم إِذَا",
     "riyad",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 68) has «فإِنَّ أحَدَكُم», as v1 does; the print's «فَإِنَّهُ» stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "فإِن أَحدَكم",
+    "فإِنَّ أَحدَكم",
+    "riyad",
+    "The rule-8 change left this: the noon lost its shadda before an accusative noun. (Third reading, 2026-12-23.)"
    ]
   ],
   "misprint": [
@@ -1413,7 +1555,15 @@
     "النَّوْمُ، فَإِنَّهُ إِذَا",
     "النَّوْمُ، فإِن أَحدَكم إِذَا",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 68) has «فإِنَّ أحَدَكُم», as v1 does; the print's «فَإِنَّهُ» stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "النَّوْمُ، فَإِنَّهُ إِذَا",
+    "النَّوْمُ، فإِنَّ أَحدَكم إِذَا",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 68) has «فإِنَّ أحَدَكُم», as v1 does; the print's «فَإِنَّهُ» stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
    ]
+  ],
+  "drop_misprint": [
+   "النَّوْمُ، فَإِنَّهُ إِذَا"
   ]
  },
  "148": {
@@ -1427,6 +1577,12 @@
     "كانَ من آخِرُ",
     "riyad",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 68) has «من» here, as v1 does, and the print lacks it: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "كانَ من آخِرُ",
+    "كانَ من آخِرِ",
+    "riyad",
+    "The rule-8 change left this: after «من» the word is genitive. (Third reading, 2026-12-23.)"
    ]
   ],
   "misprint": [
@@ -1434,7 +1590,15 @@
     "كانَ آخِرُ",
     "كانَ من آخِرُ",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 68) has «من» here, as v1 does, and the print lacks it: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "كانَ آخِرُ",
+    "كانَ من آخِرِ",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 68) has «من» here, as v1 does, and the print lacks it: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
    ]
+  ],
+  "drop_misprint": [
+   "كانَ آخِرُ"
   ]
  },
  "150": {
@@ -1463,6 +1627,12 @@
     "بَعْدُ ذلكَ فَقَالَ:",
     "riyad",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 68) has «ذلك،» here, as v1 does, and the print lacks it: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "بَعْدُ ذلكَ",
+    "بَعْدَ ذلكَ",
+    "riyad",
+    "The rule-8 change left this: before «ذلك» the word takes a fatha. (Third reading, 2026-12-23.)"
    ]
   ],
   "misprint": [
@@ -1475,7 +1645,15 @@
     "بَعْدُ فَقَالَ:",
     "بَعْدُ ذلكَ فَقَالَ:",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 68) has «ذلك،» here, as v1 does, and the print lacks it: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "بَعْدُ فَقَالَ:",
+    "بَعْدَ ذلكَ فَقَالَ:",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 68) has «ذلك،» here, as v1 does, and the print lacks it: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
    ]
+  ],
+  "drop_misprint": [
+   "بَعْدُ فَقَالَ:"
   ]
  },
  "151": {
@@ -1807,6 +1985,11 @@
     "عامَّتُهمْ - بَلْ",
     "عامَّتُهمْ من مُضر - بَلْ",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 78): adds «من مضر» after «عامتهم»; v1 has it too; the hadith's source has al-Fahl's words: Muslim (2351) and al-Nasa'i (2556), by hadith-api's numbering; the print's are v1's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+   ],
+   [
+    "صَبُرَتَيْنِ",
+    "صُبْرَتَيْنِ",
+    "The print has the vowels of «صُبْرة» misplaced (zoomed), an impossible form; the text's is right."
    ]
   ]
  },
@@ -1910,7 +2093,14 @@
   "read": "2026-11-15"
  },
  "188": {
-  "read": "2026-11-15"
+  "read": "2026-11-15",
+  "misprint": [
+   [
+    "وبَعْدَها",
+    "بعْدَهَا",
+    "The print has a «و» that v1 and both editions lack: it gives way (rule 8)."
+   ]
+  ]
  },
  "189": {
   "read": "2026-11-15",
@@ -2067,6 +2257,18 @@
     "أَلْفٍ، قَالَ عَمْرُو",
     "riyad",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 89): «قال» for «وقال»; the hadith's source has al-Fahl's words: al-Bukhari (3141), by hadith-api's numbering; the print's are v1's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+   ],
+   [
+    "يُبْقى مِنْ",
+    "يُبْقِي مِنْ",
+    "v1",
+    "The print has «يُبْقِي», and «شيئًا» is its object. (Third reading, 2026-12-23.)"
+   ],
+   [
+    "أَرَأَيْتُكَ إِنْ",
+    "أَرَأَيْتَكَ إِنْ",
+    "riyad",
+    "al-Bukhari 3129 has the ta with a fatha («أفرأيتَك»), and the book's own meaning is «أخبرني», which only the fatha gives. (Third reading, 2026-12-23.)"
    ]
   ],
   "misprint": [
@@ -2094,6 +2296,11 @@
     "أَلْفٍ، وقالَ عَمْرُو",
     "أَلْفٍ، قَالَ عَمْرُو",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 89): «قال» for «وقال»; the hadith's source has al-Fahl's words: al-Bukhari (3141), by hadith-api's numbering; the print's are v1's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+   ],
+   [
+    "أَرَأَيْتُكَ",
+    "أَرَأَيْتَكَ",
+    "The print has a damma on the ta; al-Bukhari 3129 has the fatha («أفرأيتَك»), and the book's own meaning, «أخبرني», needs it (rule 8: the hadith's source first)."
    ]
   ]
  },
@@ -2101,7 +2308,15 @@
   "read": "2026-11-15"
  },
  "206": {
-  "read": "2026-11-15"
+  "read": "2026-11-15",
+  "fix": [
+   [
+    "لَتُؤَدُّنَّ الْحُقُوقَ",
+    "لَتُؤَدَّنَّ الْحُقُوقُ",
+    "variant",
+    "The print has the mark (zoomed), and both are good Arabic, so the book's wins (rule 2). It is the passive. (Third reading, 2026-12-23.)"
+   ]
+  ]
  },
  "207": {
   "read": "2026-11-15",
@@ -2177,6 +2392,12 @@
     "بَلَّغْتُ، أَلا هَلْ بلَّغْتُ؟» قُلْنا:",
     "riyad",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 93): «ألا هل بلغت» twice; v1 has it twice too; the hadith's source has al-Fahl's words: al-Bukhari (5573), by hadith-api's numbering; the print's are its own. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+   ],
+   [
+    "جُمادَي",
+    "جُمادَى",
+    "v1",
+    "v1 types a final «ي» for «ى» here; the print has «ى». (Third reading, 2026-12-23.)"
    ]
   ],
   "misprint": [
@@ -2482,11 +2703,31 @@
     "اللهِ، وَلَهُ أَيُّ",
     "اللهِ، فَلهُ أَيُّ",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 102) has «فَلَهُ», as v1 does; the print's «وَلَهُ» stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "يا رَسُولُ اللهِ",
+    "يَا رسولَ اللهِ",
+    "The print has a damma after «يا» before a genitive (zoomed), an impossible form; the text's is right."
    ]
   ]
  },
  "253": {
-  "read": "2026-11-15"
+  "read": "2026-11-15",
+  "fix": [
+   [
+    "أَنْ تَؤُمَّ النَّاس",
+    "أَنْ تَؤُمَّ النَّاسَ",
+    "v1",
+    "The letter is bare in v1; it is the object. (Third reading, 2026-12-23.)"
+   ]
+  ],
+  "misprint": [
+   [
+    "النَّاسُ",
+    "النَّاسَ",
+    "The print has a damma on the object of «تؤم» (zoomed), an impossible form; the text's is right."
+   ]
+  ]
  },
  "254": {
   "read": "2026-11-15"
@@ -2537,7 +2778,15 @@
   "read": "2026-11-15"
  },
  "260": {
-  "read": "2026-11-15"
+  "read": "2026-11-15",
+  "fix": [
+   [
+    "والْغِني",
+    "والْغِنى",
+    "v1",
+    "v1 types a final «ي» for «ى» here; the print has «ى». (Third reading, 2026-12-23.)"
+   ]
+  ]
  },
  "261": {
   "read": "2026-11-15",
@@ -2571,6 +2820,12 @@
     "الرَّجُلَ كَانَ جَبَّاراً فَقُلتُ:",
     "riyad",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 105) has «كَانَ جَبَّارًا،», as v1 does; the print's «جَبَّارٌ» stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "فَجاءَوا",
+    "فَجاءُوا",
+    "v1",
+    "A fatha before this waw is no form; the print has the damma. (Third reading, 2026-12-23.)"
    ]
   ],
   "misprint": [
@@ -2660,6 +2915,12 @@
     "أَن لَا يُوطِئْنَ",
     "marks",
     "The print has «أَلَّا يُوطِئْنَ», a fatha on the lam (zoomed, p. 283); v1's spelling «أن لا» stays (rule 4), so its bare «لا» gets the fatha."
+   ],
+   [
+    "الْوَداع",
+    "الْوِداع",
+    "variant",
+    "The print has the mark (zoomed), and both are good Arabic, so the book's wins (rule 2). (Third reading, 2026-12-23.)"
    ]
   ]
  },
@@ -2723,7 +2984,14 @@
   "read": "2026-11-15"
  },
  "289": {
-  "read": "2026-11-15"
+  "read": "2026-11-15",
+  "misprint": [
+   [
+    "الْحُورِ الْعَيْنِ",
+    "الحُورِ الْعِينِ",
+    "The print has «العَيْن» for the plural «العِين» (zoomed), an impossible form; the text's is right."
+   ]
+  ]
  },
  "290": {
   "read": "2026-11-15"
@@ -2808,7 +3076,15 @@
   "read": "2026-11-15"
  },
  "298": {
-  "read": "2026-11-15"
+  "read": "2026-11-15",
+  "fix": [
+   [
+    "ظَهْرِ غِنَى",
+    "ظَهْرِ غِنًى",
+    "v1",
+    "An indefinite noun; the print has the tanween. (Third reading, 2026-12-23.)"
+   ]
+  ]
  },
  "299": {
   "read": "2026-11-15",
@@ -2831,6 +3107,12 @@
     "تُحِبُّونَ} قام أَبُو",
     "riyad",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 114) has «قام», as v1 does; the print's «جاء» stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "بَني عَمِّهِ. متَّفقٌ عَلَيْهِ.",
+    "بَني عَمِّهِ. متَّفقٌ عَلَيْهِ. قَوْلُهُ ﷺ: «مالٌ رَابِحٌ» رُوِيَ فِي الصَّحِيحَيْنِ «رَابِحٌ» و «رَايِحٌ» بِالْباءِ الْمُوَحَّدَةِ وبِالْياءِ الْمُثَنَّاةِ: أَيْ رَايِحٌ عَلَيْكَ نَفْعُهُ. و «بَيْرُحاءُ» حَدِيقَةُ نَخْلٍ، ورُوِيَ بِكَسْرِ الْباءِ وفَتْحِها.",
+    "v1",
+    "Nawawi's explanation after the source line is in the print (p. 296) and both editions; v1 leaves it out (rule 5). (Third reading, 2026-12-23.)"
    ]
   ],
   "misprint": [
@@ -2848,6 +3130,11 @@
     "تُحِبُّونَ} جاء أَبُو",
     "تُحِبُّونَ} قام أَبُو",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 114) has «قام», as v1 does; the print's «جاء» stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "رُوِيَ فِي الصَّحِيحِ",
+    "رُوِيَ فِي الصَّحِيحَيْنِ",
+    "Both editions have «الصحيحين»: the print stands alone against them (rule 8)."
    ]
   ]
  },
@@ -2927,7 +3214,14 @@
   "read": "2026-11-15"
  },
  "320": {
-  "read": "2026-11-15"
+  "read": "2026-11-15",
+  "misprint": [
+   [
+    "ويَقْطَعُونَني",
+    "وَيَقْطَعُوني",
+    "Muslim 2558 and both editions have one noon, as v1: the print's gives way (rule 8)."
+   ]
+  ]
  },
  "321": {
   "read": "2026-11-15"
@@ -2999,6 +3293,12 @@
     "الزَّيانِبِ؟» هِي؟» قالَ:",
     "riyad",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 121) has «هِيَ؟»،» here, as v1 does, and the print lacks it: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "الزَّيانِبِ؟» هِي؟» قالَ:",
+    "الزَّيانِبِ هِي؟» قالَ:",
+    "riyad",
+    "The rule-8 change left this: «هي» stood after the closing quote. (Third reading, 2026-12-23.)"
    ]
   ],
   "misprint": [
@@ -3006,7 +3306,15 @@
     "الزَّيانِبِ؟» قالَ:",
     "الزَّيانِبِ؟» هِي؟» قالَ:",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 121) has «هِيَ؟»،» here, as v1 does, and the print lacks it: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "الزَّيانِبِ؟» قالَ:",
+    "الزَّيانِبِ هِي؟» قالَ:",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 121) has «هِيَ؟»،» here, as v1 does, and the print lacks it: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
    ]
+  ],
+  "drop_misprint": [
+   "الزَّيانِبِ؟» قالَ:"
   ]
  },
  "329": {
@@ -3166,6 +3474,12 @@
     "سَواءً فَيَؤُمُّهم أَقْدمُهُمْ",
     "riyad",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 129) has «فَيَؤُمُّهُمْ», as v1 does; the print's «فَلْيَؤُمَّهُمْ» stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "يَؤمَّنَّ",
+    "يَؤُمَّنَّ",
+    "marks",
+    "The letter is bare in v1; the print has its mark. (Third reading, 2026-12-23.)"
    ]
   ],
   "misprint": [
@@ -3323,6 +3637,11 @@
     "قَالَ لِي: لَقِيتَ",
     "قَالَ لَقِيتَ",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 135) has no «لِي:» here, and neither does v1: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "فَقالَ عُمَرَ",
+    "فَقَالَ عمرُ",
+    "The print has a fatha on the subject (zoomed), an impossible form; the text's is right."
    ]
   ]
  },
@@ -3348,7 +3667,14 @@
   "read": "2026-11-16"
  },
  "376": {
-  "read": "2026-11-16"
+  "read": "2026-11-16",
+  "misprint": [
+   [
+    "عَنِ النَّبِيِّ قالَ",
+    "عَنِ النَّبِيِّ ﷺ قالَ",
+    "The print leaves out ﷺ after the Prophet's name (zoomed); the text keeps it."
+   ]
+  ]
  },
  "377": {
   "read": "2026-11-16"
@@ -3496,6 +3822,12 @@
     "إِلجاماً» قَالَ: وَأَشَارَ",
     "riyad",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 144): adds «قال:» (the same place); the hadith's source has al-Fahl's words: Muslim (7206), by hadith-api's numbering; the print's are v1's and sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+   ],
+   [
+    "حَقْوَيْهِ",
+    "حِقْوَيْهِ",
+    "variant",
+    "The print has the mark (zoomed), and both are good Arabic, so the book's wins (rule 2). (Third reading, 2026-12-23.)"
    ]
   ],
   "misprint": [
@@ -3539,6 +3871,12 @@
     "فَعَلَ، فيه، وعَنْ",
     "riyad",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 146) has «فِيهِ؟» here, as v1 does, and the print lacks it: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "فَعَلَ، فيه، وعَنْ",
+    "فَعَلَ فيه، وعَنْ",
+    "riyad",
+    "The rule-8 change left this: a stray comma. (Third reading, 2026-12-23.)"
    ]
   ],
   "misprint": [
@@ -3546,7 +3884,15 @@
     "فَعَلَ، وعَنْ",
     "فَعَلَ، فيه، وعَنْ",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 146) has «فِيهِ؟» here, as v1 does, and the print lacks it: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "فَعَلَ، وعَنْ",
+    "فَعَلَ فيه، وعَنْ",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 146) has «فِيهِ؟» here, as v1 does, and the print lacks it: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
    ]
+  ],
+  "drop_misprint": [
+   "فَعَلَ، وعَنْ"
   ]
  },
  "409": {
@@ -3602,6 +3948,12 @@
     "كانَ غَزْوَةُ",
     "riyad",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 148): «لما كان غزوة تبوك» for «لما كان يوم غزوة تبوك»; the hadith's source has al-Fahl's words: Muslim (139), by hadith-api's numbering; the print's are v1's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+   ],
+   [
+    "عُدُولٌ قال: - لمَّا",
+    "عُدُولٌ - قال: لمَّا",
+    "riyad",
+    "The rule-8 change left this: «قال» belongs after the dash that closes Nawawi's remark. (Third reading, 2026-12-23.)"
    ]
   ],
   "misprint": [
@@ -3619,7 +3971,15 @@
     "كانَ يَوْمُ غَزْوَةِ",
     "كانَ غَزْوَةُ",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 148): «لما كان غزوة تبوك» for «لما كان يوم غزوة تبوك»; the hadith's source has al-Fahl's words: Muslim (139), by hadith-api's numbering; the print's are v1's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+   ],
+   [
+    "عُدُولٌ - لمَّا",
+    "عُدُولٌ - قال: لمَّا",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 148) has «قَالَ:» here, as v1 does, and the print lacks it: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
    ]
+  ],
+  "drop_misprint": [
+   "عُدُولٌ - لمَّا"
   ]
  },
  "418": {
@@ -3639,6 +3999,12 @@
     "عَلَيْهِ.\nورواهُ مُسْلِمٌ",
     "riyad",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 150) has «ورواه», as v1 does; the print's «رَواهُ» stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "حَتَّى تَرْفَعَ الدَّابَّةُ",
+    "حَتَّى تَرْفَعُ الدَّابَّةُ",
+    "variant",
+    "The print has the mark (zoomed), and both are good Arabic, so the book's wins (rule 2). (Third reading, 2026-12-23.)"
    ]
   ],
   "misprint": [
@@ -3880,6 +4246,12 @@
     "لَكَ، وَلَا أُبَالِي يَا",
     "riyad",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 157): adds «ولا أبالي»; the hadith's source has al-Fahl's words: al-Tirmidhi (3573), by hadith-api's numbering; the print's are v1's and sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+   ],
+   [
+    "لَكَ، وَلَا أُبَالِي يَا",
+    "لَكَ وَلَا أُبَالِي، يَا",
+    "riyad",
+    "The rule-8 change left this: the comma stood before the added words. (Third reading, 2026-12-23.)"
    ]
   ],
   "misprint": [
@@ -3887,7 +4259,15 @@
     "لَكَ، يَا",
     "لَكَ، وَلَا أُبَالِي يَا",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 157): adds «ولا أبالي»; the hadith's source has al-Fahl's words: al-Tirmidhi (3573), by hadith-api's numbering; the print's are v1's and sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+   ],
+   [
+    "لَكَ، يَا",
+    "لَكَ وَلَا أُبَالِي، يَا",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 157): adds «ولا أبالي»; the hadith's source has al-Fahl's words: al-Tirmidhi (3573), by hadith-api's numbering; the print's are v1's and sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
    ]
+  ],
+  "drop_misprint": [
+   "لَكَ، يَا"
   ]
  },
  "444": {
@@ -3940,6 +4320,12 @@
     "قالَتْ: مَا أبْكِي أَنْ لاَ أَكُونَ أَعْلَمُ",
     "riyad",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 160): «ما أبكي أن لا أكون أعلم» for «إني لا أبكي أني لا أعلم», Muslim's wording (as h. 361); the hadith's source has al-Fahl's words: Muslim (6318), by hadith-api's numbering; the print's are v1's and sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+   ],
+   [
+    "ولٰكِنِي",
+    "ولٰكِنِّي",
+    "v1",
+    "The print's «ولكنِي», with no shadda, is no word. (Third reading, 2026-12-23.)"
    ]
   ],
   "misprint": [
@@ -3947,6 +4333,11 @@
     "قالَتْ: إِنِّي لاَ أَبْكِي أَنِّي لَا أَعْلَمُ",
     "قالَتْ: مَا أبْكِي أَنْ لاَ أَكُونَ أَعْلَمُ",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 160): «ما أبكي أن لا أكون أعلم» for «إني لا أبكي أني لا أعلم», Muslim's wording (as h. 361); the hadith's source has al-Fahl's words: Muslim (6318), by hadith-api's numbering; the print's are v1's and sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+   ],
+   [
+    "ولٰكِنِي",
+    "ولٰكِنِّي",
+    "The print leaves out the shadda."
    ]
   ]
  },
@@ -4021,6 +4412,11 @@
     "قَوْلُهُ: « كَنَفَيْهِ »: أَيْ",
     "قَوْلُهُ: « كَنَفَتَيْهِ »: أَيْ",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 163): «كنفتيه» for «كنفيه» in the gloss; the source doesn't settle it, and sunnah.com has al-Fahl's words. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+   ],
+   [
+    "أَنَّ رَسُولُ اللهِ",
+    "أَنَّ رسُولَ اللهِ",
+    "The print has a damma after «أنّ» (zoomed), an impossible form; the text's is right."
    ]
   ]
  },
@@ -4045,6 +4441,10 @@
     "بِالْمَالِ هَكَذَا، وهَكَذَا، وَهَكَذَا",
     "The print has «هٰكَذَا وهٰكَذَا» twice, not three times (counted on a zoom, p. 415). v1, sunnah.com and al-Bukhari have it three times, one for each of the three directions that follow («عن يمينه وعن شماله ومن خلفه»): the eye skipped from a word to its like (rule 1), as in «في عباد الله» above."
    ]
+  ],
+  "drop_misprint": [
+   "فِي عِبادِ اللهِ هٰكَذَا وهٰكَذَا",
+   "بِالْمَالِ هٰكَذَا وهٰكَذَا"
   ]
  },
  "466": {
@@ -4120,7 +4520,15 @@
  },
  "482": {
   "read": "2026-11-16",
-  "note": ""
+  "note": "",
+  "fix": [
+   [
+    "الخُبزِ وَالمَاءِ",
+    "الخُبزِ وَالمَاءُ",
+    "variant",
+    "The print has the mark (zoomed), and both are good Arabic, so the book's wins (rule 2). (Third reading, 2026-12-23.)"
+   ]
+  ]
  },
  "483": {
   "read": "2026-11-16"
@@ -4219,6 +4627,12 @@
     "الْمُهْمَلَةِ، وهِي: البقِيَّةُ",
     "riyad",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 172) has «وهي:» here, as v1 does, and the print lacks it: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "وَفَنائِها وقوله . « ووَلَّتْ",
+    "وَفَنائِها . وقوله : « ووَلَّتْ",
+    "riyad",
+    "The rule-8 change left this: «وقوله» opens the next sentence. (Third reading, 2026-12-23.)"
    ]
   ],
   "misprint": [
@@ -4236,9 +4650,17 @@
     "الْمُهْمَلَةِ، البقِيَّةُ",
     "الْمُهْمَلَةِ، وهِي: البقِيَّةُ",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 172) has «وهي:» here, as v1 does, and the print lacks it: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "وَفَنائِها . « ووَلَّتْ",
+    "وَفَنائِها . وقوله : « ووَلَّتْ",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 172) has «وَقوله:» here, as v1 does, and the print lacks it: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
    ]
   ],
-  "note": ""
+  "note": "",
+  "drop_misprint": [
+   "وَفَنائِها . « ووَلَّتْ"
+  ]
  },
  "499": {
   "read": "2026-11-16",
@@ -4264,6 +4686,12 @@
     "فَأُعطيهِ الرَّجُلَ فَيَشْرَبُ حَتَّى يَرْوَى، ثُمَّ يَرُدُّ عَلَيَّ الْقَدَحَ، فَأُعْطِيهِ الرَّجُلَ فَيَشْرَبُ",
     "riyad",
     "Riyad al-Salihin itself (al-Fahl's edition): None; the hadith's source has al-Fahl's words: al-Bukhari (6476), by hadith-api's numbering; the print's are v1's and sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+   ],
+   [
+    "الْبَيْتِ ، قالَ: يا « أَبا هِرٍّ",
+    "الْبَيْتِ ، قالَ: « يا أَبا هِرٍّ",
+    "riyad",
+    "The rule-8 change left this: «يا» stood outside the quotation. (Third reading, 2026-12-23.)"
    ]
   ],
   "misprint": [
@@ -4276,7 +4704,20 @@
     "فَأُعطيهِ الآخرَ فَيَشْرَبُ",
     "فَأُعطيهِ الرَّجُلَ فَيَشْرَبُ حَتَّى يَرْوَى، ثُمَّ يَرُدُّ عَلَيَّ الْقَدَحَ، فَأُعْطِيهِ الرَّجُلَ فَيَشْرَبُ",
     "Riyad al-Salihin itself (al-Fahl's edition): None; the hadith's source has al-Fahl's words: al-Bukhari (6476), by hadith-api's numbering; the print's are v1's and sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+   ],
+   [
+    "صَدَقْتَ يا رَسُولِ اللهِ",
+    "صَدَقْتَ يا رسولَ اللهِ",
+    "The print has a kasra after «يا» (zoomed), an impossible form; the text's is right."
+   ],
+   [
+    "الْبَيْتِ ، قالَ: « أَبا هِرٍّ",
+    "الْبَيْتِ ، قالَ: « يا أَبا هِرٍّ",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 173) has ««يَا» here, as v1 does, and the print lacks it: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
    ]
+  ],
+  "drop_misprint": [
+   "الْبَيْتِ ، قالَ: « أَبا هِرٍّ"
   ]
  },
  "503": {
@@ -4419,6 +4860,13 @@
     "marks",
     "The print has «رَوَاهُ التِّرْمِذِيُّ وقالَ: حَدِيثٌ حَسَنٌ صَحِيحٌ» (zoomed, p. 447); v1 leaves these words bare. «التِّرْمِذِيُّ» as v1 writes it elsewhere (rule 2)."
    ]
+  ],
+  "misprint": [
+   [
+    "سَمِعَ رَسُولَ اللهِ يَقُولُ",
+    "سَمِعَ رسولَ اللهِ ﷺ يَقُولُ",
+    "The print leaves out ﷺ after the Prophet's name (zoomed); the text keeps it."
+   ]
   ]
  },
  "514": {
@@ -4470,6 +4918,12 @@
     "وبعدهَا باءٌ موحَّدةٌ",
     "marks",
     "The print has «باءٌ مُوَحَّدَةٌ» (zoomed, p. 451); v1 leaves «باء» bare."
+   ],
+   [
+    "نتَلَقَّي",
+    "نتَلَقَّى",
+    "v1",
+    "v1 types a final «ي» for «ى» here; the print has «ى». (Third reading, 2026-12-23.)"
    ]
   ]
  },
@@ -4507,7 +4961,15 @@
  },
  "521": {
   "read": "2026-11-16",
-  "note": ""
+  "note": "",
+  "fix": [
+   [
+    "أَيديِهِم",
+    "أَيدِيهِم",
+    "v1",
+    "v1 types the kasra on the second ya; the print has it under the dal. (Third reading, 2026-12-23.)"
+   ]
+  ]
  },
  "522": {
   "read": "2026-11-16"
@@ -4544,6 +5006,11 @@
     "أَرْجُلِنا مِنَ الْخِرَقِ،",
     "أَرْجُلِنا الْخِرَقِ،",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 181) has no «مِنَ» here, and neither does v1: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "أَنْ يَكُونُ",
+    "أَنْ يَكُونَ",
+    "The print has a damma after «أن» (zoomed), an impossible form; the text's is right."
    ]
   ]
  },
@@ -4551,7 +5018,14 @@
   "read": "2026-11-16"
  },
  "527": {
-  "read": "2026-11-16"
+  "read": "2026-11-16",
+  "misprint": [
+   [
+    "عَنْ ظَهْرَ غِنًى",
+    "عنْ ظَهْرِ غِنىً",
+    "The print has a fatha after «عن» (zoomed), an impossible form; the text's is right."
+   ]
+  ]
  },
  "528": {
   "read": "2026-11-16"
@@ -4629,7 +5103,14 @@
   "read": "2026-11-16"
  },
  "538": {
-  "read": "2026-11-16"
+  "read": "2026-11-16",
+  "misprint": [
+   [
+    "مُتَّطَلِّعٌ",
+    "متَطَلِّعٌ",
+    "The print has a shadda on the ta (zoomed), an impossible form; the text's is right."
+   ]
+  ]
  },
  "539": {
   "read": "2026-11-16"
@@ -4815,6 +5296,12 @@
     "فَيُوكِيَ عَلَيْكِ",
     "riyad",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 188) has no «اللهُ» here, and neither does v1: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "فَيُوكِيَ عَلَيْكِ",
+    "فَيُوكَى عَلَيْكِ",
+    "riyad",
+    "The rule-8 change left this: without «اللهُ» the verb is passive, as both editions and al-Bukhari 1433 have it. (Third reading, 2026-12-23.)"
    ]
   ],
   "misprint": [
@@ -4822,14 +5309,29 @@
     "فَيُوكِيَ اللهُ عَلَيْكِ",
     "فَيُوكِيَ عَلَيْكِ",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 188) has no «اللهُ» here, and neither does v1: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "فَيُوكِيَ اللهُ عَلَيْكِ",
+    "فَيُوكَى عَلَيْكِ",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 188) has no «اللهُ» here, and neither does v1: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
    ]
+  ],
+  "drop_misprint": [
+   "فَيُوكِيَ اللهُ عَلَيْكِ"
   ]
  },
  "560": {
   "read": "2026-11-16"
  },
  "561": {
-  "read": "2026-11-16"
+  "read": "2026-11-16",
+  "misprint": [
+   [
+    "يُرَبِّيَها",
+    "يُرَبِّيهَا",
+    "The print has a fatha on a verb nothing puts in the accusative (zoomed), an impossible form; the text's is right."
+   ]
+  ]
  },
  "562": {
   "read": "2026-11-16",
@@ -4888,7 +5390,14 @@
   "read": "2026-11-16"
  },
  "573": {
-  "read": "2026-11-16"
+  "read": "2026-11-16",
+  "misprint": [
+   [
+    "يُوتِيهِ",
+    "يُؤْتِيهِ",
+    "The print leaves out the hamza of «يُؤْتِيهِ»."
+   ]
+  ]
  },
  "574": {
   "read": "2026-11-16"
@@ -4908,7 +5417,8 @@
   "read": "2026-11-16"
  },
  "577": {
-  "read": "2026-11-16"
+  "read": "2026-11-16",
+  "note": "The print goes on «وهٰذِهِ صُورَتُهُ :» with a drawing of the lines (p. 497), as both editions do; v1 has neither, and the content has no place for a drawing."
  },
  "578": {
   "read": "2026-11-16"
@@ -4921,6 +5431,12 @@
     "أَكْثِرُوا ذِكْرِ",
     "riyad",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 195) has no «مِنْ» here, and neither does v1: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "أَكْثِرُوا ذِكْرِ",
+    "أَكْثِرُوا ذِكْرَ",
+    "riyad",
+    "The rule-8 change left this: without «من» the word is the object. (Third reading, 2026-12-23.)"
    ]
   ],
   "misprint": [
@@ -4928,7 +5444,15 @@
     "أَكْثِرُوا مِنْ ذِكْرِ",
     "أَكْثِرُوا ذِكْرِ",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 195) has no «مِنْ» here, and neither does v1: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "أَكْثِرُوا مِنْ ذِكْرِ",
+    "أَكْثِرُوا ذِكْرَ",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 195) has no «مِنْ» here, and neither does v1: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
    ]
+  ],
+  "drop_misprint": [
+   "أَكْثِرُوا مِنْ ذِكْرِ"
   ]
  },
  "580": {
@@ -5012,6 +5536,12 @@
     "الهمزةِ وَ ، « عزِيزٌ",
     "riyad",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 198) has «وَ» here, as v1 does, and the print lacks it: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "الهمزةِ وَ ، « عزِيزٌ",
+    "الهمزةِ ، وَ « عزِيزٌ",
+    "riyad",
+    "The rule-8 change left this: the «و» stood before the comma. (Third reading, 2026-12-23.)"
    ]
   ],
   "misprint": [
@@ -5019,7 +5549,15 @@
     "الهمزةِ ، « عزِيزٌ",
     "الهمزةِ وَ ، « عزِيزٌ",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 198) has «وَ» here, as v1 does, and the print lacks it: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "الهمزةِ ، « عزِيزٌ",
+    "الهمزةِ ، وَ « عزِيزٌ",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 198) has «وَ» here, as v1 does, and the print lacks it: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
    ]
+  ],
+  "drop_misprint": [
+   "الهمزةِ ، « عزِيزٌ"
   ]
  },
  "593": {
@@ -5107,6 +5645,12 @@
     "غَنَمٌ يَتَّبعُ بهَا",
     "riyad",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 200): «يتبع» for «يتتبع»; the hadith's source has al-Fahl's words: al-Bukhari (19, 7114, 3312, 6519) and Ibn Majah (3981) and Abu Dawud (4267) and Malik's Muwatta (1778) and al-Nasa'i (5042), by hadith-api's numbering; the print's are sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+   ],
+   [
+    "شَعَفَ الجِبَالِ",
+    "شَعَفُ الجِبَالِ",
+    "variant",
+    "The print has the mark (zoomed), and both are good Arabic, so the book's wins (rule 2). (Third reading, 2026-12-23.)"
    ]
   ],
   "misprint": [
@@ -5153,10 +5697,25 @@
   "read": "2026-11-16"
  },
  "605": {
-  "read": "2026-11-16"
+  "read": "2026-11-16",
+  "misprint": [
+   [
+    "مِنَ إِماءِ",
+    "مِنْ إِمَاءِ",
+    "The print has a fatha on the noon of «من» before a vowelled letter (zoomed), an impossible form; the text's is right."
+   ]
+  ]
  },
  "606": {
-  "read": "2026-11-16"
+  "read": "2026-11-16",
+  "fix": [
+   [
+    "خِدمَةَ أَهلِهِ",
+    "خِدمَةِ أَهلِهِ",
+    "variant",
+    "The print has the mark (zoomed), and both are good Arabic, so the book's wins (rule 2). (Third reading, 2026-12-23.)"
+   ]
+  ]
  },
  "607": {
   "read": "2026-11-16"
@@ -5272,7 +5831,14 @@
   "read": "2026-11-16"
  },
  "633": {
-  "read": "2026-11-16"
+  "read": "2026-11-16",
+  "misprint": [
+   [
+    "رَسُولُ اللهُ",
+    "رسولُ اللهِ",
+    "The print has a damma on the genitive (zoomed), an impossible form; the text's is right."
+   ]
+  ]
  },
  "634": {
   "read": "2026-11-16"
@@ -5377,6 +5943,12 @@
     "أهْلَكَ مِنْ",
     "riyad",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 211) has no «الَّذِينَ» here, and neither does sunnah.com: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "أهْلَكَ مِنْ قَبْلِكُمْ",
+    "أهْلَكَ الَّذِينَ مِنْ قَبْلِكُمْ",
+    "riyad",
+    "The print's «الَّذِينَ مِنْ قَبْلِكُمْ» is Muslim 1688's, and the source comes first (rule 8); without «الذين» the verb had no object. (Third reading, 2026-12-23.)"
    ]
   ],
   "misprint": [
@@ -5385,6 +5957,9 @@
     "أهْلَكَ مِنْ",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 211) has no «الَّذِينَ» here, and neither does sunnah.com: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
    ]
+  ],
+  "drop_misprint": [
+   "أهْلَكَ الَّذِينَ مِنْ"
   ]
  },
  "652": {
@@ -5498,7 +6073,14 @@
   "read": "2026-11-16"
  },
  "686": {
-  "read": "2026-11-16"
+  "read": "2026-11-16",
+  "misprint": [
+   [
+    "لَأُفْشِيَ",
+    "لِأُفْشِيَ",
+    "The print has a fatha on the lam (zoomed), an impossible form; the text's is right."
+   ]
+  ]
  },
  "687": {
   "read": "2026-11-16",
@@ -5557,7 +6139,14 @@
   "read": "2026-11-16"
  },
  "690": {
-  "read": "2026-11-16"
+  "read": "2026-11-16",
+  "misprint": [
+   [
+    "خَصْلَةُ مِنْهُنَّ",
+    "خَصلَةٌ مِنْهُنَّ",
+    "The print has a single damma on an indefinite noun (zoomed), an impossible form; the text's is right."
+   ]
+  ]
  },
  "691": {
   "read": "2026-11-16",
@@ -5615,7 +6204,15 @@
     "قالَ رَسُولُ اللهِ ﷺ",
     "قالَ لي النَّبِيُّ ﷺ",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 222) has «لي النبيُّ», as v1 does; the print's «رَسُولُ اللهِ» stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "فَلَمْ يَجِيءُ",
+    "فَلَمْ يَجئْ",
+    "The print has a damma after «لم» (zoomed), an impossible form; the text's is right."
    ]
+  ],
+  "drop_misprint": [
+   "أعْطَيْتُكَ هكَذا وهكذا"
   ]
  },
  "692": {
@@ -5710,7 +6307,14 @@
   "read": "2026-11-16"
  },
  "705": {
-  "read": "2026-11-16"
+  "read": "2026-11-16",
+  "misprint": [
+   [
+    "بِٱلْإِيضَاعُ",
+    "بِالإِيضَاعِ",
+    "The print has a damma after «بـ» (zoomed), an impossible form; the text's is right."
+   ]
+  ]
  },
  "706": {
   "read": "2026-11-16"
@@ -5729,6 +6333,18 @@
     "اللهِ ؛ وكَيْفَ يُؤْثِمُهُ",
     "riyad",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 226) has «وَكيْفَ», as v1 does; the print's «كَيْفَ» stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "يُؤْثِمَهُ",
+    "يُؤَثِّمَهُ",
+    "variant",
+    "The print has the mark (zoomed), and both are good Arabic, so the book's wins (rule 2). (Third reading, 2026-12-23.)"
+   ],
+   [
+    "يُؤْثِمُهُ",
+    "يُؤَثِّمُهُ",
+    "variant",
+    "The print has the mark (zoomed), and both are good Arabic, so the book's wins (rule 2). (Third reading, 2026-12-23.)"
    ]
   ],
   "misprint": [
@@ -5761,6 +6377,18 @@
     "ادْخُلْ ورسُولُ اللهِ",
     "riyad",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 227) has «ادْخُلْ وَرسول الله», as v1 does; the print's «ادْخُلْ رسُولُ اللهِ» gives way to it (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "المُسَيَّبِ",
+    "المُسَيِّبِ",
+    "variant",
+    "The print has the mark (zoomed), and both are good Arabic, so the book's wins (rule 2). (Third reading, 2026-12-23.)"
+   ],
+   [
+    "ارْفُقْ",
+    "ارْفَقْ",
+    "variant",
+    "The owner chose the print's fatha for h. 709, 962 and 979 alike (2026-12-23): the print has it in all three, and both are good Arabic (rule 2)."
    ]
   ],
   "note": "",
@@ -5804,6 +6432,11 @@
     "وَرَائي ، قالَ : « يَا",
     "وَرَائي ، فَقَالَ : « يَا",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 228): «فقال» for «قال»; the hadith's source has al-Fahl's words: Muslim (147), by hadith-api's numbering; the print's are its own. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+   ],
+   [
+    "ٱذْهَبَ بِنَعْلَيَّ",
+    "اذْهَبْ بِنَعْلَيَّ",
+    "The print has a fatha on the imperative (zoomed), an impossible form; the text's is right."
    ]
   ]
  },
@@ -5878,6 +6511,12 @@
     "وكَانَتْ اليُسْرَى",
     "riyad",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 232) has no «يَدُهُ» here, and neither does v1: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "وكَانَتْ اليُسْرَى",
+    "وكَانَتْ يَدُهُ اليُسْرَى",
+    "riyad",
+    "The print's «يَدُهُ» is Abu Dawud 33's, and the source comes first (rule 8). (Third reading, 2026-12-23.)"
    ]
   ],
   "misprint": [
@@ -5886,10 +6525,21 @@
     "وكَانَتْ اليُسْرَى",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 232) has no «يَدُهُ» here, and neither does v1: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
    ]
+  ],
+  "drop_misprint": [
+   "وكَانَتْ يَدُهُ اليُسْرَى"
   ]
  },
  "723": {
-  "read": "2026-11-16"
+  "read": "2026-11-16",
+  "fix": [
+   [
+    "غَسْلِ ابْنَتِهِ",
+    "غُسْلِ ابْنَتِهِ",
+    "variant",
+    "The print has the mark (zoomed), and both are good Arabic, so the book's wins (rule 2). (Third reading, 2026-12-23.)"
+   ]
+  ]
  },
  "724": {
   "read": "2026-11-16"
@@ -5932,7 +6582,14 @@
   "read": "2026-11-16"
  },
  "730": {
-  "read": "2026-11-16"
+  "read": "2026-11-16",
+  "misprint": [
+   [
+    "قالَ الشَّيْطانَ",
+    "قالَ الشَّيْطَانُ",
+    "The print has a fatha on the subject (zoomed), an impossible form; the text's is right."
+   ]
+  ]
  },
  "731": {
   "read": "2026-11-17",
@@ -6040,6 +6697,12 @@
     "اللهَ، تعالى، وَكُلْ",
     "riyad",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 237) has «تَعَالَى،» here, as v1 does, and the print lacks it: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "اللهَ، تعالى، وَكُلْ",
+    "اللهَ تعالى، وَكُلْ",
+    "riyad",
+    "The rule-8 change left this: a comma before «تعالى». (Third reading, 2026-12-23.)"
    ]
   ],
   "misprint": [
@@ -6047,7 +6710,15 @@
     "اللهَ، وَكُلْ",
     "اللهَ، تعالى، وَكُلْ",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 237) has «تَعَالَى،» here, as v1 does, and the print lacks it: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "اللهَ، وَكُلْ",
+    "اللهَ تعالى، وَكُلْ",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 237) has «تَعَالَى،» here, as v1 does, and the print lacks it: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
    ]
+  ],
+  "drop_misprint": [
+   "اللهَ، وَكُلْ"
   ]
  },
  "741": {
@@ -6067,6 +6738,13 @@
     "وَعنِ ابنِ عَبَّاسٍ",
     "v1",
     "The print has «وعَنْ ٱبْنِ» (zoomed, p. 607), its sukun before a connecting alif; v1 has the sukun too, so the nun takes the kasra the words run on with (rule 2)."
+   ]
+  ],
+  "misprint": [
+   [
+    "أَبُو دَوُوادَ",
+    "أَبُو دَاوُودَ",
+    "The print sets the alif after the second waw."
    ]
   ]
  },
@@ -6175,7 +6853,14 @@
   "read": "2026-11-16"
  },
  "770": {
-  "read": "2026-11-16"
+  "read": "2026-11-16",
+  "misprint": [
+   [
+    "وعَنِ عَمْرِو",
+    "وَعَنْ عمرِو",
+    "The print has a kasra on the noon of «عن» before a vowelled letter (zoomed), an impossible form; the text's is right."
+   ]
+  ]
  },
  "771": {
   "read": "2026-11-16"
@@ -6230,6 +6915,12 @@
     "عَنْهُ إِنَّ",
     "riyad",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 245) has no «قالَ:» here, and neither does v1: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "عَنْهُ إِنَّ",
+    "عَنْهُ: أَنَّ",
+    "riyad",
+    "The rule-8 change left this: without «قال» it is «أَنَّ», as v1 and both editions have it. (Third reading, 2026-12-23.)"
    ]
   ],
   "misprint": [
@@ -6237,7 +6928,20 @@
     "عَنْهُ قالَ: إِنَّ",
     "عَنْهُ إِنَّ",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 245) has no «قالَ:» here, and neither does v1: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "عَنْهُ قالَ: إِنَّ",
+    "عَنْهُ: أَنَّ",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 245) has no «قالَ:» here, and neither does v1: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "شَنَّهِ",
+    "شَنَّةٍ",
+    "The print has no dots on the last letter and a single kasra (zoomed), an impossible form; the text's is right."
    ]
+  ],
+  "drop_misprint": [
+   "عَنْهُ قالَ: إِنَّ"
   ]
  },
  "777": {
@@ -6316,7 +7020,22 @@
   "read": "2026-11-16"
  },
  "787": {
-  "read": "2026-11-16"
+  "read": "2026-11-16",
+  "fix": [
+   [
+    "شَعْرٍ أَسْودَ",
+    "شَعَرٍ أَسْودَ",
+    "variant",
+    "The print has the mark (zoomed), and both are good Arabic, so the book's wins (rule 2). (Third reading, 2026-12-23.)"
+   ]
+  ],
+  "misprint": [
+   [
+    "رَوَاهُ مَسْلِمٌ",
+    "رَوَاهُ مُسْلِمٌ",
+    "The print has a fatha on the mim (zoomed), an impossible form; the text's is right."
+   ]
+  ]
  },
  "788": {
   "read": "2026-11-16",
@@ -6340,7 +7059,14 @@
   "read": "2026-11-16"
  },
  "790": {
-  "read": "2026-11-16"
+  "read": "2026-11-16",
+  "misprint": [
+   [
+    "قَمِيصِ رَسُولِ اللهِ إِلى",
+    "قمِيصِ رسولِ اللهِ ﷺ إِلى",
+    "The print leaves out ﷺ after the Prophet's name (zoomed); the text keeps it."
+   ]
+  ]
  },
  "791": {
   "read": "2026-11-16"
@@ -6398,6 +7124,18 @@
     "قوْلِهِ قالَ: مَا",
     "riyad",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 251) has «قَالَ:», as v1 does; the print's «هٰذَا؟ فَقالَ:» stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "قوْلِهِ قالَ: مَا",
+    "قوْلِهِ؟ قالَ: مَا",
+    "riyad",
+    "The rule-8 change left this: the question mark was lost. (Third reading, 2026-12-23.)"
+   ],
+   [
+    "فَعجِلَ",
+    "فَعَجِلَ",
+    "marks",
+    "The letter is bare in v1; the print has its mark. (Third reading, 2026-12-23.)"
    ]
   ],
   "misprint": [
@@ -6410,7 +7148,20 @@
     "قوْلِهِ هٰذَا؟ فَقالَ: مَا",
     "قوْلِهِ قالَ: مَا",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 251) has «قَالَ:», as v1 does; the print's «هٰذَا؟ فَقالَ:» stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "قوْلِهِ هٰذَا؟ فَقالَ: مَا",
+    "قوْلِهِ؟ قالَ: مَا",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 251) has «قَالَ:», as v1 does; the print's «هٰذَا؟ فَقالَ:» stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "لَيَبْرَكَنَّ",
+    "لَيَبرُكَنَّ",
+    "The print has a fatha on the ra of a verb that takes a damma (zoomed), an impossible form; the text's is right."
    ]
+  ],
+  "drop_misprint": [
+   "قوْلِهِ هٰذَا؟ فَقالَ: مَا"
   ]
  },
  "799": {
@@ -6489,7 +7240,14 @@
   ]
  },
  "814": {
-  "read": "2026-11-16"
+  "read": "2026-11-16",
+  "misprint": [
+   [
+    "بِهٰذَ اللَّفْظِ",
+    "بهذَا اللَّفْظِ",
+    "The print leaves out the alif of «هذا»."
+   ]
+  ]
  },
  "815": {
   "read": "2026-11-16",
@@ -6499,6 +7257,13 @@
     "قالَ لِي رسولُ",
     "marks",
     "The print has «لِي», a kasra under the lam (zoomed, p. 644); the text had it bare."
+   ]
+  ],
+  "misprint": [
+   [
+    "وَٱجْعَلْهُنْ",
+    "واجْعَلْهُنَّ",
+    "The print has a sukun on the doubled noon (zoomed), an impossible form; the text's is right."
    ]
   ]
  },
@@ -6524,7 +7289,15 @@
   ]
  },
  "818": {
-  "read": "2026-11-16"
+  "read": "2026-11-16",
+  "fix": [
+   [
+    "ضِجْعَةٌ",
+    "ضَجْعَةٌ",
+    "variant",
+    "The print has the mark (zoomed), and both are good Arabic, so the book's wins (rule 2). (Third reading, 2026-12-23.)"
+   ]
+  ]
  },
  "819": {
   "read": "2026-11-16",
@@ -6773,6 +7546,12 @@
     "رِوَايَةِ لِلْبُخَارِيِّ: « وَالصَّغِيرُ",
     "riyad",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 266) has «للبخاري:», as v1 does; the print's «الْبُخَارِيِّ:» stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "رِوَايَةِ لِلْبُخَارِيِّ",
+    "رِوَايَةٍ لِلْبُخَارِيِّ",
+    "riyad",
+    "The rule-8 change left this: before «للبخاري» the word takes the tanween. (Third reading, 2026-12-23.)"
    ]
   ],
   "misprint": [
@@ -6785,7 +7564,15 @@
     "رِوَايَةِ الْبُخَارِيِّ: « وَالصَّغِيرُ",
     "رِوَايَةِ لِلْبُخَارِيِّ: « وَالصَّغِيرُ",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 266) has «للبخاري:», as v1 does; the print's «الْبُخَارِيِّ:» stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "رِوَايَةِ الْبُخَارِيِّ: « وَالصَّغِيرُ",
+    "رِوَايَةٍ لِلْبُخَارِيِّ: « وَالصَّغِيرُ",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 266) has «للبخاري:», as v1 does; the print's «الْبُخَارِيِّ:» stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
    ]
+  ],
+  "drop_misprint": [
+   "رِوَايَةِ الْبُخَارِيِّ: « وَالصَّغِيرُ"
   ]
  },
  "858": {
@@ -6803,6 +7590,11 @@
     "التِّرْمِذِيُّ: حَدِيثٌ",
     "التِّرْمِذِيُّ: هَذَا حَدِيثٌ",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 266): adds «هذا» before «حديث حسن»; the hadith's source has al-Fahl's words: al-Tirmidhi (2707), by hadith-api's numbering; the print's are v1's and sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+   ],
+   [
+    "رَوَاهَ أَبُو دَاوُودَ",
+    "رَوَاهُ أَبُو دَاوُودَ",
+    "The print has a fatha on the pronoun (zoomed), an impossible form; the text's is right."
    ]
   ]
  },
@@ -6921,7 +7713,10 @@
   "read": "2026-11-16"
  },
  "877": {
-  "read": "2026-11-16"
+  "read": "2026-11-16",
+  "drop_misprint": [
+   "كرها"
+  ]
  },
  "878": {
   "read": "2026-11-16"
@@ -7025,6 +7820,12 @@
     "عَشِيَّةً إلاَّ .. صَلَّى",
     "riyad",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 274) has «إِلَّا» here, as v1 does, and the print lacks it: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "عَشِيَّةً إلاَّ .. صَلَّى",
+    "عَشِيَّةً .. إلاَّ صَلَّى",
+    "riyad",
+    "The rule-8 change left this: «إلا» stood before the dots. (Third reading, 2026-12-23.)"
    ]
   ],
   "misprint": [
@@ -7032,7 +7833,15 @@
     "عَشِيَّةً .. صَلَّى",
     "عَشِيَّةً إلاَّ .. صَلَّى",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 274) has «إِلَّا» here, as v1 does, and the print lacks it: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "عَشِيَّةً .. صَلَّى",
+    "عَشِيَّةً .. إلاَّ صَلَّى",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 274) has «إِلَّا» here, as v1 does, and the print lacks it: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
    ]
+  ],
+  "drop_misprint": [
+   "عَشِيَّةً .. صَلَّى"
   ]
  },
  "900": {
@@ -7156,10 +7965,25 @@
   "read": "2026-11-16"
  },
  "919": {
-  "read": "2026-11-16"
+  "read": "2026-11-16",
+  "fix": [
+   [
+    "شَقَّ بصَرُهُ",
+    "شَقَّ بصَرَهُ",
+    "variant",
+    "The print has the mark (zoomed), and both are good Arabic, so the book's wins (rule 2). (Third reading, 2026-12-23.)"
+   ]
+  ]
  },
  "920": {
-  "read": "2026-11-16"
+  "read": "2026-11-16",
+  "misprint": [
+   [
+    "أَبُو دَاوُو",
+    "أَبُو دَاوُودَ",
+    "The last letter isn't printed, only its fatha."
+   ]
+  ]
  },
  "921": {
   "read": "2026-11-16",
@@ -7187,7 +8011,14 @@
   "read": "2026-11-16"
  },
  "924": {
-  "read": "2026-11-16"
+  "read": "2026-11-16",
+  "misprint": [
+   [
+    "بِأَجْلٍ",
+    "بِأَجَلٍ",
+    "The print has a sukun on the jim (zoomed), an impossible form; the text's is right."
+   ]
+  ]
  },
  "925": {
   "read": "2026-11-16"
@@ -7398,7 +8229,14 @@
   "read": "2026-11-16"
  },
  "960": {
-  "read": "2026-11-16"
+  "read": "2026-11-16",
+  "misprint": [
+   [
+    "أَبِيٍ سَعِيدٍ",
+    "أَبي سعيدٍ",
+    "The print has tanween on «أبي» before the name (zoomed), an impossible form; the text's is right."
+   ]
+  ]
  },
  "961": {
   "read": "2026-11-16",
@@ -7408,6 +8246,12 @@
     "عَنْهُما ، عنِ النَّبِيَّ",
     "riyad",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 288) has «عن», as v1 does; the print's «أَنَّ» stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "عَنْهُما ، عنِ النَّبِيَّ",
+    "عَنْهُما ، عنِ النَّبِيِّ",
+    "riyad",
+    "The rule-8 change left this: after «عن» the word is genitive. (Third reading, 2026-12-23.)"
    ]
   ],
   "misprint": [
@@ -7415,7 +8259,20 @@
     "عَنْهُما ، أَنَّ النَّبِيَّ",
     "عَنْهُما ، عنِ النَّبِيَّ",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 288) has «عن», as v1 does; the print's «أَنَّ» stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "عَنْهُما ، أَنَّ النَّبِيَّ",
+    "عَنْهُما ، عنِ النَّبِيِّ",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 288) has «عن», as v1 does; the print's «أَنَّ» stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "الْجُيُوَشِ",
+    "الجُيُوشِ",
+    "The print has a fatha on the waw (zoomed), an impossible form; the text's is right."
    ]
+  ],
+  "drop_misprint": [
+   "عَنْهُما ، أَنَّ النَّبِيَّ"
   ]
  },
  "962": {
@@ -7438,6 +8295,12 @@
     "وقَوْلهُ: «نِقْيَها»",
     "riyad",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 288) has «وَقوله: «نِقْيَهَا»» with no ﷺ, as the print does, so v1's ﷺ goes (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "أَيْ: ارْفُقُوا",
+    "أَيْ: ارْفَقُوا",
+    "variant",
+    "The owner chose the print's fatha for h. 709, 962 and 979 alike (2026-12-23): the print has it in all three, and both are good Arabic (rule 2)."
    ]
   ],
   "misprint": [
@@ -7445,16 +8308,12 @@
     "وَقَوْلُهُ «نِقْيَها»",
     "وقَوْلهُ ﷺ: «نِقْيَها»",
     "The print drops the ﷺ after «وقوله», which refers to the Prophet (p. 721); v1's ﷺ stays (rule 1)."
-   ],
-   [
-    "أَيْ: ارْفَقُوا",
-    "أَيْ: ارْفُقُوا",
-    "Riyad al-Salihin itself (al-Fahl's edition, p. 288) has «أيْ: ارْفُقُوا», as v1 does; the print's «أَيْ: ارْفَقُوا» gives way to it (rule 8, the owner's decision, 2026-11-17)."
    ]
   ],
   "note": "",
   "drop_misprint": [
-   "وَقَوْلُهُ «نِقْيَها»"
+   "وَقَوْلُهُ «نِقْيَها»",
+   "أَيْ: ارْفَقُوا"
   ]
  },
  "963": {
@@ -7584,7 +8443,22 @@
   "read": "2026-11-16"
  },
  "979": {
-  "read": "2026-11-16"
+  "read": "2026-11-16",
+  "misprint": [
+   [
+    "الْمَوَحَّدَةِ",
+    "الْمُوَحَّدَةِ",
+    "The print has a fatha on the mim (zoomed), an impossible form; the text's is right."
+   ]
+  ],
+  "fix": [
+   [
+    "ارْفُقُوا",
+    "ارْفَقُوا",
+    "variant",
+    "The owner chose the print's fatha for h. 709, 962 and 979 alike (2026-12-23): the print has it in all three, and both are good Arabic (rule 2)."
+   ]
+  ]
  },
  "980": {
   "read": "2026-11-16"
@@ -7682,7 +8556,14 @@
   ]
  },
  "999": {
-  "read": "2026-11-16"
+  "read": "2026-11-16",
+  "misprint": [
+   [
+    "أَلِفْ حَرْفٌ ولَامْ حَرْفٌ وَمِيمْ حَرْفٌ",
+    "أَلِفٌ حرْفٌ، ولامٌ حرْفٌ، ومِيمٌ حرْفٌ",
+    "The print has a sukun on the three letter names; each is a subject and takes the tanween, as al-Tirmidhi and the editions have it."
+   ]
+  ]
  },
  "1000": {
   "read": "2026-11-16",
@@ -7749,13 +8630,27 @@
   ]
  },
  "1009": {
-  "read": "2026-11-16"
+  "read": "2026-11-16",
+  "misprint": [
+   [
+    "ٱلْمَسْجَدِ",
+    "المَسْجِدِ",
+    "The print has a fatha on the jim (zoomed), an impossible form; the text's is right."
+   ]
+  ]
  },
  "1010": {
   "read": "2026-11-16"
  },
  "1011": {
-  "read": "2026-11-16"
+  "read": "2026-11-16",
+  "misprint": [
+   [
+    "الْبُخارِيَّ",
+    "الْبُخَارِيُّ",
+    "The print has a fatha on the subject (zoomed), an impossible form; the text's is right."
+   ]
+  ]
  },
  "1012": {
   "read": "2026-11-16"
@@ -8004,10 +8899,24 @@
   "read": "2026-11-16"
  },
  "1042": {
-  "read": "2026-11-16"
+  "read": "2026-11-16",
+  "misprint": [
+   [
+    "لَوْ أَنَّ نَهَراً",
+    "لَوْ أَنَّ نَهْراً",
+    "v1 and al-Fahl's edition have a sukun on the ha, as in h. 1215: the print's fatha gives way (rule 8)."
+   ]
+  ]
  },
  "1043": {
-  "read": "2026-11-16"
+  "read": "2026-11-16",
+  "misprint": [
+   [
+    "كَمَثَلِ نَهَرٍ جَارٍ",
+    "كَمَثَلِ نهْرٍ جَارٍ",
+    "v1 and al-Fahl's edition have a sukun on the ha, as in h. 1215: the print's fatha gives way (rule 8)."
+   ]
+  ]
  },
  "1044": {
   "read": "2026-11-16"
@@ -8130,7 +9039,15 @@
   "read": "2026-11-17"
  },
  "1069": {
-  "read": "2026-11-17"
+  "read": "2026-11-17",
+  "fix": [
+   [
+    "يَلْقَي",
+    "يَلْقَى",
+    "v1",
+    "v1 types a final «ي» for «ى» here; the print has «ى». (Third reading, 2026-12-23.)"
+   ]
+  ]
  },
  "1070": {
   "read": "2026-11-17"
@@ -8157,7 +9074,14 @@
   "read": "2026-11-17"
  },
  "1073": {
-  "read": "2026-11-17"
+  "read": "2026-11-17",
+  "misprint": [
+   [
+    "قالَ رَسُولَ اللهِ",
+    "قالَ رَسُولُ اللهِ",
+    "The print has a fatha on the subject (zoomed), an impossible form; the text's is right."
+   ]
+  ]
  },
  "1074": {
   "read": "2026-11-17"
@@ -8233,7 +9157,14 @@
   "read": "2026-11-17"
  },
  "1088": {
-  "read": "2026-11-17"
+  "read": "2026-11-17",
+  "misprint": [
+   [
+    "يَلْزِقُ",
+    "يُلْزِقُ",
+    "The print has a fatha on the ya of this fourth-form verb (zoomed), an impossible form; the text's is right."
+   ]
+  ]
  },
  "1089": {
   "read": "2026-11-17"
@@ -8245,7 +9176,15 @@
   "read": "2026-11-17"
  },
  "1092": {
-  "read": "2026-11-17"
+  "read": "2026-11-17",
+  "fix": [
+   [
+    "ثُمَّ فاء،",
+    "ثُمَّ فاءٍ،",
+    "marks",
+    "The letter is bare in v1; the print has its mark. (Third reading, 2026-12-23.)"
+   ]
+  ]
  },
  "1093": {
   "read": "2026-11-17"
@@ -8267,6 +9206,12 @@
     "تَعَالى كُلِّ",
     "riyad",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 317) has no «فِي» here, and neither does v1: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "تَعَالى كُلِّ",
+    "تَعَالى كُلَّ",
+    "riyad",
+    "The rule-8 change left this: without «في» the word is accusative. (Third reading, 2026-12-23.)"
    ]
   ],
   "misprint": [
@@ -8274,7 +9219,15 @@
     "تَعَالى فِي كُلِّ",
     "تَعَالى كُلِّ",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 317) has no «فِي» here, and neither does v1: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "تَعَالى فِي كُلِّ",
+    "تَعَالى كُلَّ",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 317) has no «فِي» here, and neither does v1: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
    ]
+  ],
+  "drop_misprint": [
+   "تَعَالى فِي كُلِّ"
   ]
  },
  "1098": {
@@ -8666,6 +9619,12 @@
     "قَالَ: «فِي «أُذُنِهِ»",
     "riyad",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 331) has «في» here, as v1 does, and the print lacks it: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "قَالَ: «فِي «أُذُنِهِ»",
+    "قَالَ: «فِي أُذُنِهِ»",
+    "riyad",
+    "The rule-8 change left this: a second opening quote. (Third reading, 2026-12-23.)"
    ]
   ],
   "misprint": [
@@ -8673,7 +9632,15 @@
     "قَالَ: «أُذُنِهِ»",
     "قَالَ: «فِي «أُذُنِهِ»",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 331) has «في» here, as v1 does, and the print lacks it: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "قَالَ: «أُذُنِهِ»",
+    "قَالَ: «فِي أُذُنِهِ»",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 331) has «في» here, as v1 does, and the print lacks it: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
    ]
+  ],
+  "drop_misprint": [
+   "قَالَ: «أُذُنِهِ»"
   ]
  },
  "1166": {
@@ -8770,7 +9737,14 @@
   "read": "2026-11-17"
  },
  "1192": {
-  "read": "2026-11-17"
+  "read": "2026-11-17",
+  "misprint": [
+   [
+    "رَسَولُ اللهِ",
+    "رَسُولُ اللهِ",
+    "The print has a fatha on the sin (zoomed), an impossible form; the text's is right."
+   ]
+  ]
  },
  "1193": {
   "read": "2026-11-17"
@@ -8831,7 +9805,15 @@
   "read": "2026-11-17"
  },
  "1207": {
-  "read": "2026-11-17"
+  "read": "2026-11-17",
+  "fix": [
+   [
+    "وَحَجِّ الْبَيْتِ",
+    "وَحِجِّ الْبَيْتِ",
+    "variant",
+    "The print has the mark (zoomed), and both are good Arabic, so the book's wins (rule 2). (Third reading, 2026-12-23.)"
+   ]
+  ]
  },
  "1208": {
   "read": "2026-11-17"
@@ -9024,7 +10006,15 @@
   "read": "2026-11-17"
  },
  "1244": {
-  "read": "2026-11-17"
+  "read": "2026-11-17",
+  "fix": [
+   [
+    "لَقِيطِ ابْنِ",
+    "لَقِيطِ بْنِ",
+    "v1",
+    "The print has no alif: between two names the word is «بن». (Third reading, 2026-12-23.)"
+   ]
+  ]
  },
  "1245": {
   "read": "2026-11-17"
@@ -9123,7 +10113,15 @@
   "read": "2026-11-17"
  },
  "1272": {
-  "read": "2026-11-17"
+  "read": "2026-11-17",
+  "fix": [
+   [
+    "وَحَجِّ البيْتِ",
+    "وَحِجِّ البيْتِ",
+    "variant",
+    "The print has the mark (zoomed), and both are good Arabic, so the book's wins (rule 2). (Third reading, 2026-12-23.)"
+   ]
+  ]
  },
  "1273": {
   "read": "2026-11-17",
@@ -9229,6 +10227,12 @@
     "فَهُوَ عَلَيَّ ضَامِنٌ",
     "riyad",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 363) has «عَلَيَّ» here, as sunnah.com does, and the print lacks it: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "أُرْجِعَهُ",
+    "أَرْجِعَهُ",
+    "variant",
+    "The print has the mark (zoomed), and both are good Arabic, so the book's wins (rule 2). (Third reading, 2026-12-23.)"
    ]
   ],
   "misprint": [
@@ -9304,6 +10308,12 @@
     "مِنْ صِيَامٍ وَلَا صَلاَةٍ،",
     "riyad",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 364): word order: «من صيام ولا صلاة», Muslim's wording; the hadith's source has al-Fahl's words: Muslim (4869), by hadith-api's numbering; the print's are v1's and sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+   ],
+   [
+    "كُلُّ ذَلِكَ يَقُولُ",
+    "كُلَّ ذَلِكَ يَقُولُ",
+    "variant",
+    "The print has the mark (zoomed), and both are good Arabic, so the book's wins (rule 2). (Third reading, 2026-12-23.)"
    ]
   ],
   "misprint": [
@@ -9603,7 +10613,15 @@
   ]
  },
  "1322": {
-  "read": "2026-11-17"
+  "read": "2026-11-17",
+  "fix": [
+   [
+    "سَهْل بْنِ",
+    "سَهْلِ بْنِ",
+    "marks",
+    "The letter is bare in v1; the print has its mark. (Third reading, 2026-12-23.)"
+   ]
+  ]
  },
  "1323": {
   "read": "2026-11-17"
@@ -9615,7 +10633,15 @@
   "read": "2026-11-17"
  },
  "1326": {
-  "read": "2026-11-17"
+  "read": "2026-11-17",
+  "fix": [
+   [
+    "بَعْضُهُم بَعْضاً",
+    "بَعْضُهُمْ بَعْضاً",
+    "marks",
+    "The letter is bare in v1; the print has its mark. (Third reading, 2026-12-23.)"
+   ]
+  ]
  },
  "1327": {
   "read": "2026-11-17"
@@ -9630,7 +10656,15 @@
   "read": "2026-11-17"
  },
  "1331": {
-  "read": "2026-11-17"
+  "read": "2026-11-17",
+  "fix": [
+   [
+    "وَرِيَّهُ",
+    "وَرَيَّهُ",
+    "variant",
+    "The print has the mark (zoomed), and both are good Arabic, so the book's wins (rule 2). (Third reading, 2026-12-23.)"
+   ]
+  ]
  },
  "1332": {
   "read": "2026-11-17"
@@ -9645,14 +10679,29 @@
   "read": "2026-11-17"
  },
  "1336": {
-  "read": "2026-11-17"
+  "read": "2026-11-17",
+  "fix": [
+   [
+    "وَالرَّامِي بِهِ",
+    "وَالرَّامِيَ بِهِ",
+    "marks",
+    "The letter is bare in v1; the print has its mark. (Third reading, 2026-12-23.)"
+   ]
+  ]
  },
  "1337": {
   "read": "2026-11-17"
  },
  "1338": {
   "read": "2026-11-17",
-  "note": ""
+  "note": "",
+  "misprint": [
+   [
+    "عَبْسَةَ",
+    "عَبَسَةَ",
+    "The print has a sukun on the ba of the name (zoomed), an impossible form; the text's is right."
+   ]
+  ]
  },
  "1339": {
   "read": "2026-11-17"
@@ -9754,7 +10803,15 @@
   "read": "2026-11-17"
  },
  "1361": {
-  "read": "2026-11-17"
+  "read": "2026-11-17",
+  "fix": [
+   [
+    "إنَّك امْرُؤٌ",
+    "إنَّكَ امْرُؤٌ",
+    "marks",
+    "The letter is bare in v1; the print has its mark. (Third reading, 2026-12-23.)"
+   ]
+  ]
  },
  "1362": {
   "read": "2026-11-17"
@@ -9784,7 +10841,14 @@
   "read": "2026-11-17"
  },
  "1371": {
-  "read": "2026-11-17"
+  "read": "2026-11-17",
+  "misprint": [
+   [
+    "أَنَّ رَسُولَ اللهِ قَالَ",
+    "أنَّ رَسُولَ اللهِ ﷺ قَالَ",
+    "The print leaves out ﷺ after the Prophet's name (zoomed); the text keeps it."
+   ]
+  ]
  },
  "1372": {
   "read": "2026-11-17"
@@ -9806,6 +10870,18 @@
     "فَسَاوَمَنَا بِسَرَاوِيلَ، وَعِنْدِي",
     "riyad",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 379): «فساومنا بسراويل» for «سراويل»; the hadith's source has al-Fahl's words: al-Tirmidhi (1309), by hadith-api's numbering; the print's are sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+   ],
+   [
+    "جَلبْتُ",
+    "جَلَبْتُ",
+    "marks",
+    "The letter is bare in v1; the print has its mark. (Third reading, 2026-12-23.)"
+   ],
+   [
+    "الْعبدِيُّ",
+    "الْعَبْدِيُّ",
+    "marks",
+    "The letter is bare in v1; the print has its mark. (Third reading, 2026-12-23.)"
    ]
   ],
   "misprint": [
@@ -9941,7 +11017,21 @@
   ]
  },
  "1397": {
-  "read": "2026-11-17"
+  "read": "2026-11-17",
+  "fix": [
+   [
+    "لَيَرْضَي",
+    "لَيَرْضَى",
+    "v1",
+    "v1 types a final «ي» for «ى» here; the print has «ى». (Third reading, 2026-12-23.)"
+   ],
+   [
+    "الْعَبْدِ يَأْكُلَ",
+    "الْعَبْدِ يَأْكُلُ",
+    "v1",
+    "An earlier round took out «أن» to follow the print and left its fatha; the print has the damma. (Third reading, 2026-12-23.)"
+   ]
+  ]
  },
  "1398": {
   "read": "2026-11-17"
@@ -10209,7 +11299,14 @@
   "read": "2026-11-17"
  },
  "1434": {
-  "read": "2026-11-17"
+  "read": "2026-11-17",
+  "misprint": [
+   [
+    "أَنَّ النَّبِيَّ خَرَجَ",
+    "أنَّ النَّبِيَّ ﷺ خَرَجَ",
+    "The print leaves out ﷺ after the Prophet's name (zoomed); the text keeps it."
+   ]
+  ]
  },
  "1435": {
   "read": "2026-11-17"
@@ -10320,6 +11417,12 @@
     "قَالَ: «أَلاَ «أُخْبِرُكُمْ",
     "riyad",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 401) has ««ألَا» here, as v1 does, and the print lacks it: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "قَالَ: «أَلاَ «أُخْبِرُكُمْ",
+    "قَالَ: «أَلاَ أُخْبِرُكُمْ",
+    "riyad",
+    "The rule-8 change left this: a second opening quote. (Third reading, 2026-12-23.)"
    ]
   ],
   "misprint": [
@@ -10327,7 +11430,15 @@
     "قَالَ: «أُخْبِرُكُمْ",
     "قَالَ: «أَلاَ «أُخْبِرُكُمْ",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 401) has ««ألَا» here, as v1 does, and the print lacks it: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "قَالَ: «أُخْبِرُكُمْ",
+    "قَالَ: «أَلاَ أُخْبِرُكُمْ",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 401) has ««ألَا» here, as v1 does, and the print lacks it: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
    ]
+  ],
+  "drop_misprint": [
+   "قَالَ: «أُخْبِرُكُمْ"
   ]
  },
  "1451": {
@@ -10345,6 +11456,11 @@
     "قَالُوا: آللهِ ؛ مَا",
     "قَالُوا: وَاللهِ ؛ مَا",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 401) has «واللهِ», as v1 does; the print's «آللهِ» stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "قَالَ: أَمَّا إِنِّي",
+    "قَالَ: أَمَا إِنِّي",
+    "The print doubles the mim the first time, but has «أَمَا» the second time, where the words are the same."
    ]
   ]
  },
@@ -10409,7 +11525,14 @@
   "read": "2026-11-17"
  },
  "1462": {
-  "read": "2026-11-17"
+  "read": "2026-11-17",
+  "misprint": [
+   [
+    "النَّفْتُ",
+    "النَّفْثُ",
+    "The print has two dots for three on the last letter."
+   ]
+  ]
  },
  "1463": {
   "read": "2026-11-17",
@@ -10478,7 +11601,14 @@
   "read": "2026-11-17"
  },
  "1480": {
-  "read": "2026-11-17"
+  "read": "2026-11-17",
+  "misprint": [
+   [
+    "اللَّهُمُّ إِنِّي",
+    "اللَّهُمَّ؛ إِنِّي",
+    "The print has a damma on the mim (zoomed), an impossible form; the text's is right."
+   ]
+  ]
  },
  "1481": {
   "read": "2026-11-17"
@@ -10582,13 +11712,28 @@
   "read": "2026-11-17"
  },
  "1501": {
-  "read": "2026-11-17"
+  "read": "2026-11-17",
+  "fix": [
+   [
+    "جَوْفُ اللَّيْلِ",
+    "جَوْفَ اللَّيْلِ",
+    "variant",
+    "The print has the mark (zoomed), and both are good Arabic, so the book's wins (rule 2). Both editions have it too, and «ودبرَ» after it is accusative. (Third reading, 2026-12-23.)"
+   ]
+  ]
  },
  "1502": {
   "read": "2026-11-17"
  },
  "1503": {
-  "read": "2026-11-17"
+  "read": "2026-11-17",
+  "misprint": [
+   [
+    "أَنَّ رَسُولُ اللهِ",
+    "أَنَّ رَسُولَ اللهِ",
+    "The print has a damma after «أنّ» (zoomed), an impossible form; the text's is right."
+   ]
+  ]
  },
  "1504": {
   "read": "2026-11-17",
@@ -10642,6 +11787,13 @@
     "v1",
     "The print has the single kasra «نُفَيْلِ» (zoomed, p. 1028), its habit for tanween, and v1 has it too; «نُفَيْل» takes tanween in the genitive, as the collections have it, so the tanween is written (rule 2)."
    ]
+  ],
+  "misprint": [
+   [
+    "وَكَانَتْ قَبْرَهَا",
+    "فَكَانَتْ قَبْرَهَا",
+    "Muslim 4133 has the fa, as v1: the print's waw gives way (rule 8)."
+   ]
   ]
  },
  "1508": {
@@ -10670,6 +11822,18 @@
     "فرَبَطُوهُمْ. بِهَا. قَالَ",
     "riyad",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 419) has «بِهَا.» here, as v1 does, and the print lacks it: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "فرَبَطُوهُمْ. بِهَا. قَالَ",
+    "فرَبَطُوهُمْ بِهَا. قَالَ",
+    "riyad",
+    "The rule-8 change left this: a full stop before «بها». (Third reading, 2026-12-23.)"
+   ],
+   [
+    "الَّذِينَ أَطْبقَتْ علَيْهِمُ",
+    "الَّذِينَ أُطْبِقَتْ علَيْهِمُ",
+    "variant",
+    "The print has the mark (zoomed), and both are good Arabic, so the book's wins (rule 2). It is the passive. (Third reading, 2026-12-23.)"
    ]
   ],
   "misprint": [
@@ -10687,9 +11851,22 @@
     "فرَبَطُوهُمْ. قَالَ",
     "فرَبَطُوهُمْ. بِهَا. قَالَ",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 419) has «بِهَا.» here, as v1 does, and the print lacks it: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "فرَبَطُوهُمْ. قَالَ",
+    "فرَبَطُوهُمْ بِهَا. قَالَ",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 419) has «بِهَا.» here, as v1 does, and the print lacks it: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "عَشْرَةَ رَهْطٍ",
+    "عَشَرَةَ رَهْطٍ",
+    "The print has a sukun on the shin; with a masculine noun counted, the number takes a fatha."
    ]
   ],
-  "note": ""
+  "note": "",
+  "drop_misprint": [
+   "فرَبَطُوهُمْ. قَالَ"
+  ]
  },
  "1511": {
   "read": "2026-11-17"
@@ -10710,7 +11887,14 @@
   "read": "2026-11-17"
  },
  "1517": {
-  "read": "2026-11-17"
+  "read": "2026-11-17",
+  "misprint": [
+   [
+    "أَنَّ رَسُولُ اللهِ",
+    "أَنَّ رَسُولَ اللهِ",
+    "The print has a damma after «أنّ» (zoomed), an impossible form; the text's is right."
+   ]
+  ]
  },
  "1518": {
   "read": "2026-11-17"
@@ -10864,6 +12048,12 @@
     "مِنَ نِفَاقٍ حَتَّى",
     "riyad",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 430) has «نِفاقٍ», as v1 does; the print's «النِّفاقِ» stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "مِنَ نِفَاقٍ",
+    "مِنْ نِفَاقٍ",
+    "riyad",
+    "The rule-8 change left this: the fatha of «من» belonged before the article. (Third reading, 2026-12-23.)"
    ]
   ],
   "misprint": [
@@ -10871,7 +12061,15 @@
     "مِنَ النِّفاقِ حَتَّى",
     "مِنَ نِفَاقٍ حَتَّى",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 430) has «نِفاقٍ», as v1 does; the print's «النِّفاقِ» stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "مِنَ النِّفاقِ حَتَّى",
+    "مِنْ نِفَاقٍ حَتَّى",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 430) has «نِفاقٍ», as v1 does; the print's «النِّفاقِ» stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
    ]
+  ],
+  "drop_misprint": [
+   "مِنَ النِّفاقِ حَتَّى"
   ]
  },
  "1545": {
@@ -10940,6 +12138,11 @@
     "مَا هَذَا؟ قَالاَ",
     "مَا هَذَانِ؟ قَالاَ",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 430): «ما هذان» for «ما هذا», al-Bukhari's wording; the hadith's source has al-Fahl's words: al-Bukhari (7073), by hadith-api's numbering; the print's are v1's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+   ],
+   [
+    "ضَوْضَؤُوا",
+    "ضَوْضَوْا",
+    "The print has a hamza here and in Nawawi's explanation (p. 1062); al-Bukhari and both editions have «ضَوْضَوْا», without it."
    ]
   ],
   "note": ""
@@ -10992,7 +12195,15 @@
   "read": "2026-11-17"
  },
  "1556": {
-  "read": "2026-11-17"
+  "read": "2026-11-17",
+  "fix": [
+   [
+    "جُنْدُبٍ",
+    "جُنْدَبٍ",
+    "variant",
+    "The print has the mark (zoomed), and both are good Arabic, so the book's wins (rule 2). The other hadith of his have it so. (Third reading, 2026-12-23.)"
+   ]
+  ]
  },
  "1557": {
   "read": "2026-11-17"
@@ -11049,7 +12260,15 @@
   "read": "2026-11-17"
  },
  "1568": {
-  "read": "2026-11-17"
+  "read": "2026-11-17",
+  "fix": [
+   [
+    "يُؤْتَي",
+    "يُؤْتَى",
+    "v1",
+    "v1 types a final «ي» for «ى» here; the print has «ى». (Third reading, 2026-12-23.)"
+   ]
+  ]
  },
  "1569": {
   "read": "2026-11-17"
@@ -11061,7 +12280,15 @@
   "read": "2026-11-17"
  },
  "1572": {
-  "read": "2026-11-17"
+  "read": "2026-11-17",
+  "fix": [
+   [
+    "تَدَابَرُوا، ، وَكُونُوا",
+    "تَدَابَرُوا، وَكُونُوا",
+    "v1",
+    "A doubled comma of v1's. (Third reading, 2026-12-23.)"
+   ]
+  ]
  },
  "1573": {
   "read": "2026-11-17"
@@ -11097,7 +12324,15 @@
   "read": "2026-11-17"
  },
  "1579": {
-  "read": "2026-11-17"
+  "read": "2026-11-17",
+  "fix": [
+   [
+    "وَيَبْتَلِيكَ",
+    "وَيَبْتَلِيَكَ",
+    "marks",
+    "The letter is bare in v1; the print has its mark. (Third reading, 2026-12-23.)"
+   ]
+  ]
  },
  "1580": {
   "read": "2026-11-17"
@@ -11301,7 +12536,15 @@
   ]
  },
  "1607": {
-  "read": "2026-11-17"
+  "read": "2026-11-17",
+  "fix": [
+   [
+    "حَداً",
+    "حَدّاً",
+    "marks",
+    "The letter is bare in v1; the print has its mark. (Third reading, 2026-12-23.)"
+   ]
+  ]
  },
  "1608": {
   "read": "2026-11-17"
@@ -11347,7 +12590,15 @@
   "read": "2026-11-17"
  },
  "1617": {
-  "read": "2026-11-17"
+  "read": "2026-11-17",
+  "fix": [
+   [
+    "الرِّباَ",
+    "الرِّبَا",
+    "v1",
+    "v1 types the fatha after the alif, so it shows over the alif. (Third reading, 2026-12-23.)"
+   ]
+  ]
  },
  "1618": {
   "read": "2026-11-17"
@@ -11437,7 +12688,15 @@
   "read": "2026-11-17"
  },
  "1632": {
-  "read": "2026-11-17"
+  "read": "2026-11-17",
+  "fix": [
+   [
+    "يَرضي»",
+    "يَرضى»",
+    "v1",
+    "v1 types a final «ي» for «ى» here; the print has «ى». (Third reading, 2026-12-23.)"
+   ]
+  ]
  },
  "1633": {
   "read": "2026-11-17"
@@ -11453,6 +12712,12 @@
     "ومَا يَلزَمُهُنَّ",
     "marks",
     "The print has «وَمَا يَلْزَمُهُنَّ» with a fatha after the waw, which the print leaves bare (rule 3), so it is the mim's (zoomed, p. 1122); the text had «وما» bare."
+   ],
+   [
+    "يُمشِّطْنَ",
+    "يَمْشِطْنَ",
+    "variant",
+    "The print has the mark (zoomed), and both are good Arabic, so the book's wins (rule 2). (Third reading, 2026-12-23.)"
    ]
   ]
  },
@@ -11537,10 +12802,25 @@
   "read": "2026-11-17"
  },
  "1655": {
-  "read": "2026-11-17"
+  "read": "2026-11-17",
+  "misprint": [
+   [
+    "وعَنَ أَبِي",
+    "وعَنْ أَبِي",
+    "The print has a fatha on the noon of «عن» before a vowelled letter (zoomed), an impossible form; the text's is right."
+   ]
+  ]
  },
  "1656": {
-  "read": "2026-11-17"
+  "read": "2026-11-17",
+  "fix": [
+   [
+    "يَعْرُضَ",
+    "يَعْرِضَ",
+    "variant",
+    "The print has the mark (zoomed), and both are good Arabic, so the book's wins (rule 2). (Third reading, 2026-12-23.)"
+   ]
+  ]
  },
  "1657": {
   "read": "2026-11-17"
@@ -11607,6 +12887,12 @@
     "جيْباً، وأنْ لَا نَنْشُرَ",
     "riyad",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 466) has «وأنْ لَا», as sunnah.com does; the print's «ولاَ» stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "أُسَيْدِ التَّابِعِيِّ",
+    "أُسَيْدٍ التَّابِعِيِّ",
+    "marks",
+    "The print has the tanween; v1 a single kasra. (Third reading, 2026-12-23.)"
    ]
   ],
   "misprint": [
@@ -11632,7 +12918,10 @@
     "The print has «أَنَاسٌ» with a fatha on the hamza (zoomed, p. 1143: a straight stroke, not the curl of the damma on «مُتَّفَقٌ» below it); the word is «أُنَاسٌ», as v1 and Muslim have it, and the text keeps it."
    ]
   ],
-  "note": ""
+  "note": "",
+  "drop_misprint": [
+   "أَنَاسٌ"
+  ]
  },
  "1671": {
   "read": "2026-11-17"
@@ -11789,6 +13078,11 @@
     "أَبِي التيَّاحِ حَيَّانَ",
     "أَبِي الهَيَّاجِ حَيَّانَ",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 471): the name «أبي الهياج حيان بن حصين» for «أبي التياح»; v1 has al-Fahl's; the source names it so: muslim 2243-2244, nasai 2033 (hadith-api's numbering); the print's are v1's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+   ],
+   [
+    "مُشْرَفاً",
+    "مُشْرِفاً",
+    "The print has a fatha on the ra (zoomed), an impossible form; the text's is right."
    ]
   ]
  },
@@ -11852,7 +13146,14 @@
   "read": "2026-11-17"
  },
  "1701": {
-  "read": "2026-11-17"
+  "read": "2026-11-17",
+  "misprint": [
+   [
+    "عَمُرِو",
+    "عَمْرو",
+    "The print has a damma on the mim of the name (zoomed), an impossible form; the text's is right."
+   ]
+  ]
  },
  "1702": {
   "read": "2026-11-17"
@@ -12080,7 +13381,15 @@
   "read": "2026-11-17"
  },
  "1745": {
-  "read": "2026-11-17"
+  "read": "2026-11-17",
+  "fix": [
+   [
+    "وَلْيُعَظِّمِ",
+    "وَلْيُعْظِمِ",
+    "variant",
+    "The print has the mark (zoomed), and both are good Arabic, so the book's wins (rule 2). (Third reading, 2026-12-23.)"
+   ]
+  ]
  },
  "1746": {
   "read": "2026-11-17"
@@ -12225,7 +13534,10 @@
     "Riyad al-Salihin itself (al-Fahl's edition, p. 490) has «أَوْ في ظِلِّهِمْ», as v1 does; the print's «أَوْ ظِلِّهِمْ» gives way to it (rule 8, the owner's decision, 2026-11-17)."
    ]
   ],
-  "note": ""
+  "note": "",
+  "drop_misprint": [
+   "أَنْ رَسُولَ اللهِ"
+  ]
  },
  "1774": {
   "read": "2026-11-17"
@@ -12286,6 +13598,12 @@
     "ولَا يَبِيع الرَّجُلُ",
     "riyad",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 493): «ولا يبيع الرجل» for «ولا يبع الرجل», al-Bukhari's wording; the hadith's source has al-Fahl's words: al-Bukhari (2148), by hadith-api's numbering; the print's are v1's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+   ],
+   [
+    "ولَا يخطبْ",
+    "ولَا يخطُبْ",
+    "marks",
+    "The verb is «خَطَبَ يَخْطُبُ», as in h. 1781 and 1782. (Third reading, 2026-12-23.)"
    ]
   ],
   "misprint": [
@@ -12293,6 +13611,16 @@
     "ولَا يَبِعِ الرَّجُلُ",
     "ولَا يَبِيع الرَّجُلُ",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 493): «ولا يبيع الرجل» for «ولا يبع الرجل», al-Bukhari's wording; the hadith's source has al-Fahl's words: al-Bukhari (2148), by hadith-api's numbering; the print's are v1's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+   ],
+   [
+    "يَخْطِبْ",
+    "يخطُبْ",
+    "The print has a kasra under the ta, as in h. 1781 and 1782, but the verb is «خَطَبَ يَخْطُبُ»."
+   ],
+   [
+    "لَتَكْفَأَ",
+    "لِتَكْفَأ",
+    "The print has a fatha on the lam that gives the reason (zoomed), an impossible form; the text's is right."
    ]
   ]
  },
@@ -12303,7 +13631,21 @@
   "read": "2026-11-17"
  },
  "1783": {
-  "read": "2026-11-17"
+  "read": "2026-11-17",
+  "fix": [
+   [
+    "يَرضي لَكُمْ ثلاثاً",
+    "يَرضى لَكُمْ ثلاثاً",
+    "v1",
+    "v1 types a final «ي» for «ى» here; the print has «ى». (Third reading, 2026-12-23.)"
+   ],
+   [
+    "فَيَرضي لَكُمْ",
+    "فَيَرضى لَكُمْ",
+    "v1",
+    "v1 types a final «ي» for «ى» here; the print has «ى». (Third reading, 2026-12-23.)"
+   ]
+  ]
  },
  "1784": {
   "read": "2026-11-17"
@@ -12390,7 +13732,15 @@
   ]
  },
  "1791": {
-  "read": "2026-11-17"
+  "read": "2026-11-17",
+  "fix": [
+   [
+    "أَحْسِبُ كَذَا",
+    "أَحْسَبُ كَذَا",
+    "variant",
+    "The print has the mark (zoomed), and both are good Arabic, so the book's wins (rule 2). (Third reading, 2026-12-23.)"
+   ]
+  ]
  },
  "1792": {
   "read": "2026-11-17"
@@ -12409,6 +13759,18 @@
     "بِسَرْغَ",
     "riyad",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 497) has «بسَرْغَ», as v1 does; the print's «بِسَرْغٍ» gives way to it (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "عُبَيْدَةَ ابْنُ",
+    "عُبَيْدَةَ بْنُ",
+    "v1",
+    "The print has no alif: between two names the word is «بن». (Third reading, 2026-12-23.)"
+   ],
+   [
+    "مَشْيَخَةِ قُرَيْشٍ مِنْ",
+    "مَشِيخَةِ قُرَيْشٍ مِنْ",
+    "variant",
+    "The print has the mark (zoomed), and both are good Arabic, so the book's wins (rule 2). (Third reading, 2026-12-23.)"
    ]
   ],
   "misprint": [
@@ -12474,7 +13836,15 @@
   "read": "2026-11-17"
  },
  "1807": {
-  "read": "2026-11-17"
+  "read": "2026-11-17",
+  "fix": [
+   [
+    "عَدُوُّ اللَّه",
+    "عَدُوَّ اللَّه",
+    "v1",
+    "The mark over the waw is a shadda with a fatha, not a damma (zoomed); v1 and both editions have the fatha. (Third reading, 2026-12-23.)"
+   ]
+  ]
  },
  "1808": {
   "read": "2026-11-17"
@@ -12538,6 +13908,18 @@
     "« وَالذُّرَى » : بضم الذال المعجمة وهو أعالي الْأَسْنِمَةِ وهوَ جَمعُ ذِروةٍ بضمِ الذالِ وكَسْرها .",
     "riyad",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 503): Nawawi's fuller gloss of «الذرى»; the source doesn't settle it, and v1 and sunnah.com have al-Fahl's words. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+   ],
+   [
+    "جِزْلَتَيْن رَمْيَةَ",
+    "جَزْلَتَيْنِ رَمْيَةَ",
+    "variant",
+    "The print has the mark (zoomed), and both are good Arabic, so the book's wins (rule 2). (Third reading, 2026-12-23.)"
+   ],
+   [
+    "وجزْلتَين",
+    "وجَزْلَتَيْنِ",
+    "variant",
+    "The print has the mark (zoomed), and both are good Arabic, so the book's wins (rule 2). (Third reading, 2026-12-23.)"
    ]
   ],
   "misprint": [
@@ -12687,6 +14069,11 @@
     "المَسَالح »: الخُفَرَاءُ",
     "المَسَالح هُمْ »: الخُفَرَاءُ",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 507) has «هُمُ» here, as v1 does, and the print lacks it: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "المَسَالح »: الخُفَرَاءُ",
+    "المَسَالح »: هُمْ الخُفَرَاءُ",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 507) has «هُمُ» here, as v1 does, and the print lacks it: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
    ]
   ],
   "fix": [
@@ -12695,7 +14082,16 @@
     "المَسَالح هُمْ »: الخُفَرَاءُ",
     "riyad",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 507) has «هُمُ» here, as v1 does, and the print lacks it: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "المَسَالح هُمْ »: الخُفَرَاءُ",
+    "المَسَالح »: هُمْ الخُفَرَاءُ",
+    "riyad",
+    "The rule-8 change left this: «هم» stood inside the quoted word. (Third reading, 2026-12-23.)"
    ]
+  ],
+  "drop_misprint": [
+   "المَسَالح »: الخُفَرَاءُ"
   ]
  },
  "1818": {
@@ -12711,7 +14107,14 @@
   "read": "2026-11-17"
  },
  "1822": {
-  "read": "2026-11-17"
+  "read": "2026-11-17",
+  "misprint": [
+   [
+    "أَنَّ رَسُولُ اللهِ",
+    "أنَّ رَسُولَ اللَّهِ",
+    "The print has a damma after «أنّ» (zoomed), an impossible form; the text's is right."
+   ]
+  ]
  },
  "1823": {
   "read": "2026-11-17",
@@ -12780,6 +14183,11 @@
     "كُلُّ وَاحِدٍ مِنْهُمْ:",
     "كُلُّ رَجُلٍ مِنْهُمْ:",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 509) has «رجُلٍ», as v1 does; the print's «وَاحِدٍ» stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "عَنَ كَنْزٍ",
+    "عَن كَنْزٍ",
+    "The print has a fatha on the noon of «عن» before a vowelled letter (zoomed), an impossible form; the text's is right."
    ]
   ]
  },
@@ -12837,7 +14245,15 @@
   "read": "2026-11-17"
  },
  "1835": {
-  "read": "2026-11-17"
+  "read": "2026-11-17",
+  "fix": [
+   [
+    "أوْفي",
+    "أوْفَى",
+    "v1",
+    "v1 types a final «ي» for «ى» here; the print has «ى». (Third reading, 2026-12-23.)"
+   ]
+  ]
  },
  "1836": {
   "read": "2026-11-17",
@@ -12912,7 +14328,15 @@
   "read": "2026-11-17"
  },
  "1842": {
-  "read": "2026-11-17"
+  "read": "2026-11-17",
+  "fix": [
+   [
+    "يَدْخُلُونَ الْجَنَّةَ فِي",
+    "يُدْخَلُونَ الْجَنَّةَ فِي",
+    "variant",
+    "The print has the mark (zoomed), and both are good Arabic, so the book's wins (rule 2). It is the passive. (Third reading, 2026-12-23.)"
+   ]
+  ]
  },
  "1843": {
   "read": "2026-11-17"
@@ -12963,7 +14387,14 @@
   "read": "2026-11-17"
  },
  "1849": {
-  "read": "2026-11-17"
+  "read": "2026-11-17",
+  "misprint": [
+   [
+    "رَضِيَ اللهَ عَنْها",
+    "رَضِيَ اللَّه عَنْهَا",
+    "The print has a fatha on the subject (zoomed), an impossible form; the text's is right."
+   ]
+  ]
  },
  "1850": {
   "read": "2026-11-17",
@@ -13004,7 +14435,15 @@
   "read": "2026-11-17"
  },
  "1852": {
-  "read": "2026-11-17"
+  "read": "2026-11-17",
+  "fix": [
+   [
+    "قُصِرَتِ الدَّعْوةُ",
+    "قَصُرَتِ الدَّعْوةُ",
+    "variant",
+    "The print has the mark (zoomed), and both are good Arabic, so the book's wins (rule 2). Both editions have it too. (Third reading, 2026-12-23.)"
+   ]
+  ]
  },
  "1853": {
   "read": "2026-11-17"
@@ -13025,7 +14464,15 @@
   "read": "2026-11-17"
  },
  "1859": {
-  "read": "2026-11-17"
+  "read": "2026-11-17",
+  "fix": [
+   [
+    "بِالماَءِ",
+    "بِالمَاءِ",
+    "v1",
+    "v1 types the fatha after the alif, so it shows over the alif. (Third reading, 2026-12-23.)"
+   ]
+  ]
  },
  "1860": {
   "read": "2026-11-17"
@@ -13037,6 +14484,26 @@
     "إنَّ النَّبِيَّ نَهَى",
     "إنَّ النَّبِيَّ ﷺ نَهَى",
     "The print leaves out the ﷺ after «النَّبِيَّ» (zoomed, p. 1261: «إنَّ / النَّبِيَّ نَهَى عَمَّا»); v1 and al-Bukhari have it, so v1's text stays (rule 1, the owner's decision of 2026-11-04)."
+   ]
+  ],
+  "fix": [
+   [
+    "عَبْدَ اللَّه ابنَ",
+    "عَبْدَ اللَّه بنَ",
+    "v1",
+    "The print has no alif: between two names the word is «بن». (Third reading, 2026-12-23.)"
+   ],
+   [
+    "نَعمِ ادْخُلُوا",
+    "نَعَمِ ادْخُلُوا",
+    "marks",
+    "The letter is bare in v1; the print has its mark. (Third reading, 2026-12-23.)"
+   ],
+   [
+    "أُشَفِّعُ",
+    "أُشَفَّعُ",
+    "variant",
+    "The print has the mark (zoomed), and both are good Arabic, so the book's wins (rule 2). (Third reading, 2026-12-23.)"
    ]
   ]
  },
@@ -13197,6 +14664,16 @@
     "تَرَى ما",
     "تَرَى إِلَى ما",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 519): «ألا ترى إلى ما نحن فيه»; the hadith's source has al-Fahl's words: al-Bukhari (4728), by hadith-api's numbering; the print's are sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+   ],
+   [
+    "لَمْ يَغْضَبُ",
+    "لَمْ يَغْضَبْ",
+    "The print has a damma after «لم», in Noah's words (zoomed), an impossible form; the text's is right."
+   ],
+   [
+    "لَمْ يَغْضَبَ",
+    "لَمْ يَغْضَبْ",
+    "The print has a fatha after «لم», in Moses' words (zoomed), an impossible form; the text's is right."
    ]
   ],
   "drop_misprint": [
@@ -13229,6 +14706,30 @@
     "تَغْرِفُ مِنَ المَاءِ",
     "riyad",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 521): «تغرف من الماء»; the hadith's source has al-Fahl's words: al-Bukhari (3376), by hadith-api's numbering; the print's are v1's and sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+   ],
+   [
+    "فَأَلفي ذلكَ",
+    "فَأَلفَى ذلكَ",
+    "v1",
+    "v1 types a final «ي» for «ى» here; the print has «ى». (Third reading, 2026-12-23.)"
+   ],
+   [
+    "ذَاكِ أَبي وقَدْ",
+    "ذَاكَ أَبي وقَدْ",
+    "variant",
+    "The print has the mark (zoomed), and both are good Arabic, so the book's wins (rule 2). (Third reading, 2026-12-23.)"
+   ],
+   [
+    "ذَاكِ أَبي وأنتِ",
+    "ذَاكَ أَبي وأنتِ",
+    "variant",
+    "The print has the mark (zoomed), and both are good Arabic, so the book's wins (rule 2). (Third reading, 2026-12-23.)"
+   ],
+   [
+    "يُغَيِّرْ عَتبةَ",
+    "يُغَيِّرُ عَتبةَ",
+    "variant",
+    "The print has the mark (zoomed), and both are good Arabic, so the book's wins (rule 2). (Third reading, 2026-12-23.)"
    ]
   ],
   "misprint": [
@@ -13325,10 +14826,24 @@
   ]
  },
  "1878": {
-  "read": "2026-11-17"
+  "read": "2026-11-17",
+  "misprint": [
+   [
+    "كانَ رَسُولَ اللهِ",
+    "كَانَ رسولُ اللَّهِ",
+    "The print has a fatha on the subject (zoomed), an impossible form; the text's is right."
+   ]
+  ]
  },
  "1879": {
-  "read": "2026-11-17"
+  "read": "2026-11-17",
+  "misprint": [
+   [
+    "أَنْ يَقُولُ",
+    "أَنْ يَقُولَ",
+    "The print has a damma after «أن» (zoomed), an impossible form; the text's is right."
+   ]
+  ]
  },
  "1880": {
   "read": "2026-11-17"
@@ -13383,7 +14898,14 @@
   ]
  },
  "1885": {
-  "read": "2026-11-17"
+  "read": "2026-11-17",
+  "misprint": [
+   [
+    "وعَشْرَةُ أَمْثَالِهِ",
+    "وعشَرةُ أَمْثَالِهِ",
+    "The print has a sukun on the shin; with a masculine noun counted, the number takes a fatha."
+   ]
+  ]
  },
  "1886": {
   "read": "2026-11-17",
@@ -13400,6 +14922,16 @@
     "مِنهَا ، أَوْ آخِرَ أَهْل",
     "مِنهَا ، وَآخِرَ أَهْل",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 530) has «وَآخِرَ», as v1 does; the print's «أَوْ آخِرَ» stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "وعَشْرَةَ أَمْثَالِهَا",
+    "وعشَرةَ أَمْثَالِها",
+    "The print has a sukun on the shin; with a masculine noun counted, the number takes a fatha."
+   ],
+   [
+    "عَشْرَةِ أَمْثَالِ",
+    "عَشرَةِ أَمْثَالِ",
+    "The print has a sukun on the shin here too; it takes a fatha."
    ]
   ]
  },
@@ -13452,7 +14984,14 @@
   ]
  },
  "1893": {
-  "read": "2026-11-17"
+  "read": "2026-11-17",
+  "misprint": [
+   [
+    "فِيهِ الْجَنَّةِ",
+    "فِيهِ الْجَنَّةَ",
+    "The print has a kasra on the object (zoomed), an impossible form; the text's is right."
+   ]
+  ]
  },
  "1894": {
   "read": "2026-11-17"
@@ -13465,6 +15004,24 @@
     "فَيَتَمنَّى ويتَمنَّى . فَيَقُولُ",
     "riyad",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 532) has «وَيَتَمَنَّى», as v1 does; the print's «يَتَمَنَّى» stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "فَيَقُولُ لَهُ: هلْ",
+    "فَيَقُولَ لَهُ: هلْ",
+    "variant",
+    "After «أنْ يقولَ» the print has a fatha each time, and both are good Arabic, so the book's wins (rule 2). (Third reading, 2026-12-23.)"
+   ],
+   [
+    "فَيَقُولُ: نَعمْ",
+    "فَيَقُولَ: نَعمْ",
+    "variant",
+    "After «أنْ يقولَ» the print has a fatha each time, and both are good Arabic, so the book's wins (rule 2). (Third reading, 2026-12-23.)"
+   ],
+   [
+    "فَيقُولُ لَهُ: فَإِنَّ",
+    "فَيقُولَ لَهُ: فَإِنَّ",
+    "variant",
+    "After «أنْ يقولَ» the print has a fatha each time, and both are good Arabic, so the book's wins (rule 2). (Third reading, 2026-12-23.)"
    ]
   ],
   "misprint": [
@@ -13472,7 +15029,15 @@
     "فَيَتَمنَّى يَتَمَنَّى . فَيَقُولُ",
     "فَيَتَمنَّى ويتَمنَّى . فَيَقُولُ",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 532) has «وَيَتَمَنَّى», as v1 does; the print's «يَتَمَنَّى» stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "فَيَتَمنَّى يَتَمَنَّى . فَيَقُولُ",
+    "فَيَتَمنَّى ويتَمنَّى . فَيَقُولَ",
+    "Riyad al-Salihin itself (al-Fahl's edition, p. 532) has «وَيَتَمَنَّى», as v1 does; the print's «يَتَمَنَّى» stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
    ]
+  ],
+  "drop_misprint": [
+   "فَيَتَمنَّى يَتَمَنَّى . فَيَقُولُ"
   ]
  },
  "1896": {

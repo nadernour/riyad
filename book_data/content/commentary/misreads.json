@@ -413,9 +413,9 @@
   "nth": 6,
   "kind": "ligature",
   "read": "عنها",
-  "text": "عنها",
+  "text": "عنهما",
   "priority": 2,
-  "reason": "the round recorded a misprint: broken grammar: the pronoun refers to the two, «اللسان واليد»; the owner kept the print's «ها» on the ligature review page (2026-11-28)"
+  "reason": "the pronoun refers to the two, «اللسان واليد», and the scan shows the dual; the owner kept «ها» on the ligature review page (2026-11-28), then chose the dual (2026-12-23)"
  },
  {
   "key": "1514:meanings.1.meaning:5",
@@ -1238,8 +1238,8 @@
   "nth": 22,
   "kind": "ligature",
   "read": "مقامها",
-  "text": "مقامها",
-  "reason": "kept as read: the pronoun refers to one thing, or to more than two",
+  "text": "مقامهما",
+  "reason": "the print has the dual «هما»: a curl under the line joins the alif, which «ها» lacks (third reading, 2026-12-23)",
   "priority": 3
  },
  {
@@ -2151,8 +2151,8 @@
   "nth": 33,
   "kind": "ligature",
   "read": "منها",
-  "text": "منها",
-  "reason": "kept as read: the pronoun refers to one thing, or to more than two",
+  "text": "منهما",
+  "reason": "the print has the dual «هما»: a curl under the line joins the alif, which «ها» lacks (third reading, 2026-12-23)",
   "priority": 3
  },
  {
@@ -2184,8 +2184,8 @@
   "nth": 42,
   "kind": "ligature",
   "read": "تخفيفها",
-  "text": "تخفيفها",
-  "reason": "kept as read: the pronoun refers to one thing, or to more than two",
+  "text": "تخفيفهما",
+  "reason": "the print has the dual «هما»: a curl under the line joins the alif, which «ها» lacks (third reading, 2026-12-23)",
   "priority": 3
  },
  {
@@ -2954,8 +2954,8 @@
   "nth": 8,
   "kind": "ligature",
   "read": "فعلها",
-  "text": "فعلها",
-  "reason": "kept as read: the pronoun refers to one thing, or to more than two",
+  "text": "فعلهما",
+  "reason": "the print has the dual «هما»: a curl under the line joins the alif, which «ها» lacks (third reading, 2026-12-23)",
   "priority": 3
  },
  {

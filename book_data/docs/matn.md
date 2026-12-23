@@ -13,7 +13,7 @@ The matn in `content/hadith/` is v1's text (step 2) corrected to what the book p
 
 ## The rules
 
-**What the text keeps of v1** (the owner's decisions, 2026-10-25). Every letter, and every mark that conflicts with the book's, is the book's, and the words v1 leaves bare get the book's marks; v1's other marks, its spelling and its punctuation stay. Writing every word with all of the book's marks was weighed and dropped: what v1 leaves out is nearly all vowels a reader supplies, and it would double the work for a fuller text, not a more correct one. The salutation is the glyph ﷺ, as the book prints it, in each of v1's spellings (`tools/convert_v1.py`).
+**What the text keeps of v1** (the owner's decisions, 2026-10-25). Every letter, and every mark that conflicts with the book's, is the book's, and the words v1 leaves bare get the book's marks; v1's other marks, its spelling and its punctuation stay. Writing every word with all of the book's marks was weighed and dropped: what v1 leaves out is nearly all vowels a reader supplies, and it would double the work for a fuller text, not a more correct one. **The owner reversed this on 2026-12-23:** see "The full marks and punctuation" below. The salutation is the glyph ﷺ, as the book prints it, in each of v1's spellings (`tools/convert_v1.py`).
 
 The book is the reference: v1's text stays wherever the book agrees with it.
 
@@ -55,16 +55,37 @@ The rounds ran on Opus at medium effort, so the owner asked for all their work t
 - It gave the pilot's 30 hadith the marks they lacked, and h. 126–168 the shaddas (checked before rule 2 had them).
 - **The owner settled its 10 notes** (2026-11-17), most by rule 8: h. 731's «يَدَيْهِمَا» (the «هما» ligature), h. 824's «أَلْيَةِ»; in h. 120, 251, 1103, 1104 and 1689 the zoom couldn't settle a mark, so the text stands.
 
+## The third reading
+
+Every hadith was read against the scan again, with the rest of the book (2026-12-23; how, and how well: [transcription.md](transcription.md), "The third reading"). 172 hadith changed: 117 fixes, 110 misprints recorded and the false ones dropped, each with its reason in `content/matn/review.json`.
+
+- **Rule 8's changes had left broken places,** in some 30 hadith: a word given back without its case («عن النَّبِيَّ»), a second opening quote, a comma on the wrong side. The text and the recorded correction are both mended. In h. 651 and 722 the hadith's source has the print's words, so they are back.
+- **Nawawi's explanation at the end of h. 299** was missing (rule 5).
+- **v1's «ي» for «ى»** is mended where it changes the reading («يَلْقَي», «يَرضي»).
+- **The print's marks where v1 has others** (rule 2, `variant`), and the impossible forms, recorded as misprints. In h. 206, 421, 482, 707, 1745 and 1869 («يُغَيِّرُ») the print stands alone against v1 and both editions: rule 2 gives its marks, and the owner agreed (2026-12-23; review page: https://claude.ai/artifact/8YzPz8Cnx1ZCX3kx7UGY14).
+- **Marks kept against the print,** as rule 8 did in h. 122 and 1215: h. 136, 1042 and 1043. In h. 709, 962 and 979 the owner chose the print's «ارْفَقْ» over v1's and the editions' «ارْفُقْ» (2026-12-23): the print has it in all three.
+- **h. 577's drawing** and the words that lead to it («وهٰذِهِ صُورَتُهُ») are printed, but the content has no place for a drawing (a note says so). The owner wants it added (2026-12-23); how is still to be planned.
+
+## The full marks and punctuation
+
+The owner's decisions (2026-12-23, over samples: https://claude.ai/artifact/T7WbySibWNkL2LE79J2rFq), to be applied to every hadith, book by book. They replace what "What the text keeps of v1" says of marks and punctuation:
+
+- **Marks:** every mark the book prints is added. A right mark the text already has stays where the book leaves the letter bare; so «اللَّه» keeps its shadda and fatha, and takes its last vowel from the book.
+- **Punctuation:** the book's, in place of v1's. Quotation marks are the exception: where the book prints one of a pair, the other is added; the Prophet's words ﷺ are always in quotation marks.
+- **Doubtful places** are settled by the rules above; what is left for the owner goes on one page at the end.
+
 ## Book and chapter titles
 
 Every book's and chapter's heading was read on the scan (`tools/titles.py`), and the titles are kept in `content/titles.json`, which `tools/convert_v1.py` applies (2026-11-17, the owner reviewed and agreed).
 
 - **The title is the heading as printed:** «باب» and every word of it, without its number, its marks or punctuation; the headings are set in a display face with hardly any marks. A heading runs on over the centred lines below it, in the display face or a smaller one without marks (chapter 17); text set like the matn, vocalized and full width, is the chapter's introduction ([introductions.md](introductions.md)). Spelling follows the print.
 - **v1 shortened and changed many titles**: it drops «باب» in the first 81 chapters and lines of others, adds words, has typos, and some of its titles aren't the print's at all (chapter 232, 241–243, 250, 370).
-- **Three misprints** are corrected and recorded (`misprints` in the file, `corrections` on the chapter or book): book 3's «آدب», chapter 119's «والأزرار», chapter 283's «القملة».
+- **Five misprints** are corrected and recorded (`misprints` in the file, `corrections` on the chapter or book): book 3's «آدب», chapter 119's «والأزرار», chapter 283's «القملة», and, from the third reading, chapter 301's «التكليف» and 364's «وجوه والاستعمال».
 - **Books.** The print heads 18 books. Chapters 1–83 have no كتاب heading: book 1 takes sunnah.com's «المقدمات», the owner's choice (2026-11-17). Book 5 is «كتاب آداب النوم» as printed (p. 644).
 - **Weighed under rule 8** (2026-11-28, `titles.py weigh`; `editions` in the file). They are Nawawi's own words, so only the editions of Riyad al-Salihin speak to them, by majority, a tie keeping the print: al-Fahl's, v1, Shu'ayb al-Arna'ut's (Mu'assasat al-Risala, 1998, as al-Maktaba al-Shamila serves it), and sunnah.com's for the books. v1 has a say only where it has the words on both sides of a place, since it cuts titles short. Spacing and spelling are left alone, but not an alif more or less, nor word order. A heading of other words altogether is weighed whole; where the words the majority gives are no edition's, the print's heading stays. Of 61 places in 56 titles, 21 went to the editions: 18 chapter titles take their words («باب في» in 10, 13, 17, 20 and 129, chapter 124's «والركوب عليها», 125's «أو نعلا أو نحوه», 336's «تطوعا», and others), book 3 is «كتاب أدب الطعام», and chapters 371–372 are book 20, «كتاب الاستغفار», as al-Fahl, v1 and sunnah.com head them, so the app has 20 books. The owner agreed (review page: https://claude.ai/artifact/MN1w255UupMKUcqM811Ejk).
 - **The five chapters with no hadith** (9, 70, 126, 202, 265), which came into the content with their introductions, were read on the scan and weighed the same way on 2026-12-17. Step 3's titles for them had stopped at the first line: chapters 9 and 70 run on over two and four centred lines, which both editions have too. Chapter 9 also takes the editions' «باب في» (2 to 1); the other four agree with al-Fahl.
+
+- **The third reading** (2026-12-23): chapters 159 («فجاءة») and 229 («الإثنين») take the print's spelling; the print's words for 9 («التفكير»), 38 («أمر أهله») and 329 («قوله») were misread, and the titles shown for them don't change.
 
 ## Short titles
 

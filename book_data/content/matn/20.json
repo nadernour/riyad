@@ -228,6 +228,13 @@
     "رَوَاهُ مُسْلِمٌ",
     "marks"
    ]
+  ],
+  "misprint": [
+   [
+    "كانَ رَسُولَ اللهِ",
+    "كَانَ رسولُ اللَّهِ",
+    "The print has a fatha on the subject (zoomed), an impossible form; the text's is right."
+   ]
   ]
  },
  "1879": {
@@ -236,6 +243,13 @@
     "متفقٌ عليه",
     "متَّفقٌ عَلَيْهِ",
     "v1"
+   ]
+  ],
+  "misprint": [
+   [
+    "أَنْ يَقُولُ",
+    "أَنْ يَقُولَ",
+    "The print has a damma after «أن» (zoomed), an impossible form; the text's is right."
    ]
   ]
  },
@@ -463,6 +477,13 @@
     "عيْنٌ",
     "v1"
    ]
+  ],
+  "misprint": [
+   [
+    "وعَشْرَةُ أَمْثَالِهِ",
+    "وعشَرةُ أَمْثَالِهِ",
+    "The print has a sukun on the shin; with a masculine noun counted, the number takes a fatha."
+   ]
   ]
  },
  "1886": {
@@ -533,6 +554,16 @@
     "مِنهَا ، أَوْ آخِرَ أَهْل",
     "مِنهَا ، وَآخِرَ أَهْل",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 530) has «وَآخِرَ», as v1 does; the print's «أَوْ آخِرَ» stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "وعَشْرَةَ أَمْثَالِهَا",
+    "وعشَرةَ أَمْثَالِها",
+    "The print has a sukun on the shin; with a masculine noun counted, the number takes a fatha."
+   ],
+   [
+    "عَشْرَةِ أَمْثَالِ",
+    "عَشرَةِ أَمْثَالِ",
+    "The print has a sukun on the shin here too; it takes a fatha."
    ]
   ]
  },
@@ -746,6 +777,13 @@
     "الْبُخارِيُّ",
     "marks"
    ]
+  ],
+  "misprint": [
+   [
+    "فِيهِ الْجَنَّةِ",
+    "فِيهِ الْجَنَّةَ",
+    "The print has a kasra on the object (zoomed), an impossible form; the text's is right."
+   ]
   ]
  },
  "1894": {
@@ -774,12 +812,27 @@
     "فَيَتَمنَّى يَتَمَنَّى . فَيَقُولُ",
     "فَيَتَمنَّى ويتَمنَّى . فَيَقُولُ",
     "riyad"
+   ],
+   [
+    "فَيَقُولُ لَهُ: هلْ",
+    "فَيَقُولَ لَهُ: هلْ",
+    "variant"
+   ],
+   [
+    "فَيَقُولُ: نَعمْ",
+    "فَيَقُولَ: نَعمْ",
+    "variant"
+   ],
+   [
+    "فَيقُولُ لَهُ: فَإِنَّ",
+    "فَيقُولَ لَهُ: فَإِنَّ",
+    "variant"
    ]
   ],
   "misprint": [
    [
     "فَيَتَمنَّى يَتَمَنَّى . فَيَقُولُ",
-    "فَيَتَمنَّى ويتَمنَّى . فَيَقُولُ",
+    "فَيَتَمنَّى ويتَمنَّى . فَيَقُولَ",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 532) has «وَيَتَمَنَّى», as v1 does; the print's «يَتَمَنَّى» stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
    ]
   ]

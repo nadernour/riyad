@@ -234,7 +234,14 @@
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "كانَ رَسُولَ اللهِ",
+       "correction": "كَانَ رسولُ اللَّهِ",
+       "reason": "The print has a fatha on the subject (zoomed), an impossible form; the text's is right."
+      }
+     ],
      "notes": []
     },
     {
@@ -263,7 +270,14 @@
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "أَنْ يَقُولُ",
+       "correction": "أَنْ يَقُولَ",
+       "reason": "The print has a damma after «أن» (zoomed), an impossible form; the text's is right."
+      }
+     ],
      "notes": []
     },
     {
@@ -490,7 +504,14 @@
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "وعَشْرَةُ أَمْثَالِهِ",
+       "correction": "وعشَرةُ أَمْثَالِهِ",
+       "reason": "The print has a sukun on the shin; with a masculine noun counted, the number takes a fatha."
+      }
+     ],
      "notes": []
     },
     {
@@ -533,6 +554,18 @@
        "printed": "مِنهَا ، أَوْ آخِرَ أَهْل",
        "correction": "مِنهَا ، وَآخِرَ أَهْل",
        "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 530) has «وَآخِرَ», as v1 does; the print's «أَوْ آخِرَ» stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+      },
+      {
+       "part": "matn",
+       "printed": "وعَشْرَةَ أَمْثَالِهَا",
+       "correction": "وعشَرةَ أَمْثَالِها",
+       "reason": "The print has a sukun on the shin; with a masculine noun counted, the number takes a fatha."
+      },
+      {
+       "part": "matn",
+       "printed": "عَشْرَةِ أَمْثَالِ",
+       "correction": "عَشرَةِ أَمْثَالِ",
+       "reason": "The print has a sukun on the shin here too; it takes a fatha."
       }
      ],
      "notes": []
@@ -775,7 +808,14 @@
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "فِيهِ الْجَنَّةِ",
+       "correction": "فِيهِ الْجَنَّةَ",
+       "reason": "The print has a kasra on the object (zoomed), an impossible form; the text's is right."
+      }
+     ],
      "notes": []
     },
     {
@@ -817,7 +857,7 @@
       },
       {
        "role": "prophet",
-       "text": "« إِنَّ أَدْنَى مقْعَدِ أَحدِكُمْ مِنَ الْجنَّةِ أَنْ يقولَ لَهُ: تَمنَّ فَيَتَمنَّى ويتَمنَّى . فَيَقُولُ لَهُ: هلْ تَمنَّيْتَ ؟ فَيَقُولُ: نَعمْ فَيقُولُ لَهُ: فَإِنَّ لَكَ ما تَمنَّيْتَ ومِثْلَهُ معهُ »"
+       "text": "« إِنَّ أَدْنَى مقْعَدِ أَحدِكُمْ مِنَ الْجنَّةِ أَنْ يقولَ لَهُ: تَمنَّ فَيَتَمنَّى ويتَمنَّى . فَيَقُولَ لَهُ: هلْ تَمنَّيْتَ ؟ فَيَقُولَ: نَعمْ فَيقُولَ لَهُ: فَإِنَّ لَكَ ما تَمنَّيْتَ ومِثْلَهُ معهُ »"
       },
       {
        "role": "narration",
@@ -831,7 +871,7 @@
       {
        "part": "matn",
        "printed": "فَيَتَمنَّى يَتَمَنَّى . فَيَقُولُ",
-       "correction": "فَيَتَمنَّى ويتَمنَّى . فَيَقُولُ",
+       "correction": "فَيَتَمنَّى ويتَمنَّى . فَيَقُولَ",
        "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 532) has «وَيَتَمَنَّى», as v1 does; the print's «يَتَمَنَّى» stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
       }
      ],

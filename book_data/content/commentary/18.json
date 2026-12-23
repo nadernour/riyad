@@ -35,7 +35,7 @@
    },
    {
     "term": "من لسانه ويده",
-    "meaning": "خص اللسان واليد لكثرة صدور الأمر عنها ."
+    "meaning": "خص اللسان واليد لكثرة صدور الأمر عنهما ."
    }
   ],
   "benefits": [
@@ -44,8 +44,8 @@
   "shared_with": [],
   "corrections": [],
   "notes": [
-   "Zoomed p. 1035: the meaning of «سلم» is «أمِن» with a kasra under the mim (the draft had «أمين»); «عنها» is printed with no mim.",
-   "«عنها» (meanings.1.meaning) is kept as printed, with «ها»: the owner disagreed with the dual «عنهما» on the ligature review page (2026-11-28) (misreads.json)"
+   "Zoomed p. 1035: the meaning of «سلم» is «أمِن» with a kasra under the mim (the draft had «أمين»).",
+   "Third reading (2026-12-23): meanings.1.meaning «عنها» → «عنهما»: the scan shows the print's tight dual, and the owner, who had kept «عنها» on 2026-11-28, now reads it so too (misreads.json)."
   ]
  },
  "1514": {
@@ -87,7 +87,7 @@
   "see": null,
   "meanings": [
    {
-    "term": "يزلٌ",
+    "term": "يزلُّ",
     "meaning": "يقع في الزلل ويسقط ."
    }
   ],
@@ -98,7 +98,8 @@
   "corrections": [],
   "notes": [
    "Zoomed p. 1036: «يزل» carries the curled mark the previous rounds write as tanween «ٌ» (not the book's shadda, which is drawn differently); written as printed though a tanween is odd on a verb.",
-   "Riyad's gloss «ومعنى : «يتبين» يفكر أنها خير أم لا .» before the source note is the matn, so not transcribed. The draft's benefit ran on into h. 1516's first words: removed."
+   "Riyad's gloss «ومعنى : «يتبين» يفكر أنها خير أم لا .» before the source note is the matn, so not transcribed. The draft's benefit ran on into h. 1516's first words: removed.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.0.term «يزلٌ» → «يزلُّ» (as printed)."
   ]
  },
  "1516": {
@@ -275,20 +276,14 @@
   ],
   "benefits": [
    "أهمية حفظ اللسان في سلامة الإنسان ، وذلك لأنه خليفة القلب وترجمانه ، والإنسان بأصغريه لسانه وفؤاده .",
-   "إن الأعضاء تتأثر بخطأ العضو ووقوعه فى المعصة ."
+   "إن الأعضاء تتأثر بخطأ العضو ووقوعه في المعصية ."
   ],
   "shared_with": [],
-  "corrections": [
-   {
-    "part": "benefits.1",
-    "printed": "المعصة",
-    "correction": "المعصية",
-    "reason": "a letter dropped: «المعصة» isn't a word"
-   }
-  ],
+  "corrections": [],
   "notes": [
    "The book prints «إذا أصبح : أي دخل في الصباح : نحن بك : …» with no full stop before «نحن بك», which are the hadith's words: a new item starts there, and the one before ends with « .».",
-   "Zoomed on the benefits' last two lines (p. 1039, 0.73–0.81): «لأنه» (hamza on the lam-alif), «بخطأ العضو» (the letter after «ال» is the same filled loop as a medial ع; read «العضو»), and «فى المعصة»: «فى» with an undotted final ى, and «المعصة» with no ي before the ة."
+   "Zoomed on the benefits' last two lines (p. 1039, 0.73–0.81): «لأنه» (hamza on the lam-alif), «بخطأ العضو» (the letter after «ال» is the same filled loop as a medial ع; read «العضو»), and «فى المعصة»: «فى» with an undotted final ى, and «المعصة» with no ي before the ة.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.1 «المعصة» → «المعصية» (the print is right, the recorded misprint was misread); benefits.1 «فى» → «في» (as printed)."
   ]
  },
  "1523": {
@@ -337,7 +332,7 @@
     "meaning": "فقدتك ."
    },
    {
-    "term": "يكبُ",
+    "term": "يكبُّ",
     "meaning": "يقلبهم قي النار ."
    }
   ],
@@ -362,7 +357,8 @@
   ],
   "notes": [
    "Zoomed on p. 1040, 0.83–0.94: «يكبُ» is printed with a damma on the ب (no shadda), and «قي النار» with two dots above the first letter; «ما يقوم» is printed run together («مايقوم»).",
-   "«تطفىء» is printed with ى and a hamza after it, in the term and the meaning."
+   "«تطفىء» is printed with ى and a hamza after it, in the term and the meaning.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.9.term «يكبُ» → «يكبُّ» (the mark as printed)."
   ]
  },
  "1524": {
@@ -432,7 +428,7 @@
    },
    {
     "term": "صفية",
-    "meaning": "أم المؤمنين بنت حي بن أخطب من بني النضير ."
+    "meaning": "أم المؤمنين بنت حيي بن أخطب من بني النضير ."
    },
    {
     "term": "الآية ( وما ينطق عن الهوى … )",
@@ -446,12 +442,6 @@
   "shared_with": [],
   "corrections": [
    {
-    "part": "meanings.1.meaning",
-    "printed": "بنت حي بن",
-    "correction": "بنت حيي بن",
-    "reason": "a name misspelled: Safiyya's father is Huyayy, «صفية بنت حيي بن أخطب» as the book prints it elsewhere, and «صفية بنت حيى» in Bukhari and Muslim (.cache/hadith-api)"
-   },
-   {
     "part": "benefits.0",
     "printed": "الزواجز",
     "correction": "الزواجر",
@@ -461,7 +451,8 @@
   "notes": [
    "Zoomed on p. 1042, 0.46–0.52: the name is printed «حي», one ي with its dots below; the verse range is printed «٢– ٤».",
    "The verse's term is the words before the colon, with «الآية» and the dots in the bracket as printed; it explains the verse quoted in the hadith's closing gloss, so `in_text` gives those words.",
-   "«أبلـــغ» is stretched with kashida in the print, written plain."
+   "«أبلـــغ» is stretched with kashida in the print, written plain.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.1.meaning «بنت حي بن» → «بنت حيي بن» (the print is right, the recorded misprint was misread)."
   ]
  },
  "1527": {
@@ -483,7 +474,7 @@
    {
     "term": "يأكلون لحم الناس",
     "in_text": "يَأْكُلُونَ لُحُومَ النَّاسِ",
-    "meaning": "أي يغتابون الناس ، وشبهت الغيبه بأكل اللحم يجامع التلذذ في كلِ ."
+    "meaning": "أي يغتابون الناس ، وشبهت الغيبه بأكل اللحم يجامع التلذذ في كلٍ ."
    },
    {
     "term": "ويقعون في أعراضهم",
@@ -491,7 +482,7 @@
    }
   ],
   "benefits": [
-   "التحذير الشديد من الغيبة وتشبيه المغتاب بأكل لحوم البشر والساقط في المهاوي السحيقة ."
+   "التحذير الشديد من الغيبة وتشبيه المغتاب بآكل لحوم البشر والساقط في المهاوي السحيقة ."
   ],
   "shared_with": [],
   "corrections": [
@@ -500,10 +491,17 @@
     "printed": "يجامع",
     "correction": "بجامع",
     "reason": "a dotted letter misprinted: the scan shows two dots below the first letter («يجامع»), but the sense is «by the common factor of» («بجامع التلذذ في كل»)"
+   },
+   {
+    "part": "meanings.2.meaning",
+    "printed": "وشبهت الغيبه",
+    "correction": "وشبهت الغيبة",
+    "reason": "ه for ة: «الغيبه» isn't a word"
    }
   ],
   "notes": [
-   "Zoomed on p. 1042, 0.84–0.91: «يجامع» is printed with two dots below its first letter (corrected to «بجامع»); «كلِ» carries a single kasra, not tanween; «الغيبه» is printed with a final «ه» (kept as printed, as a spelling of the letter, though the benefit prints «الغيبة»); «عُرج» carries a damma. «بأ كل» is printed with a gap inside the word: written «بأكل»."
+   "Zoomed on p. 1042, 0.84–0.91: «يجامع» is printed with two dots below its first letter (corrected to «بجامع»); «كلِ» carries a single kasra, not tanween; «الغيبه» is printed with a final «ه» (kept as printed, as a spelling of the letter, though the benefit prints «الغيبة»); «عُرج» carries a damma. «بأ كل» is printed with a gap inside the word: written «بأكل».",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.2.meaning «كلِ» → «كلٍ» (the mark as printed); benefits.0 «بأكل لحوم البشر» → «بآكل لحوم البشر» (as printed); meanings.2.meaning «وشبهت الغيبه» → «وشبهت الغيبة» (a misprint, now recorded)."
   ]
  },
  "1528": {
@@ -621,7 +619,7 @@
   "see": null,
   "meanings": [
    {
-    "term": "أخو المشيرة",
+    "term": "أخو العشيرة",
     "meaning": "أخو القبيلة ، أي بئس وهو منهم .",
     "in_text": "أَخُو الْعَشِيرَةِ"
    }
@@ -630,16 +628,10 @@
    "ما نص عليه الإمام النووي في جواز غيبة أهل الفساد والريب ، تحذيراً من الاغترار بظواهرهم ."
   ],
   "shared_with": [],
-  "corrections": [
-   {
-    "part": "meanings.0.term",
-    "printed": "المشيرة",
-    "correction": "العشيرة",
-    "reason": "a misprint: the hadith's word is «العشيرة», as the meaning «أخو القبيلة» shows"
-   }
-  ],
+  "corrections": [],
   "notes": [
-   "Zoomed on the term: the book prints «أخو المشيرة» (م, not ع), a misprint for the hadith's «أخو العشيرة»; the term is kept as printed, with a correction. Zoomed on «بئس» in the meaning: printed with the hamza seat."
+   "Zoomed on the term: the book prints «أخو المشيرة» (م, not ع), a misprint for the hadith's «أخو العشيرة»; the term is kept as printed, with a correction. Zoomed on «بئس» in the meaning: printed with the hamza seat.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.0.term «المشيرة» → «العشيرة» (the print is right, the recorded misprint was misread)."
   ]
  },
  "1533": {
@@ -651,7 +643,7 @@
   "meanings": [
    {
     "term": "ما أظن فلاناً وفلاناً يعرفان من ديننا شيئاً",
-    "meaning": "أي ليسوا على شيء من الإسلام حقيقة ."
+    "meaning": "أي ليسوا على شيءٍ من الإسلام حقيقة ."
    }
   ],
   "benefits": [
@@ -660,7 +652,8 @@
   "shared_with": [],
   "corrections": [],
   "notes": [
-   "Zoomed on «حتى لايلتبس»: «حتى» is printed with ت and final ى (the OCR read «حق»); «لايلتبس» is written «لا يلتبس» as the conventions say."
+   "Zoomed on «حتى لايلتبس»: «حتى» is printed with ت and final ى (the OCR read «حق»); «لايلتبس» is written «لا يلتبس» as the conventions say.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.0.meaning «شيء» → «شيءٍ» (the mark as printed)."
   ]
  },
  "1534": {
@@ -709,7 +702,7 @@
     "in_text": "عَبْدُ اللهِ بْنُ أُبَيٍّ"
    },
    {
-    "term": "ينفضّوا",
+    "term": "ينفضُّوا",
     "meaning": "يتفرقوا ."
    },
    {
@@ -739,7 +732,8 @@
    "«عبد الله بن أبي سلول» is linked to «عَبْدُ اللهِ بْنُ أُبَيٍّ» (the hadith doesn't name «سلول»); «لووا رؤوسهم» to «فَلَوَّوْا رُؤُوسَهُمْ» (the hadith's text has a shadda the term lacks).",
    "The OCR had cut the item «( إذا جاءك المنافقون... ) : الآية رقم / ١ …» at its bracket; restored as one item, its term the bracketed words as printed. The slash in «رقم / ١» is printed inside the meaning, not as its colon, so it is kept.",
    "Zoomed on «ينفضّوا»: the book prints a shadda on the ض.",
-   "The only benefit ends the line «… ولا يعتبر ذلك من الغيبة» with no full stop printed, and the next hadith (1536) starts on the next line; « .» is added as every item ends with it."
+   "The only benefit ends the line «… ولا يعتبر ذلك من الغيبة» with no full stop printed, and the next hadith (1536) starts on the next line; « .» is added as every item ends with it.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.1.term «ينفضّوا» → «ينفضُّوا» (the mark as printed)."
   ]
  },
  "1536": {
@@ -783,17 +777,18 @@
   "see": null,
   "meanings": [
    {
-    "term": "نمّام",
+    "term": "نمَّام",
     "meaning": "كثير النم ، وفي القاموس : النم التوريش والإغراء ورفع الحديث إشاعة له وإفساداً ، وتزيين الكلام بالكذب ."
    }
   ],
   "benefits": [
-   "أن النمام الذي يستحل النميمة وهو يعلم أنه مجمع على تحريمها لا يدخل الجنة مطلقاً ، وإن نمّ عاصياً فلا يدخل الجنة ابتداء مع الفائزين الأولين ."
+   "أن النمام الذي يستحل النميمة وهو يعلم أنه مجمع على تحريمها لا يدخل الجنة مطلقاً ، وإن نمَّ عاصياً فلا يدخل الجنة ابتداء مع الفائزين الأولين ."
   ],
   "shared_with": [],
   "corrections": [],
   "notes": [
-   "The term «نمّام» and «نمّ» in the benefit are printed with a shadda. Zoomed on «مجمع على تحريمها» (OCR «يجمع»): the word has a single dot below, the ج's, and no tooth of a ي before it; read as «مجمع», with the م squeezed onto the ج, as the sense requires."
+   "The term «نمّام» and «نمّ» in the benefit are printed with a shadda. Zoomed on «مجمع على تحريمها» (OCR «يجمع»): the word has a single dot below, the ج's, and no tooth of a ي before it; read as «مجمع», with the م squeezed onto the ج, as the sense requires.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.0.term «نمّام» → «نمَّام» (the mark as printed); benefits.0 «نمّ» → «نمَّ» (the mark as printed)."
   ]
  },
  "1538": {
@@ -951,15 +946,23 @@
    }
   ],
   "benefits": [
-   "الحث على تحري الصدق والاعتناء به ، فإنه إذا اعتنى به أكثر منه وعرف به .",
+   "الحث على تحري الصدق والاعتناء به ، فإنه إذا اعتنى به أكتر منه وعرف به .",
    "التحذير من الكذب والتساهل فيه ، والكذب أشد الأشياء ضرراً ، والصدق أشدها نفعاً .",
    "الصدق يدل على الشجاعة في مواجهة الواقع والكذب يدل على الجبن والتردد وعدم الثقة في مواجهة الواقع .",
    "الاعتياد على أمر وملازمته يصبح سجية في المرء يعرف بها ."
   ],
   "shared_with": [],
-  "corrections": [],
+  "corrections": [
+   {
+    "part": "benefits.0",
+    "printed": "أكتر منه",
+    "correction": "أكثر منه",
+    "reason": "two dots for three: «أكتر» isn't a word"
+   }
+  ],
   "notes": [
-   "The crop stops a line short: the last benefit's end «سجية في المرء يعرف بها .» was read on a zoom of p. 1055, 0.87–1.00. «على وفق ما يعلم وهو ضد», «أشد الأشياء» are printed with narrow or no spaces; «هـو» and «جامـع» are stretched with tatweel, written plain."
+   "The crop stops a line short: the last benefit's end «سجية في المرء يعرف بها .» was read on a zoom of p. 1055, 0.87–1.00. «على وفق ما يعلم وهو ضد», «أشد الأشياء» are printed with narrow or no spaces; «هـو» and «جامـع» are stretched with tatweel, written plain.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.0 «أكتر منه» → «أكثر منه» (a misprint, now recorded)."
   ]
  },
  "1544": {
@@ -1010,7 +1013,7 @@
     "meaning": "قال ابن حجر في الفتح : وذلك ليطول عذابه في النار ، لأن عقده بين طرفي الشعيرة غير ممكن ."
    },
    {
-    "term": "صُب",
+    "term": "صُبّ",
     "meaning": "سكب ."
    }
   ],
@@ -1025,7 +1028,8 @@
   "notes": [
    "Zoomed p. 1057, 0.16–0.22: «بحُلم» and «والحُلم» print a damma on the ha; the ﷺ glyph after «النبي» and the closing » of the quote were dropped by the OCR.",
    "Zoomed p. 1057, 0.225–0.255: «صُب» prints a damma on the sad and a small blurred mark over the ba that can't be told for certain (shadda or damma); only the certain damma is kept.",
-   "The OCR lost the bullet between «الجزاء من جنس العمل» and «الوعيد الشديد للمصورين»: two benefits. «بــــه» written without kashida."
+   "The OCR lost the bullet between «الجزاء من جنس العمل» and «الوعيد الشديد للمصورين»: two benefits. «بــــه» written without kashida.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.2.term «صُب» → «صُبّ» (the mark as printed)."
   ]
  },
  "1546": {
@@ -1141,13 +1145,20 @@
     "printed": "الترهب من",
     "correction": "الترهيب من",
     "reason": "a letter dropped: «الترهب» (monasticism) is not meant; the book's phrase is «الترهيب من», as in the next benefit"
+   },
+   {
+    "part": "meanings.0.meaning",
+    "printed": "إضافة الشي",
+    "correction": "إضافة الشيء",
+    "reason": "the final hamza dropped, as in h. 925 and h. 1498"
    }
   ],
   "notes": [
    "«المحض . الخالص .» is printed after «شطر : نصف .» with a full stop where the colon would be: «المحض» is the hadith's word, glossed by «الخالص», so it is an item of its own; no colon added. Zoomed p. 1062, 0.90–0.94: a small slanted stroke over the dad of «المحض» can't be told for certain (fatha or damma), so no mark is kept.",
    "Zoomed p. 1062, 0.90–0.94: «عدَنَ» prints a fatha on the dal and on the nun.",
    "The font draws «حتى» and «كما» with ligatures that look like «حق» and «كا»; written as the words. «مايخبز» written «ما يخبز»; «حفـــيرة» and «فمـــه» without kashida; «والترهيبمن» (run together) written «والترهيب من».",
-   "The OCR lost the bullets between the five benefits, and dropped ﷺ twice and read «النبي ﷺ» as «التي ما»."
+   "The OCR lost the bullets between the five benefits, and dropped ﷺ twice and read «النبي ﷺ» as «التي ما».",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.0.meaning «إضافة الشي» → «إضافة الشيء» (a misprint, now recorded)."
   ]
  },
  "1548": {
@@ -1193,13 +1204,14 @@
   "meanings": [],
   "benefits": [
    "التثبت في الأخبار ، وعدم تصديق كل ما يقال .",
-   "قال ابن علان : معنى الحديث والآثار المذكورة في الباب : الزجر عن التحدث بكل ما سمع ، فإنه يسمع الصدق والكذب ، فإن حدّث بكل ما سمع فقد كذب ، لإخباره بما لم يكن ."
+   "قال ابن علان : معنى الحديث والآثار المذكورة في الباب : الزجر عن التحدث بكل ما سمع ، فإنه يسمع الصدق والكذب ، فإن حدَّث بكل ما سمع فقد كذب ، لإخباره بما لم يكن ."
   ],
   "shared_with": [],
   "corrections": [],
   "notes": [
    "The book prints no word meanings for this hadith.",
-   "Zoomed p. 1065 0.45-0.55: «حدّث» is printed with a shadda; «مايقال» printed with no space, written «ما يقال» by the rule."
+   "Zoomed p. 1065 0.45-0.55: «حدّث» is printed with a shadda; «مايقال» printed with no space, written «ما يقال» by the rule.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.1 «حدّث» → «حدَّث» (the mark as printed)."
   ]
  },
  "1550": {
@@ -1382,7 +1394,7 @@
     "meaning": "الذي يقع في أعراض الناس بالذم والغيبة ."
    },
    {
-    "term": "اللعّان",
+    "term": "اللعَّان",
     "meaning": "كثير اللعن ."
    },
    {
@@ -1399,7 +1411,9 @@
   ],
   "shared_with": [],
   "corrections": [],
-  "notes": []
+  "notes": [
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.2.term «اللعّان» → «اللعَّان» (the mark as printed)."
+  ]
  },
  "1558": {
   "id": 1558,
@@ -1531,7 +1545,7 @@
   "see": null,
   "meanings": [
    {
-    "term": "المتسابّان",
+    "term": "المتسابَّان",
     "meaning": "اللذان يسب كل منهما الآخر ."
    },
    {
@@ -1550,7 +1564,8 @@
   "shared_with": [],
   "corrections": [],
   "notes": [
-   "Zoomed on the meanings (p. 1074): the book prints a shadda on «المتسابّان» and «السبّ», kept."
+   "Zoomed on the meanings (p. 1074): the book prints a shadda on «المتسابّان» and «السبّ», kept.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.0.term «المتسابّان» → «المتسابَّان» (the mark as printed)."
   ]
  },
  "1564": {
@@ -1571,7 +1586,7 @@
    },
    {
     "term": "لا تعينوا عليه الشيطان",
-    "meaning": "قال ابن علان : وجه عونهم الشيطان بذلك ، أن الشيطان يريد بتزيينه له المعصية حصول الخزي ، فإذا دعوا عليه به فكأنهم قد حصّلوا مقصود الشيطان ."
+    "meaning": "قال ابن علان : وجه عونهم الشيطان بذلك ، أن الشيطان يريد بتزيينه له المعصية حصول الخزي ، فإذا دعوا عليه به فكأنهم قد حصَّلوا مقصود الشيطان ."
    }
   ],
   "benefits": [
@@ -1583,7 +1598,8 @@
   "corrections": [],
   "notes": [
    "The draft's `see` («مر ) .») was a scrap of the source note: there is no cross-reference.",
-   "Zoomed p. 1074 (0.84–0.92): «حصّلوا» has a shadda; «الخزي» with the dot. Zoomed p. 1075 (0.10–0.14): «حد الخمر» (the OCR read «الحمر»)."
+   "Zoomed p. 1074 (0.84–0.92): «حصّلوا» has a shadda; «الخزي» with the dot. Zoomed p. 1075 (0.10–0.14): «حد الخمر» (the OCR read «الحمر»).",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.2.meaning «حصّلوا» → «حصَّلوا» (the mark as printed)."
   ]
  },
  "1565": {
@@ -1603,19 +1619,13 @@
    }
   ],
   "benefits": [
-   "أنْ ظلم العبيد والخدم ، ولو بالكلام ، يجلب عذاب الله للظالم يوم القيامة ، إظهاراً لكمال عدل الله تعالى ."
+   "أنّ ظلم العبيد والخدم ، ولو بالكلام ، يجلب عذاب الله للظالم يوم القيامة ، إظهاراً لكمال عدل الله تعالى ."
   ],
   "shared_with": [],
-  "corrections": [
-   {
-    "part": "benefits.0",
-    "printed": "أنْ ظلم",
-    "correction": "أنّ ظلم",
-    "reason": "the mark on «أن» prints as a sukun, but before the noun «ظلم» the word must be «أنّ»: likely a broken shadda"
-   }
-  ],
+  "corrections": [],
   "notes": [
-   "Zoomed p. 1075 (0.48–0.52): the mark over the nun of the benefit's first word looks like a small circle (sukun), not a shadda; kept as printed with a correction."
+   "Zoomed p. 1075 (0.48–0.52): the mark over the nun of the benefit's first word looks like a small circle (sukun), not a shadda; kept as printed with a correction.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.0 «أنْ ظلم» → «أنّ ظلم» (the print is right, the recorded misprint was misread)."
   ]
  },
  "1566": {
@@ -1636,12 +1646,13 @@
    }
   ],
   "benefits": [
-   "النهي عن سب أموات المسلمين ، أما أموات الكفار فيجوز سبهم عموماً ، وأما المعيّن منهم فلا يجوز سبه ، لاحتمال أنه مات مسلماً ، إلا أن يكون ممن نص الشارع على موته كافراً كأبي لهب وأبي جهل ."
+   "النهي عن سب أموات المسلمين ، أما أموات الكفار فيجوز سبهم عموماً ، وأما المعيَّن منهم فلا يجوز سبه ، لاحتمال أنه مات مسلماً ، إلا أن يكون ممن نص الشارع على موته كافراً كأبي لهب وأبي جهل ."
   ],
   "shared_with": [],
   "corrections": [],
   "notes": [
-   "The benefits are at the top of p. 1076, outside the listed crop; read on a zoom of p. 1076 (0.04–0.30), which shows «المعيّن» with a shadda. Chapter 268's heading and verse follow them and are left out."
+   "The benefits are at the top of p. 1076, outside the listed crop; read on a zoom of p. 1076 (0.04–0.30), which shows «المعيّن» with a shadda. Chapter 268's heading and verse follow them and are left out.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.0 «المعيّن» → «المعيَّن» (the mark as printed)."
   ]
  },
  "1567": {
@@ -1894,7 +1905,7 @@
    },
    {
     "term": "نأخذ به",
-    "meaning": "نعامله بمقتضاه من حدِ أو تعزير ."
+    "meaning": "نعامله بمقتضاه من حدٍ أو تعزير ."
    }
   ],
   "benefits": [
@@ -1904,7 +1915,8 @@
   "shared_with": [],
   "corrections": [],
   "notes": [
-   "Zoomed on p. 1082, 0.18–0.27: «حدِ» has one stroke under the dal, a kasra, kept as printed; «نعامله» (the draft had «تعامله»)."
+   "Zoomed on p. 1082, 0.18–0.27: «حدِ» has one stroke under the dal, a kasra, kept as printed; «نعامله» (the draft had «تعامله»).",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.1.meaning «حدِ» → «حدٍ» (the mark as printed)."
   ]
  },
  "1575": {
@@ -2146,7 +2158,7 @@
   "see": null,
   "meanings": [
    {
-    "term": "ذكرَ رجلُ",
+    "term": "ذكرَ رجلٌ",
     "meaning": "هو حبان بن منقذ ."
    },
    {
@@ -2160,7 +2172,8 @@
   "shared_with": [],
   "corrections": [],
   "notes": [
-   "Zoomed p. 1088 0.20-0.23: the terms print a fatha on «ذكرَ», one damma (not tanween) on «رجلُ» and a damma on «يُخدع»; kept as printed."
+   "Zoomed p. 1088 0.20-0.23: the terms print a fatha on «ذكرَ», one damma (not tanween) on «رجلُ» and a damma on «يُخدع»; kept as printed.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.0.term «ذكرَ رجلُ» → «ذكرَ رجلٌ» (the mark as printed)."
   ]
  },
  "1585": {
@@ -2373,7 +2386,7 @@
   "see": null,
   "meanings": [
    {
-    "term": "أوحى إليّ أن تواضعوا",
+    "term": "أوحى إليَّ أن تواضعوا",
     "meaning": "أي أمرنى وإياكم بالتواضع والمبالغة فيه ."
    },
    {
@@ -2395,7 +2408,8 @@
    }
   ],
   "notes": [
-   "Zoomed on p. 1092, 0.77–0.82: the term is printed «يبعي», with no dot on the ع, and «إليّ» with a shadda."
+   "Zoomed on p. 1092, 0.77–0.82: the term is printed «يبعي», with no dot on the ع, and «إليّ» with a shadda.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.0.term «إليّ» → «إليَّ» (the mark as printed)."
   ]
  },
  "1592": {
@@ -2529,7 +2543,7 @@
   "benefits": [
    "من فوائد الصلاة في الإسلام أنها تحفظ المودة بين المسلمين ، وتقوي روابط الأخوة بينهم .",
    "أن الشيطان يسعى في إيقاع الخصومات والشحناء والحروب والفتن ونحوها بين المسلمين ، ولذلك يجب على المسلم أن يجاهد نفسه ويحملها على الابتعاد عن ذلك واللجوء الى الله والاستعاذة به .",
-   "هذا الحديث من معجزات النبي ﷺ ، لأنه أخبر عن مغيب فكان كما أخبر ."
+   "هذا الحديث من معجزات النبي ﷺ ، لأنه أخبر عن مغيَّب فكان كما أخبر ."
   ],
   "shared_with": [],
   "corrections": [],
@@ -2537,7 +2551,8 @@
    "The draft joined the three benefits (bullets lost): split them.",
    "Riyad al-Salihin's own gloss of «التحريش» after the matn (p. 1095) is part of the matn, not the commentary: left out.",
    "Zoomed on «مغيب» (p. 1096): a small curl stands over the ya/ba, like a damma or a broken shadda; neither fits the word as a damma, so it is not kept. Check on the scan if needed.",
-   "«كما» is printed with the compressed kaf-mim ligature (looks like «كا»)."
+   "«كما» is printed with the compressed kaf-mim ligature (looks like «كا»).",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.2 «مغيب» → «مغيَّب» (the mark as printed)."
   ]
  },
  "1597": {
@@ -2697,7 +2712,7 @@
   "meanings": [
    {
     "term": "نصبوا طيراً",
-    "meaning": "أي جعلوه هدفاً وغرضا ."
+    "meaning": "أي جعلوه هدفاً وغرضاً ."
    },
    {
     "term": "كل خاطئة",
@@ -2709,7 +2724,9 @@
   ],
   "shared_with": [],
   "corrections": [],
-  "notes": []
+  "notes": [
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.0.meaning «وغرضا .» → «وغرضاً .» (the mark as printed)."
+  ]
  },
  "1604": {
   "id": 1604,
@@ -2891,16 +2908,26 @@
   "see": null,
   "meanings": [
    {
-    "term": "في بعث",
-    "meaning": "أي في جيش مبعوث به ."
+    "term": "قي بعث",
+    "meaning": "أي في جيش مبعوث به .",
+    "in_text": "فِي بعثٍ"
    }
   ],
   "benefits": [
    "النهي عن الإحراق بالنار ، والاكتفاء بالقتل كأقصى درجات التأديب والعقوبة حتى للأعداء ."
   ],
   "shared_with": [],
-  "corrections": [],
-  "notes": []
+  "corrections": [
+   {
+    "part": "meanings.0.term",
+    "printed": "قي بعث",
+    "correction": "في بعث",
+    "reason": "two dots for one: the hadith has «فِي بَعْثٍ»"
+   }
+  ],
+  "notes": [
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.0.term «قي بعث» → «في بعث» (a misprint, now recorded)."
+  ]
  },
  "1612": {
   "id": 1612,
@@ -3072,12 +3099,14 @@
    }
   ],
   "benefits": [
-   "تحريم الربا والتغليظ الشديد في ذلك ، لأنه إذا لعن الكاتب والشاهدان مع أنهما لا يصيبهما منه شيء ، فلأن يلعن المباشر له من آخذ أو معط بالأولى .",
+   "تحريم الربا والتغليظ الشديد في ذلك ، لأنه إذا لعن الكاتب والشاهدان مع أنهما لا يصيبهما منه شيء ، فلأن يلعن المباشر له من آخذٍ أو معط بالأولى .",
    "التحذير الشديد على هذا النوع من التعامل ، وكذا كل من يساعد عليه أو يرغب فيه أو يدل عليه ، فالإسلام نظام قائم على التعاون والقرض الحسن لا على الاستغلال والأنانية ."
   ],
   "shared_with": [],
   "corrections": [],
-  "notes": []
+  "notes": [
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.0 «من آخذ أو معط» → «من آخذٍ أو معط» (the mark as printed)."
+  ]
  },
  "1618": {
   "id": 1618,
@@ -3190,7 +3219,7 @@
    }
   ],
   "benefits": [
-   "التحذير من ترك الإخلاص لله تعالى في طلب العلم الشرعي ، أن تحصيل الدنيا بالدين سبب إلى الحرمان من نعيم الجنة يوم القيامة ، ولكن لا يلزم من المنع من وجدان ريح الجنة المنع من دخولها إما بعد التعذيب أو قبله ، بل يجوز ذلك ، ويكون كمنع شارب الخمر في الدنيا من شرب خمر الجنة ، ولابس الحرير في الدنيا من لبسه فيها .",
+   "التحذير من ترك الإخلاص لله تعالى في طلب العلم الشرعي ، وأن تحصيل الدنيا بالدين سبب إلى الحرمان من نعيم الجنة يوم القيامة ، ولكن لا يلزم من المنع من وجدان ريح الجنة المنع من دخولها إما بعد التعذيب أو قبله ، بل يجوز ذلك ، ويكون كمنع شارب الخمر في الدنيا من شرب خمر الجنة ، ولابس الحرير في الدنيا من لبسه فيها .",
    "الحكمة في منع طالب العلم لتحصيل متاع الدنيا من ريح الجنة ؛ أنه قصر طلبه على الحقير الفاني ، واستبدل الأدنى بالذي هو خير ، فناسب أن يُمنع ما أعد لمن علت همته زيادة في تشريفه ."
   ],
   "shared_with": [],
@@ -3198,7 +3227,8 @@
   "notes": [
    "Two bullets; the book prints no full stop before the second («من لبسه فيها • الحكمة»), so the first ends with « .» by the item-ends rule.",
    "Zoomed p. 1114 0.29–0.35: «من نعيم الجنة» is blotted (the ن's dot and the ع run together; the OCR read «تميم»); read as «نعيم», which the context needs.",
-   "«أن يُمنع»: the book prints a damma on the ي."
+   "«أن يُمنع»: the book prints a damma on the ي.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.0 «الشرعي ، أن تحصيل» → «الشرعي ، وأن تحصيل» (as printed)."
   ]
  },
  "1623": {
@@ -3403,7 +3433,7 @@
   ],
   "benefits": [
    "أمر النبي ﷺ زوجتيه بالاحتجاب من الأعمى لكريم مقامهن رضي الله عنهن ، أما غيرهن من النساء فلا يجب عليهن الاحتجاب لحضور الأعمى ، وإنما حرم عليهن النظر إليه إذا كان أجنبياً منهن لما يترتب على ذلك من الفتنة .",
-   "تحريم نظر المرأة إلى الرجل الأجنبي وقد ذهب جمع من العلماء إلى جواز ذلك إذا لم يترتب على ذلك مفسده محتجين بأدلة أخرى ."
+   "تحريم نظر المرأة إلى الرجل الأجنبي وقد ذهب جمع من العلماء إلى جواز ذلك إذا لم يثرثب على ذلك مفسده محتجين بأدلة أخرى ."
   ],
   "shared_with": [],
   "corrections": [
@@ -3412,11 +3442,18 @@
     "printed": "مفسده",
     "correction": "مفسدة",
     "reason": "misspelled: final «ه» for «ة» (zoom p. 1118, 0.64–0.68 shows no dots)"
+   },
+   {
+    "part": "benefits.1",
+    "printed": "لم يثرثب",
+    "correction": "لم يترتب",
+    "reason": "three dots for two, twice: «يثرثب» isn't a word"
    }
   ],
   "notes": [
    "«ابن أم مكتوم» is the hadith's narration's name, glossed as an item of its own after a full stop with a colon.",
-   "Two benefits: the bullet before «تحريم» was read by the OCR as a full stop."
+   "Two benefits: the bullet before «تحريم» was read by the OCR as a full stop.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.1 «لم يثرثب» → «لم يترتب» (a misprint, now recorded)."
   ]
  },
  "1629": {
@@ -3443,13 +3480,14 @@
    "النهي عن النظر إلى العورات ولو مع اتحاد الجنس فضلاً عن اختلافه .",
    "حرص الإسلام على طهارة المجتمع وقفل باب الزنا .",
    "تحريم النظر إلى عورة الرجل من سرته إلى تحت ركبته ، وكذلك عورة الأمة ( الرقيقة ) ، وكذا عورة المرأة ( الحرة ) بالنسبة إلى المرأة ومحارمها ، وأما بالنسبة للرجل الأجنبي فجميع بدنها عورة إلا الوجه والكفين إذا أمنت الفتنة .",
-   "قال الإمام النووي رحمه الله تعالى : ويحرم النظر إلى الأمرد إذا كان حسن الصورة أمنت الفتنة أم لا ."
+   "قال الإمام النووي رحمه الله تعالى : ويحرم النظر إلى الأمرد إذا كان حسن الصورة أُمنت الفتنة أم لا ."
   ],
   "shared_with": [],
   "corrections": [],
   "notes": [
    "The first meaning is printed «الرجل المراد الذكر» with no colon after «الرجل» (zoomed on p. 1119): «الرجل», a word of the hadith glossed by what follows, is the term, with no colon added.",
-   "The OCR lost the bullets between the benefits; split at the three bullets on the scan."
+   "The OCR lost the bullets between the benefits; split at the three bullets on the scan.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.3 «حسن الصورة أمنت الفتنة أم لا» → «حسن الصورة أُمنت الفتنة أم لا» (the mark as printed)."
   ]
  },
  "1630": {
@@ -3520,23 +3558,17 @@
   ],
   "benefits": [
    "الحض على التكافل بين المسلمين وحرص كل منهم على سلامة الآخرين .",
-   "التحذير من خانة المجاهدين في سبيل الله ؛ لأن المجاهدين يقومون بنصرة الدين ويدافعون عن القاعدين ، فلا يجوز لقاعد أن يتعرض لنسائهم بوجه من وجوه الريب مستغلاً غياب الزوج .",
+   "التحذير من خيانة المجاهدين في سبيل الله ؛ لأن المجاهدين يقومون بنصرة الدين ويدافعون عن القاعدين ، فلا يجوز لقاعد أن يتعرض لنسائهم بوجه من وجوه الريب مستغلاً غياب الزوج .",
    "يجرد المعتدي على نساء المجاهدين من حسناته يوم القيامة وكان من الهالكين الخاسرين .",
    "حيطة الإسلام على أمن وسلامة أهل المجاهدين والغائبين عن أهليهم ."
   ],
   "shared_with": [],
-  "corrections": [
-   {
-    "part": "benefits.1",
-    "printed": "خانة",
-    "correction": "خيانة",
-    "reason": "a letter dropped: «خانة» isn't the word meant; the benefit warns against betraying the fighters' families"
-   }
-  ],
+  "corrections": [],
   "notes": [
    "«خانة» zoomed on p. 1120: printed so, with no ي.",
    "«حيطة» zoomed on p. 1121: printed so; kept.",
-   "The OCR lost two bullets; split at the four bullets on the scan."
+   "The OCR lost two bullets; split at the four bullets on the scan.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.1 «خانة» → «خيانة» (the print is right, the recorded misprint was misread)."
   ]
  },
  "1633": {
@@ -4016,20 +4048,14 @@
    }
   ],
   "benefits": [
-   "النهي عن نتف الشيب من بين الشعر حث كان ، لأنه علامة طول العمر والشيخوخة ، ولأنه النذير إلى الدار الآخرة ، وورد أن الله تعالى يستحي أن يعذب ذا الشيبة في الإسلام ."
+   "النهي عن نتف الشيب من بين الشعر حيث كان ، لأنه علامة طول العمر والشيخوخة ، ولأنه النذير إلى الدار الآخرة ، وورد أن الله تعالى يستحيي أن يعذب ذا الشيبة في الإسلام ."
   ],
   "shared_with": [],
-  "corrections": [
-   {
-    "part": "benefits.0",
-    "printed": "حث كان",
-    "correction": "حيث كان",
-    "reason": "the ي's tooth is missing: «حث» isn't the word here"
-   }
-  ],
+  "corrections": [],
   "notes": [
    "Zoomed p. 1131 (0.87–0.91): «حث كان» printed with no tooth for the ي and the ن of «كان» faintly inked; kept as printed with a correction.",
-   "Zoomed p. 1132 (0.07–0.10): a speck over the د of «الدار» is not a mark; not kept."
+   "Zoomed p. 1132 (0.07–0.10): a speck over the د of «الدار» is not a mark; not kept.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.0 «يستحي أن يعذب» → «يستحيي أن يعذب» (as printed); benefits.0 «حث كان» → «حيث كان» (the print is right, the recorded misprint was misread)."
   ]
  },
  "1649": {
@@ -4083,14 +4109,16 @@
    }
   ],
   "benefits": [
-   "كراهة الاستنجاء ومس الذكر باليمين ، ومثلها كل مستقذر ، تكريماً لليمين ، ولأنه يأكل بها .",
+   "كراهة الاستنجاء ومس الذكر باليمين ، ومثلهما كل مستقذر ، تكريماً لليمين ، ولأنه يأكل بها .",
    "كراهة التنفس في الإناء أثناء الشرب .",
    "يجوز استعمال اليمين لإزالة المستقذرات عند الضرورة إذا كان في اليد اليسرى علة .",
    "حرص الإسلام على كمال النظافة ، والبعد عن القاذورات ، وتخصيص اليد اليمنى للأمور الكريمة من أكل وشرب وكتابة ومصافحة ، وجعل اليد اليسرى لما سوى ذلك من الأمور المستكرهة ."
   ],
   "shared_with": [],
   "corrections": [],
-  "notes": []
+  "notes": [
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.0 «ومثلها كل مستقذر» → «ومثلهما كل مستقذر» (the print has the dual «هما»)."
+  ]
  },
  "1651": {
   "id": 1651,
@@ -4132,7 +4160,7 @@
    }
   ],
   "benefits": [
-   "كراهة المشي وإحدى الرجلين منتعلة والأخرى حافية ، لأن في هذا تشويها وإخلالاً بالوقار ، وقد يكون سبباً للسخرية والاستهزاء ، كما أنه يجعل المشي عسيراً وقد يكون سبب تعثره وسقوطه على الأرض ، فإن كان هناك عذر يمنع من لبس النعل في إحدى الرجلين فلا كراهة ."
+   "كراهة المشي وإحدى الرجلين منتعلة والأخرى حافية ، لأن في هذا تشويهاً وإخلالاً بالوقار ، وقد يكون سبباً للسخرية والاستهزاء ، كما أنه يجعل المشي عسيراً وقد يكون سبب تعثره وسقوطه على الأرض ، فإن كان هناك عذر يمنع من لبس النعل في إحدى الرجلين فلا كراهة ."
   ],
   "shared_with": [
    1651
@@ -4140,7 +4168,8 @@
   "corrections": [],
   "notes": [
    "The meanings are printed under a misprinted heading «أفاد الحديث» (terms with colons, no bullets): they go in meanings. The benefits follow under «أفاد الحديث : والذي قبله :», so shared_with is 1651, which has no benefits of its own.",
-   "Zoomed on «تشويها» (p. 1133): printed with no tanween."
+   "Zoomed on «تشويها» (p. 1133): printed with no tanween.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.0 «تشويها وإخلالاً» → «تشويهاً وإخلالاً» (the mark as printed)."
   ]
  },
  "1653": {
@@ -4534,13 +4563,14 @@
    "أن بكاء العين وحزن القلب عند المصائب جائز لا عقاب عليه ، كما أنه لا ثواب فيه لأنه أمر جبلي وفطري ، وأما العقاب والثواب فمرتبطان بما يدل على السخط والضجر أو الرضى والتفويض .",
    "استحباب عيادة المريض والسؤال عنه ، وهي من حق المسلم على أخيه المسلم .",
    "كمال فضله ﷺ وتواضعه ، ومدى شفقته على أصحابه وحسن تفقده لهم ، وتعليمه الناس أحكام الشريعة في المناسبات ، وتجلية الأمور لهم ، وخاصة مما شكوا فيه أو التبس عليهم .",
-   "حسن أسلوبه ﷺ في تعليمه وإثارة انتباه السامعين لما يلقيه من إرشاد وتوجيه ."
+   "حسن أُسلوبه ﷺ في تعليمه وإثارة انتباه السامعين لما يلقيه من إرشاد وتوجيه ."
   ],
   "shared_with": [],
   "corrections": [],
   "notes": [
    "The term «يعذب بهذا» is printed run together («يعذببهذا:»); written as two words.",
-   "Zoomed on the meanings: «يشتكى» and «أتى» are printed with a final «ى»."
+   "Zoomed on the meanings: «يشتكى» and «أتى» are printed with a final «ى».",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.3 «حسن أسلوبه» → «حسن أُسلوبه» (the mark as printed)."
   ]
  },
  "1666": {
@@ -4587,15 +4617,15 @@
   "meanings": [
    {
     "term": "أسيد",
-    "meaning": "هو من صفار التابعين - انظره في التراجم - ."
+    "meaning": "هو من صغار التابعين - انظره في التراجم - ."
    },
    {
     "term": "المبايعات",
     "meaning": "أي اللواتي بايعن النبي ﷺ ."
    },
    {
-    "term": "ألّا نخمش",
-    "meaning": "ألا نجرح من الخمش ، وهو أن يجرح ظاهر البشرة بالظفر ، ويطلق على الأثر .",
+    "term": "ألَّا نخمش",
+    "meaning": "ألا نجرح من الخمش ، وهو أن يجرج ظاهر البشرة بالظفر ، ويطلق على الأثر .",
     "in_text": "أَنْ لاَ نَخْمِشَ"
    },
    {
@@ -4613,16 +4643,17 @@
   "shared_with": [],
   "corrections": [
    {
-    "part": "meanings.0.meaning",
-    "printed": "صفار",
-    "correction": "صغار",
-    "reason": "a dot misplaced: «صفار التابعين» is meant as «صغار التابعين», the junior Followers"
+    "part": "meanings.2.meaning",
+    "printed": "أن يجرج",
+    "correction": "أن يجرح",
+    "reason": "a dot too many: scratching wounds («يجرح») the skin"
    }
   ],
   "notes": [
    "Zoomed: «صفار» is printed with the dot of fa (one dot above, the letter's loop closed), a misprint for «صغار»; the term is printed «ألاّ نخمش» with a shadda over the lam-alif, and its meaning «ألانجرح» run together with no mark, written «ألا نجرح»; «يجرح» (not «يحرج») in the meaning.",
    "The term «ألّا نخمش» (أن لا) is the hadith's «أَنْ لاَ نَخْمِشَ», its in_text.",
-   "The dashes around «انظره في التراجم» are printed as in the book."
+   "The dashes around «انظره في التراجم» are printed as in the book.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.2.term «ألّا نخمش» → «ألَّا نخمش» (the mark as printed); meanings.0.meaning «صفار» → «صغار» (the print is right, the recorded misprint was misread); meanings.2.meaning «أن يجرج» → «أن يجرح» (a misprint, now recorded)."
   ]
  },
  "1668": {
@@ -4752,9 +4783,17 @@
    "ما يصدق من قول الكهان هو من استراق الجن للسمع ، وقد كانوا قبل بعثة النبي ﷺ يقعدون مقاعد دون السماء الدنيا يستمعون ما يجري في الملأ الأعلى ، فبطل ذلك ومنعوا منه ببعثة النبي ﷺ ، فأصبحوا يسترقون السمع استراقاً فيقذفون بالشهب ، وهذا ما أخبر به القرآن الكريم ."
   ],
   "shared_with": [],
-  "corrections": [],
+  "corrections": [
+   {
+    "part": "meanings.9.meaning",
+    "printed": "بقوله أو يلقيه",
+    "correction": "يقوله أو يلقيه",
+    "reason": "a dot dropped: «يقوله أو يلقيه» explains the verb «فيوحيه»"
+   }
+  ],
   "notes": [
-   "Zoomed on «صدَقَ» (benefits.0): the book prints a fatha on the dal and on the qaf."
+   "Zoomed on «صدَقَ» (benefits.0): the book prints a fatha on the dal and on the qaf.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.9.meaning «بقوله أو يلقيه» → «يقوله أو يلقيه» (a misprint, now recorded)."
   ]
  },
  "1671": {
@@ -4770,7 +4809,7 @@
    },
    {
     "term": "عن بعض أزواج النبي ﷺ",
-    "meaning": "في رواية عند مسلم : عن حفصة بنت عمر رضي الله عنها ."
+    "meaning": "في رواية عند مسلم : عن حفصة بنت عمر رضي الله عنهما ."
    },
    {
     "term": "عرَّافاً",
@@ -4789,7 +4828,8 @@
   "shared_with": [],
   "corrections": [],
   "notes": [
-   "Zoomed on «عرَّافاً» and «يسمَّى»: the book prints a shadda and a fatha on the ra and on the mim. The draft joined the first two benefits: the scan shows a bullet between them."
+   "Zoomed on «عرَّافاً» and «يسمَّى»: the book prints a shadda and a fatha on the ra and on the mim. The draft joined the first two benefits: the scan shows a bullet between them.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.1.meaning «عن حفصة بنت عمر رضي الله عنها» → «عن حفصة بنت عمر رضي الله عنهما» (the print has the dual «هما»)."
   ]
  },
  "1672": {
@@ -4991,14 +5031,15 @@
   ],
   "benefits": [
    "النهي عن اعتقاد تأثير المرض بالصحيح رأساً بسبب مخالطة المريض وأنه لا أثر لشيء في شيء آخر إلا بتقدير الله عز وجل .",
-   "النهي عن التسبب بنقل المرض ومنه اختلاط الأصحاء بالمرضى لا سيما إذا ثبت أن الجرثوم يسري من شخص إلى آخر .",
+   "النهي عن التسبب بنقل المرض ومنه اختلاط الأصحاء بالمرضى لا سيما إذا ثبتَ أن الجرثوم يسري من شخص إلى آخر .",
    "النهي عن التشاؤم والحث على التفاؤل واستحبابه لما فيه من حسن الظن بالله عز وجل ، لذلك كان يعجبه ﷺ .",
    "استحباب التكلم بما يبعث في النفس البُشرى والأمل والحث على استماعه وكراهة التكلم بما يسوء النفس ويحملها على التشاؤم والتنفير من استماعه ."
   ],
   "shared_with": [],
   "corrections": [],
   "notes": [
-   "The OCR lost the bullets before the last three benefits and the ﷺ glyph after «يعجبه». Zoomed on «البُشرى» (p. 1148, 0.70–0.74): a damma is printed on the ba; and on «ثبت» (0.62–0.65): no marks."
+   "The OCR lost the bullets before the last three benefits and the ﷺ glyph after «يعجبه». Zoomed on «البُشرى» (p. 1148, 0.70–0.74): a damma is printed on the ba; and on «ثبت» (0.62–0.65): no marks.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.1 «إذا ثبت» → «إذا ثبتَ» (the mark as printed)."
   ]
  },
  "1677": {
@@ -5015,12 +5056,13 @@
   ],
   "benefits": [
    "أن الشؤم قد يتوقع في الأمور المذكورة ، فإذا تشاءم المرء من واحدة منها تركها واستبدل بها غيرها ، وقالوا : شؤم المرأة إذا كانت غير ولود ، وشؤم الفرس إذا لم يغز عليها ، وشؤم الدار جار السوء . وجاء في حديث رواه الطبراني « شؤم الدار ضيق ساحتها وخبث جيرانها ، وشؤم الدابة منعها ظهرها ، وشؤم المرأة عقم رحمها وسوء خلقها » . وفي حديث للحاكم : « ثلاث من الشقاء : المرأة تراها تسوءك أو تحمل لسانها عليك ، والدابة تكون قطوفاً فإن ضربتها أتعبتك وإن تركتها لم تلحق أصحابك ، والدار تكون ضيقة قليلة المرافق » .",
-   "لا شؤم في غير ما ذكر في زمن أو مكان أو شيء من الأشياء مما يتشاءم منه أحياناً بعض الناس ."
+   "لا شؤم في غير ما ذكر في زمن أو مكان أو شيءٍ من الأشياء مما يتشاءم منه أحياناً بعض الناس ."
   ],
   "shared_with": [],
   "corrections": [],
   "notes": [
-   "The OCR read «وشؤم الفرس» as «وسوم» and «عقم رحمها» as «عظم» (zoomed, p. 1149, 0.30–0.34), and lost the bullet before «لا شؤم». The commentary's first crop (p. 1148) shows only the end of the matn, so pages is [1149]."
+   "The OCR read «وشؤم الفرس» as «وسوم» and «عقم رحمها» as «عظم» (zoomed, p. 1149, 0.30–0.34), and lost the bullet before «لا شؤم». The commentary's first crop (p. 1148) shows only the end of the matn, so pages is [1149].",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.1 «أو شيء من الأشياء» → «أو شيءٍ من الأشياء» (the mark as printed)."
   ]
  },
  "1678": {
@@ -5031,12 +5073,13 @@
   "see": null,
   "meanings": [],
   "benefits": [
-   "كراهة التطير ، والحث على الاقتداء به ﷺ في عدم التطير من أي شيء والتفاؤل في كل شيء ."
+   "كراهة التطير ، والحث على الاقتداء به ﷺ في عدم التطير من أي شيءٍ والتفاؤل في كل شيءٍ ."
   ],
   "shared_with": [],
   "corrections": [],
   "notes": [
-   "The book gives this hadith no word meanings. The OCR left out the ﷺ glyph after «به»."
+   "The book gives this hadith no word meanings. The OCR left out the ﷺ glyph after «به».",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.0 «أي شيء والتفاؤل في كل شيء» → «أي شيءٍ والتفاؤل في كل شيءٍ» (the mark as printed)."
   ]
  },
  "1679": {
@@ -5066,12 +5109,13 @@
   ],
   "benefits": [
    "أن الطيرة تطلق على التفاؤل وعلى التشاؤم ، ومن خلق المسلم التفاؤل وعدم التشاؤم .",
-   "الاستعانة بالله تعالى والالتجاء إليه لدفع شر ما يتوقع منه الشر ، واستحباب الدعاء المذكور عند طروء ما يتشاءم منه الناس عادة ، أو حصول شيء في النفس ."
+   "الاستعانة بالله تعالى والالتجاء إليه لدفع شر ما يتوقع منه الشر ، واستحباب الدعاء المذكور عند طروء ما يتشاءم منه الناس عادة ، أو حصول شيءٍ في النفس ."
   ],
   "shared_with": [],
   "corrections": [],
   "notes": [
-   "The draft ended with «أو وتحريم .», which the book doesn't print here (the crop ends at «في النفس .»): removed. Zoomed on «لايجعله» (p. 1149, 0.87–0.94): the book prints «يجعله», with the pronoun. The OCR lost the bullet before «الاستعانة»."
+   "The draft ended with «أو وتحريم .», which the book doesn't print here (the crop ends at «في النفس .»): removed. Zoomed on «لايجعله» (p. 1149, 0.87–0.94): the book prints «يجعله», with the pronoun. The OCR lost the bullet before «الاستعانة».",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.1 «أو حصول شيء في النفس» → «أو حصول شيءٍ في النفس» (the mark as printed)."
   ]
  },
  "1680": {
@@ -5102,16 +5146,24 @@
     "printed": "هذه الصورة",
     "correction": "هذه الصور",
     "reason": "the hadith has al-Fahl's words here (rule 8), so the term quoting it follows them (the owner's decision, 2026-11-28)"
+   },
+   {
+    "part": "benefits.0",
+    "printed": "ذلك البته",
+    "correction": "ذلك البتة",
+    "reason": "ه for ة: «البته» isn't a word; h. 1553 prints «البتة»"
    }
   ],
-  "notes": []
+  "notes": [
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.0 «ذلك البته» → «ذلك البتة» (a misprint, now recorded)."
+  ]
  },
  "1681": {
   "id": 1681,
   "pages": [
    1151
   ],
-  "see": null,
+  "see": "وانظره في باب الغضب إذا انتهكت حرمات الشرع رقم ٢ / ٦٥٠ .",
   "meanings": [
    {
     "term": "تلون وجهه",
@@ -5134,7 +5186,11 @@
   "shared_with": [],
   "corrections": [],
   "notes": [
-   "The heading is printed «أفاد الحديث : هنا :» with no bullet before «النهي» (zoomed): «هنا» belongs to the heading (as «وأفاد هنا») and is left out with it."
+   "The heading is printed «أفاد الحديث : هنا :» with no bullet before «النهي» (zoomed): «هنا» belongs to the heading (as «وأفاد هنا») and is left out with it.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: see: وانظره في باب الغضب إذا انتهكت حرمات الشرع رقم ٢ / ٦٥٠ . (printed but left out before)."
+  ],
+  "see_ids": [
+   650
   ]
  },
  "1682": {
@@ -5155,13 +5211,14 @@
   ],
   "benefits": [
    "أن التصوير من الكبائر يعذب فاعله عذاباً شديداً يوم القيامة على قدر ما صنع من صور .",
-   "من استحل التصوير وهو يعلم تحريمه والإجماع عليه فهو مخلد في النار ، ومن لم يكن كذلك كان مُكثه في النار طويلا .",
+   "من استحل التصوير وهو يعلم تحريمه والإجماع عليه فهو مخلد في النار ، ومن لم يكن كذلك كان مُكثه في النار طويلاً .",
    "يجوز صنع الصور والتماثيل لشجر أو جبل أو نهر وغير ذلك مما لا روح له ."
   ],
   "shared_with": [],
   "corrections": [],
   "notes": [
-   "Zoomed: «مُكثه» (damma printed on the mim; the OCR read «مشكله»), «طويلا» printed with no tanween. A small stray mark over «ما» in «على قدر ما صنع» isn't a mark of the word and isn't kept."
+   "Zoomed: «مُكثه» (damma printed on the mim; the OCR read «مشكله»), «طويلا» printed with no tanween. A small stray mark over «ما» in «على قدر ما صنع» isn't a mark of the word and isn't kept.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.1 «في النار طويلا» → «في النار طويلاً» (the mark as printed)."
   ]
  },
  "1683": {
@@ -5573,23 +5630,17 @@
    },
    {
     "term": "فحكه",
-    "meaning": "أزاله بالحك ، والظاهر أنه كان حافاً ."
+    "meaning": "أزاله بالحك ، والظاهر أنه كان جافاً ."
    }
   ],
   "benefits": [],
   "shared_with": [],
-  "corrections": [
-   {
-    "part": "meanings.1.meaning",
-    "printed": "كان حافاً",
-    "correction": "كان جافاً",
-    "reason": "the dot of the jim dropped: «حافاً» isn't a word here; the dried phlegm was scraped off"
-   }
-  ],
+  "corrections": [],
   "notes": [
    "The draft read the ﷺ glyph after «حكه» as nothing and joined «فحكه» into the meaning before it; the book prints a full stop there, so it is an item of its own.",
    "Zoomed on «حافاً»: no dot under the first letter; corrected to «جافاً».",
-   "No benefits are printed after this hadith: the next hadith's heading «أفادت الأحاديث الثلاثة المتقدمة» covers it."
+   "No benefits are printed after this hadith: the next hadith's heading «أفادت الأحاديث الثلاثة المتقدمة» covers it.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.1.meaning «كان حافاً» → «كان جافاً» (the print is right, the recorded misprint was misread)."
   ]
  },
  "1697": {
@@ -5652,9 +5703,17 @@
   ],
   "benefits": [],
   "shared_with": [],
-  "corrections": [],
+  "corrections": [
+   {
+    "part": "meanings.0.meaning",
+    "printed": "ضل الشي",
+    "correction": "ضل الشيء",
+    "reason": "the final hamza dropped, as in h. 925 and h. 1498"
+   }
+  ],
   "notes": [
-   "Zoomed on «مايقتنى»: printed with final ى; written «ما يقتنى». «الشي» is printed without hamza, kept."
+   "Zoomed on «مايقتنى»: printed with final ى; written «ما يقتنى». «الشي» is printed without hamza, kept.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.0.meaning «ضل الشي» → «ضل الشيء» (a misprint, now recorded)."
   ]
  },
  "1699": {
@@ -5711,7 +5770,7 @@
   "meanings": [
    {
     "term": "أن يُنشد فيه شعرٌ",
-    "meaning": "أن يقال فيه شعر مما ليس مشتملا على علم من العلوم الشرعية والإسلامية .",
+    "meaning": "أن يقال فيه شعر مما ليس مشتملاً على علم من العلوم الشرعية والإسلامية .",
     "in_text": "يُنْشَدَ فِيهِ شِعْرٌ"
    }
   ],
@@ -5730,7 +5789,8 @@
   "notes": [
    "Zoomed: «مما» (the OCR read «بما») and the mark on «شعرٌ» in the term, a blot over the end of the ر, read as the hadith's tanween.",
    "«علمه» in benefit 1 (the OCR read «عامه»); «وماله» printed run together, written «وما له» by the rule.",
-   "Heading «أفادت الأحاديث الأربعة السابقة»: the four are 1698–1701, so shared_with 1698, 1699, 1700."
+   "Heading «أفادت الأحاديث الأربعة السابقة»: the four are 1698–1701, so shared_with 1698, 1699, 1700.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.0.meaning «ليس مشتملا على» → «ليس مشتملاً على» (the mark as printed)."
   ]
  },
  "1702": {
@@ -5767,12 +5827,19 @@
     "printed": "مكه",
     "correction": "مكة",
     "reason": "the city's name misspelled with «ه» for «ة»"
+   },
+   {
+    "part": "benefits.4",
+    "printed": "٣٦ - ٣٧",
+    "correction": "٣٦ - ٣٨",
+    "reason": "a digit slipped: the words quoted run to the end of verse 38 of al-Nur"
    }
   ],
   "notes": [
    "The commentary is all on p. 1162; the crop of p. 1161 shows only the matn's last word.",
    "Two pairs of benefits the OCR joined, lost bullets restored: 2/3 («… صوته • الحث …») and 4/5 («… عز وجل • بيوت …»).",
-   "The OCR wrote «مزید» with a Persian «ی»: «مزيد». Run-togethers split: «بالضربوغيره», «ونهيمن», «ماعملوا»."
+   "The OCR wrote «مزید» with a Persian «ی»: «مزيد». Run-togethers split: «بالضربوغيره», «ونهيمن», «ماعملوا».",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.4 «٣٦ - ٣٧» → «٣٦ - ٣٨» (a misprint, now recorded)."
   ]
  },
  "1703": {
@@ -5868,7 +5935,7 @@
    }
   ],
   "benefits": [
-   "النهي عن أكل البصل والثوم وكل ذي رائحة كريهة لمن أراد المجىء إلى المسجد ، والنهي للكراهة التحريمية ، وتنتفي الكراهه إذا أكلا بعد طبخها وزالت رائحتها .",
+   "النهي عن أكل البصل والثوم وكل ذي رائحة كريهة لمن أراد المجىء إلى المسجد ، والنهي للكراهة التحريمية ، وتنتفي الكراهه إذا أكلا بعد طبخهما وزالت رائحتهما .",
    "من شأن المسلم أن يكون طيب الرائحة وخاصة عند حضور المجتمعات وأماكن العبادة كي لا يكره الناس مجالسته والدنو منه .",
    "تجب العناية بنظافة المساجد واختيار أطيب الثياب عند ارتيادها ونزع ملابس العمل التي تخرج منها الروائح الكريهة ، ويقاس على البصل والثوم الدخان إذا كان مدمته يؤذي الناس برائحة فمه .",
    "حرص الإسلام على تآلف الناس وإبعاد كل ما من شأنه تنفيرهم أو تفريق جموعهم .",
@@ -5900,7 +5967,8 @@
    "The heading «أفادت الأحاديث الأربعة السابقة» covers h. 1703-1706, the four hadith of chapter 311.",
    "«أعلمها» (meanings.0.meaning) is kept as printed, with «ها»: the owner disagreed with the dual «أعلمهما» on the ligature review page (2026-11-28) (misreads.json)",
    "«ريحها» (meanings.3.meaning) is kept as printed, with «ها»: the owner disagreed with the dual «ريحهما» on the ligature review page (2026-11-28) (misreads.json)",
-   "«فليمتها» (meanings.3.term) is kept as printed, with «ها»: the owner disagreed with the dual «فليمتهما» on the ligature review page (2026-11-28) (misreads.json)"
+   "«فليمتها» (meanings.3.term) is kept as printed, with «ها»: the owner disagreed with the dual «فليمتهما» on the ligature review page (2026-11-28) (misreads.json)",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.0 «بعد طبخها وزالت رائحتها» → «بعد طبخهما وزالت رائحتهما» (the print has the dual «هما»)."
   ]
  },
  "1707": {
@@ -5994,8 +6062,17 @@
    "تحريم الحلف بالآباء وبالرؤساء والأصنام وما شابهها من كل باطل وهو كفر إن قصد تعظيمها ، لا سيما إذا كانت مما يقدس ويعبد من دون الله تعالى ."
   ],
   "shared_with": [],
-  "corrections": [],
-  "notes": []
+  "corrections": [
+   {
+    "part": "meanings.0.meaning",
+    "printed": "ورؤساهم",
+    "correction": "ورؤساؤهم",
+    "reason": "a letter dropped: «عظماؤهم» beside it has its hamza on the waw"
+   }
+  ],
+  "notes": [
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.0.meaning «ورؤساهم» → «ورؤساؤهم» (a misprint, now recorded)."
+  ]
  },
  "1711": {
   "id": 1711,
@@ -6170,7 +6247,7 @@
   "benefits": [
    "تحريم تعمد الكذب باليمين والتنفير منه ، لا سيما إذا كان في ذلك أكل أموال الناس بالباطل ، أو إضاعة الحقوق على أصحابها .",
    "اليمين الغموس من الكبائر التي تستوجب العقاب الشديد من الله تعالى وهي في مصاف الشرك بالله وقتل النفس وعقوق الوالدين ، لأن كلاً منها ظلم وباطل واعتداء على الحقوق .",
-   "واختلف في وجوب الكفارة فيها فقال الشافعية بوجوب الكفارة باليمين الغموس ، وقال الحنفية : لا كفارة فيها لأنها كذب ، وإنما تلزم صاحبها التوبة ورد الحقوق لأصحابها ."
+   "واختلف في وجوب الكفارة فيها فقال الشافعية بوجوب الكفارة باليمين الغموس ، وقال الحنفية : لا كفارة فيها لأنها كذب ، وإنما تلزم صاحبها التوبة وردّ الحقوق لأصحابها ."
   ],
   "shared_with": [
    1714,
@@ -6181,7 +6258,8 @@
    "The OCR joined the first two benefits: the scan prints a bullet before «اليمين الغموس من الكبائر» (p. 1170). The first benefit ends at a line end with no printed dot; « .» added per the item-end rule.",
    "The book prints «عنهما» (OCR «عنها») and «كلاً» with tanween. «لاسيما» and «لاكفارة» are printed with no visible gap; written as two words.",
    "«ورد الحقوق»: a small mark over the dal, too blurred on the zoom (p. 1170, 0.26–0.30) to tell shadda from sukun; left unmarked.",
-   "Heading «أفادت الأحاديث الثلاثة السابقة»: shared with 1714 and 1715."
+   "Heading «أفادت الأحاديث الثلاثة السابقة»: shared with 1714 and 1715.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.2 «ورد الحقوق» → «وردّ الحقوق» (the mark as printed)."
   ]
  },
  "1717": {
@@ -6207,7 +6285,7 @@
     "meaning": "فافعل ."
    },
    {
-    "term": "كفّر",
+    "term": "كفِّر",
     "in_text": "وكفِّرْ",
     "meaning": "افعل الكفارة ، : وهي شرعاً ما سيأتي بيانه ، ولغة : من كفر الله عنه الذنب إذا محاه سميت بذلك لأنها تكفر ذنب الحنث باليمين ، والحنث باليمين هو عدم تنفيذ المقسم عليه ."
    }
@@ -6218,7 +6296,8 @@
   "notes": [
    "`see`: the source note ends with a cross-reference, its number printed as a fraction ١ over ٦٧٤, written «١ / ٦٧٤» as in earlier entries.",
    "Zoomed p. 1170, 0.70–0.82: the term «كفّر» has a shadda; «الكفارة ،:» is printed with both a comma and a colon, and «للتأكيد:» with a colon, both kept as printed. The OCR had moved the last «عليه» into the middle of the meaning of «كفّر».",
-   "No benefits: the book prints none after this hadith (the next hadith follows the meanings)."
+   "No benefits: the book prints none after this hadith (the next hadith follows the meanings).",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.3.term «كفّر» → «كفِّر» (the mark as printed)."
   ]
  },
  "1718": {
@@ -6268,7 +6347,7 @@
   ],
   "benefits": [
    "طلب الحنث باليمين ، وعدم تنفيذ المقسم عليه إذا كان ذلك أفضل من تنفيذه ، ويختلف هذا الطلب حسب المقسم عليه ، فإذا حلف على ترك واجب أو فعل محرم كان الحنث واجباً ، وإن حلف على ترك مندوب أو فعل مكروه كان الحنث مندوباً ، وكذلك إن حلف على ترك مباح هو خير فالحنث مندوب أيضاً .",
-   "وإذا حنث بيمينه وجبت عليه الكفارة ، وهل يجوز تقديمها على الحنث ؟ قال أبو حنيفة رحمه الله تعالى : لا يجوز تقديمها لأن ( الواو ) في الأحاديث التي ظاهرها تقديم الكفارة على الحنث لا تقتضي الترتيب ، والحنث سبب الكفارة فلا يجوز تقديم المسبب على السبب . وقال الجمهور : يجوز تقديم الكفارة على الحنث عملاً بظاهر الأحاديث التي تدل على جواز التقديم ، وأيضاً لانعقاد أصل سببها وهو اليمين فلم يكن تقديم المسبب على السبب . واستثنى الشافعي رحمه الله تعالى إذا كان التكفير بالصوم فقال : لا يجوز تقديمها .",
+   "وإذا حنث بيمينه وجبت عليه الكفارة ، وهل يجوز تقديمها على الحنث ؟ قال أبو حنيفة رحمه الله تعالى : لا يجوز تقديمها لأن ( الواو ) في الأحاديث التي ظاهرها تقديم الكفارة على الحنث لا تقتضي الترتيب ، والحنث سبب الكفارة فلا يجوز تقديم المسبب على السبب . وقال الجمهور : يجوز تقديم الكفارة على الحنث عملاً بظاهر الأحاديث التي تدل على جواز التقديم ، وأيضاً لانعقاد أصل سببها وهو اليمين فلم يكن تقديم المسبب على السبب . واستثنى الشافعي رحمه الله تعالى إذا كان التكفير بالصوم فقلل : لا يجوز تقديمها .",
    "الإصرار على اليمين رغم ما في غيرها من فضل عليها نوع من التمادي وزيادة في الإثم .",
    "الحث على الاقتداء بالرسول ﷺ وخاصة في الأمور الشرعية ."
   ],
@@ -6277,11 +6356,19 @@
    1718,
    1719
   ],
-  "corrections": [],
+  "corrections": [
+   {
+    "part": "benefits.1",
+    "printed": "فقلل : لا يجوز",
+    "correction": "فقال : لا يجوز",
+    "reason": "a lam for the alif: al-Shafi'i's words follow"
+   }
+  ],
   "notes": [
    "The meanings run on in one paragraph: «… ولا يكفر (ابن علان) . أن يعطي كفارته التي فرض الله عليه : أي …» starts a second item after the full stop.",
    "Left out after the benefits: chapter 317's heading (باب العفو عن لغو اليمين …), its verse (al-Ma'ida 89) with its footnote, and the verse's commentary, which runs from p. 1172 to the top of p. 1173. So the commentary transcribed ends on p. 1172.",
-   "Words the print runs together split as words: «المقسمعليه», «فإذاحلف», «وإنحلف», «وكذلكإن»; «لايجوز», «لاتقتضي», «فلايجوز» written «لا يجوز» etc. by the ما/لا rule. Kashida dropped in «عمـــلاً»."
+   "Words the print runs together split as words: «المقسمعليه», «فإذاحلف», «وإنحلف», «وكذلكإن»; «لايجوز», «لاتقتضي», «فلايجوز» written «لا يجوز» etc. by the ما/لا rule. Kashida dropped in «عمـــلاً».",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.1 «فقلل : لا يجوز» → «فقال : لا يجوز» (a misprint, now recorded)."
   ]
  },
  "1721": {
@@ -6298,14 +6385,15 @@
   ],
   "benefits": [
    "مع الآية الكريمة في صدر الباب .",
-   "أن اليمين على ثلاثة أنواع : ١ - الغموس وقد مر بيانها وحكمها ٢ - اللغو : وهي لا إثم فيها ولا كفارة عليها . ٣ - المنعقدة : وهي اليمين التي يقصد صاحبها فعل شيء أو تركه والتي تجب فيها الكفارة إن حنث بها . والكفارة هي أولاً : فعل أحد الأمور الثلاثة : إطعام عشرة مساكين غداء وعشاء على ما ذكر أو كسوتهم أو تحرير رقبة ، وهذه الثلاثة على سبيل التخيير لأن كلمة ( أو ) تفيد التخيير . ثانياً : فان عجز عن أحد الأمور الثلاثة السابقة صام ثلاثة أيام ، وليس له أن يعدل عن الصوم إلا بعد العجز عن الإطعام أو الكسوة أو التحرير ، ولا يشترط التتابع في الصيام عند الجمهور واشترطه الحنفية ، وأما مقدار الكسوة فعند الشافعية هو مطلق ما يسمى كسوة كقميص أو سروال ، وعند الحنفية ما يطلق كسوة عرفاً ، وعند الحنابلة والمالكية يشترط فيها بقدر ما تصح فيه الصلاة ."
+   "أن اليمين على ثلاثة أنواع : ١ - الغموس وقد مر بيانها وحكمها ٢ - اللغو : وهي لا إثم فيها ولا كفارة عليها . ٣ - المنعقدة : وهي اليمين التي يقصد صاحبها فعل شيءٍ أو تركه والتي تجب فيها الكفارة إن حنث بها . والكفارة هي أولاً : فعل أحد الأمور الثلاثة : إطعام عشرة مساكين غداء وعشاء على ما ذكر أو كسوتهم أو تحرير رقبة ، وهذه الثلاثة على سبيل التخيير لأن كلمة ( أو ) تفيد التخيير . ثانياً : فان عجز عن أحد الأمور الثلاثة السابقة صام ثلاثة أيام ، وليس له أن يعدل عن الصوم إلا بعد العجز عن الإطعام أو الكسوة أو التحرير ، ولا يشترط التتابع في الصيام عند الجمهور واشترطه الحنفية ، وأما مقدار الكسوة فعند الشافعية هو مطلق ما يسمى كسوة كقميص أو سروال ، وعند الحنفية ما يطلق كسوة عرفاً ، وعند الحنابلة والمالكية يشترط فيها بقدر ما تصح فيه الصلاة ."
   ],
   "shared_with": [],
   "corrections": [],
   "notes": [
    "The heading's first bullet stands before «مع الآية الكريمة في صدر الباب» and a second before «أن اليمين …»: the phrase plainly belongs to the heading («أفاد الحديث مع الآية الكريمة في صدر الباب»), but one item per bullet is kept as printed.",
    "Left out after the benefits: chapter 318's heading, which the draft had run into the last benefit.",
-   "The print's numbers ١ ٢ ٣ inside the second benefit are kept; the draft's Persian «۲» written Arabic-Indic. Words run together split: «ولايشترط», «هومطلق», «مايسمى», «كقميصأو», «تصحفيه»; kashida dropped in «وقـد», «وهـذه»."
+   "The print's numbers ١ ٢ ٣ inside the second benefit are kept; the draft's Persian «۲» written Arabic-Indic. Words run together split: «ولايشترط», «هومطلق», «مايسمى», «كقميصأو», «تصحفيه»; kashida dropped in «وقـد», «وهـذه».",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.1 «فعل شيء أو تركه» → «فعل شيءٍ أو تركه» (the mark as printed)."
   ]
  },
  "1722": {
@@ -6317,7 +6405,7 @@
   "meanings": [
    {
     "term": "منفقة للسلعة",
-    "meaning": "أي سبب نفاقها أي رواجها وكثرة طلبها ، والسلعة : البضاعة ."
+    "meaning": "أي سبب نفاقها ، أي رواجها وكثرة طلبها ، والسلعة : البضاعة ."
    },
    {
     "term": "ممحقة للكسب",
@@ -6327,7 +6415,9 @@
   "benefits": [],
   "shared_with": [],
   "corrections": [],
-  "notes": []
+  "notes": [
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.0.meaning «أي سبب نفاقها أي رواجها» → «أي سبب نفاقها ، أي رواجها» (as printed)."
+  ]
  },
  "1723": {
   "id": 1723,
@@ -6428,7 +6518,7 @@
    },
    {
     "term": "تسمى",
-    "meaning": "سمى نفسه أو سمّاه غيره وأقره ."
+    "meaning": "سمى نفسه أو سمَّاه غيره وأقره ."
    }
   ],
   "benefits": [
@@ -6438,7 +6528,8 @@
   "corrections": [],
   "notes": [
    "Zoomed on «سمّاه»: the book prints a shadda on its mim; «سمى» before it is bare.",
-   "The next chapter's heading (باب ٣٢١), which the draft had at the end of the benefit, is left out."
+   "The next chapter's heading (باب ٣٢١), which the draft had at the end of the benefit, is left out.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.1.meaning «أو سمّاه غيره» → «أو سمَّاه غيره» (the mark as printed)."
   ]
  },
  "1727": {
@@ -6454,9 +6545,8 @@
     "in_text": "إِنْ يكُ سَيِّداً"
    },
    {
-    "term": "أسخطم",
-    "meaning": "أغضبتم .",
-    "in_text": "أسخطتم"
+    "term": "أسخطتم",
+    "meaning": "أغضبتم ."
    }
   ],
   "benefits": [
@@ -6467,12 +6557,6 @@
   "shared_with": [],
   "corrections": [
    {
-    "part": "meanings.1.term",
-    "printed": "أسخطم",
-    "correction": "أسخطتم",
-    "reason": "a letter dropped: the hadith's word is «أسخطتم», and the meaning «أغضبتم» glosses it"
-   },
-   {
     "part": "meanings.0.term",
     "printed": "إن يكن سيداً",
     "correction": "إن يك سيداً",
@@ -6481,7 +6565,8 @@
   ],
   "notes": [
    "Zoomed on the term «أسخطم»: the print shows no ta between the ṭa and the mim; it is kept as printed with a correction, and in_text points to «أسخطتم».",
-   "The draft lost the ﷺ glyph after «رسوله» and the bullet before «لا يستحق»."
+   "The draft lost the ﷺ glyph after «رسوله» and the bullet before «لا يستحق».",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.1.term «أسخطم» → «أسخطتم» (the print is right, the recorded misprint was misread)."
   ]
  },
  "1728": {
@@ -6492,7 +6577,7 @@
   "see": null,
   "meanings": [
    {
-    "term": "الحمّى",
+    "term": "الحمَّى",
     "meaning": "علة يستحر بها الجسم ، من الحميم ."
    },
    {
@@ -6513,10 +6598,18 @@
    "كراهة سب ما يصيب الإنسان من الأمراض لما في ذلك من التبرم والضجر من قدر الله تعالى رغم ما فيها من خير للإنسان وفائدة له كما ذكر ، ولا يعني هذا الاستسلام للأسقام وعدم التداوي فإنه مأمور به شرعاً ."
   ],
   "shared_with": [],
-  "corrections": [],
+  "corrections": [
+   {
+    "part": "meanings.3.meaning",
+    "printed": "الشوائب الغريبه",
+    "correction": "الشوائب الغريبة",
+    "reason": "ه for ة: «الغريبه» isn't a word"
+   }
+  ],
   "notes": [
    "Zoomed on the term «الحمّى»: the book prints a shadda on the mim.",
-   "The book prints no full stop after the first benefit (a bullet starts the second at the next line); « .» ends it as every item does."
+   "The book prints no full stop after the first benefit (a bullet starts the second at the next line); « .» ends it as every item does.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.0.term «الحمّى» → «الحمَّى» (the mark as printed); meanings.3.meaning «الشوائب الغريبه» → «الشوائب الغريبة» (a misprint, now recorded)."
   ]
  },
  "1729": {
@@ -6826,7 +6919,7 @@
   "meanings": [
    {
     "term": "المتنطعون",
-    "meaning": "عن الخطابي هم المتعمقون في الشيء المتكلفون البحث عنه ، الداخلون فيما لا يعنيهم ، الخائضون فيما لا تبلغه عقولهم . وفي النهاية : هم المتعمقون المتغالون في الكلام المتكلمون بأقصى حلوقهم . مأخوذ من النّطع وهو الغار الأعلى من الفم ، ثم استعمل في كل تعمق قولاً وفعلاً ."
+    "meaning": "عن الخطابي هم المتعمقون في الشيء المتكلفون البحث عنه ، الداخلون فيما لا يعنيهم ، الخائضون فيما لا تبلغه عقولهم . وفي النهاية : هم المتعمقون المتغالون في الكلام المتكلمون بأقصى حلوقهم . مأخوذ من النِّطع وهو الغار الأعلى من الفم ، ثم استعمل في كل تعمق قولاً وفعلاً ."
    },
    {
     "term": "قالها ثلاثاً",
@@ -6841,7 +6934,8 @@
   "notes": [
    "«وفي النهاية : هم المتعمقون …» is a second definition of «المتنطعون» quoted from al-Nihaya, not a term: kept inside its meaning (the draft had made it an item).",
    "«النّطع» is printed with a shadda on the nun (zoomed p. 1182, 0.56-0.60).",
-   "The crop stopped before the benefit's last line «تجري ببساطة دون تكلف .», read on a zoom (p. 1182, 0.68-0.82)."
+   "The crop stopped before the benefit's last line «تجري ببساطة دون تكلف .», read on a zoom (p. 1182, 0.68-0.82).",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.0.meaning «النّطع» → «النِّطع» (the mark as printed)."
   ]
  },
  "1739": {
@@ -6993,7 +7087,7 @@
   "meanings": [
    {
     "term": "ليعزم المسألة",
-    "meaning": "قال العلماء : عزم المسألة : الشدة في طلبها والجزم به من غير ضعف في الطلب وتعليق على مشيئة ونحوها ، وقيل : هو حسن الظن بالله في الإجابة ، وفي النهاية : ليعزم المسألة : أي يجدّ فيها ويقطعها ."
+    "meaning": "قال العلماء : عزم المسألة : الشدة في طلبها والجزم به من غير ضعف في الطلب وتعليق على مشيئة ونحوها ، وقيل : هو حسن الظن بالله في الإجابة ، وفي النهاية : ليعزم المسألة : أي يجدُّ فيها ويقطعها ."
    },
    {
     "term": "لا مكره له",
@@ -7012,7 +7106,8 @@
   "shared_with": [],
   "corrections": [],
   "notes": [
-   "Zoomed p. 1186: «يجدّ» has a shadda; «ويُعلم» a damma; «تعالي» is printed with the dots of «ي» (kept as printed)."
+   "Zoomed p. 1186: «يجدّ» has a shadda; «ويُعلم» a damma; «تعالي» is printed with the dots of «ي» (kept as printed).",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.0.meaning «يجدّ» → «يجدُّ» (the mark as printed)."
   ]
  },
  "1746": {
@@ -7248,7 +7343,7 @@
    },
    {
     "term": "رأسه رأس حمار أو صورته صورة حمار",
-    "meaning": "قيل هو كناية عن جعله بليداً لا يفهم على صفة الحمار في البلادة ، وقيل : يصيره حقيقة جرياً على الظاهر وهو ممكن لا يخالفه عقل ولا يرده نقل ، ورجحه بعضهم كالشيخ ابن حجر الهيتمي الذي نقل في معجمه وقوع ذلك لبعضهم والعياذ بالله تعالى .",
+    "meaning": "قيل هو كناية عن جعله بليداً لا يفهم على صفة الحمار في البلادة ، وقيل : يصيّره حقيقة جرياً على الظاهر وهو ممكن لا يخالفه عقل ولا يرده نقل ، ورجحه بعضهم كالشيخ ابن حجر الهيتمي الذي نقل في معجمه وقوع ذلك لبعضهم والعياذ بالله تعالى .",
     "in_text": "رأْسَهُ رأْسَ حِمارٍ ، أَوْ يَجْعلَ اللَّه صُورتَهُ صُورَةَ حِمارٍ"
    }
   ],
@@ -7262,7 +7357,8 @@
   "notes": [
    "The draft's `see` was the source note's tail; the book prints no cross-reference here.",
    "The draft joined three meanings into «يخشى»'s; the print separates them with full stops: «يجعل : يصير .» and «رأسه رأس حمار أو صورته صورة حمار : …».",
-   "Zoomed p. 1192: «من كمال الصلاة» is printed with the font's كم ligature («كال» to the OCR)."
+   "Zoomed p. 1192: «من كمال الصلاة» is printed with the font's كم ligature («كال» to the OCR).",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.3.meaning «يصيره» → «يصيّره» (the mark as printed)."
   ]
  },
  "1754": {
@@ -7274,7 +7370,7 @@
   "meanings": [
    {
     "term": "الخصر",
-    "meaning": "وسط الإنسان ومثله الخاصرة والمراد هنا : المصدر وهو وضع اليد على الخاصرة ."
+    "meaning": "وسط الإنسان ومثله الخاصرة ، والمراد هنا : المصدر وهو وضع اليد على الخاصرة ."
    }
   ],
   "benefits": [
@@ -7283,7 +7379,8 @@
   "shared_with": [],
   "corrections": [],
   "notes": [
-   "One bullet: «وتزول الكراهة …» runs on in the same benefit. The draft had «)» for the opening «« and the closing «»», Persian «ک» in «كان» and «كمن», and lost the comma after «عذر»."
+   "One bullet: «وتزول الكراهة …» runs on in the same benefit. The draft had «)» for the opening «« and the closing «»», Persian «ک» in «كان» and «كمن», and lost the comma after «عذر».",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.0.meaning «ومثله الخاصرة والمراد هنا» → «ومثله الخاصرة ، والمراد هنا» (as printed)."
   ]
  },
  "1755": {
@@ -7540,8 +7637,8 @@
   "see": null,
   "meanings": [
    {
-    "term": "محمد بن عبّاد",
-    "meaning": "هو مكي من بني مخزوم ثقة من أوساط التابعين ، خرّج عنه الستة ."
+    "term": "محمد بن عبَّاد",
+    "meaning": "هو مكي من بني مخزوم ثقة من أوساط التابعين ، خرَّج عنه الستة ."
    },
    {
     "term": "صوم يوم الجمعة",
@@ -7552,7 +7649,9 @@
   "benefits": [],
   "shared_with": [],
   "corrections": [],
-  "notes": []
+  "notes": [
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.0.term «عبّاد» → «عبَّاد» (the mark as printed); meanings.0.meaning «خرّج» → «خرَّج» (the mark as printed)."
+  ]
  },
  "1765": {
   "id": 1765,
@@ -7616,7 +7715,7 @@
    },
    {
     "term": "إني أطعم وأسقى",
-    "meaning": "ذكر العلماء في معناها عدة أقوال أرجحها قول الجمهور : إنه كناية عما يلزم من الطعام والشراب وهو القوة ، أي إن الله تعالى يجعل فيّ قوة كأني أطعم وأسقى ."
+    "meaning": "ذكر العلماء في معناها عدة أقوال أرجحها قول الجمهور : إنه كناية عما يلزم من الطعام والشراب وهو القوة ، أي إن الله تعالى يجعل فيَّ قوة كأني أُطعم وأُسقى ."
    }
   ],
   "benefits": [
@@ -7629,7 +7728,8 @@
   ],
   "corrections": [],
   "notes": [
-   "Zoomed on p. 1199 (0.40–0.49): «يجعل فيّ» (the OCR read «يحمل في»); the mark over «في» is a shadda, kept. «الإبتلاء» is printed with hamza under the alif; kept as printed. The first benefit has no full stop before the next bullet; « .» added as every item ends."
+   "Zoomed on p. 1199 (0.40–0.49): «يجعل فيّ» (the OCR read «يحمل في»); the mark over «في» is a shadda, kept. «الإبتلاء» is printed with hamza under the alif; kept as printed. The first benefit has no full stop before the next bullet; « .» added as every item ends.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.2.meaning «يجعل فيّ قوة كأني أطعم وأسقى» → «يجعل فيَّ قوة كأني أُطعم وأُسقى» (the mark as printed)."
   ]
  },
  "1768": {
@@ -7685,11 +7785,18 @@
     "printed": "حزاماً",
     "correction": "حراماً",
     "reason": "a dotted letter misprinted: «حزاماً» (a belt) for «حراماً» (forbidden), set against «كراهة» at the benefit's start"
+   },
+   {
+    "part": "meanings.1.meaning",
+    "printed": "عليه قبه",
+    "correction": "عليه قبة",
+    "reason": "ه for ة: a dome, «قبة», is built over the grave"
    }
   ],
   "notes": [
    "Zoomed on p. 1200, 0.41–0.54: the print clearly dots the ز of «حزاماً»; kept as printed with a correction.",
-   "The draft read the term «يجصص» as «يخصص»; fixed from the crop. Benefits 0 and 1 were joined where the OCR lost the bullet; split."
+   "The draft read the term «يجصص» as «يخصص»; fixed from the crop. Benefits 0 and 1 were joined where the OCR lost the bullet; split.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.1.meaning «عليه قبه» → «عليه قبة» (a misprint, now recorded)."
   ]
  },
  "1770": {
@@ -7792,7 +7899,7 @@
     "meaning": "من لا ناصر له ."
    },
    {
-    "term": "فتلوّن",
+    "term": "فتلوَّن",
     "meaning": "أي تغير غضباً وغيظاً ."
    }
   ],
@@ -7808,7 +7915,8 @@
   "corrections": [],
   "notes": [
    "The draft joined benefits where the OCR lost bullets, dropped «مع» and the ﷺ glyph, and ran on into the next chapter's heading and verse (left out); fixed from the crops.",
-   "Zoomed on p. 1202, 0.41–0.56: the term is printed «فتلوّن» with a shadda on the waw; kept."
+   "Zoomed on p. 1202, 0.41–0.56: the term is printed «فتلوّن» with a shadda on the waw; kept.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.8.term «فتلوّن» → «فتلوَّن» (the mark as printed)."
   ]
  },
  "1773": {
@@ -7828,7 +7936,7 @@
    }
   ],
   "benefits": [
-   "حمل الجمهور النهي الوارد في الحديث على التنزيه ، وقال الشيخ زكريا الأنصاري : وينبغي تحريمه لما فيه من إيذاء المسلمين ، والحديث ظاهر في التحريم ، ونقل أنه من الكبائر للعن فاعله . ومحل النهي عنه في الظل إذا كان معداً الإجتماع المباح ، أما لو كان لاجتماع محرم كميسر أو غيبة وقصد به تفريقهم فلا كراهة ، ومثل الظل في الصيف محل الشمس في الشتاء .",
+   "حمل الجمهور النهي الوارد في الحديث على التنزيه ، وقال الشيخ زكريا الأنصاري : وينبغي تحريمه لما فيه من إيذاء المسلمين ، والحديث ظاهر في التحريم ، ونقل أنه من الكبائر للعن فاعله . ومحل النهي عنه في الظل إذا كان معداً للإجتماع المباح ، أما لو كان لاجتماع محرم كميسر أو غيبة وقصد به تفريقهم فلا كراهة ، ومثل الظل في الصيف محل الشمس في الشتاء .",
    "حرص الإسلام على تحقيق النظافة والوقاية من الأمراض والأوبئة ، ومراعاة شعور الناس واحترام اجتماعهم على الخير ."
   ],
   "shared_with": [],
@@ -7838,17 +7946,12 @@
     "printed": "الأمرين الذين",
     "correction": "الأمرين اللذين",
     "reason": "the relative pronoun of a dual is «اللذين»; «الذين» is the plural"
-   },
-   {
-    "part": "benefits.0",
-    "printed": "معداً الإجتماع",
-    "correction": "معداً للإجتماع",
-    "reason": "a letter dropped: «معداً» takes «لـ» («معداً للاجتماع المباح»), as «لاجتماع محرم» right after it"
    }
   ],
   "notes": [
    "The OCR had joined «يتخلى : يتغوط .» to the first meaning and put the benefits in the meanings under a made-up term; split as printed.",
-   "Zoomed: «الذين» (p. 1203) is printed with one lam; «الإجتماع» is printed with a hamza under the alif and no second lam."
+   "Zoomed: «الذين» (p. 1203) is printed with one lam; «الإجتماع» is printed with a hamza under the alif and no second lam.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.0 «معداً الإجتماع» → «معداً للإجتماع» (the print is right, the recorded misprint was misread)."
   ]
  },
  "1774": {
@@ -7867,9 +7970,17 @@
    "النهي عن البول في الماء الدائم ولو كان كثيراً ، والنهي محمول على التنزيه إذا كان الماء ملكاً له أو مباحاً ، فإن كان مسيلاً أو مملوكاً للغير حرم به ، والكراهة في الغائط أشد للفحش ."
   ],
   "shared_with": [],
-  "corrections": [],
+  "corrections": [
+   {
+    "part": "benefits.0",
+    "printed": "كان مسيلاً",
+    "correction": "كان مسبلاً",
+    "reason": "two dots for one: the water another may not foul is endowed («مسبلاً») or owned by someone else («مملوكاً للغير»)"
+   }
+  ],
   "notes": [
-   "Zoomed on «مسيلاً أو مملوكاً للغير حرم به» (p. 1203): printed so; a small mark over the mim of «مسيلاً» looks like a speck and isn't kept."
+   "Zoomed on «مسيلاً أو مملوكاً للغير حرم به» (p. 1203): printed so; a small mark over the mim of «مسيلاً» looks like a speck and isn't kept.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.0 «كان مسيلاً» → «كان مسبلاً» (a misprint, now recorded)."
   ]
  },
  "1775": {
@@ -8013,12 +8124,13 @@
    }
   ],
   "benefits": [
-   "النهي تحريماً عن تلقي الركبان وبيع الحاضر للبادي ، لما في ذلك من الاضرار بالجالب في الأول والناس في الثاني ، وقد تقدم بيان ذلك ."
+   "النهي تحريماً عن تلقي الركبان وبيع الحاضر للبادي ، لما في ذلك من الإضرار بالجالب في الأول والناس في الثاني ، وقد تقدم بيان ذلك ."
   ],
   "shared_with": [],
   "corrections": [],
   "notes": [
-   "OCR «الإمضاء» is «لإمضاء» on the scan; OCR garbage «الله علي .» after the benefit removed (nothing printed there). «الاضرار» is printed without a hamza (zoom p. 1207, 0.62–0.68)."
+   "OCR «الإمضاء» is «لإمضاء» on the scan; OCR garbage «الله علي .» after the benefit removed (nothing printed there). «الاضرار» is printed without a hamza (zoom p. 1207, 0.62–0.68).",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.0 «من الاضرار بالجالب» → «من الإضرار بالجالب» (as printed)."
   ]
  },
  "1780": {
@@ -8181,7 +8293,7 @@
     "meaning": "دفن البنات أحياء في التراب ، وكان العرب يفعلون ذلك في الجاهلية مخافة الفقر والعار ."
    },
    {
-    "term": "ومنع",
+    "term": "ومنعٍ",
     "meaning": "أي من أداء الواجب ."
    },
    {
@@ -8191,14 +8303,15 @@
   ],
   "benefits": [
    "البدء بتدوين الحديث منذ عهد الصحابة رضي الله عنهم أجمعين .",
-   "النهي عن عقوق الوالدين « وخصّ الأمهات في الحديث لضعفهن واحتجابهن ، ولأن الغلبة في العقوق فيهن .",
+   "النهي عن عقوق الوالدين « وخصَّ الأمهات في الحديث لضعفهن واحتجابهن ، ولأن الغلبة في العقوق فيهن .",
    "النهي عن الامتناع عن أداء الواجب ، والإلحاح في المسألة في طلب الحقوق وغير الحقوق ."
   ],
   "shared_with": [],
   "corrections": [],
   "notes": [
    "Benefits 0 and 1: the book prints no full stop after «أجمعين» and «فيهن»; the next bullet ends each, so « .» is added as for every item. The draft had joined benefits 0 and 1 (bullet lost).",
-   "Benefit 1: the book opens a quote «« وخصّ» and never closes it; kept as printed. Zoomed (p. 1211, 0.12–0.20): the mark over «وخص» read as a shadda (it could be shadda with fatha)."
+   "Benefit 1: the book opens a quote «« وخصّ» and never closes it; kept as printed. Zoomed (p. 1211, 0.12–0.20): the mark over «وخص» read as a shadda (it could be shadda with fatha).",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.1 «وخصّ» → «وخصَّ» (the mark as printed); meanings.4.term «ومنع» → «ومنعٍ» (the mark as printed)."
   ]
  },
  "1785": {
@@ -8249,7 +8362,7 @@
    }
   ],
   "benefits": [
-   "كراهة تناول السيف مسلولاً ، لأن المتناول قد يخطىء في تناوله فيجرح يده أو شيئا من جسده فيتأذى بذلك ويحصل الفساد ، وفي معنى السيف السكين فلا يرميها والحد من جهتة ، ومن الأدب في تناولها أن يمسك النصل المحدود في يده من جهة قفاه ويجعل المقبض إلى جهته ليتناولها بالنصال ."
+   "كراهة تناول السيف مسلولاً ، لأن المتناول قد يخطىء في تناوله فيجرح يده أو شيئاً من جسده فيتأذى بذلك ويحصل الفساد ، وفي معنى السيف السكين فلا يرميها والحد من جهتة ، ومن الأدب في تناولها أن يمسك النصل المحدود في يده من جهة قفاه ويجعل المقبض إلى جهته ليتناولها بالنصال ."
   ],
   "shared_with": [],
   "corrections": [
@@ -8262,7 +8375,8 @@
   ],
   "notes": [
    "Zoomed (p. 1212, 0.36–0.48): «جهتة» is printed with «ة»; «شيئا» has no tanween (the draft added one); «بالنصال» is printed so.",
-   "«ليتناولها بالنصال»: the sense seems to need «بالنصاب» (the handle), since the blade is held by the giver; not corrected because «النصال» is a word. For the owner to check."
+   "«ليتناولها بالنصال»: the sense seems to need «بالنصاب» (the handle), since the blade is held by the giver; not corrected because «النصال» is a word. For the owner to check.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.0 «أو شيئا من جسده» → «أو شيئاً من جسده» (the mark as printed)."
   ]
  },
  "1787": {
@@ -8273,7 +8387,7 @@
   "see": null,
   "meanings": [
    {
-    "term": "قعوداً",
+    "term": "قُعوداً",
     "meaning": "جمع قاعد ."
    },
    {
@@ -8287,7 +8401,8 @@
   "shared_with": [],
   "corrections": [],
   "notes": [
-   "«قاعـــد» printed with kashida, written plain. The draft left out the ﷺ glyph after «النبي»."
+   "«قاعـــد» printed with kashida, written plain. The draft left out the ﷺ glyph after «النبي».",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.0.term «قعوداً» → «قُعوداً» (the mark as printed)."
   ]
  },
  "1788": {
@@ -8373,7 +8488,7 @@
    },
    {
     "term": "لا محالة",
-    "meaning": "لا بدٌ ."
+    "meaning": "لا بدَّ ."
    },
    {
     "term": "أحسبه",
@@ -8395,12 +8510,6 @@
   "shared_with": [],
   "corrections": [
    {
-    "part": "meanings.1.meaning",
-    "printed": "لا بدٌ",
-    "correction": "لا بد",
-    "reason": "the mark printed on «بد» (zoomed at 1600 dpi: a damma with the hook of tanween) is wrong after «لا» of negation, which takes a fatha"
-   },
-   {
     "part": "benefits.0",
     "printed": "جذافاً",
     "correction": "جزافاً",
@@ -8411,7 +8520,8 @@
    "The draft's meanings ran «لا محالة : لا بد» into the meaning of «ويحك»; the book starts it after a full stop, so it is an item of its own.",
    "Zoomed on «لا بدٌ» (p. 1214, 0.52–0.55): the mark over the د reads as dammatan; kept as printed with a correction.",
    "Zoomed on «جذافاً» (p. 1214, 0.60–0.68): the second letter is plainly ذ (one dot above, the د shape).",
-   "The draft's benefit ran on into the next hadith's first line («١٣٩٢ وعن همام بن»), cut out; the crop of p. 1214, 0.64–0.70 ends the benefit at «إلا الله تعالى .»."
+   "The draft's benefit ran on into the next hadith's first line («١٣٩٢ وعن همام بن»), cut out; the crop of p. 1214, 0.64–0.70 ends the benefit at «إلا الله تعالى .».",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.1.meaning «لا بدٌ» → «لا بدَّ» (the print is right, the recorded misprint was misread)."
   ]
  },
  "1792": {
@@ -8469,8 +8579,9 @@
     "meaning": "الطاعون ، والطاعون الموت من الوباء ، وهو مرض معد مميت ثم سمي طاعوناً ."
    },
    {
-    "term": "المهاجرين الأولين",
-    "meaning": "هم من صلوا إلى القبلتين ."
+    "term": "المهاجربن الأولين",
+    "meaning": "هم من صلوا إلى القبلتين .",
+    "in_text": "المُهاجرِين الأوَّلِينَ"
    },
    {
     "term": "لأمر",
@@ -8505,13 +8616,20 @@
     "printed": "ونسرين",
     "correction": "وقنسرين",
     "reason": "the city's name is «قنسرين»; the ق is dropped"
+   },
+   {
+    "part": "meanings.3.term",
+    "printed": "المهاجربن",
+    "correction": "المهاجرين",
+    "reason": "one dot for two: the hadith's word is «الْمُهَاجِرِينَ»"
    }
   ],
   "notes": [
    "«وقال الدماميني : سرغ قرية …» follows a full stop with a colon, but «وقال الدماميني» isn't the hadith's words: it is a second gloss of «سرغ» and stays inside its meaning.",
    "Zoomed on p. 1218, 0.17–0.31: «ونسرين» is printed without the ق; the term the draft read «انوباء» is «الوباء»; «المدو» is «العدو» (this font's medial ع looks like م, cf. «معد» on the same line).",
    "«مصبـــح» is stretched with kashida; written plain. «ومرعي» is printed with the dots of ي, «مرعى» in the next item without: kept as printed.",
-   "No benefits are printed after this hadith; the next hadith's heading «أفاد الحديثان» covers both."
+   "No benefits are printed after this hadith; the next hadith's heading «أفاد الحديثان» covers both.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.3.term «المهاجربن» → «المهاجرين» (a misprint, now recorded)."
   ]
  },
  "1794": {
@@ -8944,12 +9062,13 @@
    }
   ],
   "benefits": [
-   "التحذير من الوقوع في الفواحش وما حرّم الله تعالى ، لأن في ذلك غضب الله على من فعل ذلك ، فالله يغضب عندما تنتهك حرماته ."
+   "التحذير من الوقوع في الفواحش وما حرَّم الله تعالى ، لأن في ذلك غضب الله على من فعل ذلك ، فالله يغضب عندما تنتهك حرماته ."
   ],
   "shared_with": [],
   "corrections": [],
   "notes": [
-   "Benefits 0: the book prints a shadda on «حرّم» (zoomed p. 1227, 0.77–0.80)."
+   "Benefits 0: the book prints a shadda on «حرّم» (zoomed p. 1227, 0.77–0.80).",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.0 «حرّم» → «حرَّم» (the mark as printed)."
   ]
  },
  "1809": {

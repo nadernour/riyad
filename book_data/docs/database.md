@@ -25,7 +25,7 @@ CREATE TABLE hadith (                          -- v1's hadiths
     title       TEXT NOT NULL,                 -- the short title above it
     search_text TEXT NOT NULL,                 -- the text simplified for search (v1's hadith_normal)
     benefits_of INTEGER REFERENCES hadith (id),  -- shares that hadith's benefits list (106 hadith); its own, if any, first
-    cross_ref   TEXT                           -- "explained at hadith N", shown as plain text (94 hadith)
+    cross_ref   TEXT                           -- "explained at hadith N", shown as plain text (97 hadith)
 );
 CREATE INDEX hadith_chapter ON hadith (chapter_id);
 CREATE INDEX hadith_benefits_of ON hadith (benefits_of) WHERE benefits_of IS NOT NULL;  -- the 106 that share: is a list shared?

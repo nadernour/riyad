@@ -92,6 +92,11 @@
     "ومَنْ قَلْبٍ",
     "ومِنْ قَلْبٍ",
     "The print has a fatha on the mim of «ومن», which makes it «who»; the parallel «من علم» and «ومن نفس» around it have «مِنْ»."
+   ],
+   [
+    "اللَّهُمُّ إِنِّي",
+    "اللَّهُمَّ؛ إِنِّي",
+    "The print has a damma on the mim (zoomed), an impossible form; the text's is right."
    ]
   ]
  },
@@ -244,7 +249,15 @@
    ]
   ]
  },
- "1501": {},
+ "1501": {
+  "fix": [
+   [
+    "جَوْفُ اللَّيْلِ",
+    "جَوْفَ اللَّيْلِ",
+    "variant"
+   ]
+  ]
+ },
  "1502": {
   "fix": [
    [
@@ -270,6 +283,13 @@
     "الْكَرِيمُ",
     "الْكَرِيمِ",
     "variant"
+   ]
+  ],
+  "misprint": [
+   [
+    "أَنَّ رَسُولُ اللهِ",
+    "أَنَّ رَسُولَ اللهِ",
+    "The print has a damma after «أنّ» (zoomed), an impossible form; the text's is right."
    ]
   ]
  },
@@ -464,6 +484,13 @@
     "بْنِ نُفَيْلٍ رَضِيَ",
     "v1"
    ]
+  ],
+  "misprint": [
+   [
+    "وَكَانَتْ قَبْرَهَا",
+    "فَكَانَتْ قَبْرَهَا",
+    "Muslim 4133 has the fa, as v1: the print's waw gives way (rule 8)."
+   ]
   ]
  },
  "1508": {},
@@ -594,6 +621,16 @@
     "فرَبَطُوهُمْ. قَالَ",
     "فرَبَطُوهُمْ. بِهَا. قَالَ",
     "riyad"
+   ],
+   [
+    "فرَبَطُوهُمْ. بِهَا. قَالَ",
+    "فرَبَطُوهُمْ بِهَا. قَالَ",
+    "riyad"
+   ],
+   [
+    "الَّذِينَ أَطْبقَتْ علَيْهِمُ",
+    "الَّذِينَ أُطْبِقَتْ علَيْهِمُ",
+    "variant"
    ]
   ],
   "misprint": [
@@ -619,8 +656,13 @@
    ],
    [
     "فرَبَطُوهُمْ. قَالَ",
-    "فرَبَطُوهُمْ. بِهَا. قَالَ",
+    "فرَبَطُوهُمْ بِهَا. قَالَ",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 419) has «بِهَا.» here, as v1 does, and the print lacks it: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "عَشْرَةَ رَهْطٍ",
+    "عَشَرَةَ رَهْطٍ",
+    "The print has a sukun on the shin; with a masculine noun counted, the number takes a fatha."
    ]
   ]
  },

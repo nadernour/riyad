@@ -157,13 +157,12 @@
   "see": null,
   "meanings": [
    {
-    "term": "الحصب",
-    "meaning": "اسم مصدر من أخصب المكان إذا نبت فيه العشب والكلأ .",
-    "in_text": "الخصب"
+    "term": "الخصب",
+    "meaning": "اسم مصدر من أخصب المكان إذا نبت فيه العشب والكلأ ."
    },
    {
     "term": "حظها",
-    "meaning": "نصبها ."
+    "meaning": "نصيبها ."
    },
    {
     "term": "الجدب",
@@ -183,24 +182,12 @@
    "اجتناب الأماكن الموحشة والتي يتوقع فيها الأذى في المبيت أثناء السفر ."
   ],
   "shared_with": [],
-  "corrections": [
-   {
-    "part": "meanings.0.term",
-    "printed": "الحصب",
-    "correction": "الخصب",
-    "reason": "the dot of «خ» is missing: the hadith reads «الخصب» and the meaning derives it from «أخصب»"
-   },
-   {
-    "part": "meanings.1.meaning",
-    "printed": "نصبها",
-    "correction": "نصيبها",
-    "reason": "a letter dropped: «حظها» means «نصيبها», her share"
-   }
-  ],
+  "corrections": [],
   "notes": [
    "Zoomed p. 721, 0.72–0.80: the term prints «الحصب» with no dot on the first letter (corrected to «الخصب»); the meaning of «حظها» shows only one tooth with one dot below between «نص» and «ها», read «نصبها» (corrected to «نصيبها»). If the scan's dot was lost rather than unprinted, the correction still gives the right word.",
    "The OCR joined «فاجتنبوا الطريق :» into the meaning of «الجدب»; it is a term of its own (after a full stop on the scan).",
-   "«المَحْل»: the fatha and the sukun are printed (zoom of p. 721, 0.74–0.80)."
+   "«المَحْل»: the fatha and the sukun are printed (zoom of p. 721, 0.74–0.80).",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.0.term «الحصب» → «الخصب» (the print is right, the recorded misprint was misread); meanings.1.meaning «نصبها» → «نصيبها» (the print is right, the recorded misprint was misread)."
   ]
  },
  "963": {
@@ -310,7 +297,7 @@
    }
   ],
   "benefits": [
-   "الحث على الرفق بالحيوان والدواب ، وعدم إرهاقها لأنها تتالم ولا تتكلم .",
+   "الحث على الرفق بالحيوان والدواب ، وعدم إرهاقها لأنها تتألم ولا تتكلم .",
    "المحافظة على الأموال وعدم إتلافها ."
   ],
   "shared_with": [],
@@ -318,7 +305,8 @@
   "notes": [
    "The draft's «see» was a piece of the source note; the book prints no cross-reference here.",
    "«تتالم» is printed without the hamza (zoom of p. 723, 0.82–0.89), as the book often leaves it out («الى»); kept as printed.",
-   "The OCR joined «المعجمة :» into the meaning of «بعير»; it is a term of its own (after a full stop on the scan)."
+   "The OCR joined «المعجمة :» into the meaning of «بعير»; it is a term of its own (after a full stop on the scan).",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.0 «لأنها تتالم» → «لأنها تتألم» (as printed)."
   ]
  },
  "967": {
@@ -351,7 +339,7 @@
    },
    {
     "term": "البرقاني",
-    "meaning": "الإمام الحافظ ، الفقيه المحدث ، الأديب الصالح ، أبو بكر أحمد بن أحمد بن غالب البرقاني الحوارزمي ."
+    "meaning": "الإمام الحافظ ، الفقيه المحدث ، الأديب الصالح ، أبو بكر أحمد بن أحمد بن غالب البرقاني الخوارزمي ."
    },
    {
     "term": "جرجر",
@@ -373,24 +361,18 @@
   ],
   "benefits": [
    "جواز الإرداف على الدابة إن كانت تطيقه .",
-   "الدواب نعمة من الله عز وجل فينبغي شكرها باطعامها والرفق بها .",
+   "الدواب نعمة من الله عز وجل فينبغي شكرها بإطعامها والرفق بها .",
    "معجزة النبي ﷺ بشكوى العجماوات إليه وفهمه حالها .",
    "استحباب إرشاد الناس الى الإحسان لمخلوقات الله تعالى ."
   ],
   "shared_with": [],
-  "corrections": [
-   {
-    "part": "meanings.5.meaning",
-    "printed": "الحوارزمي",
-    "correction": "الخوارزمي",
-    "reason": "a dot dropped: al-Barqani's nisba is «الخوارزمي» (from Khwarazm); «الحوارزمي» isn't a name"
-   }
-  ],
+  "corrections": [],
   "notes": [
    "The OCR draft put the end of the source note in `see`; the book prints no cross-reference here, so `see` is null.",
    "The draft joined «الحائط : البستان» and «البرقاني : …» into one meaning; the book prints a full stop between them, so they are two items.",
    "Zoomed p. 725: «الحوارزمي» shows no dot on the ح (corrected above); «باطعامها» is printed with a bare alif, kept as printed; the draft's «مراته : مراة» is «سراته : سراة» (this font draws an initial س as a loop like ص: compare «سال» and «صاحبه» on the same lines; the hadith has «سَرَاتَهُ»).",
-   "The book gives al-Barqani as «أحمد بن أحمد بن غالب»; biographies usually give «أحمد بن محمد بن أحمد بن غالب». Not corrected (a dropped link in a lineage, not a misspelling): kept as printed for the owner to judge."
+   "The book gives al-Barqani as «أحمد بن أحمد بن غالب»; biographies usually give «أحمد بن محمد بن أحمد بن غالب». Not corrected (a dropped link in a lineage, not a misspelling): kept as printed for the owner to judge.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.1 «شكرها باطعامها» → «شكرها بإطعامها» (as printed); meanings.5.meaning «الحوارزمي» → «الخوارزمي» (the print is right, the recorded misprint was misread)."
   ]
  },
  "968": {
@@ -402,16 +384,18 @@
   "meanings": [
    {
     "term": "نحل الرحال",
-    "meaning": "نضعها عن ظهور الدواب ، والرحال : جمع رحل وهو ما يعد للرحيل من أمتعة ومركب وغيره ."
+    "meaning": "نضعها عن ظهور الدواب ، والرحال : جمع رحْل وهو ما يعد للرحيل من أمتعة ومركب وغيره ."
    }
   ],
   "benefits": [
    "استحباب إراحة الدواب وكراهة ترك الأمتعة عليها أثناء الاستراحات .",
-   "استحباب التنقل في السفر ."
+   "استحباب التنفل في السفر ."
   ],
   "shared_with": [],
   "corrections": [],
-  "notes": []
+  "notes": [
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.0.meaning «جمع رحل» → «جمع رحْل» (the mark as printed); benefits.1 «التنقل في السفر» → «التنفل في السفر» (as printed)."
+  ]
  },
  "969": {
   "id": 969,
@@ -549,7 +533,7 @@
     "meaning": "خفف عنا مشقته ."
    },
    {
-    "term": "واطو عنا بعده",
+    "term": "واطوِ عنا بعده",
     "meaning": "هيىء لنا أسباب قطعه بزمن قصير ."
    },
    {
@@ -593,7 +577,8 @@
   ],
   "notes": [
    "The draft joined «الخليفة : …» to the meaning of «الصاحب»; the book prints a full stop after «والحفظ», so it is an item of its own.",
-   "Zoomed on p. 728: «كبّر» carries a shadda; «هيىء» is printed with a dotless ya before the hamza, kept as printed; «والمواد» is clearly printed with a waw (corrected to «والمراد»)."
+   "Zoomed on p. 728: «كبّر» carries a shadda; «هيىء» is printed with a dotless ya before the hamza, kept as printed; «والمواد» is clearly printed with a waw (corrected to «والمراد»).",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.3.term «واطو عنا» → «واطوِ عنا» (the mark as printed)."
   ]
  },
  "973": {
@@ -928,14 +913,15 @@
    }
   ],
   "benefits": [
-   "استحباب الدعاء بهذه الكلمات عند النزول وخاصة في الليل ، لأنه مظنة الأذى أكثر من النهار بسبب استتار المؤذيات المذكورة في ظلمته ، ومن دعا بها غلبت سلامته باذن الله تعالى ."
+   "استحباب الدعاء بهذه الكلمات عند النزول وخاصة في الليل ، لأنه مظنة الأذى أكثر من النهار بسبب استتار المؤذيات المذكورة في ظلمته ، ومن دعا بها غلبت سلامته بإذن الله تعالى ."
   ],
   "shared_with": [],
   "corrections": [],
   "notes": [
    "Zoomed on «العظيم» (p. 735, meanings' last line): the print shows the tooth of the ya between ظ and م with its dots too faint to see; read as «العظيم».",
    "Zoomed on «أخبثها»: three dots, so ث (the OCR had «أخبتها»).",
-   "Zoomed on «باذن»: printed without a hamza; kept as printed."
+   "Zoomed on «باذن»: printed without a hamza; kept as printed.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.0 «سلامته باذن» → «سلامته بإذن» (as printed)."
   ]
  },
  "984": {
@@ -984,7 +970,7 @@
   "see": null,
   "meanings": [],
   "benefits": [
-   "كراهة المجيء من السفر ليلا ، واستحباب المجيء أول النهار أو آخره ، حتى لا يحصل إزعاج لأهله ، أو يرى ما يسوؤه .",
+   "كراهة المجيء من السفر ليلاً ، واستحباب المجيء أول النهار أو آخره ، حتى لا يحصل إزعاج لأهله ، أو يرى ما يسوؤه .",
    "وتنتفي الكراهة إذا كان الأهل على علم بقدومه ، أو كان مضطراً لذلك ."
   ],
   "shared_with": [
@@ -993,7 +979,8 @@
   "corrections": [],
   "notes": [
    "The heading is «أفاد الحديث والذي قبله»: shared_with [985]. The OCR put «والذي قبله» as a benefit, and ran the second benefit and the next chapter's heading (باب ١٧٧, with its pointer to Ibn Umar's hadith) into the first; those are left out.",
-   "Zoomed on «ليلا» (printed with kashida, no tanween) and «يسوؤه» (hamza on the waw)."
+   "Zoomed on «ليلا» (printed with kashida, no tanween) and «يسوؤه» (hamza on the waw).",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.0 «من السفر ليلا» → «من السفر ليلاً» (the mark as printed)."
   ]
  },
  "987": {
@@ -1009,12 +996,13 @@
    }
   ],
   "benefits": [
-   "استحباب هذا القول وما شابه والإكثار منه عند الوصول الى الوطن ، لما فيه من التعبير عنْ مقابلة نعمة السلامة بالعزم على التوبة والطاعة والشكر ."
+   "استحباب هذا القول وما شابهه والإكثار منه عند الوصول الى الوطن ، لما فيه من التعبير عنْ مقابلة نعمة السلامة بالعزم على التوبة والطاعة والشكر ."
   ],
   "shared_with": [],
   "corrections": [],
   "notes": [
-   "Zoomed on p. 737, 0.52–0.59: the book prints a sukun on «عنْ»; kept. «التوبة» is printed with kashida, written plain."
+   "Zoomed on p. 737, 0.52–0.59: the book prints a sukun on «عنْ»; kept. «التوبة» is printed with kashida, written plain.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.0 «وما شابه والإكثار» → «وما شابهه والإكثار» (as printed)."
   ]
  },
  "988": {
@@ -1048,16 +1036,24 @@
    },
    {
     "term": "مع ذي محرم",
-    "meaning": "أي محرم منها ، وهو من لا يحل له زواجها مطلقاً ؛ كأبيها وابنها وأخيها وابن أخيها وابن أختها ومن في حكمهم من الرضاع ، وكذا زوج ابنتها المدخول بها ، ومثل المحرم الزوج في جواز السفر معه ."
+    "meaning": "أي محرم منها ، وهو من لا يحل له زواجها مطلقاً ؛ كأبيها وابنها وأخيها وابن أخيها وابن أختها ومن في حكمهم من الرضاع ، وكذا زوج ابنتها المدخول بها ، ومثل المحرم الزوج في جوار السفر معه ."
    }
   ],
   "benefits": [],
   "shared_with": [],
-  "corrections": [],
+  "corrections": [
+   {
+    "part": "meanings.2.meaning",
+    "printed": "في جوار السفر",
+    "correction": "في جواز السفر",
+    "reason": "a dot dropped: the question is whether travelling with it is allowed"
+   }
+  ],
   "notes": [
    "The book prints these word meanings under the heading «أفاد الحديث», with no bullet and no «لغة الحديث» heading; the heading is a misprint for «لغة الحديث» (headings aren't transcribed), so they are filed as meanings. The hadith has no benefits of its own: h. 990's are headed «أفاد الحديث والذي قبله» (owner's decision 2026-11-20).",
    "Zoomed on «جواز» (p. 738, 0.45–0.48): the dot of the ز doesn't show, as it doesn't on «الزوج» in the same line, so it is read as the faint dot of «جواز», not a misprint «جوار».",
-   "Zoomed on «كأبيها»: the teeth of the ي are there; its dots run together."
+   "Zoomed on «كأبيها»: the teeth of the ي are there; its dots run together.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.2.meaning «في جوار السفر» → «في جواز السفر» (a misprint, now recorded)."
   ]
  },
  "990": {

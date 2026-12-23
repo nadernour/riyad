@@ -26,6 +26,13 @@
     "فِي (كتابِ",
     "marks"
    ]
+  ],
+  "misprint": [
+   [
+    "بِهٰذَ اللَّفْظِ",
+    "بهذَا اللَّفْظِ",
+    "The print leaves out the alif of «هذا»."
+   ]
   ]
  },
  "815": {
@@ -34,6 +41,13 @@
     "قالَ لي رسولُ",
     "قالَ لِي رسولُ",
     "marks"
+   ]
+  ],
+  "misprint": [
+   [
+    "وَٱجْعَلْهُنْ",
+    "واجْعَلْهُنَّ",
+    "The print has a sukun on the doubled noon (zoomed), an impossible form; the text's is right."
    ]
   ]
  },
@@ -111,6 +125,11 @@
     "الْمسَجِدِ",
     "الْمَسْجِدِ",
     "v1"
+   ],
+   [
+    "ضِجْعَةٌ",
+    "ضَجْعَةٌ",
+    "variant"
    ]
   ]
  },

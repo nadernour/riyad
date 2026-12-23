@@ -156,7 +156,14 @@
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "أَبِيٍ سَعِيدٍ",
+       "correction": "أَبي سعيدٍ",
+       "reason": "The print has tanween on «أبي» before the name (zoomed), an impossible form; the text's is right."
+      }
+     ],
      "notes": []
     },
     {
@@ -167,7 +174,7 @@
      "matn": [
       {
        "role": "narration",
-       "text": "وَعَنِ ابْنِ عبَّاسٍ رضِيَ اللهُ عَنْهُما ، عنِ النَّبِيَّ ﷺ قالَ: "
+       "text": "وَعَنِ ابْنِ عبَّاسٍ رضِيَ اللهُ عَنْهُما ، عنِ النَّبِيِّ ﷺ قالَ: "
       },
       {
        "role": "prophet",
@@ -185,8 +192,14 @@
       {
        "part": "matn",
        "printed": "عَنْهُما ، أَنَّ النَّبِيَّ",
-       "correction": "عَنْهُما ، عنِ النَّبِيَّ",
+       "correction": "عَنْهُما ، عنِ النَّبِيِّ",
        "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 288) has «عن», as v1 does; the print's «أَنَّ» stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+      },
+      {
+       "part": "matn",
+       "printed": "الْجُيُوَشِ",
+       "correction": "الجُيُوشِ",
+       "reason": "The print has a fatha on the waw (zoomed), an impossible form; the text's is right."
       }
      ],
      "notes": []
@@ -226,7 +239,7 @@
       },
       {
        "role": "narration",
-       "text": " أَيْ: ارْفُقُوا بِهَا فِي السَّيرِ ؛ لترْعَى فِي حالِ سيرِهَا ، وقَوْلهُ: "
+       "text": " أَيْ: ارْفَقُوا بِهَا فِي السَّيرِ ؛ لترْعَى فِي حالِ سيرِهَا ، وقَوْلهُ: "
       },
       {
        "role": "gloss",
@@ -248,14 +261,7 @@
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [
-      {
-       "part": "matn",
-       "printed": "أَيْ: ارْفَقُوا",
-       "correction": "أَيْ: ارْفُقُوا",
-       "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 288) has «أيْ: ارْفُقُوا», as v1 does; the print's «أَيْ: ارْفَقُوا» gives way to it (rule 8, the owner's decision, 2026-11-17)."
-      }
-     ],
+     "corrections": [],
      "notes": []
     },
     {
@@ -938,13 +944,20 @@
       },
       {
        "role": "narration",
-       "text": " بِفَتْحِ البَاءِ الْمُوَحَّدَةِ ؛ أَيِ : ارْفُقُوا بأَنْفُسِكُمْ ."
+       "text": " بِفَتْحِ البَاءِ الْمُوَحَّدَةِ ؛ أَيِ : ارْفَقُوا بأَنْفُسِكُمْ ."
       }
      ],
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "الْمَوَحَّدَةِ",
+       "correction": "الْمُوَحَّدَةِ",
+       "reason": "The print has a fatha on the mim (zoomed), an impossible form; the text's is right."
+      }
+     ],
      "notes": []
     }
    ]

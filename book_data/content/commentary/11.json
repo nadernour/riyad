@@ -11,7 +11,7 @@
   "meanings": [
    {
     "term": "وحج البيت",
-    "meaning": "أي من استطاع إليه سبيلا كما جاء مقيداً في أحاديث أخر ."
+    "meaning": "أي من استطاع إليه سبيلاً كما جاء مقيداً في أحاديث أخر ."
    }
   ],
   "benefits": [
@@ -21,7 +21,8 @@
   "corrections": [],
   "notes": [
    "The cross-reference «وقد تقدم شرح الحديث في أول كتاب الصلاة والصوم والزكاة .» is printed as the benefits' second bullet: moved to `see`, as in earlier entries. It gives no number.",
-   "see_ids: the sentence names only «أول كتاب الصلاة والصوم والزكاة»; the same hadith is h. 1075 (h. 1207 names it «٢ / ١٠٧٥»)."
+   "see_ids: the sentence names only «أول كتاب الصلاة والصوم والزكاة»; the same hadith is h. 1075 (h. 1207 names it «٢ / ١٠٧٥»).",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.0.meaning «سبيلا» → «سبيلاً» (as printed)."
   ]
  },
  "1273": {
@@ -50,7 +51,7 @@
   ],
   "benefits": [
    "أن هذا الدين قائم على التيسير ورفع الحرج ولذلك لا يكلف الإنسان فيه ما يرهقه ويشق عليه .",
-   "ترك السؤال عما لا يعني وعما يسوءه لو أبدي قال تعالى ( لا تسألوا عن أشياء إن تبد لكم تسؤكم ) .",
+   "ترك السؤال عما لا يعني وعما يسوءه لو أُبدي قال تعالى ( لا تسألوا عن أشياء إن تبد لكم تسؤكم ) .",
    "الأوامر مقيدة بالاستطاعة دون النواهي فإنه ينبغي الكف عنها مطلقاً لأن درء المفاسد مقدم على جلب المصالح .",
    "وجوب الحج مرة واحدة في العمر على المستطيع ."
   ],
@@ -64,7 +65,8 @@
    }
   ],
   "notes": [
-   "Zoomed on p. 894, 0.51–0.67: «للسؤ ل» is printed with a gap and no alif (a misprint, corrected); «وعما يسوءه» and «تسؤكم» confirmed. The verse in the second benefit has no full stop after its bracket; the next bullet ends it."
+   "Zoomed on p. 894, 0.51–0.67: «للسؤ ل» is printed with a gap and no alif (a misprint, corrected); «وعما يسوءه» and «تسؤكم» confirmed. The verse in the second benefit has no full stop after its bracket; the next bullet ends it.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.1 «أبدي» → «أُبدي» (the mark as printed)."
   ]
  },
  "1274": {
@@ -108,7 +110,7 @@
    }
   ],
   "benefits": [
-   "أن الحج مكفر الذنوب وماح للآثام المقترفة قبله ، والجمهور على أن هذا التكفير خاص بالصغائر دون الكبائر وخاص بالذنوب المتعلقة ، بحق الله تعالى .",
+   "أن الحج مكفر الذنوب وماحٍ للآثام المقترفة قبله ، والجمهور على أن هذا التكفير خاص بالصغائر دون الكبائر وخاص بالذنوب المتعلقة ، بحق الله تعالى .",
    "ما ذكز من تكفير الذنوب مشروط بأن يكون الحج مبروراً والحج المبرور هو المقبول الذي لم يخالطه إثم والبعد عن كل ما من شأنه أن يثير الخصومات أو يهيج غريزة الشهوة .",
    "وتكفر الذنوب الكبيرة مع التوبة بشروطها المعروفة ورد الحقوق إلى أصحابها ."
   ],
@@ -124,7 +126,8 @@
   "notes": [
    "The second meaning is printed «. ولم يفسق . الفسوق : هو الخروج …»: «ولم يفسق» is the hadith's phrase printed after a full stop with no colon and glossed by what follows, so it is an item of its own; the full stop printed after it, standing as its colon, isn't kept, and «الفسوق : …» stays inside its meaning. The draft had left «ولم يفسق .» at the end of the first meaning.",
    "Zoomed on p. 895, 0.55–0.60: «ذكز» is printed with the dot of ز (a misprint, corrected); «يهيج» (the OCR's «هيج») and «إثم والبعد» confirmed. The «،» after «المتعلقة» is printed so.",
-   "The draft ran on through h. 1276 and 1277 (the tool missed their starts): their commentary, on the crops of this hadith, is transcribed in their own entries in this round."
+   "The draft ran on through h. 1276 and 1277 (the tool missed their starts): their commentary, on the crops of this hadith, is transcribed in their own entries in this round.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.0 «وماح» → «وماحٍ» (the mark as printed)."
   ]
  },
  "1276": {
@@ -161,9 +164,8 @@
   "see": null,
   "meanings": [
    {
-    "term": "نوى الجهاد أفضل العمل",
-    "meaning": "أي نعتقد بذلك لمكانة الجهاد في الإسلام .",
-    "in_text": "نرى الجهاد أفضل العمل"
+    "term": "نرى الجهاد أفضل العمل",
+    "meaning": "أي نعتقد بذلك لمكانة الجهاد في الإسلام ."
    },
    {
     "term": "لكن أفضل الجهاد",
@@ -172,26 +174,14 @@
   ],
   "benefits": [
    "التعبير عن الحج بالجهاد إشارة إلى عظيم فضله وثوابه وحض النساء عليه .",
-   "الحج للنساء أفضل من الجهاد ما لم يتعين بأمر الإسلام أو دخول العدو إلى البلد وتمكنهن من القتال وعدم الخوف عليهن ، وكذلك بالنسبة الرجال فأفضلية الحج مقيدة بعدم تعين القتال وإلا كان فراراً من الجهاد باسم العبادة ."
+   "الحج للنساء أفضل من الجهاد ما لم يتعين بأمر الإسلام أو دخول العدو إلى البلد وتمكنهن من القتال وعدم الخوف عليهن ، وكذلك بالنسبة للرجال فأفضلية الحج مقيدة بعدم تعين القتال وإلا كان فراراً من الجهاد باسم العبادة ."
   ],
   "shared_with": [],
-  "corrections": [
-   {
-    "part": "meanings.0.term",
-    "printed": "نوى",
-    "correction": "نرى",
-    "reason": "a wrong letter: the hadith's word is «نرى» (we hold), and the meaning «نعتقد» explains it; «نوى» changes the sense"
-   },
-   {
-    "part": "benefits.1",
-    "printed": "بالنسبة الرجال",
-    "correction": "بالنسبة للرجال",
-    "reason": "a letter dropped: «بالنسبة الرجال» breaks the grammar"
-   }
-  ],
+  "corrections": [],
   "notes": [
    "Transcribed from the crops of h. 1275 (p. 896, 0.10–0.62): `next` had run h. 1275's draft on through this hadith's commentary and hadn't put this hadith in the inbox (`done` made its draft later). The draft's last word «وعنها» is the next hadith's first word: left out.",
-   "Zoomed on p. 896, 0.37–0.55: the term is printed «نوى» (a misprint, corrected; in_text gives the hadith's «نرى»), and «بالنسبة الرجال» with no lam (corrected). «بأمر الإسلام» is printed so and kept."
+   "Zoomed on p. 896, 0.37–0.55: the term is printed «نوى» (a misprint, corrected; in_text gives the hadith's «نرى»), and «بالنسبة الرجال» with no lam (corrected). «بأمر الإسلام» is printed so and kept.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.1 «بالنسبة الرجال» → «بالنسبة للرجال» (the print is right, the recorded misprint was misread); meanings.0.term «نوى» → «نرى» (the print is right, the recorded misprint was misread)."
   ]
  },
  "1278": {
@@ -288,7 +278,7 @@
     "meaning": "أي لا يستطيع مباشرتهما بالمشي ."
    },
    {
-    "term": "الظْعَن",
+    "term": "الظّعَن",
     "meaning": "بفتح العين الارتحال والسفر ."
    },
    {
@@ -303,7 +293,8 @@
   "corrections": [],
   "notes": [
    "The book leaves out the full stop between «والسفر» and «واعتمر :», but «واعتمر» is the hadith's word with a colon, so it starts an item of its own and «والسفر» ends with « .». Zoomed: «مباشرتها» is printed with «ها» (same shape as «مقامها» in h. 1279), so corrected to the dual; «الظْعَن» prints a sukun-shaped mark over the kashida after the za and a fatha on the ain, kept as printed though «بفتح العين» suggests a fatha-ain reading; «أدّ» prints a shadda; «نفلاً» prints tanween.",
-   "«مباشرتهما» (meanings.0.meaning) is the print's tight «هما» ligature, which the round read as «ها» and recorded as a misprint; written as the dual, with no correction (2026-11-28)."
+   "«مباشرتهما» (meanings.0.meaning) is the print's tight «هما» ligature, which the round read as «ها» and recorded as a misprint; written as the dual, with no correction (2026-11-28).",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.1.term «الظْعَن» → «الظّعَن» (the mark as printed)."
   ]
  },
  "1282": {
@@ -357,7 +348,7 @@
    },
    {
     "term": "رحل",
-    "meaning": "كل ما يُعَدْ للرحيل من وعاء المتاع ومركب البعير ، والمراد أن النبي ﷺ حج على قتب البعير من غير محمل ."
+    "meaning": "كل ما يُعَدُّ للرحيل من وعاء المتاع ومركب البعير ، والمراد أن النبي ﷺ حج على قتب البعير من غير محمل ."
    },
    {
     "term": "وكانت",
@@ -376,7 +367,8 @@
   "notes": [
    "The draft had joined «رحل : …» to the meaning of «حج» (the OCR lost the full stop after «غيرها»): split into its own item.",
    "«يُعَدْ» zoomed: the book prints a damma on the ya', a fatha on the 'ayn and a sukun-like circle on the dal, no shadda; the marks are kept as printed.",
-   "The book prints «محمل» with its first letter's shape blurred («عمل»-like); read as «محمل» from context and the visible strokes."
+   "The book prints «محمل» with its first letter's shape blurred («عمل»-like); read as «محمل» from context and the visible strokes.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.1.meaning «يُعَدْ» → «يُعَدُّ» (the mark as printed)."
   ]
  },
  "1285": {

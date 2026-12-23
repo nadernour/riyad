@@ -13,7 +13,7 @@
    },
    {
     "term": "ليغان",
-    "meaning": "الغين : الغيم ، وغينت السماء تُغانُ إذا أطبق عليها الغيم ، قال ابن الأثير في النهاية : أراد ما يغشاه من السهو الذي لا يخلو منه البشر ، لأن قلبه ﷺ أبداً كان مشغولاً بالله تعالى ، فإن عرض وقتاً ما عارض بشري يشغله من أمور الأمة والملة ومصالحها عُدّ ذلك ذنباً وتقصيراً فيفزع إلى الاستغفار . وقيل : إن الرسول ﷺ آخذ في الصعود على مدارج الكمال فكلما رقي درجة نظر إلى ما قبلها فاعتراه ضيق لأنه كان في هذه الدرجة وهذا هو الغين ."
+    "meaning": "الغين : الغيم ، وغينت السماء تُغانُ إذا أطبق عليها الغيم ، قال ابن الأثير في النهاية : أراد ما يغشاه من السهو الذي لا يخلو منه البشر ، لأن قلبه ﷺ أبداً كان مشغولاً بالله تعالى ، فإن عرض وقتاً ما عارض بشري يشغله من أمور الأمة والملة ومصالحهما عُدَّ ذلك ذنباً وتقصيراً فيفزع إلى الاستغفار . وقيل : إن الرسول ﷺ آخذ في الصعود على مدارج الكمال فكلما رقي درجة نظر إلى ما قبلها فاعتراه ضيق لأنه كان في هذه الدرجة وهذا هو الغين ."
    }
   ],
   "benefits": [
@@ -26,7 +26,8 @@
    "«وقيل : إن الرسول ﷺ …» is a second explanation of the same word, not a new term (وقيل is no word of the hadith), so it stays inside the meaning of «ليغان»; the OCR had split it off as a term.",
    "Zoomed on p. 1276: in this font غ looks like ف, but the term is «ليغان» (the hadith's word) and the verb «تُغانُ», printed with a damma on the ت and on the ن. «عُدّ» is printed with a damma on the ع and a shadda on the د. «فاعتراه ضيق» (the OCR had «فاعتراه الغيم ضيق» out of order).",
    "Benefits: the OCR had mixed the two bullets' lines; on p. 1277 the first ends at «وما تأخر» and the second runs «التأكيد على بشرية الرسول ﷺ وأنه كان ينتابه فتور …».",
-   "«مايغشاه», «لايخلو», «ماقبلها», «ماتقدم» are printed with no visible space after the alif; written as two words (docs/transcription.md). Spaces the type lost after a non-joining letter were restored the same way: «والملة ومصالحها», «إن الرسول», «فيفزع إلى»."
+   "«مايغشاه», «لايخلو», «ماقبلها», «ماتقدم» are printed with no visible space after the alif; written as two words (docs/transcription.md). Spaces the type lost after a non-joining letter were restored the same way: «والملة ومصالحها», «إن الرسول», «فيفزع إلى».",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.1.meaning «ومصالحها عُدّ» → «ومصالحهما عُدَّ» (the print has the dual «هما»)."
   ]
  },
  "1872": {
@@ -76,12 +77,13 @@
   "see": null,
   "meanings": [],
   "benefits": [
-   "زيادة خضوع النبي ﷺ ، وفي الحديث أن من أدب الدعاء أن يختم الداعي دعاءه بما يناسبه من أسماء الله تعالى فإذا سأل المغفرة والرحمة قال : إنك أنت التواب الرحيم . وإذا سأل جزاء دنيوياً أو أخروياً قال : إنك أنت الجواد الكريم ."
+   "زيادة خضوع النبي ﷺ ، وفي الحديث أن من أدب الدعاء أن يختم الداعي دعاءه بما يناسبه من أسماء الله تعالى فإذا سأل المغفرة والرحمة قال : إنك أنت التواب الرحيم . وإذا سأل جزاء دنيوياً أو أُخروياً قال : إنك أنت الجواد الكريم ."
   ],
   "shared_with": [],
   "corrections": [],
   "notes": [
-   "The heading «أفاد الحديث» is printed with no colon. «يناسبه من» is printed with no space between the words."
+   "The heading «أفاد الحديث» is printed with no colon. «يناسبه من» is printed with no space between the words.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.0 «أو أخروياً» → «أو أُخروياً» (the mark as printed)."
   ]
  },
  "1875": {
@@ -109,7 +111,7 @@
    }
   ],
   "benefits": [
-   "الاستغفار والمداومة عليه يعود على المستغفر النفع والفائدة في الدنيا والآخرة ."
+   "الاستغفار والمداومة عليه يعود على المستغفر بالنفع والفائدة في الدنيا والآخرة ."
   ],
   "shared_with": [],
   "corrections": [
@@ -118,16 +120,11 @@
     "printed": "شده",
     "correction": "شدة",
     "reason": "the ta marbuta printed as «ه»: «شده» (zoomed) isn't the word meant"
-   },
-   {
-    "part": "benefits.0",
-    "printed": "المستغفر النفع",
-    "correction": "المستغفر بالنفع",
-    "reason": "the preposition dropped: «يعود على المستغفر بالنفع» is the grammar meant"
    }
   ],
   "notes": [
-   "Zoomed on «شده» (p. 1278): printed with «ه». Zoomed on the benefit's «النفع»: the print shows a broken stroke before «لنفع», read as a damaged alif, with no «ب»; the correction supplies «بالنفع»."
+   "Zoomed on «شده» (p. 1278): printed with «ه». Zoomed on the benefit's «النفع»: the print shows a broken stroke before «لنفع», read as a damaged alif, with no «ب»; the correction supplies «بالنفع».",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.0 «المستغفر النفع» → «المستغفر بالنفع» (the print is right, the recorded misprint was misread)."
   ]
  },
  "1876": {
@@ -158,14 +155,15 @@
   ],
   "benefits": [
    "فضل المداومة على هذا الاستغفار وخاصة بعد الوقوع في المعصية .",
-   "قال ابن علان : في معنى « غفرت ذنوبه وإن كان قد فرّ من الزحف » أي غفرت صغائر ذنوبه المتعلقة بحق ربه وإن كان قد اقترف ما هو من الكبائر .",
-   "لابد أن يصاحب الاستغفار إقلاع صادق عن الذنب والمعصية ."
+   "قال ابن علان : في معنى « غفرت ذنوبه وإن كان قد فرَّ من الزحف » أي غفرت صغائر ذنوبه المتعلقة بحق ربه وإن كان قد اقترف ما هو من الكبائر .",
+   "لا بد أن يصاحب الاستغفار إقلاع صادق عن الذنب والمعصية ."
   ],
   "shared_with": [],
   "corrections": [],
   "notes": [
    "The sentence «ومعنى على شرط البخاري ومسلم : أي …» is printed at the end of the source note's paragraph (p. 1279), before «لغة الحديث»; it explains the grading words of the hadith's text, so it is kept as the first meaning, its label the term, as in 01.json's «ومعنى يكتب عند الله صديقاً».",
-   "The first two benefits have no full stop in the print: the next bullet ends each. Zoomed on «فرّ» (p. 1279): a shadda over the «ر»."
+   "The first two benefits have no full stop in the print: the next bullet ends each. Zoomed on «فرّ» (p. 1279): a shadda over the «ر».",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.1 «فرّ» → «فرَّ» (the mark as printed); benefits.2 «لابد» → «لا بد» (as printed)."
   ]
  },
  "1877": {
@@ -264,7 +262,7 @@
     "meaning": "الواو حالية والمعنى أنك تدعوني راجياً ويجوز أن تكون عاطفة ، والرجاء : تأميل الخير وقرب وقوعه ."
    },
    {
-    "term": "ولا أبالي",
+    "term": "ولا أُبالي",
     "meaning": "لا أكترث بذنوبك ولا أستكثرها وإن كثرت ، إذ لا يتعاظمني شيء ، ومعنى لا أبالي : أي لا يشتغل بالي به ."
    }
   ],
@@ -276,7 +274,8 @@
   "shared_with": [],
   "corrections": [],
   "notes": [
-   "The first two benefits have no full stop before the next bullet; « .» added as their item ends. «يُثمر» zoomed: the damma is printed."
+   "The first two benefits have no full stop before the next bullet; « .» added as their item ends. «يُثمر» zoomed: the damma is printed.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.2.term «أبالي» → «أُبالي» (the mark as printed)."
   ]
  },
  "1881": {
@@ -288,7 +287,7 @@
   "meanings": [
    {
     "term": "رأيتكن أكثر أهل النار",
-    "meaning": "المراد أن الله تعالى أراهن له ليلة الإسراء ، وقد روي من حديث ابن عباس : « أريت النار فرأيت أكثر أهلها النساء » ."
+    "meaning": "المراد أن الله تعالى أراهن له ليلة الإسراء ، وقد روي من حديث ابن عباس : « أُريت النار فرأيت أكثر أهلها النساء » ."
    },
    {
     "term": "تكفرن العشير",
@@ -316,7 +315,8 @@
   "shared_with": [],
   "corrections": [],
   "notes": [
-   "The first three benefits have no full stop before the next bullet; « .» added as their item ends."
+   "The first three benefits have no full stop before the next bullet; « .» added as their item ends.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.0.meaning «« أريت النار» → «« أُريت النار» (the mark as printed)."
   ]
  },
  "1882": {
@@ -447,6 +447,12 @@
     "printed": "والسنه",
     "correction": "والسنة",
     "reason": "the ta marbuta printed without its dots; the same sentence prints «السنة»"
+   },
+   {
+    "part": "meanings.1.meaning",
+    "printed": "ليلة السابع عشر",
+    "correction": "ليلة الرابع عشر",
+    "reason": "the full moon is the 14th night, as the book itself says at h. 1051 (the owner agreed, 2026-12-23)"
    }
   ],
   "notes": [
@@ -465,14 +471,14 @@
   "meanings": [
    {
     "term": "ما أدنى ؟",
-    "meaning": "أي ما أزل ."
+    "meaning": "أي ما أنزل ."
    },
    {
     "term": "أخذوا أخذاتهم",
     "meaning": "أي نالوا من النعيم ما أعد الله لهم ."
    },
    {
-    "term": "ربُ",
+    "term": "ربِّ",
     "meaning": "حذف حرف النداء إيجازاً مسارعة لذكر الرب ."
    },
    {
@@ -492,16 +498,10 @@
    "بيان كرم الله تعالى وسعة رحمته ، وبيان منزلة أهل الجنة حيث إن أدناهم منزلة يتنعم بأضعاف أضعاف ما يملكه أي ملك في الدنيا ."
   ],
   "shared_with": [],
-  "corrections": [
-   {
-    "part": "meanings.0.meaning",
-    "printed": "ما أزل",
-    "correction": "ما أنزل",
-    "reason": "the nun dropped: «ما أدنى» means «ما أنزل» (the lowest), «أزل» isn't the word meant"
-   }
-  ],
+  "corrections": [],
   "notes": [
-   "Zoomed on p. 1287, 0.40-0.53: the first meaning is printed «أي ما أزل» (no tooth for a nun; the OCR read «أنزل»), corrected; the term «ربُ» has a damma on the ba; «ملَك» has a fatha on the lam. The OCR read «بيان كرم» with Persian letters."
+   "Zoomed on p. 1287, 0.40-0.53: the first meaning is printed «أي ما أزل» (no tooth for a nun; the OCR read «أنزل»), corrected; the term «ربُ» has a damma on the ba; «ملَك» has a fatha on the lam. The OCR read «بيان كرم» with Persian letters.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.2.term «ربُ» → «ربِّ» (the mark as printed); meanings.0.meaning «ما أزل» → «ما أنزل» (the print is right, the recorded misprint was misread)."
   ]
  },
  "1886": {
@@ -647,7 +647,7 @@
    },
    {
     "term": "ريح الشمال",
-    "meaning": "وهي التي تهب من دبر القبلة ، قال القاضي عياض : وخص الجنة بالشمال لأنها ريح المطر عند العرب ."
+    "meaning": "وهي التي تهب من دبر القبلة ، قال القاضي عياض : وخص ريح الجنة بالشمال لأنها ريح المطر عند العرب ."
    },
    {
     "term": "تحثو",
@@ -660,7 +660,8 @@
   "shared_with": [],
   "corrections": [],
   "notes": [
-   "The draft's «ريح .» after «تنثر .» isn't printed in the commentary: dropped. Zoomed on p. 1291, 0.16–0.21: a small speck above the mim of «من دبر» is no mark the word can take («منّ»), so it isn't kept."
+   "The draft's «ريح .» after «تنثر .» isn't printed in the commentary: dropped. Zoomed on p. 1291, 0.16–0.21: a small speck above the mim of «من دبر» is no mark the word can take («منّ»), so it isn't kept.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.1.meaning «وخص الجنة بالشمال لأنها ريح المطر» → «وخص ريح الجنة بالشمال لأنها ريح المطر» (as printed)."
   ]
  },
  "1892": {
@@ -718,10 +719,18 @@
    "بيان فضل الجنة وعظيم نعيمها الذي لا يقارن بما في الدنيا ."
   ],
   "shared_with": [],
-  "corrections": [],
+  "corrections": [
+   {
+    "part": "meanings.1.meaning",
+    "printed": "رقم / ١٢",
+    "correction": "رقم / ١٦",
+    "reason": "a digit slipped: the words the hadith recites are verse 16 of al-Sajda"
+   }
+  ],
   "notes": [
    "Zoomed on p. 1292, 0.08–0.12: the first term is printed with the font's «حتى» ligature, which looks like «حق»; it is «حتى انتهى».",
-   "The first benefit ends at the line's end with no full stop before the second bullet: « .» added as the item end."
+   "The first benefit ends at the line's end with no full stop before the second bullet: « .» added as the item end.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.1.meaning «رقم / ١٢» → «رقم / ١٦» (a misprint, now recorded)."
   ]
  },
  "1894": {
@@ -794,14 +803,15 @@
   ],
   "benefits": [
    "بيان سعة كرم الله تعالى لأهل الجنة ومنحهم أضعاف ما يتمنونه فيها .",
-   "لا ينحصر نعيم الجنة على شيء معين بل يجد فيها المؤمن كل ما يتمناه وتشتهيه نفسه فضلا وجوداً وكرماً من عند الله تعالى ."
+   "لا ينحصر نعيم الجنة على شيء معين بل يجد فيها المؤمن كل ما يتمناه وتشتهيه نفسه فضلاً وجوداً وكرماً من عند الله تعالى ."
   ],
   "shared_with": [],
   "corrections": [],
   "notes": [
    "The commentary is all on p. 1293; p. 1292's crop shows only the matn's end and the source note.",
    "Zoomed on p. 1293, 0.09–0.15: «المُنى» is printed with a damma; «فضلا» has no tanween while «وجوداً» and «كرماً» have it.",
-   "The first benefit runs into the second's bullet with no full stop: « .» added as the item end."
+   "The first benefit runs into the second's bullet with no full stop: « .» added as the item end.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.1 «فضلا وجوداً» → «فضلاً وجوداً» (the mark as printed)."
   ]
  },
  "1896": {
@@ -816,7 +826,7 @@
     "meaning": "أي إجابة بعد إجابة ومساعدة بعد مساعدة وهما مثنيان للتكثير والتعدد ."
    },
    {
-    "term": "أحِلُّ",
+    "term": "أُحِلُّ",
     "meaning": "أُنزل ."
    },
    {
@@ -830,7 +840,8 @@
   "shared_with": [],
   "corrections": [],
   "notes": [
-   "Zoomed on p. 1293, 0.74–0.82: the benefit ends «الجميل لهم .»; the draft's «رَسُولِ» was the next hadith's, left out. Zoomed on p. 1293, 0.70–0.74: «أحِلُّ» is printed with a kasra and a shadda with damma, «أُنزل» with a damma on the hamza."
+   "Zoomed on p. 1293, 0.74–0.82: the benefit ends «الجميل لهم .»; the draft's «رَسُولِ» was the next hadith's, left out. Zoomed on p. 1293, 0.70–0.74: «أحِلُّ» is printed with a kasra and a shadda with damma, «أُنزل» with a damma on the hamza.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.1.term «أحِلُّ» → «أُحِلُّ» (the mark as printed)."
   ]
  },
  "1897": {
@@ -851,13 +862,14 @@
   ],
   "benefits": [
    "كما أفاد سابقه في باب فضل صلاة الفجر . وأفاد هنا : أن المؤمنين سيرون ربهم في الجنة ، ولكنها رؤية من غير كيف ولا انحصار ولا تشبيه ولا تمثيل ، قال تعالى ( وجوه يومئذ ناضرة إلى ربها ناظرة ) .",
-   "قال الإمام مالك رحمه الله تعالى : إنما لم يُرَ الله سبحانه وتعالى في الدنيا لأنه باقِ والباقي لا يرى بالفاني فإن كان في الآخرة ورزقوا أبصاراً باقية رأوا الباقي بالباقي ."
+   "قال الإمام مالك رحمه الله تعالى : إنما لم يُرَ الله سبحانه وتعالى في الدنيا لأنه باقٍ والباقي لا يرى بالفاني فإن كان في الآخرة ورزقوا أبصاراً باقية رأوا الباقي بالباقي ."
   ],
   "shared_with": [],
   "corrections": [],
   "notes": [
    "A bullet is printed before «قال الإمام مالك», so it is a benefit of its own; the verse before it has no full stop: « .» added as the item end.",
-   "Zoomed on p. 1294, 0.24–0.29 and 0.40–0.45: «مُعاينة» and «لاتُضامون» are printed with a damma, «يُرَ» with a damma and a fatha, and «باقِ» with a single kasra under the qaf."
+   "Zoomed on p. 1294, 0.24–0.29 and 0.40–0.45: «مُعاينة» and «لاتُضامون» are printed with a damma, «يُرَ» with a damma and a fatha, and «باقِ» with a single kasra under the qaf.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.1 «باقِ» → «باقٍ» (the mark as printed)."
   ]
  },
  "1898": {
