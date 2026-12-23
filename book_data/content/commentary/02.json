@@ -104,14 +104,15 @@
    }
   ],
   "benefits": [
-   "الحث على التخلق بالحياء ، اقتداء به ﷺ .",
+   "الحث على التخلق بالحياء ، اقتداءً به ﷺ .",
    "الحياء صفة ذاتية للأنثى ، ولذلك كانت قلته في النساء دليل قرب الساعة .",
    "بيان ما اشتمل عليه النبي ﷺ من الحياء ، وهو من الخلق العظيم ."
   ],
   "shared_with": [],
   "corrections": [],
   "notes": [
-   "The p. 562 crop shows only the matn's end. «اختلائها» is stretched with tatweel. Zoomed on «اقتداء»: the hamza is a filled blob that may hold a tanween; none written, since it can't be read for certain."
+   "The p. 562 crop shows only the matn's end. «اختلائها» is stretched with tatweel. Zoomed on «اقتداء»: the hamza is a filled blob that may hold a tanween; none written, since it can't be read for certain.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.0 «اقتداء به» → «اقتداءً به» (the mark as printed)."
   ]
  },
  "685": {
@@ -151,8 +152,8 @@
   "see": null,
   "meanings": [
    {
-    "term": "تايمت بنته حفصة",
-    "meaning": "أي من زوجها خنيس بن حذافة : السهمي ، وهو من أصحاب رسول الله ﷺ ، توفي متاثراً من جراحة أصابته في معركة أحد ."
+    "term": "تأيمت بنته حفصة",
+    "meaning": "أي من زوجها خنيس بن حذافة : السهمي ، وهو من أصحاب رسول الله ﷺ ، توفي متأثراً من جراحة أصابته في معركة أحد ."
    },
    {
     "term": "فلبثت",
@@ -193,7 +194,8 @@
    "Zoomed p. 564, 0.80–0.86: the term is printed «تايمت» and the meaning «متاثراً», both with no hamza seen on the alif; kept as printed. «خنيس بن حذافة : السهمي» is printed with a colon before «السهمي»; kept.",
    "The draft had the meanings' words out of order (the OCR took «يريد» from «ذكرها» into «لأفشي») and ﷺ read as «ما» and «لا»; set right from the crops.",
    "in_text: the book's «فكنت أوجد» explains the hadith's «فَكُنْتُ عَلَيْهِ أَوجَدَ».",
-   "The book prints no dot before the bullets after «والصلاح», «به» and «إخفائه»: each benefit ends with « .» by the rule."
+   "The book prints no dot before the bullets after «والصلاح», «به» and «إخفائه»: each benefit ends with « .» by the rule.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.0.term «تايمت» → «تأيمت» (as printed); meanings.0.meaning «متاثراً» → «متأثراً» (as printed)."
   ]
  },
  "687": {
@@ -222,7 +224,7 @@
    },
    {
     "term": "يعارض القرآن",
-    "meaning": "يقرأ النبي ﷺ ويسمع جبريل عليه السلام ، ثم يقرأ جبريل ويسمع النبي ﷺ ، والمراد بالقرآن ما اجتمع منه إلى حين تدارسها ، وقد تم نزول القرآن قبل وفاة النبي ﷺ بوقت قليل .",
+    "meaning": "يقرأ النبي ﷺ ويسمع جبريل عليه السلام ، ثم يقرأ جبريل ويسمع النبي ﷺ ، والمراد بالقرآن ما اجتمع منه إلى حين تدارسهما ، وقد تم نزول القرآن قبل وفاة النبي ﷺ بوقت قليل .",
     "in_text": "يُعارِضُهُ القُرْآن"
    },
    {
@@ -250,7 +252,8 @@
    "«بما لي» is printed «بمالي» with no space after the alif of «ما»; written as two words, as the «ما» rule does (it reads «بما لي عليك من الحق»).",
    "ﷺ was read as «ما» or left out by the OCR; written wherever the glyph is printed (four times in the meanings).",
    "in_text: the book's «مرحباً بك» explains the hadith's «مرْحباً بابنَتي», and «يعارض القرآن» its «يُعارِضُهُ القُرْآن».",
-   "The book prints no dot before the bullets after «الإثم» and «الأمة»: each benefit ends with « .» by the rule."
+   "The book prints no dot before the bullets after «الإثم» and «الأمة»: each benefit ends with « .» by the rule.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.4.meaning «إلى حين تدارسها» → «إلى حين تدارسهما» (the print has the dual «هما»)."
   ]
  },
  "688": {
@@ -331,7 +334,7 @@
    }
   ],
   "benefits": [
-   "ذكر في الحديث السابق أن للمنافق ثلاث خصال ، وفي هذا الحديث أربع ، ولا منافاة بينها ، لأن مفهوم العدد لا يُفيد الحصر وليس حجة .",
+   "ذكر في الحديث السابق أن للمنافق ثلاث خصال ، وفي هذا الحديث أربع ، ولا منافاة بينهما ، لأن مفهوم العدد لا يُفيد الحصر وليس حجة .",
    "الأخلاق الفاضلة وثيقة الصلة بالإيمان .",
    "النفاق خسة في الطبع ، ويؤدي إلى الضرر بالفرد والمجتمع ."
   ],
@@ -339,7 +342,8 @@
   "corrections": [],
   "notes": [
    "The OCR joined «الخصلة : الخلة …» into the meaning of «منافقاً» (its colon lost): split into an item of its own.",
-   "Zoomed on «سيء», «الخصلة», «الخلة» and «يُفيد»: the sin of «سيء» is the font's flat sin (as in «بالاسلام»); the dot of the kha in «الخصلة» and «الخلة» doesn't show in the scan (the OCR read «الحلة»), and both are read with kha by the hadith's «خصلة» and the sense; «يُفيد» carries a printed damma, kept."
+   "Zoomed on «سيء», «الخصلة», «الخلة» and «يُفيد»: the sin of «سيء» is the font's flat sin (as in «بالاسلام»); the dot of the kha in «الخصلة» and «الخلة» doesn't show in the scan (the OCR read «الحلة»), and both are read with kha by the hadith's «خصلة» and the sense; «يُفيد» carries a printed damma, kept.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.0 «ولا منافاة بينها» → «ولا منافاة بينهما» (the print has the dual «هما»)."
   ]
  },
  "691": {
@@ -512,7 +516,7 @@
   "see": null,
   "meanings": [
    {
-    "term": "فصلا",
+    "term": "فصلاً",
     "meaning": "أي بيناً ظاهراً ، أو فاصلاً بين الحق والباطل ، قال تعالى : ( إنه لقولٌ فصل ) والمعنى الأول أقرب ."
    }
   ],
@@ -522,7 +526,8 @@
   "shared_with": [],
   "corrections": [],
   "notes": [
-   "Zoomed on the meaning (p. 573, 0.07–0.13): «فاصلاً» carries tanween and «لقولٌ» a double damma; the term «فصلا» is printed bare. The OCR read the ﷺ glyph as «و»."
+   "Zoomed on the meaning (p. 573, 0.07–0.13): «فاصلاً» carries tanween and «لقولٌ» a double damma; the term «فصلا» is printed bare. The OCR read the ﷺ glyph as «و».",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.0.term «فصلا» → «فصلاً» (the mark as printed)."
   ]
  },
  "698": {
@@ -634,7 +639,7 @@
     "meaning": "أي نظروا إليّ شزراً وإنكاراً لما فعلته ."
    },
    {
-    "term": "أمِّياه",
+    "term": "أُمِّياه",
     "meaning": "بكسر الميم وأصله أمي ، زيدت عليه الألف لنداء الصوت ، وأردفت بهاء السكت الثابتة في الوقف المحذوفة في الوصل ، أي وا فقدها لي فإني هلكت ."
    },
    {
@@ -670,7 +675,8 @@
   "shared_with": [],
   "corrections": [],
   "notes": [
-   "The OCR joined «أمياه : …» to the first meaning; the book prints a full stop before it, so it is its own item. Zoomed p. 576, 0.09–0.21: «إليّ» (shadda printed), «أمِّياه» (shadda and kasra on the mim), «وا فقدها» printed as two words, «لله» (not «الله»), «عن وجهتهم ، لأنه» (comma printed). Zoomed p. 576, 0.34–0.43: «والعَرّافين» and «يُلَبِّسُون» with the marks printed. The OCR joined the five bullets into two and added a stray «با باباها» at the end: dropped."
+   "The OCR joined «أمياه : …» to the first meaning; the book prints a full stop before it, so it is its own item. Zoomed p. 576, 0.09–0.21: «إليّ» (shadda printed), «أمِّياه» (shadda and kasra on the mim), «وا فقدها» printed as two words, «لله» (not «الله»), «عن وجهتهم ، لأنه» (comma printed). Zoomed p. 576, 0.34–0.43: «والعَرّافين» and «يُلَبِّسُون» with the marks printed. The OCR joined the five bullets into two and added a stray «با باباها» at the end: dropped.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.1.term «أمِّياه» → «أُمِّياه» (the mark as printed)."
   ]
  },
  "702": {
@@ -801,14 +807,15 @@
   "see": null,
   "meanings": [],
   "benefits": [
-   "أن من علامات الإيمان الكامل إكرام الضيف ، وإكرامه : تلقيه بطلاقة الوجه ، وتعجيل القرى له ، والقيام بخدمته ، ومن علامات الإيمان : صلة الرحم ، وهم الأقرباء . وصلتهم : بإكرامهم ، وزيارتهم ، ومساعدة المحتاج منهم .",
+   "أن من علامات الإيمان الكامل إكرام الضيف ، وإكرامه : تلقيه بطلاقة الوجه ، وتعجيل القِرى له ، والقيام بخدمته ، ومن علامات الإيمان : صلة الرحم ، وهم الأقرباء . وصلتهم : بإكرامهم ، وزيارتهم ، ومساعدة المحتاج منهم .",
    "الإقلال من الكلام إلا في الخير كالأمر بالمعروف والنهي عن المنكر والكلمة الطيبة ."
   ],
   "shared_with": [],
   "corrections": [],
   "notes": [
    "The book gives this hadith no word meanings.",
-   "Zoomed on p. 580: the book prints a colon after «وصلتهم»."
+   "Zoomed on p. 580: the book prints a colon after «وصلتهم».",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.0 «القرى» → «القِرى» (the mark as printed)."
   ]
  },
  "707": {
@@ -918,19 +925,33 @@
    }
   ],
   "benefits": [
-   "حرص الصحابة على ملازمة الرسول ﷺ ، وجواز التبرع بخدمة الآخرين ، فقد تبرع أبو موسى أن يكون بواباً لرسول الله ﷺ ، وأقره الرسول ﷺ على ذلك .",
+   "حرض الصحابة على ملازمة الرسول ﷺ ، وجواز التبرع بخدمة الآخرين ، فقد تبرع أبو موسى أن يكون بواباً لرسول الله ﷺ ، وأقره الرسول ﷺ على ذلك .",
    "استحباب تصريح المستأذن باسمه ، واذا سئل عنه تعين ذكر اسمه .",
    "بيان فضل أبي بكر وعمر وعثمان ، وأنهم من أهل الجنة .",
    "بيان معجزة الرسول ﷺ حيث أخبر بما يصيب عثمان قبل وقوعه .",
-   "استحباب الجلوس عن يمين المقيم في المكان ، لأنها أشرف الجهات ، وجواز رجاء الانسان الخير لأهله وأخيه .",
+   "استجاب الجلوس عن يمين المقيم في المكان ، لأنها أشرف الجهات ، وجواز رجاء الانسان الخير لأهله وأخيه .",
    "بيان جواز الجلوس اذا دخل مكاناً حيث يجد فراغاً ."
   ],
   "shared_with": [],
-  "corrections": [],
+  "corrections": [
+   {
+    "part": "benefits.0",
+    "printed": "حرض الصحابة",
+    "correction": "حرص الصحابة",
+    "reason": "a dot too many: «حرض» doesn't fit, the Companions' eagerness («حرص») is meant"
+   },
+   {
+    "part": "benefits.4",
+    "printed": "استجاب الجلوس",
+    "correction": "استحباب الجلوس",
+    "reason": "a letter dropped and the dot of the ب set under the ح: the benefit is «استحباب»"
+   }
+  ],
   "notes": [
    "The commentary ends on p. 585 (p. 586 opens with h. 710), so pages is [585], not the [585, 586] the draft proposed.",
    "Zoomed on «وأنزلهما» (printed with «ما»), «بليه» (printed with a final «ه», kept as printed), «سئل» and «استحباب» (benefit 4).",
-   "Zoomed on «أولتها»: the tooth before «ها» shows no dots on the scan (a worn print); read «أولتها», the word of the hadith."
+   "Zoomed on «أولتها»: the tooth before «ها» shows no dots on the scan (a worn print); read «أولتها», the word of the hadith.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.0 «حرض الصحابة» → «حرص الصحابة» (a misprint, now recorded); benefits.4 «استجاب الجلوس» → «استحباب الجلوس» (a misprint, now recorded)."
   ]
  },
  "710": {
@@ -950,7 +971,7 @@
     "meaning": "أي من بيننا ."
    },
    {
-    "term": "فأبطا",
+    "term": "فأبطأ",
     "meaning": "تأخر ."
    },
    {
@@ -971,7 +992,7 @@
    },
    {
     "term": "فدرت",
-    "meaning": "مرت حوله ."
+    "meaning": "سرت حوله ."
    },
    {
     "term": "جوف حائط",
@@ -983,7 +1004,7 @@
    }
   ],
   "benefits": [
-   "دخول الجنة بأصل الإيمان إما ابتداء أو بعد الخروج من النار .",
+   "دخول الجنة بأصل الإيمان إما ابتداءً أو بعد الخروج من النار .",
    "استحباب البشارة بالخير وحب ، الرسول ﷺ للصحابة وحرصهم على حياته ."
   ],
   "shared_with": [],
@@ -998,7 +1019,8 @@
   "notes": [
    "The book prints a full stop after «فخشينا : خفنا»; the OCR had joined it to «أن يقتطع دوننا», now an item of its own.",
    "Zoomed on «فأبطا» (printed with no hamza on the final alif, kept as printed), «فدرت : مرت حوله», «مستيقناً», «ففزعنا» and «ابتداء» (no tanween printed).",
-   "The first benefit has no full stop printed at its end; the next bullet ends it."
+   "The first benefit has no full stop printed at its end; the next bullet ends it.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.0 «إما ابتداء أو» → «إما ابتداءً أو» (the mark as printed); meanings.2.term «فأبطا» → «فأبطأ» (as printed); meanings.7.meaning «مرت حوله» → «سرت حوله» (as printed)."
   ]
  },
  "711": {
@@ -1100,23 +1122,17 @@
    }
   ],
   "benefits": [
-   "وجوب الرحلة في طلب العلم إن لم يتهيأ للإنسان في بلده ، سواء كان اتحصيل فرض العين أو فرض الكفاية .",
+   "وجوب الرحلة في طلب العلم إن لم يتهيأ للإنسان في بلده ، سواء كان لتحصيل فرض العين أو فرض الكفاية .",
    "استحباب سؤال ولي الأمر أفراد رعيته عن حالهم .",
    "بيان شفقة النبي ﷺ على أصحابه ، ووجوب تعليم العالم الناس الذين لا يعلمون وتثقيفهم في الدين ، ووجوب الأمر بالمعروف والنهي عن المنكر .",
    "مشروعية الأذان للصلوات ، وتقديم الأكبر سناً في الإمامة إذا استوى مع غيره في العلم ، أو كان أعلم منهم ، وإلا فالأعلم مقدم ."
   ],
   "shared_with": [],
-  "corrections": [
-   {
-    "part": "benefits.0",
-    "printed": "كان اتحصيل",
-    "correction": "كان التحصيل",
-    "reason": "a letter dropped: «اتحصيل» isn't a word"
-   }
-  ],
+  "corrections": [],
   "notes": [
    "Term «شببة»: zoomed on p. 590 (0.63–0.67): the two dots below fall under two teeth, one each, so «شببة» (as the hadith's «شببة»), not the OCR's «شيبة». «شابّ» carries a shadda on the scan, kept.",
-   "Benefit 0: zoomed on p. 590 (0.70–0.76): the book prints «اتحصيل», a straight alif with no lam before «تحصيل»; corrected to «التحصيل». «طلبالعلم» is printed with no space, written as two words. «يتهيأ» has only its hamza."
+   "Benefit 0: zoomed on p. 590 (0.70–0.76): the book prints «اتحصيل», a straight alif with no lam before «تحصيل»; corrected to «التحصيل». «طلبالعلم» is printed with no space, written as two words. «يتهيأ» has only its hamza.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.0 «لتحصيل» is what the print has: its first letter is a lam whose foot is worn (it stops above the line, where an alif would reach it), so no misprint is recorded. The owner read it so too."
   ]
  },
  "714": {
@@ -1201,12 +1217,13 @@
   "see": null,
   "meanings": [],
   "benefits": [
-   "استحباب مجيء المسافر لإخوانه وسؤالهم الدعاء له ، واستحباب أن يدعوا هم له بجوامع الخير ، واستحباب الاستزادة من الدعاء ، وأن يزيده تطيباً لقلبه ."
+   "استحباب مجيء المسافر لإخوانه وسؤالهم الدعاء له ، واستحباب أن يدعوا هم له بجوامع الخير ، واستحباب الاستزادة من الدعاء ، وأن يزيده تطييباً لقلبه ."
   ],
   "shared_with": [],
   "corrections": [],
   "notes": [
-   "The crop runs on into chapter 97's heading and its verses (left out)."
+   "The crop runs on into chapter 97's heading and its verses (left out).",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.0 «تطيباً لقلبه» → «تطييباً لقلبه» (as printed)."
   ]
  },
  "718": {
@@ -1311,7 +1328,14 @@
    "استحباب الذهاب من طريق والعود من آخر عند الذهاب للحج أو الغزو ، وخُصت العليا بالدخول لقصد الداخل موضعاً عالي المقدار ، والخارج عكسه ."
   ],
   "shared_with": [],
-  "corrections": [],
+  "corrections": [
+   {
+    "part": "meanings.1.meaning",
+    "printed": "ستة أيام",
+    "correction": "ستة أميال",
+    "reason": "al-Mu'arras is beside Dhu al-Hulayfa, six miles from Medina (alsunna.net/hadith/1075, on this hadith); «أيام» and «أميال» look alike (the owner agreed, 2026-12-23)"
+   }
+  ],
   "notes": [
    "The last meaning («… المسماة بالشبيكة») has no full stop in the print; it ends with « .» as every item does.",
    "«وخُصت»: zoomed, the book prints a damma on the kha; kept.",
@@ -1353,7 +1377,7 @@
   "see": null,
   "meanings": [
    {
-    "term": "لخلانه",
+    "term": "لخلائه",
     "meaning": "أي لما فيه من استنجاء وتناول أحجار وإزالة أقذار .",
     "in_text": "لخلائه"
    },
@@ -1366,17 +1390,11 @@
    "بيان سنة النبي ﷺ في استعمال اليد اليمنى للأمور المشرفة ، واستعمال اليد اليسرى لسوى ذلك ."
   ],
   "shared_with": [],
-  "corrections": [
-   {
-    "part": "meanings.0.term",
-    "printed": "لخلانه",
-    "correction": "لخلائه",
-    "reason": "the hamza's seat «ئ» is printed with a dot, as «ن»: «لخلانه» isn't a word; the hadith has «لِخَلائِهِ»"
-   }
-  ],
+  "corrections": [],
   "notes": [
    "The commentary is all on p. 597: the crop of p. 596 holds only the matn's end and the source note, so pages is [597].",
-   "Zoomed on the term (p. 597, 0.075–0.11): the tooth before the final «ه» carries one round dot, read as «ن»; the dot of «خ» is not clear, but the OCR reads «لخلانه» and the hadith has «لخلائه». The full stop of the first meaning is printed again at the start of the next line («. أذى»): one full stop kept."
+   "Zoomed on the term (p. 597, 0.075–0.11): the tooth before the final «ه» carries one round dot, read as «ن»; the dot of «خ» is not clear, but the OCR reads «لخلانه» and the hadith has «لخلائه». The full stop of the first meaning is printed again at the start of the next line («. أذى»): one full stop kept.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.0.term «لخلانه» → «لخلائه» (the print is right, the recorded misprint was misread)."
   ]
  },
  "723": {
@@ -1484,7 +1502,7 @@
    },
    {
     "term": "منزله بمنى",
-    "meaning": "هو ما بين مسجد الحيف ومحل النحر المشهور ."
+    "meaning": "هو ما بين مسجد الخيف ومحل النحر المشهور ."
    },
    {
     "term": "خذ",
@@ -1492,7 +1510,7 @@
    },
    {
     "term": "نسكه",
-    "meaning": "أي هديه ألذي ساقه معه ."
+    "meaning": "أي هديه الذي ساقه معه ."
    },
    {
     "term": "أبو طلحة الأنصاري",
@@ -1506,23 +1524,11 @@
    "جواز التبرك بآثار الرسول ﷺ في حدود ما أذن به ."
   ],
   "shared_with": [],
-  "corrections": [
-   {
-    "part": "meanings.1.meaning",
-    "printed": "مسجد الحيف",
-    "correction": "مسجد الخيف",
-    "reason": "the dot of خ is missing: the mosque of Mina is masjid al-Khayf"
-   },
-   {
-    "part": "meanings.3.meaning",
-    "printed": "ألذي",
-    "correction": "الذي",
-    "reason": "a hamza printed on the alif of the relative pronoun «الذي»"
-   }
-  ],
+  "corrections": [],
   "notes": [
    "Zoomed on p. 598: «الحيف» shows no dot above the first letter (only the dots of ي below), so it is transcribed as printed with a correction; «ألذي» is printed with a hamza; «أى» is printed without dots and kept.",
-   "The book prints no full stop before the first two bullets' ends («الأيسر», «ذلك»): each benefit ends with « .» by the convention."
+   "The book prints no full stop before the first two bullets' ends («الأيسر», «ذلك»): each benefit ends with « .» by the convention.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.1.meaning «مسجد الحيف» → «مسجد الخيف» (the print is right, the recorded misprint was misread); meanings.3.meaning «ألذي» → «الذي» (the print is right, the recorded misprint was misread)."
   ]
  }
 }

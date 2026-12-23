@@ -143,6 +143,18 @@
     "الميم،",
     "المِيمِ،",
     "marks"
+   ],
+   [
+    "شَعْرٍ أَسْودَ",
+    "شَعَرٍ أَسْودَ",
+    "variant"
+   ]
+  ],
+  "misprint": [
+   [
+    "رَوَاهُ مَسْلِمٌ",
+    "رَوَاهُ مُسْلِمٌ",
+    "The print has a fatha on the mim (zoomed), an impossible form; the text's is right."
    ]
   ]
  },
@@ -237,6 +249,13 @@
     "وقال:",
     "وقالَ:",
     "marks"
+   ]
+  ],
+  "misprint": [
+   [
+    "قَمِيصِ رَسُولِ اللهِ إِلى",
+    "قمِيصِ رسولِ اللهِ ﷺ إِلى",
+    "The print leaves out ﷺ after the Prophet's name (zoomed); the text keeps it."
    ]
   ]
  },
@@ -546,6 +565,16 @@
     "قوْلِهِ هٰذَا؟ فَقالَ: مَا",
     "قوْلِهِ قالَ: مَا",
     "riyad"
+   ],
+   [
+    "قوْلِهِ قالَ: مَا",
+    "قوْلِهِ؟ قالَ: مَا",
+    "riyad"
+   ],
+   [
+    "فَعجِلَ",
+    "فَعَجِلَ",
+    "marks"
    ]
   ],
   "misprint": [
@@ -561,8 +590,13 @@
    ],
    [
     "قوْلِهِ هٰذَا؟ فَقالَ: مَا",
-    "قوْلِهِ قالَ: مَا",
+    "قوْلِهِ؟ قالَ: مَا",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 251) has «قَالَ:», as v1 does; the print's «هٰذَا؟ فَقالَ:» stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "لَيَبْرَكَنَّ",
+    "لَيَبرُكَنَّ",
+    "The print has a fatha on the ra of a verb that takes a damma (zoomed), an impossible form; the text's is right."
    ]
   ],
   "note": "Khuraym's nisba: v1's «الأَسَديُّ» is kept (he is Khuraym ibn Fatik, of Banu Asad; sunnah.com and Abu Dawud have it). The book's own word meanings (p. 636) also give «خريم بن فاتك: وكنيته أبو يحيى الأسيدي», to record as a misprint there too in step 5."

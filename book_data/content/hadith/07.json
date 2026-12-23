@@ -168,7 +168,7 @@
       },
       {
        "role": "prophet",
-       "text": "«ما منْ مسلمٍ يعودُ مسلماً غُدْوَةً .. إلاَّ صَلَّى عَلَيْهِ سبعونَ ألفَ ملكٍ حَتَّى يُمْسِي، وإنْ عادهُ عَشِيَّةً إلاَّ .. صَلَّى عَلَيْهِ سبعونَ ألفَ ملكٍ حَتَّى يُصْبِحَ، وَكَانَ لَهُ خَرِيفٌ فِي الْجَنَّةِ»"
+       "text": "«ما منْ مسلمٍ يعودُ مسلماً غُدْوَةً .. إلاَّ صَلَّى عَلَيْهِ سبعونَ ألفَ ملكٍ حَتَّى يُمْسِي، وإنْ عادهُ عَشِيَّةً .. إلاَّ صَلَّى عَلَيْهِ سبعونَ ألفَ ملكٍ حَتَّى يُصْبِحَ، وَكَانَ لَهُ خَرِيفٌ فِي الْجَنَّةِ»"
       },
       {
        "role": "narration",
@@ -190,7 +190,7 @@
       {
        "part": "matn",
        "printed": "عَشِيَّةً .. صَلَّى",
-       "correction": "عَشِيَّةً إلاَّ .. صَلَّى",
+       "correction": "عَشِيَّةً .. إلاَّ صَلَّى",
        "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 274) has «إِلَّا» here, as v1 does, and the print lacks it: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
       }
      ],
@@ -846,7 +846,7 @@
       },
       {
        "role": "speech",
-       "text": "دَخَلَ رسُولُ اللهِ ﷺ عَلى أَبِي سلَمةَ وَقَدْ شَقَّ بصَرُهُ، فأَغْمضَهُ ثُمَّ قَالَ: "
+       "text": "دَخَلَ رسُولُ اللهِ ﷺ عَلى أَبِي سلَمةَ وَقَدْ شَقَّ بصَرَهُ، فأَغْمضَهُ ثُمَّ قَالَ: "
       },
       {
        "role": "prophet",
@@ -936,7 +936,14 @@
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "أَبُو دَاوُو",
+       "correction": "أَبُو دَاوُودَ",
+       "reason": "The last letter isn't printed, only its fatha."
+      }
+     ],
      "notes": []
     },
     {
@@ -1055,7 +1062,14 @@
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "بِأَجْلٍ",
+       "correction": "بِأَجَلٍ",
+       "reason": "The print has a sukun on the jim (zoomed), an impossible form; the text's is right."
+      }
+     ],
      "notes": []
     }
    ]
@@ -1685,7 +1699,7 @@
   {
    "number": 159,
    "old_id": 156,
-   "title": "باب تعجيل قضاء الدين عن الميت والمبادرة إلى تجهيزه إلا أن يموت فجأة فيترك حتى يتيقن موته",
+   "title": "باب تعجيل قضاء الدين عن الميت والمبادرة إلى تجهيزه إلا أن يموت فجاءة فيترك حتى يتيقن موته",
    "hadith": [
     {
      "id": 943,

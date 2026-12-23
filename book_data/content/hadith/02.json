@@ -205,7 +205,14 @@
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "لَأُفْشِيَ",
+       "correction": "لِأُفْشِيَ",
+       "reason": "The print has a fatha on the lam (zoomed), an impossible form; the text's is right."
+      }
+     ],
      "notes": []
     },
     {
@@ -352,7 +359,14 @@
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "خَصْلَةُ مِنْهُنَّ",
+       "correction": "خَصلَةٌ مِنْهُنَّ",
+       "reason": "The print has a single damma on an indefinite noun (zoomed), an impossible form; the text's is right."
+      }
+     ],
      "notes": []
     },
     {
@@ -388,15 +402,15 @@
      "corrections": [
       {
        "part": "matn",
-       "printed": "أعْطَيْتُكَ هكَذا وهكذا",
-       "correction": "أعْطَيْتُكَ هكَذا وهكذا وَهَكَذا",
-       "reason": "The print has «هٰكَذَا» only twice (zoomed, p. 568: «أَعْطَيْتُكَ هٰكَذَا وهٰكَذَا »»); v1, sunnah.com, al-Bukhari and Muslim all have it three times, so the eye skipped from a word to its like (rule 1)."
-      },
-      {
-       "part": "matn",
        "printed": "قالَ رَسُولُ اللهِ ﷺ",
        "correction": "قالَ لي النَّبِيُّ ﷺ",
        "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 222) has «لي النبيُّ», as v1 does; the print's «رَسُولُ اللهِ» stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+      },
+      {
+       "part": "matn",
+       "printed": "فَلَمْ يَجِيءُ",
+       "correction": "فَلَمْ يَجئْ",
+       "reason": "The print has a damma after «لم» (zoomed), an impossible form; the text's is right."
       }
      ],
      "notes": []
@@ -923,6 +937,12 @@
        "printed": "فَأَشارَ بِصَوْتِهِ إِلَيْهِمْ",
        "correction": "فَأَشارَ بِسَوْطِهِ إِلَيْهِمْ",
        "reason": "One points with a thing, not with a voice: «بسوطه» (his whip) is the hadith's word in al-Bukhari, which the print cites, and in sunnah.com's edition; «بصوته» is a misprint of its letters."
+      },
+      {
+       "part": "matn",
+       "printed": "بِٱلْإِيضَاعُ",
+       "correction": "بِالإِيضَاعِ",
+       "reason": "The print has a damma after «بـ» (zoomed), an impossible form; the text's is right."
       }
      ],
      "notes": []
@@ -987,11 +1007,11 @@
       },
       {
        "role": "prophet",
-       "text": "« لا يحِلُّ لِمُسلمٍ أنْ يُقِيمَ عِنْدَ أَخِيهِ حتَّى يُؤْثِمَهُ » "
+       "text": "« لا يحِلُّ لِمُسلمٍ أنْ يُقِيمَ عِنْدَ أَخِيهِ حتَّى يُؤَثِّمَهُ » "
       },
       {
        "role": "speech",
-       "text": "قالُوا : يا رسولَ اللهِ ؛ وكَيْفَ يُؤْثِمُهُ ؟ قالَ : "
+       "text": "قالُوا : يا رسولَ اللهِ ؛ وكَيْفَ يُؤَثِّمُهُ ؟ قالَ : "
       },
       {
        "role": "prophet",
@@ -1135,7 +1155,7 @@
       },
       {
        "role": "narration",
-       "text": " قَالَ سَعِيدُ بنُ المُسَيَّبِ: فَأَوَّلْتُها قُبُورهمْ. متَّفقٌ عَلَيْهِ .\nوزادَ فِي روايةٍ : "
+       "text": " قَالَ سَعِيدُ بنُ المُسَيِّبِ: فَأَوَّلْتُها قُبُورهمْ. متَّفقٌ عَلَيْهِ .\nوزادَ فِي روايةٍ : "
       },
       {
        "role": "speech",
@@ -1175,7 +1195,7 @@
       },
       {
        "role": "narration",
-       "text": " بكسْرِ الراءِ عَلى المشهُورِ ، وقيلَ : بفتحهَا ؛ أَيِ : ارْفُقْ ."
+       "text": " بكسْرِ الراءِ عَلى المشهُورِ ، وقيلَ : بفتحهَا ؛ أَيِ : ارْفَقْ ."
       }
      ],
      "meanings": [],
@@ -1269,6 +1289,12 @@
        "printed": "وَرَائي ، قالَ : « يَا",
        "correction": "وَرَائي ، فَقَالَ : « يَا",
        "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 228): «فقال» for «قال»; the hadith's source has al-Fahl's words: Muslim (147), by hadith-api's numbering; the print's are its own. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+      },
+      {
+       "part": "matn",
+       "printed": "ٱذْهَبَ بِنَعْلَيَّ",
+       "correction": "اذْهَبْ بِنَعْلَيَّ",
+       "reason": "The print has a fatha on the imperative (zoomed), an impossible form; the text's is right."
       }
      ],
      "notes": []
@@ -1761,7 +1787,7 @@
       },
       {
        "role": "speech",
-       "text": "كانَتْ يَدُ رسولِ اللهِ ﷺ اليُمْنى لِطُهُورِهِ وطَعَامِهِ ، وكَانَتْ اليُسْرَى لِخَلائِهِ وَمَا كَانَ منْ أَذىً."
+       "text": "كانَتْ يَدُ رسولِ اللهِ ﷺ اليُمْنى لِطُهُورِهِ وطَعَامِهِ ، وكَانَتْ يَدُهُ اليُسْرَى لِخَلائِهِ وَمَا كَانَ منْ أَذىً."
       },
       {
        "role": "narration",
@@ -1771,14 +1797,7 @@
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [
-      {
-       "part": "matn",
-       "printed": "وكَانَتْ يَدُهُ اليُسْرَى",
-       "correction": "وكَانَتْ اليُسْرَى",
-       "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 232) has no «يَدُهُ» here, and neither does v1: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
-      }
-     ],
+     "corrections": [],
      "notes": []
     },
     {
@@ -1789,7 +1808,7 @@
      "matn": [
       {
        "role": "narration",
-       "text": "وَعَنْ أُمِّ عَطِيَّةَ رَضِيَ اللهُ عَنْهَا : أَنَّ النَّبِيَّ ﷺ قالَ لَهُنَّ فِي غَسْلِ ابْنَتِهِ زَيْنَبَ رَضِيَ اللهُ عَنْهَا : "
+       "text": "وَعَنْ أُمِّ عَطِيَّةَ رَضِيَ اللهُ عَنْهَا : أَنَّ النَّبِيَّ ﷺ قالَ لَهُنَّ فِي غُسْلِ ابْنَتِهِ زَيْنَبَ رَضِيَ اللهُ عَنْهَا : "
       },
       {
        "role": "prophet",

@@ -1,6 +1,6 @@
 # Step 7: the chapter introductions
 
-A chapter's introduction is Nawawi's text between its heading and its first hadith: most often a lead-in («قال الله تعالى:»), the verse or the part of it he quotes, and at times a note of his own; a few open with words of his own («اعلم أن …», chapter 53). v2 shows them on a page of their own before the chapter's first hadith (the owner's decision, 2026-11-29, reversing the earlier "no chapter introductions or verses"). Done for the whole book and reviewed on 2026-11-29: 180 chapters have one, 991 pieces, 438 of them verses; the others print their first hadith straight after the heading. In the database since schema 6 (`intro_pieces`). How the rounds were run is in git at commit `f327d67`.
+A chapter's introduction is Nawawi's text between its heading and its first hadith: most often a lead-in («قال الله تعالى:»), the verse or the part of it he quotes, and at times a note of his own; a few open with words of his own («اعلم أن …», chapter 53). v2 shows them on a page of their own before the chapter's first hadith (the owner's decision, 2026-11-29, reversing the earlier "no chapter introductions or verses"). Done for the whole book and reviewed on 2026-11-29: 181 chapters have one, 992 pieces, 438 of them verses; the others print their first hadith straight after the heading. In the database since schema 6 (`intro_pieces`). How the rounds were run is in git at commit `f327d67`.
 
 ## What is taken
 
@@ -12,7 +12,7 @@ Everything Nawawi prints between a chapter's heading and its first hadith:
 - **The chapters with no numbered hadith** (9, 70, 126, 202, 265) come into the content with their introductions, so the app can show them.
 - **Where the introduction ends:** where the print numbers a pointer or a sentence as the first hadith (203, 261, 96), the hadith text has it and the introduction stops before it. A sentence explaining the heading printed after it in body type (99, 267) is the introduction (the owner agreed, 2026-11-29).
 
-Left out: Nuzhat's footnotes on the verses beyond the reference (the owner decided against taking them later, 2026-11-29), and Nuzhat's «أفادت الآيات», the commentary's benefits of the verses.
+Left out: Nuzhat's footnotes on the verses beyond the reference (the owner decided against taking them later, 2026-11-29), and Nuzhat's «أفادت الآيات», the commentary's benefits of the verses. Chapter 70 is the exception: it has no hadith to hold its benefits, so they end its introduction, after a line saying whose they are (the owner's decision, 2026-12-23).
 
 ## Where the witnesses differ
 
@@ -27,7 +27,7 @@ A verse's words come from a verified text of the Qur'an (Hafs), copied verbatim.
 
 ## Format
 
-`content/introductions.json`, by chapter number: the chapter's `page`, its `pieces` in printed order, each `{"lead": "…"}` (Nawawi's words) or `{"verse": {"surah": 3, "from": [200, 1], "to": [200, 6]}, "text": "…"}` (a quotation by its first and last word, as verse and word, and its text as the Qur'an gives it), and its `corrections` (printed, correction, reason; 36 in all) and `notes`.
+`content/introductions.json`, by chapter number: the chapter's `page`, its `pieces` in printed order, each `{"lead": "…"}` (Nawawi's words) or `{"verse": {"surah": 3, "from": [200, 1], "to": [200, 6]}, "text": "…"}` (a quotation by its first and last word, as verse and word, and its text as the Qur'an gives it), and its `corrections` (printed, correction, reason; 39 in all) and `notes`.
 
 ## The decisions
 
@@ -48,3 +48,5 @@ What they settled, in kind:
 - **References**: the print's footnote misprints are corrected (the wrong verse or surah, in 10 chapters); where it names one of two verses with the same words, it stands.
 - **The print's spelling of a verse** differs from the Qur'an's in six places («بن مريم» for «ابن مريم», «أن لا» for «ألا»): recorded, and the app shows the Qur'an's.
 - **Nawawi's own paragraphs** are taken whole and fully marked from the print: on repentance (2), hope and fear (53), mixing with people (70), weeping for the dead (153), the funeral prayer (157), guarding the tongue (254), when backbiting (256) and lying (261) are permitted, the cursing in the hadith (265), talk after the night prayer (334).
+
+**The third reading** (2026-12-23; [transcription.md](transcription.md)): chapter 230's introduction had been passed over, and is added; the lead-in of chapter 296 and «إليهما» in chapter 265 go back to the print, which one edition also has; four words the print has otherwise are recorded (87, 126, 256, 267), but chapter 230 keeps the print's «في أيام البيض» against both editions (the owner's choice), and two marks fixed (256).

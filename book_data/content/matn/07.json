@@ -112,12 +112,17 @@
     "عَشِيَّةً .. صَلَّى",
     "عَشِيَّةً إلاَّ .. صَلَّى",
     "riyad"
+   ],
+   [
+    "عَشِيَّةً إلاَّ .. صَلَّى",
+    "عَشِيَّةً .. إلاَّ صَلَّى",
+    "riyad"
    ]
   ],
   "misprint": [
    [
     "عَشِيَّةً .. صَلَّى",
-    "عَشِيَّةً إلاَّ .. صَلَّى",
+    "عَشِيَّةً .. إلاَّ صَلَّى",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 274) has «إِلَّا» here, as v1 does, and the print lacks it: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
    ]
   ]
@@ -564,6 +569,11 @@
     "في قَبْرِهِ",
     "فِي قَبْرِهِ",
     "marks"
+   ],
+   [
+    "شَقَّ بصَرُهُ",
+    "شَقَّ بصَرَهُ",
+    "variant"
    ]
   ]
  },
@@ -598,6 +608,13 @@
     "بلا شَكٍّ",
     "بلَا شَكٍّ",
     "marks"
+   ]
+  ],
+  "misprint": [
+   [
+    "أَبُو دَاوُو",
+    "أَبُو دَاوُودَ",
+    "The last letter isn't printed, only its fatha."
    ]
   ]
  },
@@ -711,6 +728,13 @@
     "للهِ تعالى",
     "للهِ تَعالَى",
     "marks"
+   ]
+  ],
+  "misprint": [
+   [
+    "بِأَجْلٍ",
+    "بِأَجَلٍ",
+    "The print has a sukun on the jim (zoomed), an impossible form; the text's is right."
    ]
   ]
  },

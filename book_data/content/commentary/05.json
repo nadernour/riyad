@@ -15,7 +15,7 @@
    },
    {
     "term": "وجهت وجهي",
-    "meaning": "أي ذاتي ، وكَنْى بالوجه ، عن الذات لأنه أشرف ما في الإنسان .",
+    "meaning": "أي ذاتي ، وكَنّى بالوجه ، عن الذات لأنه أشرف ما في الإنسان .",
     "in_text": "وَوجَّهْتُ وَجْهي"
    },
    {
@@ -62,7 +62,8 @@
    "The cross-reference «وانظر شرح الحديث في باب اليقين رقم ٧ / ٨٠ فليراجع .» runs on after the last meaning; it is put in `see`. The number is printed as a fraction, ٧ over ٨٠, written «٧ / ٨٠» as elsewhere.",
    "Zoomed «وكنى»: the print has a fatha on the kaf and a small circle (a sukun, or a broken shadda) on the nun; written as printed, «وكَنْى».",
    "No benefits are printed for this hadith.",
-   "`done` didn't find «وجهت وجهي» and «فوضت» in the hadith, though the hadith has «وَوجَّهْتُ وَجْهي» and «وفَوَّضْتُ»: the terms' own first letters (و, ف) seem to be stripped as prefixes. `in_text` gives the hadith's words."
+   "`done` didn't find «وجهت وجهي» and «فوضت» in the hadith, though the hadith has «وَوجَّهْتُ وَجْهي» and «وفَوَّضْتُ»: the terms' own first letters (و, ف) seem to be stripped as prefixes. `in_text` gives the hadith's words.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.1.meaning «وكَنْى» → «وكَنّى» (the mark as printed)."
   ]
  },
  "815": {
@@ -252,7 +253,7 @@
    },
    {
     "term": "القرفصاء",
-    "meaning": "أن يجلس على إليتيه ويلصق فخذيه ببطنه ويحتبي بيديه يضعها على ساقيه ، أو يجلس على ركبتيه متكياً ويلصق بطنه بفخذيه ويتأبط كفيه ."
+    "meaning": "أن يجلس على إليتيه ويلصق فخذيه ببطنه ويحتبي بيديه يضعهما على ساقيه ، أو يجلس على ركبتيه متكياً ويلصق بطنه بفخذيه ويتأبط كفيه ."
    }
   ],
   "benefits": [
@@ -262,7 +263,8 @@
   "corrections": [],
   "notes": [
    "The crop stopped before the benefits; zoomed p. 647, 0.76–0.97: «أفاد الحديث : • جواز الاحتباء .» is printed there, just before h. 823.",
-   "Zoomed «إليتيه» (with hamza under the alif, the draft had «اليتيه»), «ويحتبي» (the draft had «ويحتي») and «يضعها» (printed so, though «بيديه» would take «يضعهما»; left as printed, not plainly a misprint). «هـو» is stretched with tatweel in print, written «هو»."
+   "Zoomed «إليتيه» (with hamza under the alif, the draft had «اليتيه»), «ويحتبي» (the draft had «ويحتي») and «يضعها» (printed so, though «بيديه» would take «يضعهما»; left as printed, not plainly a misprint). «هـو» is stretched with tatweel in print, written «هو».",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.2.meaning «ويحتبي بيديه يضعها على ساقيه» → «ويحتبي بيديه يضعهما على ساقيه» (the print has the dual «هما»)."
   ]
  },
  "823": {
@@ -301,7 +303,7 @@
   "meanings": [
    {
     "term": "على إلية يدي",
-    "meaning": "أي على أصلها ، وهي أصل الإبهام وما تحته ، وفي النهاية : أصلها الذي ينتهي طرفه إلى أصل الإبهام المسمى باليته ، وطرفه الآخر إلى أصل الخنصر المسمى بالصرة ."
+    "meaning": "أي على أصلها ، وهي أصل الإبهام وما تحته ، وفي النهاية : أصلها الذي ينتهي طرفه إلى أصل الإبهام المسمى بإليته ، وطرفه الآخر إلى أصل الخنصر المسمى بالصرة ."
    }
   ],
   "benefits": [
@@ -320,7 +322,8 @@
   "notes": [
    "The draft cut the meaning at the colon after «وفي النهاية»; it is one item, «على إلية يدي».",
    "The two benefits are joined by a bullet; the draft had joined them. The second ends at the top of p. 649 («ولا هيئة .»), before the heading of chapter 129.",
-   "Zoomed p. 648: «باليته» is printed without a hamza (kept), and «بالصرة» with no dot on the ص (corrected, see corrections)."
+   "Zoomed p. 648: «باليته» is printed without a hamza (kept), and «بالصرة» with no dot on the ص (corrected, see corrections).",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.0.meaning «المسمى باليته» → «المسمى بإليته» (as printed)."
   ]
  },
  "825": {
@@ -331,14 +334,15 @@
   "see": null,
   "meanings": [],
   "benefits": [
-   "حرمة إقامة إنسان من مكان مباح سبق إليه ليجلس به غيره ولو كان الداخل أفضل من الجالس بعلمٍ أو سنٍ ، وهذا الحكم يشمل الرجال والنساء . ولكن الفقهاء استثنوا من ذلك من عرف بمجلس من المسجد يدرّس فيه فجلس فيه غيره فيقام للمدرس ، ومثله البائع إذا ألف مكاناً من السوق فله إقامة من يجلس فيه ، واستثنوا مسائل أخرى ، وهذا لا ينافي استحباب القيام للعالم من غير رغبة ولا طلب ، وإنما تركه ابن عمر ورعاً خشية الدخول في مدلول النهي .",
+   "حرمة إقامة إنسان من مكان مباح سبق إليه ليجلس به غيره ولو كان الداخل أفضل من الجالس بعلمٍ أو سِنٍ ، وهذا الحكم يشمل الرجال والنساء . ولكن الفقهاء استثنوا من ذلك من عرف بمجلس من المسجد يدرّس فيه فجلس فيه غيره فيقام للمدرس ، ومثله البائع إذا ألف مكاناً من السوق فله إقامة من يجلس فيه ، واستثنوا مسائل أخرى ، وهذا لا ينافي استحباب القيام للعالم من غير رغبة ولا طلب ، وإنما تركه ابن عمر ورعاً خشية الدخول في مدلول النهي .",
    "استحباب التوسعة للداخل ."
   ],
   "shared_with": [],
   "corrections": [],
   "notes": [
    "Zoomed on «بعلمٍ أو سنٍ» (p. 649, 0.19–0.22): the OCR's «سين» is «سن»; a kasra-tanween is printed under each word (under «بعلم» only one stroke shows clearly). Zoomed on «يدرّس»: a shadda is printed on the ر.",
-   "The OCR joined the two benefits: the bullet before «استحباب التوسعة» splits them."
+   "The OCR joined the two benefits: the bullet before «استحباب التوسعة» splits them.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.0 «سنٍ» → «سِنٍ» (the mark as printed)."
   ]
  },
  "826": {
@@ -402,20 +406,14 @@
   "see": null,
   "meanings": [],
   "benefits": [
-   "ما أفادته الأحاديث السابقة من حرمة التفريق بين اثنين والجلوس بينهما إلا بإذنهما ، ويلحق به أنه لا يجوز له التسمع إلى كلامهما إلا برضاهما إذا كانا يتكلمان مراً ."
+   "ما أفادته الأحاديث السابقة من حرمة التفريق بين اثنين والجلوس بينهما إلا بإذنهما ، ويلحق به أنه لا يجوز له التسمع إلى كلامهما إلا برضاهما إذا كانا يتكلمان سراً ."
   ],
   "shared_with": [],
-  "corrections": [
-   {
-    "part": "benefits.0",
-    "printed": "يتكلمان مراً",
-    "correction": "يتكلمان سراً",
-    "reason": "a misprint: «مراً» makes no sense here; the benefit is about listening in on two people who speak in private («سراً»)"
-   }
-  ],
+  "corrections": [],
   "notes": [
    "Zoomed on p. 650, 0.84–0.92: the print clearly has «مراً», hence the correction.",
-   "The heading is «أفاد الحديث», so shared_with is empty though the benefit restates the earlier hadith's («ما أفادته الأحاديث السابقة»)."
+   "The heading is «أفاد الحديث», so shared_with is empty though the benefit restates the earlier hadith's («ما أفادته الأحاديث السابقة»).",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.0 «يتكلمان مراً» → «يتكلمان سراً» (the print is right, the recorded misprint was misread)."
   ]
  },
  "830": {
@@ -722,7 +720,7 @@
   "see": null,
   "meanings": [],
   "benefits": [
-   "أن الإنسان إذا رأى رؤيا حسنة فليضفها الى الله تعالى وليحمد الله تعالى على أن رأى ما يسره ، ولا باس إن حدث بها لأنها تبعث على التفاؤل والتفاؤل مطلوب .",
+   "أن الإنسان إذا رأى رؤيا حسنة فليضفها الى الله تعالى وليحمد الله تعالى على أن رأى ما يسره ، ولا بأس إن حدث بها لأنها تبعث على التفاؤل والتفاؤل مطلوب .",
    "وإذا رأى رؤيا سيئة فليضفها الى الشيطان لأنها غالباً من وساوسه ، ولا يحدث بها ، لأنها تبعث على التشاؤم والتشاؤم ممنوع فليستعذ ، بالله وليعتمد عليه فإنها لا تضره ."
   ],
   "shared_with": [],
@@ -735,7 +733,8 @@
    }
   ],
   "notes": [
-   "Zoomed on p. 657, 0.35–0.49: «ولا باس» is printed without the hamza, kept as printed (a common spelling, not corrected); the comma is printed between «فليستعذ» and «بالله», kept as printed with a correction. The two bullets were joined in the draft, and a stray «ا» ended it: split and dropped. «تعـــالى» is printed stretched: written plain."
+   "Zoomed on p. 657, 0.35–0.49: «ولا باس» is printed without the hamza, kept as printed (a common spelling, not corrected); the comma is printed between «فليستعذ» and «بالله», kept as printed with a correction. The two bullets were joined in the draft, and a stray «ا» ended it: split and dropped. «تعـــالى» is printed stretched: written plain.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.0 «ولا باس إن حدث» → «ولا بأس إن حدث» (as printed)."
   ]
  },
  "842": {
@@ -752,12 +751,13 @@
    }
   ],
   "benefits": [
-   "استحباب النفث عن يساره والتعوذ من الشيطان إذا رأى رؤيا شر ، وذلك طرداً للشيطان واحتقاراً له وعدم التفات إلى ما يخيله له فليس بضارِ أحداً فيما يوسوسه إلا بإذن الله ."
+   "استحباب النفث عن يساره والتعوذ من الشيطان إذا رأى رؤيا شر ، وذلك طرداً للشيطان واحتقاراً له وعدم التفات إلى ما يخيله له فليس بضارٍ أحداً فيما يوسوسه إلا بإذن الله ."
   ],
   "shared_with": [],
   "corrections": [],
   "notes": [
-   "Zoomed on p. 658, 0.06–0.12: the OCR's «فيها» is «فيما»; «بضارِ» is printed with one kasra under the ra, kept as printed; «مايخيله» is printed run together, written «ما يخيله» by the ما/لا rule. «يساره والتعوذ» is printed with no gap after the ha; the waw doesn't join, so it is written as two words."
+   "Zoomed on p. 658, 0.06–0.12: the OCR's «فيها» is «فيما»; «بضارِ» is printed with one kasra under the ra, kept as printed; «مايخيله» is printed run together, written «ما يخيله» by the ما/لا rule. «يساره والتعوذ» is printed with no gap after the ha; the waw doesn't join, so it is written as two words.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.0 «بضارِ» → «بضارٍ» (the mark as printed)."
   ]
  },
  "843": {
@@ -795,7 +795,7 @@
    }
   ],
   "benefits": [
-   "أن الانتساب إلى غير الأب كبيرة لأن فيها تضيعاً للأنساب وإدخالا على الأسر ما ليس منها ، وهذا يترتب عليه محاذير شرعية كثيرة .",
+   "أن الانتساب إلى غير الأب كبيرة لأن فيها تضييعاً للأنساب وإدخالا على الأسر ما ليس منها ، وهذا يترتب عليه محاذير شرعية كثيرة .",
    "أن الكذب في الرؤيا كبيرة ، لأنه كذب على الله في أنه أراه كذا وهو لم ير ما يقول ، بخلاف الكذب في اليقظة فإنه كذب على المخلوق ، فهو وإن كان حراماً لكنه دون الكذب على الله .",
    "أن الكذب على رسول الله ﷺ كبيرة أيضاً ، لما يترتب على ذلك من تضليل الناس في الدين ."
   ],
@@ -804,7 +804,8 @@
   "notes": [
    "The commentary ends on p. 658; p. 659 opens with the heading «كتاب السلام» (left out), so pages is [658].",
    "The book prints no full stop after «كثيرة» and «على الله» (the bullet follows) nor after «في الدين» at the end; each benefit ends with « .» by the item-end rule.",
-   "Zoomed on «تضيعاً» in benefit 0: printed so, with one ي; «تضييعاً» may be meant, but it isn't plainly wrong, so no correction. «الأسر» is printed with this print's toothless «سـ», which the round read as «الأمر» (the owner's reading, 2026-11-28)."
+   "Zoomed on «تضيعاً» in benefit 0: printed so, with one ي; «تضييعاً» may be meant, but it isn't plainly wrong, so no correction. «الأسر» is printed with this print's toothless «سـ», which the round read as «الأمر» (the owner's reading, 2026-11-28).",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.0 «تضيعاً للأنساب» → «تضييعاً للأنساب» (as printed)."
   ]
  }
 }

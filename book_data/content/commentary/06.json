@@ -110,19 +110,13 @@
   "see": null,
   "meanings": [],
   "benefits": [
-   "استحباب هذه الحصال وأنها سبب دخول الجنة من أول الأمر مع الناجين ."
+   "استحباب هذه الخصال وأنها سبب دخول الجنة من أول الأمر مع الناجين ."
   ],
   "shared_with": [],
-  "corrections": [
-   {
-    "part": "benefits.0",
-    "printed": "الحصال",
-    "correction": "الخصال",
-    "reason": "the dot of the «خ» is missing: «الحصال» isn't a word; the hadith's good deeds («الخصال») are meant"
-   }
-  ],
+  "corrections": [],
   "notes": [
-   "Zoomed on p. 662, 0.135–0.19: «الحصال» (bold) is printed with no dot on the «ح» (corrected). The OCR dropped «مع» and read «الناجين» as «الناحين»."
+   "Zoomed on p. 662, 0.135–0.19: «الحصال» (bold) is printed with no dot on the «ح» (corrected). The OCR dropped «مع» and read «الناجين» as «الناحين».",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.0 «الحصال» → «الخصال» (the print is right, the recorded misprint was misread)."
   ]
  },
  "850": {
@@ -234,7 +228,7 @@
   "meanings": [],
   "benefits": [
    "كمال عطفه ﷺ على أصحابه وحسن خطابه .",
-   "جواز إعادة السلام إذا كان الجمع كبيراً لا يسمع جميعهم من أول مرة وإن كان أصل السنة يحصل بسماع ، بعضهم ولكن هذا منه ﷺ جبر لحواطر أصحابه ."
+   "جواز إعادة السلام إذا كان الجمع كبيراً لا يسمع جميعهم من أول مرة وإن كان أصل السنة يحصل بسماع ، بعضهم ولكن هذا منه ﷺ جبر لخواطر أصحابه ."
   ],
   "shared_with": [],
   "corrections": [
@@ -243,17 +237,12 @@
     "printed": "بسماع ، بعضهم ولكن",
     "correction": "بسماع بعضهم ، ولكن",
     "reason": "the comma is misplaced: it splits «بسماع بعضهم» and belongs before «ولكن»"
-   },
-   {
-    "part": "benefits.1",
-    "printed": "لحواطر",
-    "correction": "لخواطر",
-    "reason": "the dot of the «خ» is missing: «لحواطر» isn't a word"
    }
   ],
   "notes": [
    "The draft's first benefit was the end of the source note and the heading («ثلاثاً وفي الاستئذان ( باب التسليم والاستئذان ثلاثاً ) . أفاد الحديث»): left out.",
-   "Zoomed on p. 664, 0.69–0.725: «لحواطر» is printed with no dot on the «ح» (corrected); the OCR's «الا» and «علي» are the ﷺ glyph."
+   "Zoomed on p. 664, 0.69–0.725: «لحواطر» is printed with no dot on the «ح» (corrected); the OCR's «الا» and «علي» are the ﷺ glyph.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.1 «لحواطر» → «لخواطر» (the print is right, the recorded misprint was misread)."
   ]
  },
  "854": {
@@ -331,11 +320,13 @@
   "see": null,
   "meanings": [],
   "benefits": [
-   "استحباب التسليم على الوجه المذكور ، والحكمة من ذلك كما قال المهلب : أن الماشي يشبه الداخل فكان أولى بالبدء بالسلام ، والصغير مأمور بتوقير الكبير والتواضع له ، والراكب لئلا يتكبر بركوبه ، والقليل يبدأ بالتسليم مراعاة لحق الكثير لأن حقهم أعظم ، وهكذا يكون الأدب في إلقاء السلام في الإسلام ."
+   "استحباب التسليم على الوجه المذكور ، والحكمة من ذلك كما قال المهلب : أن الماشي يشبه الداخل فكان أولى بالبدء بالسلام ، والصغير مأمور بتوقير الكبير والتواضع له ، والراكب لئَلا يتكبر بركوبه ، والقليل يبدأ بالتسليم مراعاة لحق الكثير لأن حقهم أعظم ، وهكذا يكون الأدب في إلقاء السلام في الإسلام ."
   ],
   "shared_with": [],
   "corrections": [],
-  "notes": []
+  "notes": [
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.0 «لئلا» → «لئَلا» (the mark as printed)."
+  ]
  },
  "858": {
   "id": 858,
@@ -375,10 +366,18 @@
    "أن صلاة تحية المسجد مقدمة على السلام لأنها حق الله تعالى وحقه مقدم على حق الناس ، وإن إعادة السلام مستحب ولو كان الفاصل بسيطاً بين السلامين ."
   ],
   "shared_with": [],
-  "corrections": [],
+  "corrections": [
+   {
+    "part": "meanings.0.meaning",
+    "printed": "رافع بن خلاد",
+    "correction": "خلاد بن رافع",
+    "reason": "the two names are switched: Fath al-Bari (on al-Bukhari 757) names the man «خلاد بن رافع»"
+   }
+  ],
   "notes": [
    "The crop ended after the first line of the benefits; its end («بسيطاً بين السلامين .») was read on a zoom of p. 667, 0.62–0.80.",
-   "«لأنها» is printed with a kashida, written plain."
+   "«لأنها» is printed with a kashida, written plain.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.0.meaning «رافع بن خلاد» → «خلاد بن رافع» (a name, from the source given in the correction)."
   ]
  },
  "860": {
@@ -423,13 +422,14 @@
   "see": null,
   "meanings": [],
   "benefits": [
-   "استحباب السلام على الصغار تعليماً لهم السلام ، وتأديباً لهم عليه ، وتطيباً لقلوبهم ."
+   "استحباب السلام على الصغار تعليماً لهم السلام ، وتأديباً لهم عليه ، وتطييباً لقلوبهم ."
   ],
   "shared_with": [],
   "corrections": [],
   "notes": [
    "The tool's draft and crops for this hadith were wrong: they held h. 864's meanings and h. 865's text (crops p. 669 0.68–0.90 and p. 670). The commentary was read from the rendered pages instead: the matn and source note end p. 668, and the benefits are at the top of p. 669 (0.04–0.12), before the heading of chapter 137. The book gives no word meanings for this hadith.",
-   "Zoomed p. 669 0.04–0.12: «وتطيباً» is printed with one ي."
+   "Zoomed p. 669 0.04–0.12: «وتطيباً» is printed with one ي.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.0 «وتطيباً لقلوبهم» → «وتطييباً لقلوبهم» (as printed)."
   ]
  },
  "863": {
@@ -510,18 +510,19 @@
    },
    {
     "term": "فألوى بيده",
-    "meaning": "أشار بها مسلّماً ."
+    "meaning": "أشار بها مسلِّماً ."
    }
   ],
   "benefits": [
-   "جواز سلام المرأة على الرجال وسلام الرجال على النساء إذا أمنت الفتنة من حال النساء أو الرجال ، كما يدل عليه ظاهر الأحاديث المتقدمة ممن سلم وسُلّم عليه ، وتفصيل المسألة : ١ - يحرم ابتداء السلام ورده من الشابة منفردة على الرجال . ٢ - يجوز لجمع من النسوة أو لعجوز ابتداء السلام ورده على الرجال بل يندب ويجب الرد ، وكذلك ابتداء الرجال بالسلام عليهن ورده . ٣ - يكره للرجل الواحد ابتداء السلام ورده على الشابة . ٤ - يجوز لجمع من الرجال السلام على الشابة إن أمنت الفتنة . ٥ - يجوز بل يستحب للرجل الواحد السلام على جماعة من النساء ."
+   "جواز سلام المرأة على الرجال وسلام الرجال على النساء إذا أمنت الفتنة من حال النساء أو الرجال ، كما يدل عليه ظاهر الأحاديث المتقدمة ممن سلم وسُلِّم عليه ، وتفصيل المسألة : ١ - يحرم ابتداء السلام ورده من الشابة منفردة على الرجال . ٢ - يجوز لجمع من النسوة أو لعجوز ابتداء السلام ورده على الرجال بل يندب ويجب الرد ، وكذلك ابتداء الرجال بالسلام عليهن ورده . ٣ - يكره للرجل الواحد ابتداء السلام ورده على الشابة . ٤ - يجوز لجمع من الرجال السلام على الشابة إن أمنت الفتنة . ٥ - يجوز بل يستحب للرجل الواحد السلام على جماعة من النساء ."
   ],
   "shared_with": [],
   "corrections": [],
   "notes": [
    "The benefit is one bullet followed by a list numbered ١–٥ on lines of their own, under «وتفصيل المسألة :». The list is kept inside that one benefit, with its numbers and dashes as printed (the dash written «-»), since the book gives it no bullets of its own.",
    "Zoomed p. 670 0.39–0.45: «مسلّماً» has a shadda on the lam with a small mark above it that could be a damma or a fatha; only the shadda is written. «وسُلّم» (p. 670 0.45–0.51) has a damma on the sin and a shadda on the lam.",
-   "The OCR read «الجمع», «الرجل» and «علين» where the book prints «لجمع», «للرجل» and «عليهن»."
+   "The OCR read «الجمع», «الرجل» and «علين» where the book prints «لجمع», «للرجل» and «عليهن».",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.1.meaning «مسلّماً» → «مسلِّماً» (the mark as printed); benefits.0 «وسُلّم» → «وسُلِّم» (the mark as printed)."
   ]
  },
  "866": {
@@ -581,8 +582,17 @@
    "استحباب السلام على من في المجلس ولو كان فيهم غير المسلمين ويقصد بسلامة المسلمين منهم ."
   ],
   "shared_with": [],
-  "corrections": [],
-  "notes": []
+  "corrections": [
+   {
+    "part": "benefits.0",
+    "printed": "بسلامة المسلمين",
+    "correction": "بسلامه المسلمين",
+    "reason": "ة for ه: he means the Muslims among them «بسلامه», by his greeting"
+   }
+  ],
+  "notes": [
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.0 «بسلامة المسلمين» → «بسلامه المسلمين» (a misprint, now recorded)."
+  ]
  },
  "869": {
   "id": 869,
@@ -678,13 +688,14 @@
   ],
   "benefits": [
    "أن الأدب في الاستئذان ما ذكر من اللفظ ، والسنة تقديم السلام على الاستئذان .",
-   "للبيوت حرمتها في الإسلام فلا يجوز الدخول إليها إلا باذن أهلها .",
+   "للبيوت حرمتها في الإسلام فلا يجوز الدخول إليها إلا بإذن أهلها .",
    "تعليم الجاهل ، والحث على التعلم ، والعمل بالعلم ."
   ],
   "shared_with": [],
   "corrections": [],
   "notes": [
-   "Zoomed on p. 673, 0.74-0.82: the term and its meaning are printed «أألج» and «أأدخل», both with two hamzated alifs (OCR «األج», «أدخل»). «فعلمـه» stretched with a kashida, written plain. The benefits run on in one paragraph with three bullets: split into three. Zoomed on p. 674, 0.06-0.10: «باذن» is printed without a hamza under the alif."
+   "Zoomed on p. 673, 0.74-0.82: the term and its meaning are printed «أألج» and «أأدخل», both with two hamzated alifs (OCR «األج», «أدخل»). «فعلمـه» stretched with a kashida, written plain. The benefits run on in one paragraph with three bullets: split into three. Zoomed on p. 674, 0.06-0.10: «باذن» is printed without a hamza under the alif.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.1 «إلا باذن أهلها» → «إلا بإذن أهلها» (as printed)."
   ]
  },
  "873": {
@@ -721,8 +732,9 @@
   "see": null,
   "meanings": [
    {
-    "term": "فاستفتح",
-    "meaning": "أي طلب أن يفتح له ."
+    "term": "فاستفتتح",
+    "meaning": "أي طلب أن يفتح له .",
+    "in_text": "فَاسْتَفْتَحَ"
    },
    {
     "term": "وسائرهن",
@@ -731,8 +743,17 @@
   ],
   "benefits": [],
   "shared_with": [],
-  "corrections": [],
-  "notes": []
+  "corrections": [
+   {
+    "part": "meanings.0.term",
+    "printed": "فاستفتتح",
+    "correction": "فاستفتح",
+    "reason": "a letter too many: the hadith's word is «فَاسْتَفْتَحَ»"
+   }
+  ],
+  "notes": [
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.0.term «فاستفتتح» → «فاستفتح» (a misprint, now recorded)."
+  ]
  },
  "875": {
   "id": 875,
@@ -1119,7 +1140,7 @@
   "meanings": [
    {
     "term": "قصة",
-    "meaning": "هي ما رواه أبو داود في أواخر كتاب الجهاد عن ابن أبي ليلى أن ابن عمر حدثه أنه كان في سرية من سرايا رسول الله ﷺ قال : فحاص الناس حيصة فكنت ممن حاص ( وكان هذا في معركة مؤتة ) فلما برزنا قلنا : كيف نصنع وقد فررنا من الزحف وبؤنا بالغضب ؟ فقلنا : ندخل المدينة فننسل منها لنذهب فلا يرانا أحد . قال : فدخلنا فقلنا : لو عرضنا أنفسنا على رسول الله ﷺ فإذا كانت لنا توبة أقمنا ، وإن كان غير ذلك ذهبنا ، قال : فجلسنا لرسول الله ﷺ قبل صلاة الفجر ، فلما خرج قمنا إليه فقلنا : نحن الفرارون ، فأقبل إلينا فقال : بل أنتم العكارون ، وباقيه ما ذكر في الحديث . ورواه الترمذي في الجهاد بمعناه ، ورواه ابن ماجه في الأدب بلفظ : قبلنا يد النبي ﷺ ."
+    "meaning": "هي ما رواه أبو داود في أواخر كتاب الجهاد عن ابن أبي ليلى أن ابن عمر حدثه أنه كان في سرية من سرايا رسول الله ﷺ قال : فحاص الناس حيصة فكنت ممن حاص ( وكان هذا في معركة مؤتة ) فلما برزنا قلنا : كيف نصنع وقد فررنا من الزحف وبؤنا بالغضب ؟ فقلنا : ندخل المدينة فننسل منها لنذهب فلا يرانا أحد . قال : قال : فدخلنا فقلنا : لو عرضنا أنفسنا على رسول الله ﷺ فإذا كانت لنا توبة أقمنا ، وإن كان غير ذلك ذهبنا ، قال : فجلسنا لرسول الله ﷺ قبل صلاة الفجر ، فلما خرج قمنا إليه فقلنا : نحن الفرارون ، فأقبل إلينا فقال : بل أنتم العكارون ، وباقيه ما ذكر في الحديث . ورواه الترمذي في الجهاد بمعناه ، ورواه ابن ماجه في الأدب بلفظ : قبلنا يد النبي ﷺ ."
    },
    {
     "term": "فحصنا حيصة",
@@ -1151,7 +1172,8 @@
    "The book prints «بؤنا : رجعنا العكارون : أي الكرارون …» with no full stop after «رجعنا»; «العكارون» is the story's word, so it is an item of its own.",
    "The book prints «فحصناحيصة» set tight with no visible space; written as two words.",
    "Zoomed on p. 682: «صرية» (ص, clearly), «فننسل», «وبؤنا», «فحصناحيصة», «رجعناالعكارون».",
-   "«سرية» (meanings.0.meaning) is printed with the print's toothless «سـ»; the round read «صرية» and recorded a misprint. Written as printed, with no correction (2026-11-28)."
+   "«سرية» (meanings.0.meaning) is printed with the print's toothless «سـ»; the round read «صرية» and recorded a misprint. Written as printed, with no correction (2026-11-28).",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.0.meaning «فلا يرانا أحد . قال : فدخلنا» → «فلا يرانا أحد . قال : قال : فدخلنا» (as printed)."
   ]
  },
  "891": {
@@ -1178,7 +1200,7 @@
   "benefits": [
    "جواز تقبيل واعتناق من قدم من سفر إلا إذا خشي الفتنة ، كالمرأة الأجنبية والأمرد ، وأما النهي الوارد في الحديث الرابع من الباب فيدل على الكراهة لا التحريم .",
    "الإسراع إلى ملاقاة من يحب إذا شعر بوصوله .",
-   "فضل زيد بن حارثة وحب رسول الله ﷺ له ."
+   "فضل زيد بن حارثة وحب رسول ﷺ له ."
   ],
   "shared_with": [],
   "corrections": [
@@ -1187,10 +1209,17 @@
     "printed": "ثوبة",
     "correction": "ثوبه",
     "reason": "a misprinted letter: the hadith's word is «ثوبه» (his garment), with the pronoun «ه», not «ة»"
+   },
+   {
+    "part": "benefits.2",
+    "printed": "وحب رسول ﷺ له",
+    "correction": "وحب رسول الله ﷺ له",
+    "reason": "the word «الله» dropped"
    }
   ],
   "notes": [
-   "Zoomed on p. 682: the term is printed «يجر ثوبة», with «ة»."
+   "Zoomed on p. 682: the term is printed «يجر ثوبة», with «ة».",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.2 «وحب رسول ﷺ له» → «وحب رسول الله ﷺ له» (a misprint, now recorded)."
   ]
  },
  "892": {

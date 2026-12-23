@@ -33,7 +33,7 @@
   "see": null,
   "meanings": [],
   "benefits": [
-   "استحباب ذكر اسم الله عند إرادة الأكل ، فإن نسي فليذكر الله في أثنائه قائلا باسم الله أوله وآخره ، وظاهر الحديث بتناول استحباب ذكر الله بعد الفراغ من الطعام ."
+   "استحباب ذكر اسم الله عند إرادة الأكل ، فإن نسي فليذكر الله في أثنائه قائلاً باسم الله أوله وآخره ، وظاهر الحديث بتناول استحباب ذكر الله بعد الفراغ من الطعام ."
   ],
   "shared_with": [],
   "corrections": [
@@ -46,7 +46,8 @@
   ],
   "notes": [
    "The book prints no word meanings for this hadith.",
-   "Zoomed on p. 600: «بتناول» is printed with one dot below and two above; «قائلا» shows no tanween. The benefit has no full stop printed after «الطعام»: « .» added by the convention."
+   "Zoomed on p. 600: «بتناول» is printed with one dot below and two above; «قائلا» shows no tanween. The benefit has no full stop printed after «الطعام»: « .» added by the convention.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.0 «قائلا باسم الله» → «قائلاً باسم الله» (the mark as printed)."
   ]
  },
  "730": {
@@ -427,7 +428,7 @@
    },
    {
     "term": "حافتيه",
-    "meaning": "مثنى حافة ، وهي الناحية والجانب ."
+    "meaning": "مثنى حافّة ، وهي الناحية والجانب ."
    }
   ],
   "benefits": [
@@ -438,7 +439,8 @@
   "notes": [
    "The draft's pages were [607, 608]: p. 607 has only the matn's end and the source note; the commentary is all on p. 608.",
    "The draft had «مما» of the benefit («أن يأكل مما يليه») at the end of the second meaning; moved back.",
-   "Zoomed on p. 608, 0.04–0.10: «حافة» has no shadda (the stroke above is the dots of the ة)."
+   "Zoomed on p. 608, 0.04–0.10: «حافة» has no shadda (the stroke above is the dots of the ة).",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.1.meaning «حافة» → «حافّة» (the mark as printed)."
   ]
  },
  "745": {
@@ -535,11 +537,19 @@
   ],
   "benefits": [],
   "shared_with": [],
-  "corrections": [],
+  "corrections": [
+   {
+    "part": "meanings.0.term",
+    "printed": "وطِاء",
+    "correction": "وِطاء",
+    "reason": "the kasra stands under the ط, before an alif: the hadith's word is «وِطاء»"
+   }
+  ],
   "notes": [
    "The draft and the crops ran past this hadith's commentary into h. 747 (its matn, its gloss «المقعي», source note and benefits), the next chapter's heading (109) and h. 748's matn, meanings and benefits. h. 746's commentary ends with «لحفظ حياته .» on p. 609; the rest was dropped from this entry. The tool seems to have missed h. 747's start on p. 609: its draft and crops should be checked when it comes up.",
    "h. 746 has no benefits of its own: the benefits printed after h. 747 (p. 610) are headed «أفاد الحديث والذي قبله :», so they belong to h. 747 with shared_with [746].",
-   "Zoomed on p. 609, 0.62–0.74: the term is printed «وطِاء» with a kasra under the ط (the draft's «وطياء» misread it); «قعدته ، من» has a comma."
+   "Zoomed on p. 609, 0.62–0.74: the term is printed «وطِاء» with a kasra under the ط (the draft's «وطياء» misread it); «قعدته ، من» has a comma.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.0.term «وطِاء» → «وِطاء» (a misprint, now recorded)."
   ]
  },
  "747": {
@@ -551,7 +561,7 @@
   "meanings": [],
   "benefits": [
    "كراهة الجلوس إلى الطعام على هيئة تشعر بالكبر والتعالي والتجبر ، وربما يختلف هذا عرفا من بلد إلى آخر ومن زمان إلى زمان .",
-   "عدم الاكثار من الطعام والجلوس على المائدة طويلا .",
+   "عدم الاكثار من الطعام والجلوس على المائدة طويلاً .",
    "الحث على التواضع مطلقاً ، اقتداء بالنبي ﷺ ."
   ],
   "shared_with": [
@@ -562,7 +572,8 @@
    "The tool gave h. 747 the crops and draft of h. 749 (p. 610, 0.82–0.92 and p. 611, 0.05–0.21). Its commentary is at the top of p. 610 (0.05–0.25), after the matn's end and Nawawi's explanation of «المقعي» on p. 609 (the matn, not kept): the source note «الحديث رواه مسلم في كتاب الأشربة ( باب استحباب تواضع الآكل وصفة قعوده )», then the benefits, transcribed here from the full page and a zoom.",
    "Heading «أفاد الحديث : • والذي قبله :»: shared with h. 746, whose commentary (p. 609) has word meanings but no benefits.",
    "No word meanings printed for this hadith.",
-   "Zoomed on «الاكثار» (no hamza printed) and «طويلا» (no tanween printed)."
+   "Zoomed on «الاكثار» (no hamza printed) and «طويلا» (no tanween printed).",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.1 «المائدة طويلا» → «المائدة طويلاً» (the mark as printed)."
   ]
  },
  "748": {
@@ -582,13 +593,14 @@
    }
   ],
   "benefits": [
-   "استحباب لعق الأصابع ، ومثلها الملاعق قبل غسلها أو مسحها ، وكراهة ترك شيء من آثار الطعام عليها .",
+   "استحباب لعق الأصابع ، ومثلها الملاعق قبل غسلها أو مسحها ، وكراهة ترك شيءٍ من آثار الطعام عليها .",
    "جواز لعق أصابع الآخرين إذا كان ممن لديه مودة وثقة ، ويرغب بالتبرك بمن يلعق أصابعه ، ولا يتقزز من ذلك ، كالولد والمحب ."
   ],
   "shared_with": [],
   "corrections": [],
   "notes": [
-   "Zoomed on «كان ممن» (benefits.1): the first letter of «ممن» is blurred and could be read «بمن»; read as «ممن», as the OCR did."
+   "Zoomed on «كان ممن» (benefits.1): the first letter of «ممن» is blurred and could be read «بمن»; read as «ممن», as the OCR did.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.0 «ترك شيء من» → «ترك شيءٍ من» (the mark as printed)."
   ]
  },
  "749": {
@@ -671,11 +683,11 @@
    },
    {
     "term": "بالمنديل",
-    "meaning": "ما يسمى الآن ( محرمة أو بشكيراً ) ماخوذ من النّدل وهو الإخراج والنقل ."
+    "meaning": "ما يسمى الآن ( محرمة أو بشكيراً ) مأخوذ من النّدْل وهو الإخراج والنقل ."
    }
   ],
   "benefits": [
-   "ندب أخذ ما يسقط من طعام على الأرض وغيرهما وأكله بعد إزالة ما علق عليه من الأوساخ ، حملا للنفس على التواضع ، وقهراً للشيطان ، وتحصيلا للبركة ، ما لم يترتب على ذلك أذى محقق .",
+   "ندب أخذ ما يسقط من طعام على الأرض وغيرهما وأكله بعد إزالة ما علق عليه من الأوساخ ، حملاً للنفس على التواضع ، وقهراً للشيطان ، وتحصيلاً للبركة ، ما لم يترتب على ذلك أذى محقق .",
    "جواز مسح اليد من الطعام بالمنديل بعد لعقها ، وإذا توفر الغسل فهو أفضل ."
   ],
   "shared_with": [],
@@ -684,7 +696,8 @@
    "Zoomed on «امم» (p. 611, 0.755–0.79): the second letter has the loop of «م», not the teeth of «س».",
    "Zoomed on «ماخوذ» (no hamza printed), «النّدل» (shadda printed on the noon) and «حملا» / «وتحصيلا» (no tanween printed; «وقهراً» has one).",
    "«وغيرهما» is as printed; kept.",
-   "«اسم» (meanings.0.meaning) is printed with the print's toothless «سـ»; the round read «امم» and recorded a misprint. Written as printed, with no correction (2026-11-28)."
+   "«اسم» (meanings.0.meaning) is printed with the print's toothless «سـ»; the round read «امم» and recorded a misprint. Written as printed, with no correction (2026-11-28).",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.4.meaning «النّدل» → «النّدْل» (the mark as printed); meanings.4.meaning «ماخوذ» → «مأخوذ» (as printed); benefits.0 «حملا للنفس» → «حملاً للنفس» (the mark as printed); benefits.0 «وتحصيلا للبركة» → «وتحصيلاً للبركة» (the mark as printed)."
   ]
  },
  "752": {
@@ -854,7 +867,7 @@
    }
   ],
   "benefits": [
-   "كراهة شرب الماء جرعة واحدة ، ويستحب أن يقول عند بده الشرب بسم الله ، وإن كمل الرحمن الرحيم فأفضل ، وأن يقول عند الانتهاء من الشرب الحمد لله ، وإن أتم رب العالمين فأكمل . وقول ذلك في بده كل جرعة ونهايتها أتم للسنة ."
+   "كراهة شرب الماء جرعة واحدة ، ويستحب أن يقول عند بدء الشرب بسم الله ، وإن كمل الرحمن الرحيم فأفضل ، وأن يقول عند الانتهاء من الشرب الحمد لله ، وإن أتم رب العالمين فأكمل . وقول ذلك في بدء كل جرعة ونهايتها أتم للسنة ."
   ],
   "shared_with": [],
   "corrections": [
@@ -863,23 +876,12 @@
     "printed": "لا تجعلو",
     "correction": "لا تجعلوا",
     "reason": "the alif after the plural waw is dropped"
-   },
-   {
-    "part": "benefits.0",
-    "printed": "بده الشرب",
-    "correction": "بدء الشرب",
-    "reason": "«بده» isn't a word: the noun is «بدء»"
-   },
-   {
-    "part": "benefits.0",
-    "printed": "بده كل",
-    "correction": "بدء كل",
-    "reason": "«بده» isn't a word: the noun is «بدء»"
    }
   ],
   "notes": [
    "Zoomed on p. 615: «تجعلو» (no alif printed), «مرتين», «فمكم», «لله», and «بده» twice, whose last letter is printed as a ه, not a hamza.",
-   "The benefits are one bullet: the sentence «وقول ذلك …» follows a full stop on the same line, with no bullet, and continues the same benefit."
+   "The benefits are one bullet: the sentence «وقول ذلك …» follows a full stop on the same line, with no bullet, and continues the same benefit.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.0 «بده الشرب» → «بدء الشرب» (the print is right, the recorded misprint was misread); benefits.0 «بده كل» → «بدء كل» (the print is right, the recorded misprint was misread)."
   ]
  },
  "759": {
@@ -1023,8 +1025,17 @@
   ],
   "benefits": [],
   "shared_with": [],
-  "corrections": [],
-  "notes": []
+  "corrections": [
+   {
+    "part": "meanings.0.meaning",
+    "printed": "من تبين",
+    "correction": "من تبن",
+    "reason": "a letter too many: what falls into the water is straw, «تبن»"
+   }
+  ],
+  "notes": [
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.0.meaning «من تبين» → «من تبن» (a misprint, now recorded)."
+  ]
  },
  "766": {
   "id": 766,
@@ -1232,20 +1243,14 @@
   ],
   "benefits": [
    "جواز استعمال أواني الحجر للوضوء وغيره .",
-   "معجزة النبي ﷺ بتكثير الماء ببركته ونبعه من ين أصابعه ."
+   "معجزة النبي ﷺ بتكثير الماء ببركته ونبعه من بين أصابعه ."
   ],
   "shared_with": [],
-  "corrections": [
-   {
-    "part": "benefits.1",
-    "printed": "من ين أصابعه",
-    "correction": "من بين أصابعه",
-    "reason": "a letter dropped: «ين» isn't a word"
-   }
-  ],
+  "corrections": [],
   "notes": [
    "The commentary is all on p. 622 (the crop of p. 621 shows only the matn's end).",
-   "Zoomed: «فيه» after «ليتوضأ» is printed with ه; «ين» in the second benefit is printed with one tooth."
+   "Zoomed: «فيه» after «ليتوضأ» is printed with ه; «ين» in the second benefit is printed with one tooth.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.1 «من ين أصابعه» → «من بين أصابعه» (the print is right, the recorded misprint was misread)."
   ]
  },
  "775": {
@@ -1280,7 +1285,7 @@
    },
    {
     "term": "الشن والشنة",
-    "meaning": "القربة البالية المصنوعة من جلد ، وهي أشد تبريداً للماء من غيره ، وسبب طلبه ﷺ للماء البائت في الشن أن الوقت صيف وهذا أبرد وأصفى من غيره .",
+    "meaning": "القِربة البالية المصنوعة من جلد ، وهي أشد تبريداً للماء من غيره ، وسبب طلبه ﷺ للماء البائت في الشن أن الوقت صيف وهذا أبرد وأصفى من غيره .",
     "in_text": "شَنَّةٍ"
    },
    {
@@ -1301,7 +1306,8 @@
    }
   ],
   "notes": [
-   "Zoomed: «التنزيهة» is printed so on p. 623."
+   "Zoomed: «التنزيهة» is printed so on p. 623.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.2.meaning «القربة» → «القِربة» (the mark as printed)."
   ]
  },
  "777": {
@@ -1350,14 +1356,15 @@
    }
   ],
   "benefits": [
-   "الوعيد الشديد لمن استعمل أواني الذهب والفضة في الأكل أو الشراب أو غيرهما ، وصرح ابن حجر الهيتمي في الزواجر أنه من الكبائر ، وذلك لأنه نوع من السرف والتبذير ، وهو من عادة المتكبرين المترفين ، ولما فيه أيضاً من تضيق على الناس في المعاملات حين يقل الذهب والفضة في التداول ."
+   "الوعيد الشديد لمن استعمل أواني الذهب والفضة في الأكل أو الشراب أو غيرهما ، وصرح ابن حجر الهيتمي في الزواجر أنه من الكبائر ، وذلك لأنه نوع من السرف والتبذير ، وهو من عادة المتكبرين المترفين ، ولما فيه أيضاً من تضييق على الناس في المعاملات حين يقل الذهب والفضة في التداول ."
   ],
   "shared_with": [],
   "corrections": [],
   "notes": [
    "The meaning of «يجرجر» runs on after a full stop («يرددها . بحيث يسمع لها صوت …»); «بحيث» isn't a word of the hadith, so it stays one item.",
    "The benefits are on p. 624 (0.04–0.20), which the crops didn't cover: read from a zoom. The chapter heading «كتاب اللباس» after them is left out.",
-   "Zoomed on «من تضيق» (p. 624): printed so, not «تضييق»; kept, as «تضيّق» is a word."
+   "Zoomed on «من تضيق» (p. 624): printed so, not «تضييق»; kept, as «تضيّق» is a word.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.0 «من تضيق على الناس» → «من تضييق على الناس» (as printed)."
   ]
  }
 }

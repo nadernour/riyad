@@ -62,6 +62,13 @@
     "فِي سفَرٍ",
     "marks"
    ]
+  ],
+  "misprint": [
+   [
+    "أَبِيٍ سَعِيدٍ",
+    "أَبي سعيدٍ",
+    "The print has tanween on «أبي» before the name (zoomed), an impossible form; the text's is right."
+   ]
   ]
  },
  "961": {
@@ -85,13 +92,23 @@
     "عَنْهُما ، أَنَّ النَّبِيَّ",
     "عَنْهُما ، عنِ النَّبِيَّ",
     "riyad"
+   ],
+   [
+    "عَنْهُما ، عنِ النَّبِيَّ",
+    "عَنْهُما ، عنِ النَّبِيِّ",
+    "riyad"
    ]
   ],
   "misprint": [
    [
     "عَنْهُما ، أَنَّ النَّبِيَّ",
-    "عَنْهُما ، عنِ النَّبِيَّ",
+    "عَنْهُما ، عنِ النَّبِيِّ",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 288) has «عن», as v1 does; the print's «أَنَّ» stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "الْجُيُوَشِ",
+    "الجُيُوشِ",
+    "The print has a fatha on the waw (zoomed), an impossible form; the text's is right."
    ]
   ]
  },
@@ -146,13 +163,11 @@
     "وقَوْلهُ ﷺ: «نِقْيَها»",
     "وقَوْلهُ: «نِقْيَها»",
     "riyad"
-   ]
-  ],
-  "misprint": [
+   ],
    [
-    "أَيْ: ارْفَقُوا",
     "أَيْ: ارْفُقُوا",
-    "Riyad al-Salihin itself (al-Fahl's edition, p. 288) has «أيْ: ارْفُقُوا», as v1 does; the print's «أَيْ: ارْفَقُوا» gives way to it (rule 8, the owner's decision, 2026-11-17)."
+    "أَيْ: ارْفَقُوا",
+    "variant"
    ]
   ]
  },
@@ -673,6 +688,18 @@
     "وكَبَّرْنَا ارْتَفَعتْ",
     "وكَبَّرْنَا وارْتَفَعَتْ",
     "v1"
+   ],
+   [
+    "ارْفُقُوا",
+    "ارْفَقُوا",
+    "variant"
+   ]
+  ],
+  "misprint": [
+   [
+    "الْمَوَحَّدَةِ",
+    "الْمُوَحَّدَةِ",
+    "The print has a fatha on the mim (zoomed), an impossible form; the text's is right."
    ]
   ]
  },

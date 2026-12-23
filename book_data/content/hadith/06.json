@@ -393,7 +393,7 @@
       },
       {
        "role": "narration",
-       "text": " مُتَّفَقٌ عَلَيْهِ .\nوفي رِوَايَةِ لِلْبُخَارِيِّ: "
+       "text": " مُتَّفَقٌ عَلَيْهِ .\nوفي رِوَايَةٍ لِلْبُخَارِيِّ: "
       },
       {
        "role": "prophet",
@@ -413,7 +413,7 @@
       {
        "part": "matn",
        "printed": "رِوَايَةِ الْبُخَارِيِّ: « وَالصَّغِيرُ",
-       "correction": "رِوَايَةِ لِلْبُخَارِيِّ: « وَالصَّغِيرُ",
+       "correction": "رِوَايَةٍ لِلْبُخَارِيِّ: « وَالصَّغِيرُ",
        "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 266) has «للبخاري:», as v1 does; the print's «الْبُخَارِيِّ:» stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
       }
      ],
@@ -459,6 +459,12 @@
        "printed": "التِّرْمِذِيُّ: حَدِيثٌ",
        "correction": "التِّرْمِذِيُّ: هَذَا حَدِيثٌ",
        "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 266): adds «هذا» before «حديث حسن»; the hadith's source has al-Fahl's words: al-Tirmidhi (2707), by hadith-api's numbering; the print's are v1's and sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+      },
+      {
+       "part": "matn",
+       "printed": "رَوَاهَ أَبُو دَاوُودَ",
+       "correction": "رَوَاهُ أَبُو دَاوُودَ",
+       "reason": "The print has a fatha on the pronoun (zoomed), an impossible form; the text's is right."
       }
      ],
      "notes": []
@@ -1058,14 +1064,7 @@
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [
-      {
-       "part": "matn",
-       "printed": "كرها",
-       "correction": "كَرِهَهَا",
-       "reason": "The print has a single ha («كرها», OCR likewise), which leaves the verb without its object; the collections and sunnah.com have «كرهها»."
-      }
-     ],
+     "corrections": [],
      "notes": []
     }
    ]

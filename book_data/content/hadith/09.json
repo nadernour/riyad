@@ -263,7 +263,14 @@
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "أَلِفْ حَرْفٌ ولَامْ حَرْفٌ وَمِيمْ حَرْفٌ",
+       "correction": "أَلِفٌ حرْفٌ، ولامٌ حرْفٌ، ومِيمٌ حرْفٌ",
+       "reason": "The print has a sukun on the three letter names; each is a subject and takes the tanween, as al-Tirmidhi and the editions have it."
+      }
+     ],
      "notes": []
     },
     {
@@ -597,7 +604,14 @@
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "ٱلْمَسْجَدِ",
+       "correction": "المَسْجِدِ",
+       "reason": "The print has a fatha on the jim (zoomed), an impossible form; the text's is right."
+      }
+     ],
      "notes": []
     },
     {
@@ -679,7 +693,14 @@
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "الْبُخارِيَّ",
+       "correction": "الْبُخَارِيُّ",
+       "reason": "The print has a fatha on the subject (zoomed), an impossible form; the text's is right."
+      }
+     ],
      "notes": []
     },
     {
@@ -1782,7 +1803,14 @@
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "لَوْ أَنَّ نَهَراً",
+       "correction": "لَوْ أَنَّ نَهْراً",
+       "reason": "v1 and al-Fahl's edition have a sukun on the ha, as in h. 1215: the print's fatha gives way (rule 8)."
+      }
+     ],
      "notes": []
     },
     {
@@ -1815,7 +1843,14 @@
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "كَمَثَلِ نَهَرٍ جَارٍ",
+       "correction": "كَمَثَلِ نهْرٍ جَارٍ",
+       "reason": "v1 and al-Fahl's edition have a sukun on the ha, as in h. 1215: the print's fatha gives way (rule 8)."
+      }
+     ],
      "notes": []
     },
     {
@@ -2592,7 +2627,7 @@
       },
       {
        "role": "speech",
-       "text": "مَنْ سَرَّهُ أَنْ يَلْقَي اللهَ تعالَى غداً مُسْلِماً.. فَلْيُحَافِظْ عَلى هَؤُلاءِ الصَّلَواتِ حَيْثُ يُنادَى بِهِنَّ؛ فَإِنَّ اللهَ شَرَعَ لِنَبِيِّكُمْ ﷺ سُنَنَ الهُدَى، وَإِنَّهُنَّ مِن سُنَنِ الهُدَى، وَلَوْ أَنَّكُمْ صَلَّيْتُمْ فِي بُيُوتِكُمْ كَمَا يُصَلِّي هٰذَا المُتَخَلِّفُ فِي بَيتِهِ.. لَتَركْتُمْ سُنَّةَ نَبِيِّكُمْ، ولَو تَركْتُمْ سُنَّةَ نَبِيِّكُمْ.. لَضَلَلْتُمْ، ولَقَدْ رَأَيْتُنَا وما يَتَخَلَّفُ عَنْهَا إِلاَّ مُنافِقٌ مَعْلُومُ النِّفَاقِ، وَلَقَدْ كانَ الرَّجُلُ يُؤْتَى بِهِ، يُهَادَى بيْنَ الرَّجُلَيْنِ حَتَّى يُقَامَ فِي الصَّفِّ."
+       "text": "مَنْ سَرَّهُ أَنْ يَلْقَى اللهَ تعالَى غداً مُسْلِماً.. فَلْيُحَافِظْ عَلى هَؤُلاءِ الصَّلَواتِ حَيْثُ يُنادَى بِهِنَّ؛ فَإِنَّ اللهَ شَرَعَ لِنَبِيِّكُمْ ﷺ سُنَنَ الهُدَى، وَإِنَّهُنَّ مِن سُنَنِ الهُدَى، وَلَوْ أَنَّكُمْ صَلَّيْتُمْ فِي بُيُوتِكُمْ كَمَا يُصَلِّي هٰذَا المُتَخَلِّفُ فِي بَيتِهِ.. لَتَركْتُمْ سُنَّةَ نَبِيِّكُمْ، ولَو تَركْتُمْ سُنَّةَ نَبِيِّكُمْ.. لَضَلَلْتُمْ، ولَقَدْ رَأَيْتُنَا وما يَتَخَلَّفُ عَنْهَا إِلاَّ مُنافِقٌ مَعْلُومُ النِّفَاقِ، وَلَقَدْ كانَ الرَّجُلُ يُؤْتَى بِهِ، يُهَادَى بيْنَ الرَّجُلَيْنِ حَتَّى يُقَامَ فِي الصَّفِّ."
       },
       {
        "role": "narration",
@@ -2735,7 +2770,14 @@
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "قالَ رَسُولَ اللهِ",
+       "correction": "قالَ رَسُولُ اللهِ",
+       "reason": "The print has a fatha on the subject (zoomed), an impossible form; the text's is right."
+      }
+     ],
      "notes": []
     }
    ]
@@ -3192,6 +3234,12 @@
        "printed": "رَسُولُ اللهِ بِوَجْهِهِ",
        "correction": "رَسُولُ اللهِ ﷺ بِوَجْهِهِ",
        "reason": "The print leaves out ﷺ after the Prophet's name (rule 1)."
+      },
+      {
+       "part": "matn",
+       "printed": "يَلْزِقُ",
+       "correction": "يُلْزِقُ",
+       "reason": "The print has a fatha on the ya of this fourth-form verb (zoomed), an impossible form; the text's is right."
       }
      ],
      "notes": []
@@ -3303,7 +3351,7 @@
       },
       {
        "role": "narration",
-       "text": " حَدِيثٌ صَحِيحٌ رَوَاهُ أَبُو دَاوُودَ بإِسْنادٍ عَلى شَرْطِ مُسْلِمٍ.\n«الْحَذَفُ»: بِحاءٍ مُهْمَلَةٍ وذَالٍ مُعْجَمَةٍ مَفْتُوحَتَيْنِ، ثُمَّ فاء، وهِيَ غَنَمٌ سُودٌ صِغَارٌ تَكُونُ بِالْيَمَنِ."
+       "text": " حَدِيثٌ صَحِيحٌ رَوَاهُ أَبُو دَاوُودَ بإِسْنادٍ عَلى شَرْطِ مُسْلِمٍ.\n«الْحَذَفُ»: بِحاءٍ مُهْمَلَةٍ وذَالٍ مُعْجَمَةٍ مَفْتُوحَتَيْنِ، ثُمَّ فاءٍ، وهِيَ غَنَمٌ سُودٌ صِغَارٌ تَكُونُ بِالْيَمَنِ."
       }
      ],
      "meanings": [],
@@ -3435,7 +3483,7 @@
       },
       {
        "role": "prophet",
-       "text": "«مَا مِنْ عَبْدٍ مُسْلِمٍ يُصَلِّي للهِ تَعَالى كُلِّ يَوْمٍ ثِنْتَيْ عَشْرَةَ رَكْعَةً تَطَوُّعاً غَيْرَ الْفَرِيضَةِ.. إِلاَّ بَنَى اللهُ لَهُ بَيْتاً فِي الجَنَّةِ. أَوْ: إِلاَّ بُنِيَ لَهُ بَيْتٌ فِي الْجَنَّةِ»"
+       "text": "«مَا مِنْ عَبْدٍ مُسْلِمٍ يُصَلِّي للهِ تَعَالى كُلَّ يَوْمٍ ثِنْتَيْ عَشْرَةَ رَكْعَةً تَطَوُّعاً غَيْرَ الْفَرِيضَةِ.. إِلاَّ بَنَى اللهُ لَهُ بَيْتاً فِي الجَنَّةِ. أَوْ: إِلاَّ بُنِيَ لَهُ بَيْتٌ فِي الْجَنَّةِ»"
       },
       {
        "role": "narration",
@@ -3449,7 +3497,7 @@
       {
        "part": "matn",
        "printed": "تَعَالى فِي كُلِّ",
-       "correction": "تَعَالى كُلِّ",
+       "correction": "تَعَالى كُلَّ",
        "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 317) has no «فِي» here, and neither does v1: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
       }
      ],
@@ -5484,7 +5532,7 @@
       },
       {
        "role": "prophet",
-       "text": "«ذَاكَ رَجُلٌ بَالَ الشَّيطَانُ في أُذُنَيْهِ»، أَوْ قَالَ: «فِي «أُذُنِهِ»"
+       "text": "«ذَاكَ رَجُلٌ بَالَ الشَّيطَانُ في أُذُنَيْهِ»، أَوْ قَالَ: «فِي أُذُنِهِ»"
       },
       {
        "role": "narration",
@@ -5498,7 +5546,7 @@
       {
        "part": "matn",
        "printed": "قَالَ: «أُذُنِهِ»",
-       "correction": "قَالَ: «فِي «أُذُنِهِ»",
+       "correction": "قَالَ: «فِي أُذُنِهِ»",
        "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 331) has «في» here, as v1 does, and the print lacks it: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
       }
      ],
@@ -6256,7 +6304,14 @@
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "رَسَولُ اللهِ",
+       "correction": "رَسُولُ اللهِ",
+       "reason": "The print has a fatha on the sin (zoomed), an impossible form; the text's is right."
+      }
+     ],
      "notes": []
     },
     {
@@ -6686,7 +6741,7 @@
       },
       {
        "role": "prophet",
-       "text": "«بُنِيَ الْإِسْلاَمُ عَلَى خَمْسٍ: شَهَادَةِ أنْ لاَ إلهَ إِلاَّ اللهُ وَأنَّ مُحَمَّداً عَبْدُهُ وَرَسُولُهُ، وَإِقَامِ الصَّلاَةِ، وَإِيتَاءِ الزَّكَاةِ، وَحَجِّ الْبَيْتِ، وَصَوْمِ رَمَضَانَ»."
+       "text": "«بُنِيَ الْإِسْلاَمُ عَلَى خَمْسٍ: شَهَادَةِ أنْ لاَ إلهَ إِلاَّ اللهُ وَأنَّ مُحَمَّداً عَبْدُهُ وَرَسُولُهُ، وَإِقَامِ الصَّلاَةِ، وَإِيتَاءِ الزَّكَاةِ، وَحِجِّ الْبَيْتِ، وَصَوْمِ رَمَضَانَ»."
       },
       {
        "role": "narration",
@@ -7906,7 +7961,7 @@
      "matn": [
       {
        "role": "narration",
-       "text": "وَعَنْ لَقِيطِ ابْنِ صَبِرَةَ رَضِيَ اللهُ عَنْهُ قَالَ: "
+       "text": "وَعَنْ لَقِيطِ بْنِ صَبِرَةَ رَضِيَ اللهُ عَنْهُ قَالَ: "
       },
       {
        "role": "speech",
@@ -8370,7 +8425,7 @@
   {
    "number": 229,
    "old_id": 225,
-   "title": "باب استحباب صوم الاثنين والخميس",
+   "title": "باب استحباب صوم الإثنين والخميس",
    "hadith": [
     {
      "id": 1256,

@@ -33,7 +33,14 @@
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "بِهٰذَ اللَّفْظِ",
+       "correction": "بهذَا اللَّفْظِ",
+       "reason": "The print leaves out the alif of «هذا»."
+      }
+     ],
      "notes": []
     },
     {
@@ -70,7 +77,14 @@
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "وَٱجْعَلْهُنْ",
+       "correction": "واجْعَلْهُنَّ",
+       "reason": "The print has a sukun on the doubled noon (zoomed), an impossible form; the text's is right."
+      }
+     ],
      "notes": []
     },
     {
@@ -167,7 +181,7 @@
       },
       {
        "role": "prophet",
-       "text": "«إنَّ هذِهِ ضِجْعَةٌ يُبْغِضُهَا اللهُ» "
+       "text": "«إنَّ هذِهِ ضَجْعَةٌ يُبْغِضُهَا اللهُ» "
       },
       {
        "role": "speech",

@@ -90,7 +90,14 @@
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "قالَ الشَّيْطانَ",
+       "correction": "قالَ الشَّيْطَانُ",
+       "reason": "The print has a fatha on the subject (zoomed), an impossible form; the text's is right."
+      }
+     ],
      "notes": []
     },
     {
@@ -448,7 +455,7 @@
       },
       {
        "role": "prophet",
-       "text": "«يَا غُلامُ؛ سَمِّ اللهَ، تعالى، وَكُلْ بيمينِكَ، وكلْ مِمَّا يَلِيكَ»"
+       "text": "«يَا غُلامُ؛ سَمِّ اللهَ تعالى، وَكُلْ بيمينِكَ، وكلْ مِمَّا يَلِيكَ»"
       },
       {
        "role": "narration",
@@ -470,7 +477,7 @@
       {
        "part": "matn",
        "printed": "اللهَ، وَكُلْ",
-       "correction": "اللهَ، تعالى، وَكُلْ",
+       "correction": "اللهَ تعالى، وَكُلْ",
        "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 237) has «تَعَالَى،» here, as v1 does, and the print lacks it: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
       }
      ],
@@ -638,7 +645,14 @@
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "أَبُو دَوُوادَ",
+       "correction": "أَبُو دَاوُودَ",
+       "reason": "The print sets the alif after the second waw."
+      }
+     ],
      "notes": []
     },
     {
@@ -1460,7 +1474,14 @@
      "meanings": [],
      "benefits": [],
      "shared_with": null,
-     "corrections": [],
+     "corrections": [
+      {
+       "part": "matn",
+       "printed": "وعَنِ عَمْرِو",
+       "correction": "وَعَنْ عمرِو",
+       "reason": "The print has a kasra on the noon of «عن» before a vowelled letter (zoomed), an impossible form; the text's is right."
+      }
+     ],
      "notes": []
     },
     {
@@ -1664,11 +1685,11 @@
      "matn": [
       {
        "role": "narration",
-       "text": "وَعَنْ جابرٍ رَضِيَ اللهُ عَنْهُ "
+       "text": "وَعَنْ جابرٍ رَضِيَ اللهُ عَنْهُ: "
       },
       {
        "role": "speech",
-       "text": "إِنَّ رسُولَ اللهِ ﷺ دَخَلَ عَلى رَجُلٍ مِنَ الأَنْصارِ ومَعهُ صاحبٌ لَهُ، فقالَ رسُولُ اللهِ ﷺ: "
+       "text": "أَنَّ رسُولَ اللهِ ﷺ دَخَلَ عَلى رَجُلٍ مِنَ الأَنْصارِ ومَعهُ صاحبٌ لَهُ، فقالَ رسُولُ اللهِ ﷺ: "
       },
       {
        "role": "prophet",
@@ -1694,8 +1715,14 @@
       {
        "part": "matn",
        "printed": "عَنْهُ قالَ: إِنَّ",
-       "correction": "عَنْهُ إِنَّ",
+       "correction": "عَنْهُ: أَنَّ",
        "reason": "Riyad al-Salihin itself (al-Fahl's edition, p. 245) has no «قالَ:» here, and neither does v1: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+      },
+      {
+       "part": "matn",
+       "printed": "شَنَّهِ",
+       "correction": "شَنَّةٍ",
+       "reason": "The print has no dots on the last letter and a single kasra (zoomed), an impossible form; the text's is right."
       }
      ],
      "notes": []

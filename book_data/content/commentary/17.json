@@ -260,12 +260,13 @@
   ],
   "benefits": [
    "استحباب الدعاء بهذه الكلمات الجامعة للتوفيق والرشاد .",
-   "على الداعي أن يحرص على تسديد عمله وتقويمه ولزومه السّنة ."
+   "على الداعي أن يحرص على تسديد عمله وتقويمه ولزومه السُّنة ."
   ],
   "shared_with": [],
   "corrections": [],
   "notes": [
-   "Zoomed on «السّنة» (p. 1006, 0.885–0.925): a shadda is printed over the sin's last tooth, just before the nun's dot; written on the sin."
+   "Zoomed on «السّنة» (p. 1006, 0.885–0.925): a shadda is printed over the sin's last tooth, just before the nun's dot; written on the sin.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.1 «السّنة» → «السُّنة» (the mark as printed)."
   ]
  },
  "1475": {
@@ -603,7 +604,7 @@
     "meaning": "بأن أشغله بغير ذكر الله تعالى ."
    },
    {
-    "term": "شر منيّي",
+    "term": "شر منيِّي",
     "meaning": "المني ما يخرج من الرجل من ماء بشهوة ولذة ، والمراد هنا الفرج كما ورد في الترمذي ، ويكون شره إذا وضعه في غير محله المشروع ."
    }
   ],
@@ -616,7 +617,8 @@
   "notes": [
    "The OCR joined «شر منيّي» to the meaning before it (a full stop read as «،»); split as printed. The term is printed «منيّي» with a shadda; kept.",
    "The verse reference is printed «الإسراء / ٣٦»; the OCR dropped the number.",
-   "The book sets «ماحرم» (twice), «مايخرج» and «والمرادهنا» as one word; written as two, per the doc."
+   "The book sets «ماحرم» (twice), «مايخرج» and «والمرادهنا» as one word; written as two, per the doc.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.3.term «منيّي» → «منيِّي» (the mark as printed)."
   ]
  },
  "1485": {
@@ -1353,7 +1355,7 @@
   "see": null,
   "meanings": [
    {
-    "term": "حضرت أحد",
+    "term": "حضرت أُحد",
     "meaning": "أي حضرت وقعتها ."
    },
    {
@@ -1385,7 +1387,8 @@
   "corrections": [],
   "notes": [
    "The draft lost the first term «حضرت أحد» and joined «فاستخرجته» into the meaning of «لم تطب نفسي»; both set right from the scan (the book prints a full stop after «والاطمئنان»).",
-   "Zoomed on «رد» in «أي ردّ الدين»: a smudged mark above the dal, read as a shadda."
+   "Zoomed on «رد» in «أي ردّ الدين»: a smudged mark above the dal, read as a shadda.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.0.term «أحد» → «أُحد» (the mark as printed)."
   ]
  },
  "1509": {
@@ -1451,7 +1454,7 @@
     "meaning": "يحلق شعر عانته ."
    },
    {
-    "term": "فدرج بنيٌ",
+    "term": "فدرج بنيُّ",
     "meaning": "أي دبَّ طفل على رجليه ويديه ."
    },
    {
@@ -1479,7 +1482,7 @@
     "meaning": "أعضاء ."
    },
    {
-    "term": "شلوِ",
+    "term": "شلوٍ",
     "meaning": "جسد ."
    },
    {
@@ -1491,7 +1494,7 @@
    "فضل هذا الرهط من أصحاب النبي ﷺ ، وبيان شجاعتهم وصبرهم .",
    "كرامة خُبيب وعاصم ، وبيان مدي صبرهم على إيذاء المشركين ، وحماية الله تعالى لهم بعد موتهم .",
    "على المؤمن أن لا يلين مع أعدائه ، وعليه أن يتمسك بمبادئه وأخلاقه في الأسر والتعذيب من قبل أعدائه .",
-   "ندب صلاة ركعتين عند الاستشهاد ، لأن خبيباً فعلها وأقرّ ذلك النبي ﷺ ."
+   "ندب صلاة ركعتين عند الاستشهاد ، لأن خبيباً فعلهما وأقرّ ذلك النبي ﷺ ."
   ],
   "shared_with": [],
   "corrections": [],
@@ -1499,7 +1502,8 @@
    "The tool's crops (p. 1033, 0.36-0.91) showed only the matn's end (Riyad's closing paragraph of the chapter) and h. 1511; the commentary is on p. 1032, 0.60-0.95 (source note, then the meanings) and p. 1033, 0.05-0.19 (the benefits), read from zooms. The tool's crop placement for this hadith looks wrong.",
    "Riyad's own glosses printed before the source note («قوله «الهداة» : موضع …», «اقتلهم بدداً …») are part of the matn, so not transcribed here.",
    "Zoomed p. 1032: «بني» carries the curled mark the previous rounds write as tanween «ٌ»; «دبَّ» has shadda and fatha; «شلوِ» has a kasra under the waw. The book prints «قطفاً : عنقوداً.» and «لموثق بالحديد:» with no space before the punctuation; spaced per the conventions.",
-   "Zoomed p. 1033: «مدي» is printed with the dots of ya (for «مدى»); kept as printed, not corrected, as a spelling of final ya."
+   "Zoomed p. 1033: «مدي» is printed with the dots of ya (for «مدى»); kept as printed, not corrected, as a spelling of final ya.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.9.term «بنيٌ» → «بنيُّ» (the mark as printed); meanings.16.term «شلوِ» → «شلوٍ» (the mark as printed); benefits.3 «لأن خبيباً فعلها وأقرّ» → «لأن خبيباً فعلهما وأقرّ» (the print has the dual «هما»)."
   ]
  },
  "1511": {

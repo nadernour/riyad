@@ -222,7 +222,7 @@
   "see": null,
   "meanings": [
    {
-    "term": "الجَدْ",
+    "term": "الجَدُّ",
     "meaning": "الحظ والغنى ، أي لا ينتفع الغني من غناه ، ولا يجديه منه إلا ما قدمه من عمل صالح ."
    }
   ],
@@ -232,7 +232,8 @@
   "notes": [
    "Zoomed on the term: the book prints «الجَدْ» with a fatha and a sukun, kept as printed.",
    "«يجديـه» is stretched with tatweel in print: written plain.",
-   "No benefits printed after this hadith: they are printed after h. 1418, headed «أفادت الأحاديث»."
+   "No benefits printed after this hadith: they are printed after h. 1418, headed «أفادت الأحاديث».",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.0.term «الجَدْ» → «الجَدُّ» (as printed)."
   ]
  },
  "1418": {
@@ -861,7 +862,7 @@
   "see": null,
   "meanings": [
    {
-    "term": "قيمان",
+    "term": "قيعان",
     "meaning": "جمع قاع ، وهو المكان الواسع المستوي من الأرض .",
     "in_text": "قيعان"
    }
@@ -873,13 +874,14 @@
   "corrections": [
    {
     "part": "meanings.0.term",
-    "printed": "قيمان",
+    "printed": "قيعان",
     "correction": "قيعان",
     "reason": "a dotted letter misprinted: the hadith reads «قيعان», plural of «قاع» as the meaning says; «قيمان» isn't the word"
    }
   ],
   "notes": [
-   "Zoomed on the term (p. 985, 0.58–0.63): the book prints «قيمان» (ميم, not عين), so it is kept with a correction and in_text «قيعان»."
+   "Zoomed on the term (p. 985, 0.58–0.63): the book prints «قيمان» (ميم, not عين), so it is kept with a correction and in_text «قيعان».",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.0.term «قيمان» → «قيعان» (as printed)."
   ]
  },
  "1442": {
@@ -922,12 +924,13 @@
    }
   ],
   "benefits": [
-   "أن الإتيان بهذه الألفاظ على نحو ما ورد في الحديث أفضل من استعمال الحصي أو السبحة ، لأن قوله عدد ما خلق وما ذكر بعد يكتب له به ثواب بعدد المذكورات ، وما تعده بالحصى أو النوى قليل بالنسبة لذلك الكثير الذي لا يعلم كنهه وعدده إلا الله تعالى ."
+   "أن الإتيان بهذه الألفاظ على نحو ما ورد في الحديث أفضل من استعمال الحصى أو السبحة ، لأن قوله عدد ما خلق وما ذكر بعد يكتب له به ثواب بعدد المذكورات ، وما تعده بالحصى أو النوى قليل بالنسبة لذلك الكثير الذي لا يعلم كنهه وعدده إلا الله تعالى ."
   ],
   "shared_with": [],
   "corrections": [],
   "notes": [
-   "Zoomed on «الحصي» (p. 986, 0.81–0.86): the final letter has a mark below it, read as the dots of «ي» run into one stroke, not a kasra; the same benefit prints «بالحصى» later with «ى». Not corrected: both spellings are used in the print. The book prints the benefit's last full stop with no space before it; written « .» as the conventions say."
+   "Zoomed on «الحصي» (p. 986, 0.81–0.86): the final letter has a mark below it, read as the dots of «ي» run into one stroke, not a kasra; the same benefit prints «بالحصى» later with «ى». Not corrected: both spellings are used in the print. The book prints the benefit's last full stop with no space before it; written « .» as the conventions say.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.0 «استعمال الحصي» → «استعمال الحصى» (as printed)."
   ]
  },
  "1444": {
@@ -1004,7 +1007,7 @@
   "see": null,
   "meanings": [
    {
-    "term": "أحيانا",
+    "term": "أحياناً",
     "meaning": "أيقظنا ."
    },
    {
@@ -1020,9 +1023,17 @@
    "استحباب هذا الذكر عند النوم وعند اليقظة ، ليظل هذا الذكر حاملاً المرء على التيقظ ، للإقبال على مولاه يقظة ونوماً ، ويستقبل ليله ونهاره بذكر الله تعالى ، فلا يكون غافلاً عن ربه ."
   ],
   "shared_with": [],
-  "corrections": [],
+  "corrections": [
+   {
+    "part": "meanings.0.term",
+    "printed": "أحياناً",
+    "correction": "أحيانا",
+    "reason": "a tanween too many: the hadith's word is the verb «أَحْيَانَا» (gave us life), not «أحياناً» (sometimes)"
+   }
+  ],
   "notes": [
-   "The tool listed only the crop of p. 988; the benefits, at the top of p. 989, were read on a zoom (p. 989, 0.04-0.31), which shows «حاملاً» with tanween. Zoomed p. 988, 0.84-0.90: the term is «أحيانا», with no tanween (the OCR read «أحياناً»)."
+   "The tool listed only the crop of p. 988; the benefits, at the top of p. 989, were read on a zoom (p. 989, 0.04-0.31), which shows «حاملاً» with tanween. Zoomed p. 988, 0.84-0.90: the term is «أحيانا», with no tanween (the OCR read «أحياناً»).",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.0.term «أحياناً» → «أحيانا» (a misprint, now recorded)."
   ]
  },
  "1448": {
@@ -1545,7 +1556,7 @@
   "see": null,
   "meanings": [
    {
-    "term": "قني",
+    "term": "قِني",
     "meaning": "احفظني ."
    }
   ],
@@ -1557,7 +1568,8 @@
   "corrections": [],
   "notes": [
    "The meaning is printed «قني . احفظني .»: the term is followed by a full stop instead of a colon; «قني» is the term, with no colon added.",
-   "The second crop shows only the next book's heading (كتاب الدعوات, باب فضل الدعاء): left out."
+   "The second crop shows only the next book's heading (كتاب الدعوات, باب فضل الدعاء): left out.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.0.term «قني» → «قِني» (the mark as printed)."
   ]
  }
 }

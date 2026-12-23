@@ -8,7 +8,7 @@
   "meanings": [
    {
     "term": "صلاةً",
-    "meaning": "صلّى مرة واحدة بأي صيغة ."
+    "meaning": "صلَّى مرة واحدة بأي صيغة ."
    },
    {
     "term": "بها",
@@ -22,7 +22,8 @@
   "corrections": [],
   "notes": [
    "Zoomed p. 962, 0.69–0.73: «صلاةً» is printed with tanween, and «صلى» with a shadda set after the word, written «صلّى».",
-   "The ﷺ glyph in the benefit was read «لا» by the OCR."
+   "The ﷺ glyph in the benefit was read «لا» by the OCR.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.0.meaning «صلّى مرة» → «صلَّى مرة» (the mark as printed)."
   ]
  },
  "1399": {
@@ -121,14 +122,15 @@
    }
   ],
   "benefits": [
-   "النهي عن فعل ما يخل بالأدب عند زيارته ﷺ من لهو وزينة مما رخص به في العيد ، لأن هذا ربما أدى إلى شيءِ من الوثنية كما حصل للأمم السابقة ، ومنه يعلم أن ما يفعله الجهلة من عوام المسلمين عند زيارتهم لقبور بعض الصالحين من بهرجة وزغردة وحركات تشبه الرقص ويرتفع عنها حجاب الحشمة ، إنما هو سوء أدب وجهل في الدين ، وإخلال في التوحيد وتشويه لنقاوة الإسلام وجماله وجوهره الأصيل .",
+   "النهي عن فعل ما يخل بالأدب عند زيارته ﷺ من لهو وزينة مما رخص به في العيد ، لأن هذا ربما أدى إلى شيءٍ من الوثنية كما حصل للأمم السابقة ، ومنه يعلم أن ما يفعله الجهلة من عوام المسلمين عند زيارتهم لقبور بعض الصالحين من بهرجة وزغردة وحركات تشبه الرقص ويرتفع عنها حجاب الحشمة ، إنما هو سوء أدب وجهل في الدين ، وإخلال في التوحيد وتشويه لنقاوة الإسلام وجماله وجوهره الأصيل .",
    "تستحب الزيارة إلى مسجد النبي ﷺ والسلام على النبي ﷺ أمام قبره الشريف بأدب ، من غير إخلال أو مخالفة لسنته وهديه ﷺ .",
    "الحث على الصلاة على النبي ﷺ حيثما ذكر فإن الصلاة عليه ﷺ تبلغه ."
   ],
   "shared_with": [],
   "corrections": [],
   "notes": [
-   "The OCR put the first benefit's first line in the meanings with an empty term, and dropped the bullet before «الحث». Zoomed (p. 964, 0.53–0.56): «شيءِ» has one stroke under the hamza (a kasra, not tanween), kept as printed. «عليّ» carries a shadda. «ما يخل» is printed with no space after «ما» (two words by the rule)."
+   "The OCR put the first benefit's first line in the meanings with an empty term, and dropped the bullet before «الحث». Zoomed (p. 964, 0.53–0.56): «شيءِ» has one stroke under the hamza (a kasra, not tanween), kept as printed. «عليّ» carries a shadda. «ما يخل» is printed with no space after «ما» (two words by the rule).",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.0 «شيءِ» → «شيءٍ» (the mark as printed)."
   ]
  },
  "1403": {
@@ -225,7 +227,7 @@
     "meaning": "وقد علمهم ﷺ أن يقولوا في التشهد : السلام عليك أيها النبي ورحمة الله وبركاته ."
    },
    {
-    "term": "صلّ على محمد",
+    "term": "صلِّ على محمد",
     "meaning": "ارحمه رحمة مقرونة بتعظيم لائق بمقامه الذي لا يعلمه إلا أنت ."
    },
    {
@@ -253,7 +255,8 @@
   "notes": [
    "«حميد مجيد . صيغتا مبالغة …»: the book prints the hadith's words after a full stop with a full stop and no colon, glossed by what follows; an item of its own, with no colon added. The OCR had run it, and «بارك», into the meaning of «كما صليت».",
    "Zoomed p. 966, 0.666–0.722: «صل» has a small blotted mark set after the lam, read as a shadda (as «يصلّ» in h. 1405), written «صلّ».",
-   "Zoomed p. 966, 0.839–0.896: «غيرها» is printed with a fatha-like stroke over the ra, kept as printed: «غيرَها»."
+   "Zoomed p. 966, 0.839–0.896: «غيرها» is printed with a fatha-like stroke over the ra, kept as printed: «غيرَها».",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.1.term «صلّ» → «صلِّ» (the mark as printed)."
   ]
  },
  "1407": {

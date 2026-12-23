@@ -43,6 +43,8 @@ A misprint is never fixed silently: the text keeps the printed words, and a corr
   - **The «هما» ligature:** after a joining letter the print sets «هما» tight, like «ها». Decide by what the pronoun refers to («كلاً منهما» for the two suras, h. 1015).
   - **The toothless «سـ»:** often drawn as a flat stroke with a small head, or a loop like «صـ» (h. 844's «الأسر», read «الأمر»). Where «س» gives another real word, decide by the sense.
 
+- **Worn type isn't a misprint** (the third reading, 2026-12-23). Where part of a letter is printed (a foot, a tooth, one of its dots), or its neighbours' joining forms show it was set («كن» for «كان», with the ن in its isolated form), the right word goes in the text, with a note on what didn't print. A letter with no trace at all is a dropped letter: a misprint.
+
 ## Terms and the hadith
 
 Each term is linked to the words of the hadith it explains, for a tap-a-word feature: it is on the README's wishlist, dropped from v2 for now (2026-12-16), so the database doesn't hold the links, but the content keeps what they need. `commentary.term_links` finds each term in the hadith's text, ignoring marks and a prefix (و ف ب ل ك ال) added or taken away. Where it isn't found, the item has `in_text`: the hadith's words as the text writes them («الهجرة» explains «هجرته»), stretches joined by « … » («الأكلة … الشربة», h. 140), or "" where it explains no word of the text, with a note. The term itself is never changed: it is what the book prints.
@@ -64,11 +66,11 @@ A hadith with no word meanings or no benefits has an empty list: the book doesn'
 
 ## The result
 
-All 1,898 hadith: 5,227 word meanings and 3,591 benefits (381 hadith have no meanings, 188 no benefits, 55 neither, as printed), 94 cross-references naming 97 hadith, 65 shared benefit lists, about 390 misprints recorded, and 307 terms linked by hand (`in_text`). The pilot on the audit's 30 hadith (2026-11-18) misread one word in 1,800. Made consistent afterwards (2026-11-27): fractions written «١٢ / ٢٣٥», «…» for «...», «بالإضافة إلى ما سبق :» opening the first benefit.
+All 1,898 hadith: 5,231 word meanings and 3,592 benefits (380 hadith have no meanings, 186 no benefits, 53 neither, as printed), 97 cross-references naming 100 hadith, 65 shared benefit lists, 382 misprints recorded, and 319 terms linked by hand (`in_text`). The pilot on the audit's 30 hadith (2026-11-18) misread one word in 1,800. Made consistent afterwards (2026-11-27): fractions written «١٢ / ٢٣٥», «…» for «...», «بالإضافة إلى ما سبق :» opening the first benefit.
 
 **The owner's follow-ups** (decided and done 2026-11-28, each reviewed on a page of crops with Agree / Disagree):
 
-- **The «هما» ligature.** The rounds weren't told of it. `tools/misreads.py ligature` listed the 344 «ـها» after a joining letter with a dual near; each was decided by its referent, and the rounds' 19 misprints of it became plain «هما». The owner disagreed with ten: 7 go back to «ها», 3 either-way words take «هما». So 36 words are «هما» now; the decisions and verdicts are in `content/commentary/misreads.json`.
+- **The «هما» ligature.** The rounds weren't told of it. `tools/misreads.py ligature` listed the 344 «ـها» after a joining letter with a dual near; each was decided by its referent, and the rounds' 19 misprints of it became plain «هما». The owner disagreed with ten: 7 go back to «ها», 3 either-way words take «هما». So 36 words became «هما» then, and the third reading found more; the decisions and verdicts are in `content/commentary/misreads.json`.
 - **The toothless «سـ».** h. 844, 1310 and 1359 read «الأمر» for «الأسر», and seven recorded misprints were this shape («امم», «مرية», «صرية»): all are plain text now. The 620 occurrences of the common pairs (الأمر/الأسر, الحمد/الحسد, صورة/سورة, …) were read for their sense: no other takes «س».
 - **Misprints corrected by their sense,** held to the test: two corrections didn't pass and the print stays (h. 20, 1054), two kept doubts did and are corrected (h. 919, 1069). The owner agreed with every one.
 - **Names.** h. 482, 967 and 25 stay as printed; h. 21's «حمزة بن عمرو», h. 1507's «سعيد بن زيد», h. 643's «أبو عامر الراهب» and h. 1368's «زيد بن سعنة» (al-Bayhaqi's Dala'il) are corrected from their sources.
@@ -76,3 +78,14 @@ All 1,898 hadith: 5,227 word meanings and 3,591 benefits (381 hadith have no mea
 - **Cross-references.** Checking `see_ids` found the print's numbers slipping: 18 by one digit, corrected; 3 name only a chapter or a place, linked there; 5 name another hadith by more than a slip and are left out, so the reader isn't sent to the wrong one. The owner agreed (https://claude.ai/artifact/Q49J9rKp7LFRusSRVqBWmU).
 - **Settled as the rounds decided:** h. 1413's «أفاد الحديث وما قبله» covers 1411 and 1412; h. 1750's covers 1749; h. 1729 and 1730 have no benefits; the 33 notes of uncertain dots and marks stand.
 - **The database.** The owner's answers of 2026-11-28 (cross-references with their targets, corrections with the printed words, term links) were revised in schema 6 (2026-12-16): the database keeps a cross-reference's sentence only, the corrected text without the printed words, and no term links; `content/` still has all three.
+
+## The third reading
+
+The owner asked for the whole transcription to be reviewed when a newer model came out (Opus 5.6; read 2026-12-23): every page of the hadith, commentary, introductions and biographies was read again against the scan, beside its text, and every difference looked at enlarged.
+
+- **How well it reads.** 220 errors were planted in the working copies (a dot, a letter, a vowel, a word dropped), without marking them: 213 were found (96.8%). Most of the misses were a single vowel of the matn or a dropped word, so a few slips of those kinds may be left.
+- **Checks over the whole text,** beside the reading: every hamza at the start of a word, «ها» against «هما», «ه» against «ة», the notes that say a mark isn't printed, impossible combinations of marks, and words missing against the OCR.
+- **The commentary:** 535 changes in 423 hadith, nearly all a hamza, a dot, a mark or a final letter. The ones that matter: h. 456's and h. 1339's missing blocks, the cross-references of h. 1176 and 1681, and the wrong number in h. 537's; more duals read as «ها»; misprints that were worn type, dropped; and new misprints recorded.
+- **Its notes.** Each hadith changed has one note that starts "Third reading (2026-12-23)" and lists the changes. It stands where an older note says otherwise.
+- **The other steps** have their own sections: [matn.md](matn.md), [narrators.md](narrators.md), [introductions.md](introductions.md).
+- **The owner's answers** (2026-12-23; [the review page](https://claude.ai/artifact/8YzPz8Cnx1ZCX3kx7UGY14)): h. 1513 takes the dual «عنهما»; h. 713's «لتحصيل» is printed right, with a worn lam; h. 121's lost word stays «إيناس», a guess from its last letter; chapter 70's benefits (p. 512) go at the end of its introduction; the epilogue (p. 1296) stays out. Slips of sense in one word are corrected and recorded (h. 720, 945, 1884); the authors' own description of Lake Tiberias (h. 1810) stays as printed. The rest of the 26 stand as they were shown, but for those in the other steps' sections.

@@ -355,6 +355,16 @@
     "« وَالذُّرَى » : الْأَسْنِمَةُ .",
     "« وَالذُّرَى » : بضم الذال المعجمة وهو أعالي الْأَسْنِمَةِ وهوَ جَمعُ ذِروةٍ بضمِ الذالِ وكَسْرها .",
     "riyad"
+   ],
+   [
+    "جِزْلَتَيْن رَمْيَةَ",
+    "جَزْلَتَيْنِ رَمْيَةَ",
+    "variant"
+   ],
+   [
+    "وجزْلتَين",
+    "وجَزْلَتَيْنِ",
+    "variant"
    ]
   ],
   "misprint": [
@@ -861,6 +871,11 @@
     "المَسَالح »: الخُفَرَاءُ",
     "المَسَالح هُمْ »: الخُفَرَاءُ",
     "riyad"
+   ],
+   [
+    "المَسَالح هُمْ »: الخُفَرَاءُ",
+    "المَسَالح »: هُمْ الخُفَرَاءُ",
+    "riyad"
    ]
   ],
   "misprint": [
@@ -876,7 +891,7 @@
    ],
    [
     "المَسَالح »: الخُفَرَاءُ",
-    "المَسَالح هُمْ »: الخُفَرَاءُ",
+    "المَسَالح »: هُمْ الخُفَرَاءُ",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 507) has «هُمُ» here, as v1 does, and the print lacks it: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
    ]
   ]
@@ -1044,6 +1059,13 @@
     "عَلَيْهِ",
     "marks"
    ]
+  ],
+  "misprint": [
+   [
+    "أَنَّ رَسُولُ اللهِ",
+    "أنَّ رَسُولَ اللَّهِ",
+    "The print has a damma after «أنّ» (zoomed), an impossible form; the text's is right."
+   ]
   ]
  },
  "1823": {
@@ -1195,6 +1217,11 @@
     "كُلُّ وَاحِدٍ مِنْهُمْ:",
     "كُلُّ رَجُلٍ مِنْهُمْ:",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 509) has «رجُلٍ», as v1 does; the print's «وَاحِدٍ» stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "عَنَ كَنْزٍ",
+    "عَن كَنْزٍ",
+    "The print has a fatha on the noon of «عن» before a vowelled letter (zoomed), an impossible form; the text's is right."
    ]
   ]
  },
@@ -1713,6 +1740,11 @@
     "عليه",
     "عَلَيْهِ",
     "marks"
+   ],
+   [
+    "أوْفي",
+    "أوْفَى",
+    "v1"
    ]
   ]
  },
@@ -1917,6 +1949,11 @@
     "يؤسرون ويقيدون ثم يسلمون فيدخلون الجنة",
     "يُؤْسَرُونَ ويُقَيَّدُونَ ثُمَّ يُسْلِمُونَ فَيَدْخُلُونَ الْجَنَّةَ",
     "marks"
+   ],
+   [
+    "يَدْخُلُونَ الْجَنَّةَ فِي",
+    "يُدْخَلُونَ الْجَنَّةَ فِي",
+    "variant"
    ]
   ]
  },
@@ -2080,6 +2117,13 @@
     "فِي",
     "marks"
    ]
+  ],
+  "misprint": [
+   [
+    "رَضِيَ اللهَ عَنْها",
+    "رَضِيَ اللَّه عَنْهَا",
+    "The print has a fatha on the subject (zoomed), an impossible form; the text's is right."
+   ]
   ]
  },
  "1850": {
@@ -2233,6 +2277,11 @@
     "أي:",
     "أَيْ:",
     "marks"
+   ],
+   [
+    "قُصِرَتِ الدَّعْوةُ",
+    "قَصُرَتِ الدَّعْوةُ",
+    "variant"
    ]
   ]
  },
@@ -2438,6 +2487,11 @@
     "عليه",
     "عَلَيْهِ",
     "marks"
+   ],
+   [
+    "بِالماَءِ",
+    "بِالمَاءِ",
+    "v1"
    ]
   ]
  },
@@ -2556,6 +2610,21 @@
     "رواهُ البخاري",
     "رواهُ البُخارِيُّ",
     "marks"
+   ],
+   [
+    "عَبْدَ اللَّه ابنَ",
+    "عَبْدَ اللَّه بنَ",
+    "v1"
+   ],
+   [
+    "نَعمِ ادْخُلُوا",
+    "نَعَمِ ادْخُلُوا",
+    "marks"
+   ],
+   [
+    "أُشَفِّعُ",
+    "أُشَفَّعُ",
+    "variant"
    ]
   ],
   "misprint": [
@@ -3127,6 +3196,16 @@
     "تَرَى ما",
     "تَرَى إِلَى ما",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 519): «ألا ترى إلى ما نحن فيه»; the hadith's source has al-Fahl's words: al-Bukhari (4728), by hadith-api's numbering; the print's are sunnah.com's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+   ],
+   [
+    "لَمْ يَغْضَبُ",
+    "لَمْ يَغْضَبْ",
+    "The print has a damma after «لم», in Noah's words (zoomed), an impossible form; the text's is right."
+   ],
+   [
+    "لَمْ يَغْضَبَ",
+    "لَمْ يَغْضَبْ",
+    "The print has a fatha after «لم», in Moses' words (zoomed), an impossible form; the text's is right."
    ]
   ]
  },
@@ -3481,6 +3560,26 @@
     "تَغْرِفُ المَاءَ",
     "تَغْرِفُ مِنَ المَاءِ",
     "riyad"
+   ],
+   [
+    "فَأَلفي ذلكَ",
+    "فَأَلفَى ذلكَ",
+    "v1"
+   ],
+   [
+    "ذَاكِ أَبي وقَدْ",
+    "ذَاكَ أَبي وقَدْ",
+    "variant"
+   ],
+   [
+    "ذَاكِ أَبي وأنتِ",
+    "ذَاكَ أَبي وأنتِ",
+    "variant"
+   ],
+   [
+    "يُغَيِّرْ عَتبةَ",
+    "يُغَيِّرُ عَتبةَ",
+    "variant"
    ]
   ],
   "misprint": [

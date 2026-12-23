@@ -48,7 +48,15 @@
    ]
   ]
  },
- "1517": {},
+ "1517": {
+  "misprint": [
+   [
+    "أَنَّ رَسُولُ اللهِ",
+    "أَنَّ رَسُولَ اللهِ",
+    "The print has a damma after «أنّ» (zoomed), an impossible form; the text's is right."
+   ]
+  ]
+ },
  "1518": {},
  "1519": {},
  "1520": {},
@@ -381,12 +389,17 @@
     "مِنَ النِّفاقِ حَتَّى",
     "مِنَ نِفَاقٍ حَتَّى",
     "riyad"
+   ],
+   [
+    "مِنَ نِفَاقٍ",
+    "مِنْ نِفَاقٍ",
+    "riyad"
    ]
   ],
   "misprint": [
    [
     "مِنَ النِّفاقِ حَتَّى",
-    "مِنَ نِفَاقٍ حَتَّى",
+    "مِنْ نِفَاقٍ حَتَّى",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 430) has «نِفاقٍ», as v1 does; the print's «النِّفاقِ» stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
    ]
   ]
@@ -594,6 +607,11 @@
     "مَا هَذَا؟ قَالاَ",
     "مَا هَذَانِ؟ قَالاَ",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 430): «ما هذان» for «ما هذا», al-Bukhari's wording; the hadith's source has al-Fahl's words: al-Bukhari (7073), by hadith-api's numbering; the print's are v1's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+   ],
+   [
+    "ضَوْضَؤُوا",
+    "ضَوْضَوْا",
+    "The print has a hamza here and in Nawawi's explanation (p. 1062); al-Bukhari and both editions have «ضَوْضَوْا», without it."
    ]
   ]
  },
@@ -849,6 +867,11 @@
     "وَقَالاَ:",
     "وقالَ:",
     "v1"
+   ],
+   [
+    "جُنْدُبٍ",
+    "جُنْدَبٍ",
+    "variant"
    ]
   ]
  },
@@ -1163,6 +1186,11 @@
     "في باب",
     "فِي بابِ",
     "marks"
+   ],
+   [
+    "يُؤْتَي",
+    "يُؤْتَى",
+    "v1"
    ]
   ]
  },
@@ -1250,6 +1278,11 @@
    [
     "وَلاَ تَحَسَّسُوا ، وَلاَ تَجَسَّسُوا",
     "وَلاَ تَجَسَّسُوا ، وَلاَ تَحَسَّسُوا",
+    "v1"
+   ],
+   [
+    "تَدَابَرُوا، ، وَكُونُوا",
+    "تَدَابَرُوا، وَكُونُوا",
     "v1"
    ]
   ]
@@ -1342,6 +1375,11 @@
     "بَابُ التَّجَسُّسِ",
     "بَابِ التَّجَسُّسِ",
     "v1"
+   ],
+   [
+    "وَيَبْتَلِيكَ",
+    "وَيَبْتَلِيَكَ",
+    "marks"
    ]
   ]
  },
@@ -1943,6 +1981,11 @@
     "منْ ضرب غُلاماً له حَداً لم يأتِهِ، أو لَطَمَهُ، فإن كَفَّارتَهُ أن يُعْتِقَهُ» رواه مسلم.",
     "منْ ضَرَبَ غُلاماً لَهُ حَداً لَمْ يأتِهِ، أَوْ لَطَمَهُ، فَإِنَّ كَفَّارتَهُ أَنْ يُعْتِقَهُ» رَوَاهُ مُسْلِمٌ.",
     "marks"
+   ],
+   [
+    "حَداً",
+    "حَدّاً",
+    "marks"
    ]
   ]
  },
@@ -2430,6 +2473,11 @@
     "زاد الترمذي وغيره:",
     "زَادَ التِّرْمِذِيُّ وغَيْرُهُ:",
     "marks"
+   ],
+   [
+    "الرِّباَ",
+    "الرِّبَا",
+    "v1"
    ]
   ]
  },
@@ -2961,6 +3009,11 @@
     "رواهُ مسلم.",
     "رواهُ مُسْلِمٌ.",
     "marks"
+   ],
+   [
+    "يَرضي»",
+    "يَرضى»",
+    "v1"
    ]
   ]
  },
@@ -3088,6 +3141,11 @@
     "وما يَلزَمُهُنَّ",
     "ومَا يَلزَمُهُنَّ",
     "marks"
+   ],
+   [
+    "يُمشِّطْنَ",
+    "يَمْشِطْنَ",
+    "variant"
    ]
   ]
  },
@@ -3808,6 +3866,13 @@
     "مُتَّفَقٌ عَلَيْهِ.",
     "marks"
    ]
+  ],
+  "misprint": [
+   [
+    "وعَنَ أَبِي",
+    "وعَنْ أَبِي",
+    "The print has a fatha on the noon of «عن» before a vowelled letter (zoomed), an impossible form; the text's is right."
+   ]
   ]
  },
  "1656": {
@@ -3855,6 +3920,11 @@
    [
     "«الفُويْسِقَةَ»",
     "«الفُويْسِقَةُ»",
+    "variant"
+   ],
+   [
+    "يَعْرُضَ",
+    "يَعْرِضَ",
     "variant"
    ]
   ]
@@ -4267,6 +4337,11 @@
     "جيْباً، ولاَ نَنْشُرَ",
     "جيْباً، وأنْ لَا نَنْشُرَ",
     "riyad"
+   ],
+   [
+    "أُسَيْدِ التَّابِعِيِّ",
+    "أُسَيْدٍ التَّابِعِيِّ",
+    "marks"
    ]
   ],
   "misprint": [
@@ -4416,13 +4491,6 @@
     "يُحَدِّثُونَنَا",
     "يُحَدِّثُونَا",
     "v1"
-   ]
-  ],
-  "misprint": [
-   [
-    "أَنَاسٌ",
-    "أُنَاسٌ",
-    "The print has «أَنَاسٌ» with a fatha on the hamza (zoomed, p. 1143: a straight stroke, not the curl of the damma on «مُتَّفَقٌ» below it); the word is «أُنَاسٌ», as v1 and Muslim have it, and the text keeps it."
    ]
   ]
  },
@@ -5084,6 +5152,11 @@
     "أَبِي التيَّاحِ حَيَّانَ",
     "أَبِي الهَيَّاجِ حَيَّانَ",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 471): the name «أبي الهياج حيان بن حصين» for «أبي التياح»; v1 has al-Fahl's; the source names it so: muslim 2243-2244, nasai 2033 (hadith-api's numbering); the print's are v1's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+   ],
+   [
+    "مُشْرَفاً",
+    "مُشْرِفاً",
+    "The print has a fatha on the ra (zoomed), an impossible form; the text's is right."
    ]
   ]
  },
@@ -5494,6 +5567,13 @@
     "وقال:",
     "وقالَ:",
     "marks"
+   ]
+  ],
+  "misprint": [
+   [
+    "عَمُرِو",
+    "عَمْرو",
+    "The print has a damma on the mim of the name (zoomed), an impossible form; the text's is right."
    ]
   ]
  },
@@ -6623,6 +6703,11 @@
     "شَـيْءٌ",
     "شَيْءٌ",
     "v1"
+   ],
+   [
+    "وَلْيُعَظِّمِ",
+    "وَلْيُعْظِمِ",
+    "variant"
    ]
   ],
   "misprint": [
@@ -7246,11 +7331,6 @@
   ],
   "misprint": [
    [
-    "أَنْ رَسُولَ اللهِ",
-    "أَنَّ رَسُولَ اللهِ",
-    "The print has «أنْ», with a sukun, before the accusative «رسولَ», which needs «أنَّ», as v1 has it."
-   ],
-   [
     "أَوْ ظِلِّهِمْ",
     "أَوْ فِي ظِلِّهِمْ",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 490) has «أَوْ في ظِلِّهِمْ», as v1 does; the print's «أَوْ ظِلِّهِمْ» gives way to it (rule 8, the owner's decision, 2026-11-17)."
@@ -7541,6 +7621,11 @@
     "ولَا يَبِعِ الرَّجُلُ",
     "ولَا يَبِيع الرَّجُلُ",
     "riyad"
+   ],
+   [
+    "ولَا يخطبْ",
+    "ولَا يخطُبْ",
+    "marks"
    ]
   ],
   "misprint": [
@@ -7548,6 +7633,16 @@
     "ولَا يَبِعِ الرَّجُلُ",
     "ولَا يَبِيع الرَّجُلُ",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 493): «ولا يبيع الرجل» for «ولا يبع الرجل», al-Bukhari's wording; the hadith's source has al-Fahl's words: al-Bukhari (2148), by hadith-api's numbering; the print's are v1's too. Where the print and al-Fahl differ, the hadith's source decides, else the editions of Riyad al-Salihin (rule 8, as the owner revised it on 2026-11-28)."
+   ],
+   [
+    "يَخْطِبْ",
+    "يخطُبْ",
+    "The print has a kasra under the ta, as in h. 1781 and 1782, but the verb is «خَطَبَ يَخْطُبُ»."
+   ],
+   [
+    "لَتَكْفَأَ",
+    "لِتَكْفَأ",
+    "The print has a fatha on the lam that gives the reason (zoomed), an impossible form; the text's is right."
    ]
   ]
  },
@@ -7644,6 +7739,16 @@
     "شرحه",
     "شَرْحُهُ",
     "marks"
+   ],
+   [
+    "يَرضي لَكُمْ ثلاثاً",
+    "يَرضى لَكُمْ ثلاثاً",
+    "v1"
+   ],
+   [
+    "فَيَرضي لَكُمْ",
+    "فَيَرضى لَكُمْ",
+    "v1"
    ]
   ]
  },
@@ -7952,6 +8057,11 @@
     "متفق عليه",
     "مُتَّفَقٌ عَلَيْهِ",
     "marks"
+   ],
+   [
+    "أَحْسِبُ كَذَا",
+    "أَحْسَبُ كَذَا",
+    "variant"
    ]
   ]
  },
@@ -8192,6 +8302,16 @@
     "بِسَرْغٍ",
     "بِسَرْغَ",
     "riyad"
+   ],
+   [
+    "عُبَيْدَةَ ابْنُ",
+    "عُبَيْدَةَ بْنُ",
+    "v1"
+   ],
+   [
+    "مَشْيَخَةِ قُرَيْشٍ مِنْ",
+    "مَشِيخَةِ قُرَيْشٍ مِنْ",
+    "variant"
    ]
   ],
   "misprint": [
@@ -8731,6 +8851,11 @@
    [
     "مُسْلِمِ",
     "مُسْلِمٍ",
+    "v1"
+   ],
+   [
+    "عَدُوُّ اللَّه",
+    "عَدُوَّ اللَّه",
     "v1"
    ]
   ]

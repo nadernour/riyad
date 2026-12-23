@@ -76,6 +76,13 @@
     "عشَاءَ، وإذَا",
     "marks"
    ]
+  ],
+  "misprint": [
+   [
+    "قالَ الشَّيْطانَ",
+    "قالَ الشَّيْطَانُ",
+    "The print has a fatha on the subject (zoomed), an impossible form; the text's is right."
+   ]
   ]
  },
  "731": {
@@ -373,12 +380,17 @@
     "اللهَ، وَكُلْ",
     "اللهَ، تعالى، وَكُلْ",
     "riyad"
+   ],
+   [
+    "اللهَ، تعالى، وَكُلْ",
+    "اللهَ تعالى، وَكُلْ",
+    "riyad"
    ]
   ],
   "misprint": [
    [
     "اللهَ، وَكُلْ",
-    "اللهَ، تعالى، وَكُلْ",
+    "اللهَ تعالى، وَكُلْ",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 237) has «تَعَالَى،» here, as v1 does, and the print lacks it: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
    ]
   ]
@@ -451,6 +463,13 @@
     "وَعنْ ابنِ عَبَّاسٍ",
     "وَعنِ ابنِ عَبَّاسٍ",
     "v1"
+   ]
+  ],
+  "misprint": [
+   [
+    "أَبُو دَوُوادَ",
+    "أَبُو دَاوُودَ",
+    "The print sets the alif after the second waw."
    ]
   ]
  },
@@ -977,6 +996,13 @@
     "وقالَ: حَدِيثٌ",
     "marks"
    ]
+  ],
+  "misprint": [
+   [
+    "وعَنِ عَمْرِو",
+    "وَعَنْ عمرِو",
+    "The print has a kasra on the noon of «عن» before a vowelled letter (zoomed), an impossible form; the text's is right."
+   ]
   ]
  },
  "771": {
@@ -1099,13 +1125,23 @@
     "عَنْهُ قالَ: إِنَّ",
     "عَنْهُ إِنَّ",
     "riyad"
+   ],
+   [
+    "عَنْهُ إِنَّ",
+    "عَنْهُ: أَنَّ",
+    "riyad"
    ]
   ],
   "misprint": [
    [
     "عَنْهُ قالَ: إِنَّ",
-    "عَنْهُ إِنَّ",
+    "عَنْهُ: أَنَّ",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 245) has no «قالَ:» here, and neither does v1: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "شَنَّهِ",
+    "شَنَّةٍ",
+    "The print has no dots on the last letter and a single kasra (zoomed), an impossible form; the text's is right."
    ]
   ]
  },

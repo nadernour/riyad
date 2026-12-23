@@ -24,10 +24,18 @@ One entry per bold name, in printed order (323, where the OCR draft had about 30
 
 As in step 5 ([transcription.md](transcription.md), "Misprints"): the same test and the same rule for names (corrected only from a named source, never from memory), with the «هما» ligature and the toothless «سـ» read by the sense. `part` is `name` or `biography`. Numbers (years, how many hadith a narrator has) are kept as printed: a wrong number still makes sense, so it fails the test.
 
-- **97 corrections** in 79 entries, 9 of them to bold names. 18 names the rounds kept for want of a source were corrected afterwards from the collections, Nawawi's isnad, the book's other pages or a classical biography, each named in its reason.
+- **83 corrections** in 67 entries, 11 of them to bold names (97 in 79 before the third reading). 18 names the rounds kept for want of a source were corrected afterwards from the collections, Nawawi's isnad, the book's other pages or a classical biography, each named in its reason.
 - Two are more than a slip: al-Barqani's bold line heads Ahmad ibn Hanbal's biography (#309), so the name is «احمد بن محمد بن حنبل»; another entry's words stand in place of Ma'qil ibn Yasar's own (#243), and are left out, as is the line printed twice in Shaqiq ibn Salama's entry (#104).
 - **Kept as printed:** numbers that look wrong (Aisha «بنت سبع سنين», al-Daraqutni's «٨٣٥») and names a fix would take more than a slip to mend («صلة بن ايثم»).
 - **A correction supplies a word the print drops** from the name as well as the slipped letter, where the reason's source gives the whole name (the owner, 2026-11-29): #17 «بن أبي ذباب», #197 «عبد الرحمن بن ملجم».
+
+## The third reading
+
+Every biography was read against the scan again (2026-12-23; [transcription.md](transcription.md), "The third reading").
+
+- **The hamza.** This part of the book sets it as a small blob on the alif, which the rounds often took for a bare alif. Every alif that opens a word was measured, and the unclear ones looked at enlarged: 430 words in 226 entries got the hamza the book prints («اسلم» → «أسلم»). The rest are bare in print and stay so («الاسلام», «ابن»).
+- **Worn type.** 21 recorded misprints were letters only partly printed («ومت» for «ومات»): the right word is in the text, and the correction is dropped.
+- **New corrections:** «الصححين» (#18), «كنانه» (#36), «روّى» (#53), «خبير» (#158), «تابت» (#161), «خازم» (#212, the name), «انطره» (#301).
 
 ## The entry
 

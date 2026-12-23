@@ -313,6 +313,13 @@
     "لَهُ: « سُبْحَانَ اللهِ عَدَدَ خَلْقِهِ، سُبْحَانَ اللهِ رِضاء",
     "variant"
    ]
+  ],
+  "misprint": [
+   [
+    "أَنَّ النَّبِيَّ خَرَجَ",
+    "أنَّ النَّبِيَّ ﷺ خَرَجَ",
+    "The print leaves out ﷺ after the Prophet's name (zoomed); the text keeps it."
+   ]
   ]
  },
  "1435": {},
@@ -557,12 +564,17 @@
     "قَالَ: «أُخْبِرُكُمْ",
     "قَالَ: «أَلاَ «أُخْبِرُكُمْ",
     "riyad"
+   ],
+   [
+    "قَالَ: «أَلاَ «أُخْبِرُكُمْ",
+    "قَالَ: «أَلاَ أُخْبِرُكُمْ",
+    "riyad"
    ]
   ],
   "misprint": [
    [
     "قَالَ: «أُخْبِرُكُمْ",
-    "قَالَ: «أَلاَ «أُخْبِرُكُمْ",
+    "قَالَ: «أَلاَ أُخْبِرُكُمْ",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 401) has ««ألَا» here, as v1 does, and the print lacks it: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
    ]
   ]
@@ -590,6 +602,11 @@
     "قَالُوا: آللهِ ؛ مَا",
     "قَالُوا: وَاللهِ ؛ مَا",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 401) has «واللهِ», as v1 does; the print's «آللهِ» stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
+   ],
+   [
+    "قَالَ: أَمَّا إِنِّي",
+    "قَالَ: أَمَا إِنِّي",
+    "The print doubles the mim the first time, but has «أَمَا» the second time, where the words are the same."
    ]
   ]
  },
@@ -726,6 +743,13 @@
     "قال أَهلُ",
     "قالَ أَهلُ",
     "marks"
+   ]
+  ],
+  "misprint": [
+   [
+    "النَّفْتُ",
+    "النَّفْثُ",
+    "The print has two dots for three on the last letter."
    ]
   ]
  },

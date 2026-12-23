@@ -34,9 +34,9 @@ CONTENT = ROOT / "content"
 
 # The figures the plan gives (docs/database.md, the README's artifact): change them there and here together.
 FIGURES = {
-    "books": 20, "chapters": 372, "hadith": 1898, "narrators": 258, "surahs": 84, "v1_ids": 8, "intro_pieces": 991,
-    "hadith WHERE benefits_of IS NOT NULL": 106, "hadith WHERE cross_ref IS NOT NULL": 94,
-    "(SELECT DISTINCT chapter_id FROM intro_pieces)": 180, "pages": 2078,
+    "books": 20, "chapters": 372, "hadith": 1898, "narrators": 258, "surahs": 84, "v1_ids": 8, "intro_pieces": 996,
+    "hadith WHERE benefits_of IS NOT NULL": 106, "hadith WHERE cross_ref IS NOT NULL": 97,
+    "(SELECT DISTINCT chapter_id FROM intro_pieces)": 181, "pages": 2079,
 }
 
 # The app's queries (docs/database.md, "How the app uses it"). Only those in WHOLE read every row, by design.

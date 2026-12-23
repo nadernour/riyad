@@ -116,7 +116,7 @@
    {
     "term": "فكوا",
     "in_text": "وَفُكُّوا",
-    "meaning": "أطلقوا مراحه ، وقد يراد بالعاني من غلبه الدين ، قال في النهاية : وكل من ذل واستكان وخضع فقد عنا يعنو فهو عانٍ ."
+    "meaning": "أطلقوا سراحه ، وقد يراد بالعاني من غلبه الدين ، قال في النهاية : وكل من ذل واستكان وخضع فقد عنا يعنو فهو عانٍ ."
    }
   ],
   "benefits": [
@@ -125,17 +125,11 @@
    "الاسلام دين التعاون وهذه الأمور المذكورة في الحديث من التعاون بين المسلمين والله تعالى يقول : ( وتعاونوا على البر والتقوى ) ."
   ],
   "shared_with": [],
-  "corrections": [
-   {
-    "part": "meanings.0.meaning",
-    "printed": "مراحه",
-    "correction": "سراحه",
-    "reason": "a letter misprinted: «أطلقوا سراحه» (set him free) is meant"
-   }
-  ],
+  "corrections": [],
   "notes": [
    "Zoomed on p. 685, 0.46–0.52: the book prints «مراحه»; on 0.52–0.58: «عانٍ» with a kasra tanween.",
-   "The benefits open, right after the heading and before the first bullet, with «بالإضافة إلى ماسبق :». It is kept as its own item ending with the colon, as earlier rounds did in content/commentary/01.json; the heading is «أفاد الحديث», so shared_with stays []."
+   "The benefits open, right after the heading and before the first bullet, with «بالإضافة إلى ماسبق :». It is kept as its own item ending with the colon, as earlier rounds did in content/commentary/01.json; the heading is «أفاد الحديث», so shared_with stays [].",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.0.meaning «مراحه» → «سراحه» (the print is right, the recorded misprint was misread)."
   ]
  },
  "898": {
@@ -303,7 +297,7 @@
    },
    {
     "term": "الباس",
-    "meaning": "الشدة في كل شيء ، ومثله البأس ."
+    "meaning": "الشدة في كل شيءٍ ، ومثله البأس ."
    },
    {
     "term": "الشافي",
@@ -327,7 +321,8 @@
   "corrections": [],
   "notes": [
    "Zoomed on p. 688, 0.22–0.32: the book prints «ومثله البأس . الشافي : أي الحقيقي .لاشفاء : أي يتحقق .», so «الشافي» and «لا شفاء» are items of their own (the draft had run them into «الباس»); «لاشفاء» written as two words by the «لا» rule.",
-   "No benefits heading: the book gives this hadith word meanings only."
+   "No benefits heading: the book gives this hadith word meanings only.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.3.meaning «في كل شيء ،» → «في كل شيءٍ ،» (the mark as printed)."
   ]
  },
  "903": {
@@ -393,7 +388,7 @@
     "meaning": "أعتصم وأتحصن ."
    },
    {
-    "term": "احاذر",
+    "term": "أحاذر",
     "meaning": "أحذر ، والحذر ، الاحتراز مما يخاف ."
    }
   ],
@@ -404,7 +399,8 @@
   "corrections": [],
   "notes": [
    "Zoomed on p. 689, 0.38–0.48: the term is printed «احـــاذر» (bare alif, stretched with tatweel), written «احاذر»; the meaning reads «مما يخاف», not the draft's «بما يخاف».",
-   "The crops listed for this hadith (p. 689, 0.56–0.91, and p. 690, 0.06–0.57) run on through the matn and commentary of h. 906 and 907 and into h. 908: its own commentary ends on p. 689 at about 0.48. Only that part is transcribed here; the crop boundaries look like a tool problem."
+   "The crops listed for this hadith (p. 689, 0.56–0.91, and p. 690, 0.06–0.57) run on through the matn and commentary of h. 906 and 907 and into h. 908: its own commentary ends on p. 689 at about 0.48. Only that part is transcribed here; the crop boundaries look like a tool problem.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.2.term «احاذر» → «أحاذر» (as printed)."
   ]
  },
  "906": {
@@ -539,17 +535,18 @@
   "meanings": [
    {
     "term": "الرفيق الأعلى",
-    "meaning": "قيل : حضرة الحق جل جلاله ، لأن من أسمائه الرفيق ، وقيل : الملائكة المقربون والأنبياء والشهداء والصالحون ، كقول يوسف عليه السلام : ( والحقني بالصالحين ) ."
+    "meaning": "قيل : حضرة الحق جل جلاله ، لأن من أسمائه الرفيق ، وقيل : الملائكة المقربون والأنبياء والشهداء والصالحون ، كقول يوسف عليه السلام : ( وألحقني بالصالحين ) ."
    }
   ],
   "benefits": [
-   "تفريغ القلب من التعلق في الدنيا عند نزول علامات الموت وتعلقه بجانب الحق راجياً الرحمة والغفران ، وهذا منه ﷺ طلب لزيادة الحسنات ورفع الدرجات وتعليم لأمته ، وليس معناه وقوع الذنوب منه فإنه معصوم ."
+   "تفريغ القلب من التعلق في الدنيا عند نزول علامات الموت ، وتعلقه بجانب الحق راجياً الرحمة والغفران ، وهذا منه ﷺ طلب لزيادة الحسنات ورفع الدرجات وتعليم لأمته ، وليس معناه وقوع الذنوب منه فإنه معصوم ."
   ],
   "shared_with": [],
   "corrections": [],
   "notes": [
    "Zoomed on p. 692: the verse is printed «( والحقني بالصالحين )» with a bare alif (the book's «أفاد» on the next line shows its hamza clearly); kept as printed, the book's usual spelling, not a misprint.",
-   "The OCR read the ﷺ glyph after «وهذا منه» as «ما»."
+   "The OCR read the ﷺ glyph after «وهذا منه» as «ما».",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.0.meaning «( والحقني بالصالحين )» → «( وألحقني بالصالحين )» (as printed); benefits.0 «علامات الموت وتعلقه» → «علامات الموت ، وتعلقه» (as printed)."
   ]
  },
  "912": {
@@ -961,7 +958,7 @@
    },
    {
     "term": "فاضت عيناه",
-    "meaning": "كثر دمعها حتى سال .",
+    "meaning": "كثر دمعهما حتى سال .",
     "in_text": "فَفَاضَتْ عَيْنا"
    },
    {
@@ -979,7 +976,8 @@
   "shared_with": [],
   "corrections": [],
   "notes": [
-   "The book prints «سال .ماهذا :» with the full stop: «ما هذا» is a meaning of its own, which the OCR had joined to the one before."
+   "The book prints «سال .ماهذا :» with the full stop: «ما هذا» is a meaning of its own, which the OCR had joined to the one before.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.1.meaning «كثر دمعها» → «كثر دمعهما» (the print has the dual «هما»)."
   ]
  },
  "927": {
@@ -1068,7 +1066,7 @@
    },
    {
     "term": "احتساباً",
-    "meaning": "إخلاصاً لله تعالى وامتثالاً لأمر الدين ، وطلباً للثواب ، لا لشيء آخر من أغراض الدنيا ."
+    "meaning": "إخلاصاً لله تعالى وامتثالاً لأمر الدين ، وطلباً للثواب ، لا لشيءٍ آخر من أغراض الدنيا ."
    }
   ],
   "benefits": [
@@ -1077,7 +1075,8 @@
   "shared_with": [],
   "corrections": [],
   "notes": [
-   "Zoomed: «لشيء» has no kasra under it (the hamza only); «لتطييب» is printed with two ya."
+   "Zoomed: «لشيء» has no kasra under it (the hamza only); «لتطييب» is printed with two ya.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.1.meaning «لا لشيء آخر» → «لا لشيءٍ آخر» (the mark as printed)."
   ]
  },
  "931": {
@@ -1547,6 +1546,12 @@
     "printed": "علم الله غيب",
     "correction": "علم الله غيباً",
     "reason": "broken grammar: the predicate of «ما دام» is accusative («غيباً»)"
+   },
+   {
+    "part": "benefits.1",
+    "printed": "عمل الصالحين",
+    "correction": "عمل الطالحين",
+    "reason": "a ص for a ط: the example shows the end following from the deeds, so those of the wicked lead to «الأشقياء»; by the sense, with no other source (the owner agreed, 2026-12-23)"
    }
   ],
   "notes": [
@@ -1618,7 +1623,7 @@
    }
   ],
   "benefits": [
-   "مشروعية الصدقة عن الميت وأنه ينتفع بذلك ، ولا ينافي هذا قوله تعالى ( وأن ليس للانسان إلا ما سعى ) لأن الآية في الكفار والانسان عام أريد به الخاص ، وقيل ليس له إلا ما سعى عدلاً وأما فضلا فالله أعظم وأكرم يعفو عن السيئة ويضاعف الحسنة ويثيب المؤمن بما يدعو له المؤمنون ويتصدق عند الاقربون ، ولما كان الوالد متسبباً بوجود الولد كان كأنه من عمله فيثاب بفعله ، ويؤيد هذا المعنى ما ورد عنه ﷺ ( إذا مات ابن آدم انقطع عمله إلا من ثلاث : صدقة جارية ، أو علم ينتفع به ، أو ولد صالح يدعو له ) الحديث الآتي ."
+   "مشروعية الصدقة عن الميت وأنه ينتفع بذلك ، ولا ينافي هذا قوله تعالى ( وأن ليس للانسان إلا ما سعى ) لأن الآية في الكفار والانسان عام أريد به الخاص ، وقيل ليس له إلا ما سعى عدلاً وأما فضلاً فالله أعظم وأكرم يعفو عن السيئة ويضاعف الحسنة ويثيب المؤمن بما يدعو له المؤمنون ويتصدق عند الاقربون ، ولما كان الوالد متسبباً بوجود الولد كان كأنه من عمله فيثاب بفعله ، ويؤيد هذا المعنى ما ورد عنه ﷺ ( إذا مات ابن آدم انقطع عمله إلا من ثلاث : صدقة جارية ، أو علم ينتفع به ، أو ولد صالح يدعو له ) الحديث الآتي ."
   ],
   "shared_with": [],
   "corrections": [
@@ -1631,7 +1636,8 @@
   ],
   "notes": [
    "The OCR put the benefit's first line inside the meaning, dropped the ﷺ glyph after «عنه» and turned the verse's closing bracket; fixed from the crop. «ماسعى» is printed run together; written «ما سعى» by the rule.",
-   "Zoomed p. 713, 0.05–0.29: «فضـــلا» is printed stretched with no tanween (written «فضلا»), «عدلاً» with it. The last line ends «الحديث الآتي» with no full stop visible; « .» added as every item ends."
+   "Zoomed p. 713, 0.05–0.29: «فضـــلا» is printed stretched with no tanween (written «فضلا»), «عدلاً» with it. The last line ends «الحديث الآتي» with no full stop visible; « .» added as every item ends.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.0 «وأما فضلا فالله» → «وأما فضلاً فالله» (the mark as printed)."
   ]
  },
  "949": {
@@ -1643,7 +1649,7 @@
   "meanings": [
    {
     "term": "انقطع عمله",
-    "meaning": "أي لزوال التكليف بالموت ولخروجه من عالم الدنيا الى البرزخ ولم يعد أهلا للعمل والتكليف ."
+    "meaning": "أي لزوال التكليف بالموت ولخروجه من عالم الدنيا الى البرزخ ولم يعد أهلاً للعمل والتكليف ."
    },
    {
     "term": "صدقة جارية",
@@ -1658,7 +1664,8 @@
   "shared_with": [],
   "corrections": [],
   "notes": [
-   "The OCR left the benefits' first line as an empty-term meaning and joined the three benefits; split by the bullets on the crop. «النواب» read «الثواب». Zoomed «أهلا» (p. 713, 0.52–0.56): no tanween printed."
+   "The OCR left the benefits' first line as an empty-term meaning and joined the three benefits; split by the bullets on the crop. «النواب» read «الثواب». Zoomed «أهلا» (p. 713, 0.52–0.56): no tanween printed.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: meanings.0.meaning «ولم يعد أهلا» → «ولم يعد أهلاً» (the mark as printed)."
   ]
  },
  "950": {
@@ -1802,15 +1809,23 @@
    }
   ],
   "benefits": [
-   "أن الإنسان إذا مر بديار قوم كافرين أخذهم الله بالعذاب عليه ان يسرع الخطا حتى يتجاوزها ، وأن يشتغل بالتفكير في أمرهم وما حل بهم مما يستوجب البكاء مخافة أن يكون حاله كحالهم ، فإنه إن لم نتفكر فيما يوجب البكاء في حال المرور في تلك الديار نكون قد شابهناهم في الإهمال وفساد القلب ، ولذلك نهينا عن مجالسة الظالمين ومساكنتهم ومؤاكلتهم كما قال تعالى : ( ولا تركنوا الى الذين ظلموا فتمسكم النار ) ."
+   "أن الإنسان إذا مر بديار قوم كافرين أخذهم الله بالعذاب عليه ان يسرع الخطا حتى يتجاوزها ، وأن يشتغل بالتفكير في أمرهم وما حل بهم مما يستوجب البكاء مخافة أن يكون حاله كحالهم ، فإنه إن لم نتفكر فيما يوجب البكاء في حال المرور في تلك الديار نكون قد شابهناهم في الإهمال وفساد القلب ، ولذلك نهينا عن مجالسة الظالمين ومساكنتهم ومؤاكاتهم كما قال تعالى : ( ولا تركنوا الى الذين ظلموا فتمسكم النار ) ."
   ],
   "shared_with": [],
-  "corrections": [],
+  "corrections": [
+   {
+    "part": "benefits.0",
+    "printed": "ومؤاكاتهم",
+    "correction": "ومؤاكلتهم",
+    "reason": "an alif for the lam: «مؤاكلة» is eating with them"
+   }
+  ],
   "notes": [
    "The book prints no full stop after «من الهجرة» before «قنع رأسه :»; «قنع رأسه» is the hadith's words, so it starts a new meaning and the one before ends with « .».",
    "Zoomed on «فيما» (p. 717, 0.735–0.775): the meem is a small loop between the ya and the alif, as in «لما» on the same page, so it reads «فيما», not «فيا».",
    "Zoomed on «ومؤاكلتهم» (p. 717, 0.80–0.84): printed «ومؤا كلتهم» with the lam joined to the next letter; the gap after the alif is the non-joining alif.",
-   "The draft's «كتاب آداب السفر» was the next chapter's heading: left out."
+   "The draft's «كتاب آداب السفر» was the next chapter's heading: left out.",
+   "Third reading (2026-12-23), which stands where a note above says otherwise: benefits.0 «ومؤاكاتهم» → «ومؤاكلتهم» (a misprint, now recorded)."
   ]
  }
 }

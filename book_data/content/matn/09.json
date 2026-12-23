@@ -187,6 +187,13 @@
     "قالَ رسولُ",
     "marks"
    ]
+  ],
+  "misprint": [
+   [
+    "أَلِفْ حَرْفٌ ولَامْ حَرْفٌ وَمِيمْ حَرْفٌ",
+    "أَلِفٌ حرْفٌ، ولامٌ حرْفٌ، ومِيمٌ حرْفٌ",
+    "The print has a sukun on the three letter names; each is a subject and takes the tanween, as al-Tirmidhi and the editions have it."
+   ]
   ]
  },
  "1000": {
@@ -394,6 +401,13 @@
     "(الْحَمْدُ لِلهِ",
     "v1"
    ]
+  ],
+  "misprint": [
+   [
+    "ٱلْمَسْجَدِ",
+    "المَسْجِدِ",
+    "The print has a fatha on the jim (zoomed), an impossible form; the text's is right."
+   ]
   ]
  },
  "1010": {
@@ -436,6 +450,13 @@
     "وَكَأَنَّ الرَّجُلُ",
     "وكانَ الرَّجُلُ",
     "variant"
+   ]
+  ],
+  "misprint": [
+   [
+    "الْبُخارِيَّ",
+    "الْبُخَارِيُّ",
+    "The print has a fatha on the subject (zoomed), an impossible form; the text's is right."
    ]
   ]
  },
@@ -1007,9 +1028,24 @@
     "قَالُوا: لاَ يَبْقَى",
     "marks"
    ]
+  ],
+  "misprint": [
+   [
+    "لَوْ أَنَّ نَهَراً",
+    "لَوْ أَنَّ نَهْراً",
+    "v1 and al-Fahl's edition have a sukun on the ha, as in h. 1215: the print's fatha gives way (rule 8)."
+   ]
   ]
  },
- "1043": {},
+ "1043": {
+  "misprint": [
+   [
+    "كَمَثَلِ نَهَرٍ جَارٍ",
+    "كَمَثَلِ نهْرٍ جَارٍ",
+    "v1 and al-Fahl's edition have a sukun on the ha, as in h. 1215: the print's fatha gives way (rule 8)."
+   ]
+  ]
+ },
  "1044": {
   "fix": [
    [
@@ -1415,6 +1451,11 @@
     "في المسْجِدِ",
     "فِي المسْجِدِ",
     "marks"
+   ],
+   [
+    "يَلْقَي",
+    "يَلْقَى",
+    "v1"
    ]
   ]
  },
@@ -1499,7 +1540,15 @@
    ]
   ]
  },
- "1073": {},
+ "1073": {
+  "misprint": [
+   [
+    "قالَ رَسُولَ اللهِ",
+    "قالَ رَسُولُ اللهِ",
+    "The print has a fatha on the subject (zoomed), an impossible form; the text's is right."
+   ]
+  ]
+ },
  "1074": {
   "fix": [
    [
@@ -1668,6 +1717,11 @@
     "رَسُولُ اللهِ بِوَجْهِهِ",
     "رَسُولُ اللهِ ﷺ بِوَجْهِهِ",
     "The print leaves out ﷺ after the Prophet's name (rule 1)."
+   ],
+   [
+    "يَلْزِقُ",
+    "يُلْزِقُ",
+    "The print has a fatha on the ya of this fourth-form verb (zoomed), an impossible form; the text's is right."
    ]
   ]
  },
@@ -1714,6 +1768,11 @@
     "على شَرْطِ مُسْلِمٍ.",
     "عَلى شَرْطِ مُسْلِمٍ.\n«الْحَذَفُ»: بِحاءٍ مُهْمَلَةٍ وذَالٍ مُعْجَمَةٍ مَفْتُوحَتَيْنِ، ثُمَّ فاء، وهِيَ غَنَمٌ سُودٌ صِغَارٌ تَكُونُ بِالْيَمَنِ.",
     "v1"
+   ],
+   [
+    "ثُمَّ فاء،",
+    "ثُمَّ فاءٍ،",
+    "marks"
    ]
   ]
  },
@@ -1768,12 +1827,17 @@
     "تَعَالى فِي كُلِّ",
     "تَعَالى كُلِّ",
     "riyad"
+   ],
+   [
+    "تَعَالى كُلِّ",
+    "تَعَالى كُلَّ",
+    "riyad"
    ]
   ],
   "misprint": [
    [
     "تَعَالى فِي كُلِّ",
-    "تَعَالى كُلِّ",
+    "تَعَالى كُلَّ",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 317) has no «فِي» here, and neither does v1: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
    ]
   ]
@@ -2538,12 +2602,17 @@
     "قَالَ: «أُذُنِهِ»",
     "قَالَ: «فِي «أُذُنِهِ»",
     "riyad"
+   ],
+   [
+    "قَالَ: «فِي «أُذُنِهِ»",
+    "قَالَ: «فِي أُذُنِهِ»",
+    "riyad"
    ]
   ],
   "misprint": [
    [
     "قَالَ: «أُذُنِهِ»",
-    "قَالَ: «فِي «أُذُنِهِ»",
+    "قَالَ: «فِي أُذُنِهِ»",
     "Riyad al-Salihin itself (al-Fahl's edition, p. 331) has «في» here, as v1 does, and the print lacks it: the print stands alone against them, so it gives way (rule 8, the owner's decision, 2026-11-17)."
    ]
   ]
@@ -2747,6 +2816,13 @@
     "يُجَاوِرُ فِي الْعَشْرِ",
     "v1"
    ]
+  ],
+  "misprint": [
+   [
+    "رَسَولُ اللهِ",
+    "رَسُولُ اللهِ",
+    "The print has a fatha on the sin (zoomed), an impossible form; the text's is right."
+   ]
   ]
  },
  "1193": {
@@ -2865,7 +2941,15 @@
    ]
   ]
  },
- "1207": {},
+ "1207": {
+  "fix": [
+   [
+    "وَحَجِّ الْبَيْتِ",
+    "وَحِجِّ الْبَيْتِ",
+    "variant"
+   ]
+  ]
+ },
  "1208": {
   "fix": [
    [
@@ -3195,7 +3279,15 @@
    ]
   ]
  },
- "1244": {},
+ "1244": {
+  "fix": [
+   [
+    "لَقِيطِ ابْنِ",
+    "لَقِيطِ بْنِ",
+    "v1"
+   ]
+  ]
+ },
  "1245": {},
  "1246": {},
  "1247": {},
