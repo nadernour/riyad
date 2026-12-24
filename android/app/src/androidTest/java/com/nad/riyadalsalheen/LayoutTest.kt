@@ -91,7 +91,9 @@ class LayoutTest : AppTest() {
                 rule.waitForIdle()
             }
             val end = rule.onAllNodes(hasClickAction() and hasAnyAncestor(hasScrollToIndexAction()))
-                .fetchSemanticsNodes().maxOf { it.positionInWindow.y + it.size.height }
+                .fetchSemanticsNodes()
+                .filter { it.layoutInfo.isPlaced }   // the list keeps some rows it no longer shows
+                .maxOf { it.positionInWindow.y + it.size.height }
             assertTrue("the last result ends at $end, the keyboard starts at $keyboardTop", end <= keyboardTop)
         }
     }
