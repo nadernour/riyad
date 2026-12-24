@@ -42,6 +42,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.vector.ImageVector
@@ -406,6 +407,14 @@ fun HadithPageContent(
                 )
 
                 if (currentPage is HadithPage) {
+                    if (currentPage.hadith.id == 577) {
+                        Icon(
+                            imageVector = ImageVector.vectorResource(R.drawable.hadith_577),
+                            contentDescription = stringResource(R.string.hadith_577_drawing),
+                            modifier = Modifier.align(Alignment.CenterHorizontally).padding(top = 12.dp),
+                            tint = MaterialTheme.colorScheme.onSurface
+                        )
+                    }
                     val resources = LocalResources.current
                     val commentary = commentaryText(currentPage, resources)
                     if (commentary.isNotEmpty()) {

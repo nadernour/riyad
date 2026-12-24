@@ -10,10 +10,12 @@ import androidx.compose.ui.test.assertIsNotDisplayed
 import androidx.compose.ui.test.click
 import androidx.compose.ui.test.hasSetTextAction
 import androidx.compose.ui.test.hasText
+import androidx.compose.ui.test.onAllNodesWithContentDescription
 import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.onRoot
 import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performScrollTo
 import androidx.compose.ui.test.performTouchInput
 import androidx.core.content.IntentCompat
 import androidx.core.view.ViewCompat
@@ -162,6 +164,19 @@ class ScreensTest : AppTest() {
             scenario.recreate()
             rule.waitUntilAtLeastOneExists(hasText(string(R.string.common_hadith_number, 12.arabic())), timeoutMillis = 10_000)
             rule.onNode(hasSetTextAction()).assert(hasText("12"))
+        }
+    }
+
+    // The one hadith with a drawing
+
+    @Test
+    fun hadith577_showsItsDrawing_andTheNextOneDoesNot() {
+        seed()
+        launchAt(577).use {
+            val drawing = string(R.string.hadith_577_drawing)
+            rule.onNodeWithContentDescription(drawing).performScrollTo().assertIsDisplayed()
+            swipe(577)
+            assertNotShown(rule.onAllNodesWithContentDescription(drawing))
         }
     }
 

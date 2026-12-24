@@ -42,6 +42,7 @@
     <string name="hadith_shared_benefits_heading">فوائد مشتركة مع أحاديث أخرى :</string>
     <string name="hadith_narrator_biography_heading">ترجمة الراوي :</string>
     <string name="hadith_narrators_biographies_heading">تراجم الرواة :</string>
+    <string name="hadith_577_drawing">رسم توضيحي: مربع، وخط في وسطه خارج منه، وخطوط صغار على هذا الخط</string>
 
     <!-- Search -->
     <string name="search_type_word_or_hadith_number">ابحث عن كلمة أو رقم الحديث...</string>

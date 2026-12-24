@@ -63,16 +63,22 @@ Every hadith was read against the scan again, with the rest of the book (2026-12
 - **Nawawi's explanation at the end of h. 299** was missing (rule 5).
 - **v1's «ي» for «ى»** is mended where it changes the reading («يَلْقَي», «يَرضي»).
 - **The print's marks where v1 has others** (rule 2, `variant`), and the impossible forms, recorded as misprints. In h. 206, 421, 482, 707, 1745 and 1869 («يُغَيِّرُ») the print stands alone against v1 and both editions: rule 2 gives its marks, and the owner agreed (2026-12-23; review page: https://claude.ai/artifact/8YzPz8Cnx1ZCX3kx7UGY14).
-- **Marks kept against the print,** as rule 8 did in h. 122 and 1215: h. 136, 1042 and 1043. In h. 709, 962 and 979 the owner chose the print's «ارْفَقْ» over v1's and the editions' «ارْفُقْ» (2026-12-23): the print has it in all three.
-- **h. 577's drawing** and the words that lead to it («وهٰذِهِ صُورَتُهُ») are printed, but the content has no place for a drawing (a note says so). The owner wants it added (2026-12-23); how is still to be planned.
+- **Marks kept against the print,** as rule 8 did in h. 122 and 1215: h. 136 and 1042. (h. 1043 was one too, until the owner chose the print's «نَهَرٍ», which Sahih Muslim, its source, has: 2026-12-24.) In h. 709, 962 and 979 the owner chose the print's «ارْفَقْ» over v1's and the editions' «ارْفُقْ» (2026-12-23): the print has it in all three.
+- **h. 577's drawing** and the words that lead to it («وهٰذِهِ صُورَتُهُ») are printed on p. 497. The words are in the text, and the app draws the lines after it, for this hadith only (`res/drawable/hadith_577.xml`; the owner's decision, 2026-12-24). A shared hadith is text alone, so it ends with the words.
 
 ## The full marks and punctuation
 
-The owner's decisions (2026-12-23, over samples: https://claude.ai/artifact/T7WbySibWNkL2LE79J2rFq), to be applied to every hadith, book by book. They replace what "What the text keeps of v1" says of marks and punctuation:
+The hadith text has every mark and stop the book prints (done 2026-12-23): each of the 1,898 hadith was read against the scan, book by book, and all but one changed, by one `"marks"` fix or more; 58,000 marks were added. The owner's decisions (2026-12-23, over samples: https://claude.ai/artifact/T7WbySibWNkL2LE79J2rFq) replace what rules 2–4 and "What the text keeps of v1" say of marks and punctuation:
 
-- **Marks:** every mark the book prints is added. A right mark the text already has stays where the book leaves the letter bare; so «اللَّه» keeps its shadda and fatha, and takes its last vowel from the book.
-- **Punctuation:** the book's, in place of v1's. Quotation marks are the exception: where the book prints one of a pair, the other is added; the Prophet's words ﷺ are always in quotation marks.
-- **Doubtful places** are settled by the rules above; what is left for the owner goes on one page at the end.
+- **Marks.** Every mark the book prints is added. A right mark the text already has stays where the book leaves the letter bare. Rule 2 still decides where the two differ, and a reading already settled (rule 8, or a recorded misprint) stays. 45 more misprints were recorded.
+- **The name «اللَّه»** has its shadda and fatha everywhere, and takes its last vowel from the book.
+- **Written one way throughout:** the lam of the article has its sukun («الْ», «الِاسْمُ»), «لَا», the tanween before its alif («شَيْئاً»), «ذٰلِكَ», no sukun on a long vowel, and a fatha on the waw that opens a word (the print leaves it bare).
+- **A fatha before a long alif** isn't printed, and v1 marks most: the last 1,339 were filled (the owner's decision, 2026-12-24), so every word is written alike.
+- **Punctuation:** the book's, in place of v1's. A colon the print loses at a line's end is kept, and a stop that is plainly a slip takes the right mark.
+- **Quotation marks:** the Prophet's words ﷺ are always in them. Where the book prints one of a pair, the other is added. A quotation never opens inside another: where the print quotes a whole account, only the Prophet's words keep the marks, and a narrator's words stay outside his (h. 160, 613, 741, 657 with 194).
+- **Letters** didn't change, but for three slips of v1's hamza: h. 300 («ارْمِ»), 999 («الم») and 1775 («فَارْجِعْهُ»).
+- **Nawawi's explanation at the end of h. 1687**, which the print lacks, keeps v1's few marks.
+- **The owner's last four answers** (2026-12-24; https://claude.ai/artifact/HywBmiJRSif6azrYb3Zi6m): h. 577's drawing and the fathas, above; h. 1688 has «رُسُلُهُ», with Sahih Muslim, against the print's «رُسُلَهُ»; h. 173 keeps «مُذْهَبَةٌ». Of rule 8's vowels, three went back to the print's, since a hadith collection has it too: h. 1043 («نَهَرٍ», Muslim), 1065 («خُطْوَةً», al-Bukhari 477) and 1788 («يَرُدُّهُ», Muslim). h. 1318 keeps «الْجَنَّةَ», with al-Bukhari.
 
 ## Book and chapter titles
 
