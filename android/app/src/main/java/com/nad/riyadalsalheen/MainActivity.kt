@@ -1,17 +1,17 @@
 package com.nad.riyadalsalheen
 
-import android.graphics.Color
 import android.os.Bundle
 import androidx.activity.ComponentActivity
-import androidx.activity.SystemBarStyle
 import androidx.activity.compose.setContent
-import androidx.activity.enableEdgeToEdge
 import androidx.compose.foundation.isSystemInDarkTheme
+import androidx.compose.foundation.layout.WindowInsetsSides
 import androidx.compose.material3.DrawerValue
 import androidx.compose.material3.ModalNavigationDrawer
 import androidx.compose.material3.rememberDrawerState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.ui.Modifier
+import androidx.core.view.WindowCompat
 import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
@@ -19,6 +19,7 @@ import androidx.navigation.compose.rememberNavController
 import com.nad.riyadalsalheen.model.AppTheme
 import com.nad.riyadalsalheen.ui.components.LoadingContent
 import com.nad.riyadalsalheen.ui.components.NavigationDrawer
+import com.nad.riyadalsalheen.ui.components.drawBandBehindNavigationButtons
 import com.nad.riyadalsalheen.ui.screens.AboutScreen
 import com.nad.riyadalsalheen.ui.screens.BookmarksScreen
 import com.nad.riyadalsalheen.ui.screens.HadithDetailScreen
@@ -30,11 +31,8 @@ import kotlinx.coroutines.launch
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
-        enableEdgeToEdge(
-            SystemBarStyle.auto(Color.TRANSPARENT, Color.TRANSPARENT),
-            SystemBarStyle.auto(Color.TRANSPARENT, Color.TRANSPARENT)
-        )
         super.onCreate(savedInstanceState)
+        WindowCompat.enableEdgeToEdge(window)
         setContent {
             val viewModel: MainViewModel = viewModel()
 
@@ -77,7 +75,8 @@ fun MainActivityComposable(viewModel: MainViewModel, theme: AppTheme) {
     ) {
         NavHost(
             navController = navController,
-            startDestination = "hadithDetail/${viewModel.keyAt(viewModel.currentPage)}"
+            startDestination = "hadithDetail/${viewModel.keyAt(viewModel.currentPage)}",
+            modifier = Modifier.drawBandBehindNavigationButtons(WindowInsetsSides.Horizontal + WindowInsetsSides.Bottom)
         ) {
             composable("hadithDetail/{pageKey}") { backStackEntry ->
                 // a page's key (Page.kt): "87" for hadith 87, "c9" for chapter 9's introduction

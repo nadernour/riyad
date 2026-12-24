@@ -177,7 +177,7 @@ abstract class AppTest {
     fun assertMenuClosed() = assertNotShown(rule.onAllNodesWithContentDescription(string(R.string.app_name)))
 
     /** The panel with the text size and the theme, over the hadith page. */
-    fun openTextPanel() {
+    fun openAppearancePanel() {
         rule.onNodeWithContentDescription(string(R.string.common_text_and_theme)).performClick()
         rule.waitForIdle()
     }

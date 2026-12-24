@@ -6,7 +6,7 @@ A free, offline Android app for reading Imam al-Nawawi's *Riyad al-Salihin* (Ø±Ù
 
 - [x] **The content** ([book_data/](book_data/README.md)): the hadith text, commentary, narrator biographies and chapter introductions, all checked against the printed book and reviewed by the owner.
 - [x] **The database, schema 6** ([book_data/docs/database.md](book_data/docs/database.md)): reviewed table by table with the owner, built and tested (`book_data/tests/test_db.py`).
-- [ ] **The app** ([android/](android/README.md)): v1's project, code and design, upgraded into v2.
+- [x] **The app** ([android/](android/README.md)): v1's project, code and design, upgraded into v2.
 - [ ] **The release**: internal testers, then a staged rollout.
 
 ## The app
@@ -52,7 +52,7 @@ CLAUDE.md    what a Claude Code session needs to know
 ## Credits and license
 
 - *Riyad al-Salihin*, Imam Yahya ibn Sharaf al-Nawawi (d. 676 AH)
-- Word meanings, benefits and narrator biographies: *Nuzhat al-Muttaqin Sharh Riyad al-Salihin* by Dr. Mustafa Said al-Khin, Dr. Mustafa al-Bugha, Muhyiddin Mistu, Ali al-Sharbaji and Muhammad Amin Lutfi (Mu'assasat al-Risala)
+- Word meanings, benefits and narrator biographies: *Nuzhat al-Muttaqin Sharh Riyad al-Salihin* by Dr. Mustafa Said al-Khin, Dr. Mustafa al-Bugha, Muhyiddin Mistu, Ali al-Shirbaji and Muhammad Amin Lutfi (Mu'assasat al-Risala)
 - Page scans and OCR text: [aljam3.com](https://aljam3.com)
 - Text of the Qur'an in the chapter introductions: [Tanzil](https://tanzil.net)
 - Fonts: Noto Naskh Arabic and Noto Sans Arabic (SIL Open Font License)

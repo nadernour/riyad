@@ -8,7 +8,7 @@
 
 ## Reviews
 
-- Each round: make the batch of changes and run the tests (`android/tools/dev.py test all debug`, and `test phone release` when the release build is touched), then stop. The owner reviews the unstaged changes in WinMerge and stages them.
+- Each round: make the batch of changes and run the tests (`android/tools/dev.py test all debug`, and `test android17 release` when the release build is touched), then stop. The owner reviews the unstaged changes in WinMerge and stages them.
 - The owner names the file: wait for their questions, don't explain it first. Ask one question at a time.
 - Each change the owner asks for becomes a numbered point on a list; edit only once the owner says go, then run the tests, report, and stop for the next review. Never stage. Cleaning up your own leftovers (unused code, stale names, comments) needs no go.
 

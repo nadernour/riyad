@@ -1,6 +1,5 @@
 package com.nad.riyadalsalheen.ui.screens
 
-import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
@@ -22,6 +21,8 @@ import com.nad.riyadalsalheen.data.simplify
 import com.nad.riyadalsalheen.model.arabic
 import com.nad.riyadalsalheen.ui.components.BackBar
 import com.nad.riyadalsalheen.ui.components.ListNote
+import com.nad.riyadalsalheen.ui.components.fillAboveKeyboard
+import com.nad.riyadalsalheen.ui.components.paddingClearOfNavigationBar
 import com.nad.riyadalsalheen.ui.components.PageRow
 import com.nad.riyadalsalheen.ui.components.SearchField
 import com.nad.riyadalsalheen.ui.viewmodel.MIN_SEARCH_LENGTH
@@ -57,8 +58,8 @@ fun SearchScreen(
         LazyColumn(
             // each search starts from its first result; coming back to one finds it where it was
             state = rememberSaveable(query, saver = LazyListState.Saver) { LazyListState() },
-            modifier = Modifier.fillMaxSize().padding(paddingValues),
-            contentPadding = PaddingValues(start = 20.dp, end = 20.dp, bottom = 16.dp),
+            modifier = Modifier.fillMaxSize().fillAboveKeyboard(paddingValues),
+            contentPadding = paddingClearOfNavigationBar(paddingValues),
             horizontalAlignment = Alignment.CenterHorizontally
         ) {
             item {

@@ -59,7 +59,7 @@ class V1SettingsFormatTest : AppTest() {
     @Test
     fun readsTheFontSize() {
         seed(v1 = true) { it[fontSize] = 18f }
-        launchAt(1).use { openTextPanel(); assertSliderAt(18f) }
+        launchAt(1).use { openAppearancePanel(); assertSliderAt(18f) }
     }
 
     @Test
@@ -81,14 +81,14 @@ class V1SettingsFormatTest : AppTest() {
     @Test
     fun followsTheSystemThemeWhenSystemThemeIsTrue() {
         seed(v1 = true) { it[systemTheme] = true }
-        launchAt(1).use { openTextPanel(); assertThemeIs(phonesTheme) }
+        launchAt(1).use { openAppearancePanel(); assertThemeIs(phonesTheme) }
         assertEquals("no theme chosen", null, stored()[stringPreferencesKey("theme")])
     }
 
     @Test
     fun showsTheOppositeOfTheSystemThemeWhenSystemThemeIsFalse() {
         seed(v1 = true) { it[systemTheme] = false }
-        launchAt(1).use { openTextPanel(); assertThemeIs(themeOppositeThePhone) }
+        launchAt(1).use { openAppearancePanel(); assertThemeIs(themeOppositeThePhone) }
     }
 
     @Test
@@ -96,7 +96,7 @@ class V1SettingsFormatTest : AppTest() {
         seed(v1 = true)
         ActivityScenario.launch(MainActivity::class.java).use {
             waitForIntro(1)
-            openTextPanel()
+            openAppearancePanel()
             assertThemeIs(phonesTheme)
             assertSliderAt(23f)
         }
@@ -111,7 +111,7 @@ class V1SettingsFormatTest : AppTest() {
             it[systemTheme] = false
         }
         reopenAt(303).use {
-            openTextPanel()
+            openAppearancePanel()
             assertThemeIs(themeOppositeThePhone)
             assertSliderAt(28f)
             Espresso.pressBack()   // closes the panel

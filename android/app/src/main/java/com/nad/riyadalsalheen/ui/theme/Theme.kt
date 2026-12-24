@@ -1,9 +1,6 @@
 package com.nad.riyadalsalheen.ui.theme
 
-import android.graphics.Color.TRANSPARENT
 import androidx.activity.ComponentActivity
-import androidx.activity.SystemBarStyle
-import androidx.activity.enableEdgeToEdge
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.material3.ColorScheme
 import androidx.compose.material3.MaterialTheme
@@ -16,9 +13,9 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.lerp
-import androidx.compose.ui.graphics.toArgb
 import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.unit.LayoutDirection
+import androidx.core.view.WindowCompat
 import com.nad.riyadalsalheen.model.AppTheme
 
 /** A theme's five colours; the rest of its scheme is mixed from them. */
@@ -75,14 +72,12 @@ private fun colorScheme(theme: AppTheme): ColorScheme = with(theme.palette) {
 fun RiyadalsalheenTheme(theme: AppTheme, activity: ComponentActivity? = null, content: @Composable () -> Unit) {
     // The bars' icons follow the app's theme, not the phone's
     LaunchedEffect(theme) {
-        val darkScrim = 0x801B1B1B.toInt()
-        activity?.enableEdgeToEdge(
-            statusBarStyle = if (theme.isDark) SystemBarStyle.dark(TRANSPARENT)
-            else SystemBarStyle.light(TRANSPARENT, TRANSPARENT),
-            navigationBarStyle = SystemBarStyle.auto(
-                theme.palette.page.copy(alpha = 0.9f).toArgb(), darkScrim
-            ) { theme.isDark }
-        )
+        activity?.window?.let {
+            WindowCompat.getInsetsController(it, it.decorView).apply {
+                isAppearanceLightStatusBars = !theme.isDark
+                isAppearanceLightNavigationBars = !theme.isDark
+            }
+        }
     }
 
     CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Rtl) {

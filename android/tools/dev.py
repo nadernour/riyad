@@ -1,9 +1,9 @@
 """Build, run and screenshot the app with one short command each.
 
     python3 tools/dev.py build [debug|release]
-    python3 tools/dev.py run [old|phone|tablet|pixel] [debug|release]
-    python3 tools/dev.py screenshots [old|phone|tablet|pixel]
-    python3 tools/dev.py test [all|old|phone|tablet|pixel] [debug|release]
+    python3 tools/dev.py run [android7|android10|android13|android17|tablet|pixel] [debug|release]
+    python3 tools/dev.py screenshots [android7|android10|android13|android17|tablet|pixel]
+    python3 tools/dev.py test [all|android7|android10|android13|android17|tablet|pixel] [debug|release]
 
 Leave out a choice and the command lists them, and in a terminal asks which.
 
@@ -13,13 +13,14 @@ work; this script only adds the short device names and the project's own steps:
     run          starts the emulator (with a window) if it is off, then
                  android run --device=SERIAL :app@VARIANT (builds, installs, opens)
     screenshots  builds debug, starts the emulator without a window if it is off,
-                 runs tools/screenshots.py into build/screenshots/DEVICE/, then
-                 stops the emulator again if this command started it
-    test         on one device, or on the three emulators at the same time (all):
+                 takes pictures of the main screens (ScreenshotsTest) into
+                 build/screenshots/DEVICE/, then stops the emulator again if
+                 this command started it
+    test         on one device, or on all the emulators at the same time (all):
                  starts each without a window if it is off, runs the instrumented
                  tests with one gradlew connectedDebugAndroidTest, keeps the
-                 report in build/test-reports/DEVICE/ (all: one report for the
-                 three, in build/test-reports/all/), stops what it started, then
+                 report in build/test-reports/DEVICE/ (all: one report for
+                 them all, in build/test-reports/all/), stops what it started, then
                  prints each device's passes, failures and the v2 targets
                  (tests marked @V2Target) it does not meet yet; then on each device
                  the upgrade test: installs v1, uses it (tools/upgrade/V1UseTest.kt),
@@ -57,16 +58,19 @@ RUNNER = f"{PACKAGE}.test/androidx.test.runner.AndroidJUnitRunner"
 V1_COMMIT = "6e0b63b5e7988474f9744c0e62a178a180392d71"   # v1's app as on Play, with v2's build tools
 V1_USE = ANDROID / "tools" / "upgrade" / "V1UseTest.kt"
 TEST_APK = "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk"
+ON_DEVICE = "/data/local/tmp/riyad-screenshots"   # where ScreenshotsTest saves its pictures
 RELEASE_TESTS = "releasetest/build/outputs/apk/debug/releasetest-debug.apk"   # the release run's UI Automator tests
 RELEASE_PACKAGE = PACKAGE + ".releasetest"
 APK = "app/build/outputs/apk/{0}/app-{0}.apk"   # in android/
 VARIANTS = [("debug", "for testing, signed with the debug key"),
             ("release", "minified and signed with the upload key, as uploaded to Play")]
-DEVICES = {   # short name: (AVD id, or None for a phone over USB; what it is)
-    "old": ("Old_Phone_API_24", "Android 7.0, 1080x1920: the oldest the app supports"),
-    "phone": ("Medium_Phone_API_37.0", "API 37, 1080x2400"),
+DEVICES = {   # short name: (AVD id, or None for a real phone; what it is)
+    "android7": ("Phone_API_24", "1080x1920: the oldest the app supports"),
+    "android10": ("Phone_API_29", "720x1280: a small screen"),
+    "android13": ("Phone_API_33", "1440x3120: a large, sharp screen"),
+    "android17": ("Phone_API_37", "1080x2400"),
     "tablet": ("Tablet_API_36", "Android 16, 2560x1600, landscape"),
-    "pixel": (None, "the owner's Pixel 8, over USB"),
+    "pixel": (None, "the owner's Pixel 8, over Wi-Fi"),
 }
 
 
@@ -119,8 +123,8 @@ def adb_devices():
     return [tuple(line.split("\t")[:2]) for line in out.splitlines()[1:] if "\t" in line]
 
 
-def usb_phone():
-    """The serial of a phone connected over USB, or None."""
+def connected_phone():
+    """The serial of a real phone connected to adb, over Wi-Fi or USB, or None."""
     phones = [serial for serial, state in adb_devices() if state == "device" and not serial.startswith("emulator-")]
     return phones[0] if phones else None
 
@@ -151,7 +155,7 @@ def pick(args, what, options):
 
 def device_options():
     running = emulators()
-    phone = usb_phone()
+    phone = connected_phone()
     status = {name: ("connected" if phone else "not connected") if avd is None
               else ("running" if running.get(avd) else "off") for name, (avd, _) in DEVICES.items()}
     return [(name, f"{desc} ({status[name]})") for name, (_, desc) in DEVICES.items()]
@@ -161,9 +165,9 @@ def start(name, window):
     """The device's serial, starting its emulator if it is off; and whether this call started it."""
     avd = DEVICES[name][0]
     if avd is None:
-        serial = usb_phone()
+        serial = connected_phone()
         if not serial:
-            sys.exit("No phone is connected over USB (adb devices lists none).")
+            sys.exit("No phone is connected over Wi-Fi or USB (adb devices lists none).")
         return serial, False
     serial = emulators().get(avd)
     if serial:
@@ -211,17 +215,28 @@ def run(args):
 
 def screenshots(args):
     name = pick(args, "device", device_options())
-    call("build", ":app@debug")
+    if gradle(":app:assembleDebug", ":app:assembleDebugAndroidTest"):
+        sys.exit("The app didn't build: see the Gradle output above.")
     serial, started = start(name, window=False)
+    adb = [tool("platform-tools", "adb"), "-s", serial]
     out = ANDROID / "build" / "screenshots" / name
+    shutil.rmtree(out, ignore_errors=True)
+    out.parent.mkdir(parents=True, exist_ok=True)
     try:
-        done = subprocess.run([sys.executable, str(ANDROID / "tools" / "screenshots.py"),
-                               serial, str(ANDROID / APK.format("debug")), str(out)]).returncode == 0
+        for apk in (APK.format("debug"), TEST_APK):
+            subprocess.run([*adb, "install", "-r", str(ANDROID / apk)], check=True)
+        for key in ("KEYCODE_WAKEUP", "KEYCODE_MENU"):   # screen on and unlocked, or the app can't open
+            subprocess.run([*adb, "shell", "input", "keyevent", key])
+        subprocess.run([*adb, "shell", f"rm -rf {ON_DEVICE} && mkdir {ON_DEVICE}"], check=True)
+        result = subprocess.run([*adb, "shell", "am", "instrument", "-w", "-e", "class", f"{PACKAGE}.ScreenshotsTest",
+                                 "-e", "screenshots", ON_DEVICE, RUNNER], capture_output=True, encoding="utf-8").stdout
+        subprocess.run([*adb, "pull", ON_DEVICE, str(out)], check=True)
+        subprocess.run([*adb, "shell", "rm", "-rf", ON_DEVICE])
     finally:
         if started:
             call("emulator", "stop", serial)
-    if not done:
-        sys.exit(1)
+    if not re.search(r"^OK ", result, re.M):
+        sys.exit(result)
     print(out)
 
 
@@ -298,7 +313,7 @@ def upgrade_on(serial, v1_app, v1_tests):
 
 
 def device_names(name):
-    """The devices a test command runs on: the three emulators for all, else the one named."""
+    """The devices a test command runs on: every emulator for all, else the one named."""
     return [n for n, (avd, _) in DEVICES.items() if avd] if name == "all" else [name]
 
 
@@ -331,7 +346,7 @@ def booted(names):
 
 
 def test_on(name):
-    """Run the instrumented tests on one device, or on the three emulators at once (all), in one
+    """Run the instrumented tests on one device, or on all the emulators at once (all), in one
     Gradle call, then the upgrade test on each: ({device: (passed, failed tests, v2 targets not
     met, upgrade passed), or None if they didn't run}, {device: serial})."""
     names = device_names(name)
@@ -347,9 +362,9 @@ def test_on(name):
     with booted(names) as serials:
         # ANDROID_SERIAL limits the run to these devices when others are connected too. AGP takes a
         # comma-separated list (AGP 1.5.0 release notes) and tests the devices in parallel.
-        # UpgradeFromV1Test needs v1 installed first: it runs below, on its own.
+        # UpgradeFromV1Test needs v1 installed first: it runs below, on its own. ScreenshotsTest checks nothing.
         gradle(":app:connectedDebugAndroidTest",   # the app's tests only, not releasetest's
-               f"-Pandroid.testInstrumentationRunnerArguments.notClass={PACKAGE}.UpgradeFromV1Test",
+               f"-Pandroid.testInstrumentationRunnerArguments.notClass={PACKAGE}.UpgradeFromV1Test,{PACKAGE}.ScreenshotsTest",
                env={**os.environ, "ANDROID_SERIAL": ",".join(serials.values())})
         with ThreadPoolExecutor() as pool:
             jobs = {n: pool.submit(upgrade_on, s, v1_app, v1_tests) for n, s in serials.items()}
@@ -457,7 +472,7 @@ def test_release(name):
         targets = [t for t, r in results.items() if r == "v2 target"]
         passed = len(results) - len(failed) - len(targets)
         bad = bad or not results or failed
-        print(f"{n:8} release: {passed} passed, {len(failed)} failed, {len(targets)} v2 targets not met yet   "
+        print(f"{n:9} release: {passed} passed, {len(failed)} failed, {len(targets)} v2 targets not met yet   "
               f"log: build/test-reports/{name}/release/{n}.txt" + ("" if results else "   NO TESTS RAN"))
         for t in failed:
             print(f"         FAILED {t}")
@@ -468,7 +483,7 @@ def test_release(name):
 
 
 def test(args):
-    name = pick(args, "device", [("all", "the three emulators, at the same time")] + device_options())
+    name = pick(args, "device", [("all", "every emulator, at the same time")] + device_options())
     variant = pick(args, "variant", VARIANTS) if args else "debug"
     if variant == "release":
         return test_release(name)
@@ -476,11 +491,11 @@ def test(args):
     print()
     for n, result in summary.items():
         if result is None:
-            print(f"{n:8} no tests ran: see the Gradle output above")
+            print(f"{n:9} no tests ran: see the Gradle output above")
             continue
         passed, failed, targets, upgraded = result
         seen_as = f" (as {serials[n]})" if name == "all" else ""   # the shared report gives serials
-        print(f"{n:8} {passed} passed, {len(failed)} failed, {len(targets)} v2 targets not met yet   "
+        print(f"{n:9} {passed} passed, {len(failed)} failed, {len(targets)} v2 targets not met yet   "
               f"report: build/test-reports/{name}/debug/index.html{seen_as}")
         for f in failed:
             print(f"         FAILED {f}")
@@ -495,7 +510,7 @@ def test(args):
 COMMANDS = {"build": (build, "build the app"),
             "run": (run, "build, install and open the app on a device"),
             "screenshots": (screenshots, "the 7 main screens, light and dark, on a device"),
-            "test": (test, "the instrumented tests, on one device or all three emulators (release: the release APK's main journeys)")}
+            "test": (test, "the instrumented tests, on one device or every emulator (release: the release APK's main journeys)")}
 
 if __name__ == "__main__":
     argv = sys.argv[1:]

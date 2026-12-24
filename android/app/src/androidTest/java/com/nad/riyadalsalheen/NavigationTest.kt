@@ -56,8 +56,9 @@ class NavigationTest : AppTest() {
         }
     }
 
+    /** Back closes the app or, on some Android versions from 12, sends it to the background. */
     private fun assertLeft(scenario: ActivityScenario<MainActivity>) =
-        rule.waitUntil(timeoutMillis = 10_000) { scenario.state == Lifecycle.State.DESTROYED }
+        rule.waitUntil(timeoutMillis = 10_000) { !scenario.state.isAtLeast(Lifecycle.State.STARTED) }
 
     @Test
     fun swiping_thenBack_leavesTheApp() {

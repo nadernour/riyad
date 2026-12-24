@@ -45,7 +45,7 @@ class SettingsTest : AppTest() {
         seed()
         launchAt(1).use {
             assertHadithTextIn(23f, not = 38f)
-            openTextPanel()
+            openAppearancePanel()
             assertSliderAt(23f)
             setSlider(38f)
             waitStored { it[fontKey] == 38f }
@@ -54,7 +54,7 @@ class SettingsTest : AppTest() {
         }
         reopenAt(1).use {
             assertHadithTextIn(38f, not = 23f)
-            openTextPanel()
+            openAppearancePanel()
             assertSliderAt(38f)
         }
     }
@@ -69,7 +69,7 @@ class SettingsTest : AppTest() {
     fun theTheme_followsThePhone_untilOneIsChosen_whichIsKept() {
         seed()
         launchAt(1).use {
-            openTextPanel()
+            openAppearancePanel()
             assertThemeIs(phonesTheme)
             assertTrue("nothing saved yet", stored()[themeKey] == null)
             for ((label, name) in listOf(
@@ -82,7 +82,7 @@ class SettingsTest : AppTest() {
             }
         }
         reopenAt(1).use {
-            openTextPanel()
+            openAppearancePanel()
             assertThemeIs(R.string.theme_sepia)
         }
     }

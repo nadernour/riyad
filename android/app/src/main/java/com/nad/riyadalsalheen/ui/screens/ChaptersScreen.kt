@@ -3,7 +3,6 @@ package com.nad.riyadalsalheen.ui.screens
 import android.content.res.Resources
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -46,6 +45,8 @@ import com.nad.riyadalsalheen.model.Chapter
 import com.nad.riyadalsalheen.model.Page
 import com.nad.riyadalsalheen.model.arabic
 import com.nad.riyadalsalheen.ui.components.ListNote
+import com.nad.riyadalsalheen.ui.components.fillAboveKeyboard
+import com.nad.riyadalsalheen.ui.components.paddingClearOfNavigationBar
 import com.nad.riyadalsalheen.ui.components.LoadingContent
 import com.nad.riyadalsalheen.ui.components.MAX_TEXT_WIDTH
 import com.nad.riyadalsalheen.ui.components.SearchField
@@ -88,7 +89,7 @@ fun ChaptersScreen(
         topBar = { TitleBar(stringResource(R.string.common_chapters), onBackPressed) }
     ) { paddingValues ->
         Column(
-            modifier = Modifier.fillMaxSize().padding(paddingValues),
+            modifier = Modifier.fillMaxSize().fillAboveKeyboard(paddingValues),
             horizontalAlignment = Alignment.CenterHorizontally
         ) {
             SearchField(
@@ -97,7 +98,7 @@ fun ChaptersScreen(
                 onChange = { filter = it },
                 modifier = Modifier.widthIn(max = MAX_TEXT_WIDTH).padding(horizontal = 16.dp, vertical = 4.dp)
             )
-            val padding = PaddingValues(start = 20.dp, end = 20.dp, bottom = 16.dp)
+            val padding = paddingClearOfNavigationBar(paddingValues)
             if (wanted.isEmpty()) {
                 LazyColumn(Modifier.fillMaxSize(), listState, padding, horizontalAlignment = Alignment.CenterHorizontally) {
                     books.forEach { book ->
