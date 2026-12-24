@@ -22,7 +22,6 @@ val Context.dataStore: DataStore<Preferences> by preferencesDataStore(name = "se
 class AppPreferences(private val context: Context) {
     companion object {
         val THEME = stringPreferencesKey("theme")
-        private val V1_SYSTEM_THEME = booleanPreferencesKey("SYSTEM_THEME")
         val FONT_SIZE = floatPreferencesKey("font_size")
         val BOOKMARKS = stringPreferencesKey("bookmarks")
         val READING_PROGRESS = stringPreferencesKey("reading_progress")
@@ -129,10 +128,11 @@ class AppPreferences(private val context: Context) {
      * Its theme was the phone's or the opposite of it: the opposite becomes the theme that shows now.
      */
     private fun fromV1(preferences: MutablePreferences, systemIsDark: Boolean, hadithV1ToV2: (Int) -> Int?) {
-        if (preferences[V1_SYSTEM_THEME] == false) {
+        val followsPhone = booleanPreferencesKey("SYSTEM_THEME")
+        if (preferences[followsPhone] == false) {
             preferences[THEME] = (if (systemIsDark) AppTheme.LIGHT else AppTheme.DARK).name
         }
-        preferences -= V1_SYSTEM_THEME
+        preferences -= followsPhone
         // v1's number is under the same name: asMap reads it without casting it to text
         val lastRead = preferences.asMap()[READING_PROGRESS] as? Int
         if (lastRead != null) {

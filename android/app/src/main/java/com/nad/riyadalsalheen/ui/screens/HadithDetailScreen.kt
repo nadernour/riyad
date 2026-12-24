@@ -37,6 +37,7 @@ import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.pager.HorizontalPager
 import androidx.compose.foundation.pager.rememberPagerState
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.HorizontalDivider
@@ -68,6 +69,7 @@ import androidx.compose.ui.input.pointer.PointerEventPass
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.input.pointer.positionChange
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.res.vectorResource
@@ -204,8 +206,8 @@ fun HadithDetailContent(
         HideSystemBars()
     }
 
-    var showPlace by remember { mutableStateOf(false) }
-    BackHandler(showPlace) { showPlace = false }
+    var showChapterPanel by remember { mutableStateOf(false) }
+    BackHandler(showChapterPanel) { showChapterPanel = false }
 
     Scaffold(
         snackbarHost = { SnackbarHost(snackbarHostState) },
@@ -218,11 +220,11 @@ fun HadithDetailContent(
                 TopAppBarContent(
                     currentPage = currentPage,
                     isBookmarked = isBookmarked,
-                    isPlaceShown = showPlace,
+                    isChapterPanelShown = showChapterPanel,
                     onMenuClick = onOpenDrawer,
-                    onPlaceClick = { showPlace = !showPlace },
+                    onChapterClick = { showChapterPanel = !showChapterPanel },
                     onTextClick = {
-                        showPlace = false
+                        showChapterPanel = false
                         onOpenTextPanel()
                     },
                     onSearchClick = onNavigateToSearch,
@@ -347,14 +349,14 @@ fun HadithDetailContent(
             }
         }
 
-        PlacePanel(
-            visible = showPlace,
+        ChapterPanel(
+            visible = showChapterPanel,
             page = currentPage,
             onOpenChapters = {
-                showPlace = false
+                showChapterPanel = false
                 onOpenChapters()
             },
-            onDismiss = { showPlace = false },
+            onDismiss = { showChapterPanel = false },
             modifier = Modifier.padding(top = paddingValues.calculateTopPadding())
         )
     }
@@ -364,9 +366,9 @@ fun HadithDetailContent(
 fun TopAppBarContent(
     currentPage: Page,
     isBookmarked: Boolean,
-    isPlaceShown: Boolean,
+    isChapterPanelShown: Boolean,
     onMenuClick: () -> Unit,
-    onPlaceClick: () -> Unit,
+    onChapterClick: () -> Unit,
     onTextClick: () -> Unit,
     onSearchClick: () -> Unit,
     onBookmarkClick: () -> Unit
@@ -390,7 +392,7 @@ fun TopAppBarContent(
                 .clickable(
                     onClickLabel = stringResource(R.string.hadith_show_full_chapter_name),
                     role = Role.Button,
-                    onClick = onPlaceClick
+                    onClick = onChapterClick
                 )
                 .padding(horizontal = 8.dp, vertical = 6.dp)
         ) {
@@ -412,7 +414,7 @@ fun TopAppBarContent(
                 )
                 Icon(
                     imageVector = ImageVector.vectorResource(
-                        if (isPlaceShown) R.drawable.ic_expand_less_24 else R.drawable.ic_expand_more_24
+                        if (isChapterPanelShown) R.drawable.ic_expand_less_24 else R.drawable.ic_expand_more_24
                     ),
                     contentDescription = null,
                     modifier = Modifier.size(18.dp),
@@ -456,7 +458,7 @@ private fun BarButton(
 
 /** The chapter's full name, which the top bar cuts short, dropped down over the page. */
 @Composable
-private fun PlacePanel(
+private fun ChapterPanel(
     visible: Boolean,
     page: Page,
     onOpenChapters: () -> Unit,
@@ -687,14 +689,29 @@ private fun CommentarySection(
     }
     if (isOpen) {
         lines.forEach {
-            BookText(
-                buildAnnotatedString {
-                    withStyle(SpanStyle(fontWeight = FontWeight.Bold)) { append(it.bold) }
-                    append(it.text)
-                },
-                size,
-                Modifier.padding(bottom = 8.dp)
-            )
+            Row(Modifier.padding(bottom = 8.dp)) {
+                if (it.hasDot) Dot(size, Modifier.alignBy { dot -> dot.measuredHeight })
+                BookText(
+                    buildAnnotatedString {
+                        withStyle(SpanStyle(fontWeight = FontWeight.Bold)) { append(it.bold) }
+                        append(it.text)
+                    },
+                    size,
+                    Modifier.weight(1f).alignByBaseline()
+                )
+            }
         }
     }
+}
+
+/** Drawn, since the Naskh font has no bullet. */
+@Composable
+private fun Dot(textSize: Float, modifier: Modifier) {
+    val em = with(LocalDensity.current) { textSize.sp.toDp() }
+    Box(
+        modifier
+            .padding(end = em * 0.6f)
+            .size(em * 0.36f)
+            .background(MaterialTheme.colorScheme.primary, CircleShape)
+    )
 }
