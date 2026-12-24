@@ -1,6 +1,6 @@
 # Book data
 
-The content of v2: the text of *Riyad al-Salihin* and *Nuzhat al-Muttaqin*'s word meanings, benefits, narrator biographies and chapter introductions, checked against the printed book, with the tools that checked it and the record of each step. The plan for the whole project is in the [root README](../README.md). The app doesn't read anything here: `tools/build_db.py` builds its database from `content/` into `output/riyad.db` ([its schema and use](docs/database.md)), and the app keeps its own copy of it. Everything below runs from this folder.
+The content of v2: the text of *Riyad al-Salihin* and *Nuzhat al-Muttaqin*'s word meanings, benefits, narrator biographies and chapter introductions, checked against the printed book, with the tools that checked it and the record of each step. The app doesn't read anything here: `tools/build_db.py` builds its database from `content/` into `output/riyad.db` ([its schema and use](docs/database.md)), and the app keeps its own copy of it. Everything below runs from this folder.
 
 The content was checked on the owner's Debian machine, and the tools that check it (Tesseract from Debian packages, the long run) are kept working there only: the owner's decision, 2026-10-25, when the macOS setup was dropped. `tools/build_db.py` and `tests/test_db.py` need only Python 3.10 or newer, and run anywhere (built and tested on Windows, 2026-12-17).
 

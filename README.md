@@ -1,63 +1,51 @@
 # Riyad al-Salihin
 
-A free, offline Android app for reading Imam al-Nawawi's *Riyad al-Salihin* (رياض الصالحين), one hadith per page, with the word meanings and benefits of *Nuzhat al-Muttaqin* (نزهة المتقين). v1 is live on [Google Play](https://play.google.com/store/apps/details?id=com.nad.riyadalsalheen) (branch `master`, tag `v1.0.0`); v2 is built on this branch, `v2`.
+![Riyad al-Salihin](docs/images/banner.png)
 
-## Plan
+A free, offline Android app for reading Imam al-Nawawi's *Riyad al-Salihin* (رياض الصالحين), with the word meanings and benefits of *Nuzhat al-Muttaqin* (نزهة المتقين).
 
-- [x] **The content** ([book_data/](book_data/README.md)): the hadith text, commentary, narrator biographies and chapter introductions, all checked against the printed book and reviewed by the owner.
-- [x] **The database, schema 6** ([book_data/docs/database.md](book_data/docs/database.md)): reviewed table by table with the owner, built and tested (`book_data/tests/test_db.py`).
-- [x] **The app** ([android/](android/README.md)): v1's project, code and design, upgraded into v2.
-- [x] **The release**: an update on Google Play, as a staged rollout.
+**[Get it on Google Play](https://play.google.com/store/apps/details?id=com.nad.riyadalsalheen)**
 
-## The app
+<p>
+  <img src="docs/images/hadith.png" width="30%" alt="A hadith">
+  <img src="docs/images/meanings.png" width="30%" alt="Word meanings and benefits">
+  <img src="docs/images/search.png" width="30%" alt="Search">
+</p>
 
-**Features.** Everything v1 does: one hadith per page with swiping, full-screen reading, book and chapter titles above each hadith, bookmarks, search by word (ignoring tashkeel) or number, browsing by book and chapter, font size, themes, reopening at the last page read, sharing, an About screen.
+## Features
 
-**New:** the narrator's biography, in a section at the end of the page; a page for each chapter's introduction (Nawawi's lead-ins and the verses he quotes, with surah and verse), before its first hadith.
+- One hadith per page, with its word meanings, benefits and narrator's biography
+- Chapter introductions, with the verses they quote
+- Search by word, hadith number or chapter name
+- Bookmarks, sharing, reading themes and text sizes
+- Text checked against the printed book
+- Works on phones and tablets, Android 7.0 and up
 
-**What it shows** is only the book's text: none of v1's commentary, and none of *Nuzhat*'s footnotes on the verses.
+## Build
 
-## Decisions
-
-- Android 7.0 and up (`minSdk` 24), as v1, with every library at its latest: their latest versions need Android 7, and supporting Android 6.0 would hold them at older ones.
-- Build changes follow the official docs and release notes.
-- Tests are instrumented tests only, run on the emulators.
-- The release run tests the exact APK uploaded to Play, through AGP's experimental self-instrumenting setting, from Google's Macrobenchmark template and not in the docs; if an AGP upgrade drops it, the documented route is a copy of the release build signed with the debug key.
-
-## Wishlist
-
-Dropped for now, possible later; the content already holds what they need:
-
-- Tap an explained word in the hadith to see its meaning.
-- Cross-references as links: "explained at hadith N" opens hadith N (the targets are `see` in `book_data/content/commentary/`).
-
-## How to build
-
-You need Python 3.10+, Java 17+, and the Android SDK with its Command-line Tools, with `ANDROID_HOME` set to the SDK's folder. Then:
+You need Java 17 or newer and the Android SDK, with `ANDROID_HOME` set to the SDK's folder.
 
 ```
-python android/tools/dev.py build debug
+git clone https://github.com/nadernour/riyad.git
+cd riyad/android
+./gradlew assembleDebug
 ```
 
-The same script runs and tests the app: see [android/README.md](android/README.md).
+On Windows, the last line is `gradlew.bat assembleDebug`. The app is then in `app/build/outputs/apk/debug/app-debug.apk`.
 
-## Repository layout
+Or open the `android` folder in Android Studio and press Run.
 
-```
-book_data/   the content, the tools that check it, each step's rules (book_data/docs/), and the app's database they build
-android/     the Android app: v1's project, being upgraded into v2, its tests and tools (android/README.md; ios/ may follow)
-CLAUDE.md    what a Claude Code session needs to know
-```
+## What's in the repository
+
+- [android/](android/README.md): the app and its tests
+- [book_data/](book_data/README.md): the book's text, and the tools that check it and build the app's database
 
 ## Credits and license
 
-- *Riyad al-Salihin*, Imam Yahya ibn Sharaf al-Nawawi (d. 676 AH)
-- Word meanings, benefits and narrator biographies: *Nuzhat al-Muttaqin Sharh Riyad al-Salihin* by Dr. Mustafa Said al-Khin, Dr. Mustafa al-Bugha, Muhyiddin Mistu, Ali al-Shirbaji and Muhammad Amin Lutfi (Mu'assasat al-Risala)
-- Page scans and OCR text: [aljam3.com](https://aljam3.com)
-- Text of the Qur'an in the chapter introductions: [Tanzil](https://tanzil.net)
-- Fonts: Noto Naskh Arabic and Noto Sans Arabic (SIL Open Font License)
-- Cross-checks: [sunnah.com](https://sunnah.com) (through hadith-json) and [hadith-api](https://github.com/fawazahmed0/hadith-api) (public domain, Unlicense)
+- **Book:** *Riyad al-Salihin* by Imam al-Nawawi, with *Nuzhat al-Muttaqin* by Dr. Mustafa Said al-Khin and co-authors (Mu'assasat al-Risala)
+- **Text sources:** [aljam3.com](https://aljam3.com), [Tanzil](https://tanzil.net) (Qur'an), [sunnah.com](https://sunnah.com), [hadith-api](https://github.com/fawazahmed0/hadith-api)
+- **Fonts:** Noto Naskh Arabic and Noto Sans Arabic (SIL Open Font License)
 
-The MIT License ([LICENSE](LICENSE)) covers the code only. The text of *Nuzhat al-Muttaqin* belongs to its authors and publisher.
+The code is under the [MIT License](LICENSE). The text of *Nuzhat al-Muttaqin* belongs to its authors and publisher.
 
 Developed by [Nader Hegazy](https://nadernour.github.io/).

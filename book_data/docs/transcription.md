@@ -47,7 +47,7 @@ A misprint is never fixed silently: the text keeps the printed words, and a corr
 
 ## Terms and the hadith
 
-Each term is linked to the words of the hadith it explains, for a tap-a-word feature: it is on the README's wishlist, dropped from v2 for now (2026-12-16), so the database doesn't hold the links, but the content keeps what they need. `commentary.term_links` finds each term in the hadith's text, ignoring marks and a prefix (و ف ب ل ك ال) added or taken away. Where it isn't found, the item has `in_text`: the hadith's words as the text writes them («الهجرة» explains «هجرته»), stretches joined by « … » («الأكلة … الشربة», h. 140), or "" where it explains no word of the text, with a note. The term itself is never changed: it is what the book prints.
+Each term is linked to the words of the hadith it explains, for a tap-a-word feature: it is on the "Later" list in `android/README.md`, dropped from v2 for now (2026-12-16), so the database doesn't hold the links, but the content keeps what they need. `commentary.term_links` finds each term in the hadith's text, ignoring marks and a prefix (و ف ب ل ك ال) added or taken away. Where it isn't found, the item has `in_text`: the hadith's words as the text writes them («الهجرة» explains «هجرته»), stretches joined by « … » («الأكلة … الشربة», h. 140), or "" where it explains no word of the text, with a note. The term itself is never changed: it is what the book prints.
 
 ## The entry
 
