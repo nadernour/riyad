@@ -46,16 +46,17 @@ fun matnText(pieces: List<MatnPiece>): AnnotatedString {
     }
 }
 
-/** A section's words: its lines, each with an opening in bold if it has one. */
-class SectionLine(val bold: String, val text: String)
+/** A section's words: its lines, each with an opening in bold if it has one, or a dot before it. */
+class SectionLine(val bold: String, val text: String, val hasDot: Boolean = false)
 
 fun meaningLines(page: HadithPage) = page.meanings.map { SectionLine(it.term, ": ${it.meaning}") }
 
 /** The benefits, then those shared with other hadith, under their own heading if the hadith has both. */
 fun benefitLines(page: HadithPage, sharedHeading: String) = buildList {
-    page.benefits.forEach { add(SectionLine("", it)) }
+    val several = page.benefits.size + page.sharedBenefits.size > 1
+    page.benefits.forEach { add(SectionLine("", it, hasDot = several)) }
     if (page.benefits.isNotEmpty() && page.sharedBenefits.isNotEmpty()) add(SectionLine(sharedHeading, ""))
-    page.sharedBenefits.forEach { add(SectionLine("", it)) }
+    page.sharedBenefits.forEach { add(SectionLine("", it, hasDot = several)) }
 }
 
 fun narratorLines(page: HadithPage) = page.narrators.map { SectionLine(it.name, " ${it.biography}") }

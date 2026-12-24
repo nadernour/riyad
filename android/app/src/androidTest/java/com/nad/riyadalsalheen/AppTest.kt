@@ -46,7 +46,7 @@ import org.junit.runners.model.Statement
 import kotlin.math.abs
 
 /**
- * A behaviour v1 gets wrong and v2 must fix (README, "Fixes"). While it fails, the test is
+ * A behaviour v1 gets wrong and v2 must fix. While it fails, the test is
  * reported as skipped with the reason, not as a failure, so a new failure can't hide among these;
  * `dev.py test` lists them as v2 targets. Once v2 passes it, remove the mark.
  */
