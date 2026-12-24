@@ -5,8 +5,8 @@
 SERIAL is a device from `adb devices`, such as emulator-5554. The script
 installs APK, clears the app's data, bookmarks the first hadith, then saves
 OUTDIR/{light,dark}-N-NAME.png for 7 screens: hadith, menu, chapters, search
-(for hadith 12), bookmarks, about and font size. Dark uses the app's own theme
-button in its menu, since Android before 10 has no system dark mode.
+(for hadith 12), bookmarks, about and the text panel. Both themes are chosen in that
+panel, since Android before 10 has no system dark mode.
 
 It finds buttons by their labels in a uiautomator dump, so it follows the
 app's labels: change the constants below when the app's labels change.
@@ -38,8 +38,8 @@ SEARCH = "بحث"
 NAVIGATE = "التنقل بين الأبواب"
 ALL_BOOKMARKS = "عرض جميع المفضلة"
 ABOUT = "حول التطبيق"
-FONT = "حجم الخط"
-THEME = "التبديل إلى"  # the start of the theme button's label, light or dark
+TEXT = "حجم الخط والمظهر"
+THEMES = {"light": "فاتح", "dark": "داكن"}
 
 
 def adb(*args, out=False):
@@ -87,13 +87,6 @@ def back(wait=1.5):
     time.sleep(wait)
 
 
-def close_drawer():
-    """Tap the dimmed area beside the menu: in v1, Back with the menu open closes the app."""
-    w, h = map(int, re.findall(rb"(\d+)x(\d+)", adb("shell", "wm", "size", out=True))[-1])
-    adb("shell", "input", "tap", str(w // 20), str(h // 2))
-    time.sleep(1.5)
-
-
 def keyboard_shown():
     ims = adb("shell", "dumpsys", "input_method", out=True)
     return b"mInputShown=true" in ims
@@ -108,6 +101,9 @@ def shot(name):
 
 
 def screens(theme):
+    tap(TEXT)
+    tap(THEMES[theme])
+    back()
     shot(f"{theme}-1-hadith")
     tap(MENU)
     shot(f"{theme}-2-drawer")
@@ -131,9 +127,8 @@ def screens(theme):
     tap(ABOUT, wait=2)
     shot(f"{theme}-6-about")
     back()
-    tap(MENU)
-    tap(FONT)
-    shot(f"{theme}-7-font-size")
+    tap(TEXT)
+    shot(f"{theme}-7-text-panel")
     back()
 
 
@@ -146,13 +141,6 @@ adb("shell", "monkey", "-p", PKG, "-c", "android.intent.category.LAUNCHER", "1")
 time.sleep(8)  # first start copies the database
 tap(BOOKMARK, wait=5)  # bookmark hadith 1, so the bookmarks screen has an entry; its message fades
 
-print("light")
-screens("light")
-tap(MENU)
-tap(THEME, exact=False, wait=2.5)
-close_drawer()
-print("dark")
-screens("dark")
-tap(MENU)
-tap(THEME, exact=False, wait=2.5)
-close_drawer()
+for name in THEMES:
+    print(name)
+    screens(name)

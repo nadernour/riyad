@@ -2,36 +2,52 @@ package com.nad.riyadalsalheen.ui.screens
 
 import android.content.Context
 import android.content.Intent
+import androidx.activity.compose.BackHandler
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.core.animateDpAsState
+import androidx.compose.animation.expandVertically
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.shrinkVertically
 import androidx.compose.animation.slideInVertically
 import androidx.compose.animation.slideOutVertically
+import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.ScrollState
+import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.gestures.ScrollableDefaults
 import androidx.compose.foundation.gestures.awaitEachGesture
 import androidx.compose.foundation.gestures.awaitFirstDown
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.calculateEndPadding
 import androidx.compose.foundation.layout.calculateStartPadding
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.widthIn
+import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.pager.HorizontalPager
 import androidx.compose.foundation.pager.rememberPagerState
+import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
-import androidx.compose.material3.Card
-import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.SnackbarHost
 import androidx.compose.material3.SnackbarHostState
+import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
@@ -44,33 +60,50 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.input.pointer.PointerEventPass
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.input.pointer.positionChange
 import androidx.compose.ui.platform.LocalContext
-import androidx.compose.ui.platform.LocalResources
 import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.res.vectorResource
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.clearAndSetSemantics
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.semantics.stateDescription
 import androidx.compose.ui.text.AnnotatedString
+import androidx.compose.ui.text.SpanStyle
+import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.Velocity
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.nad.riyadalsalheen.R
+import com.nad.riyadalsalheen.model.AppTheme
 import com.nad.riyadalsalheen.model.HadithPage
 import com.nad.riyadalsalheen.model.IntroPage
-import com.nad.riyadalsalheen.model.arabic
 import com.nad.riyadalsalheen.model.Page
+import com.nad.riyadalsalheen.model.Section
+import com.nad.riyadalsalheen.model.TextSize
+import com.nad.riyadalsalheen.model.arabic
 import com.nad.riyadalsalheen.ui.components.HideSystemBars
 import com.nad.riyadalsalheen.ui.components.LoadingContent
-import com.nad.riyadalsalheen.ui.components.commentaryText
+import com.nad.riyadalsalheen.ui.components.SectionLine
+import com.nad.riyadalsalheen.ui.components.TextPanel
+import com.nad.riyadalsalheen.ui.components.benefitLines
+import com.nad.riyadalsalheen.ui.components.headingText
 import com.nad.riyadalsalheen.ui.components.introText
 import com.nad.riyadalsalheen.ui.components.matnText
-import com.nad.riyadalsalheen.ui.components.narratorsText
+import com.nad.riyadalsalheen.ui.components.meaningLines
+import com.nad.riyadalsalheen.ui.components.narratorLines
+import com.nad.riyadalsalheen.ui.theme.NotoNaskhFontFamily
 import com.nad.riyadalsalheen.ui.viewmodel.MainViewModel
 import kotlin.math.abs
 import kotlinx.coroutines.launch
@@ -89,7 +122,8 @@ fun sharePage(context: Context, page: Page) {
 data class HadithDetailUiState(
     val initPage: Int = 0,
     val pageCount: Int = 0,
-    val fontSize: Float = 18f,
+    val fontSize: Float = TextSize.DEFAULT,
+    val openSections: Set<Section> = emptySet(),
     val bookmarks: Set<String> = emptySet()
 )
 
@@ -97,13 +131,17 @@ data class HadithDetailUiState(
 fun HadithDetailScreen(
     initPage: Int,
     viewModel: MainViewModel,
+    theme: AppTheme,
     onOpenDrawer: () -> Unit,
-	onNavigateToSearch: () -> Unit,
+    onOpenChapters: () -> Unit,
+    onNavigateToSearch: () -> Unit,
 ) {
+    var showTextPanel by remember { mutableStateOf(false) }
     val uiState = HadithDetailUiState(
         initPage = initPage,
         pageCount = viewModel.pages.size,
         fontSize = viewModel.fontSize.floatValue,
+        openSections = viewModel.openSections.value,
         bookmarks = viewModel.bookmarks.value.map { it.key }.toSet()
     )
 
@@ -113,8 +151,21 @@ fun HadithDetailScreen(
         onOpenDrawer = onOpenDrawer,
         loadAndGetPage = { viewModel.loadAndGetPage(it) },
         onToggleBookmark = { viewModel.toggleBookmark(it) },
-		onNavigateToSearch = onNavigateToSearch
+        onToggleSection = { viewModel.toggleSection(it) },
+        onOpenTextPanel = { showTextPanel = true },
+        onOpenChapters = onOpenChapters,
+        onNavigateToSearch = onNavigateToSearch
     )
+
+    if (showTextPanel) {
+        TextPanel(
+            fontSize = viewModel.fontSize.floatValue,
+            theme = theme,
+            onFontSize = { viewModel.updateFontSize(it) },
+            onTheme = { viewModel.chooseTheme(it) },
+            onDismiss = { showTextPanel = false }
+        )
+    }
 }
 
 @Composable
@@ -123,8 +174,11 @@ fun HadithDetailContent(
     getPage: (Int) -> Page?,
     loadAndGetPage: (Int) -> Page?,
     onOpenDrawer: () -> Unit = {},
+    onOpenChapters: () -> Unit = {},
     onNavigateToSearch: () -> Unit = {},
-    onToggleBookmark: (String) -> Unit = {}
+    onOpenTextPanel: () -> Unit = {},
+    onToggleBookmark: (String) -> Unit = {},
+    onToggleSection: (Section) -> Unit = {}
 ) {
     // Pager state for swipe navigation
     val pagerState = rememberPagerState(
@@ -150,6 +204,9 @@ fun HadithDetailContent(
         HideSystemBars()
     }
 
+    var showPlace by remember { mutableStateOf(false) }
+    BackHandler(showPlace) { showPlace = false }
+
     Scaffold(
         snackbarHost = { SnackbarHost(snackbarHostState) },
         topBar = {
@@ -161,15 +218,20 @@ fun HadithDetailContent(
                 TopAppBarContent(
                     currentPage = currentPage,
                     isBookmarked = isBookmarked,
+                    isPlaceShown = showPlace,
                     onMenuClick = onOpenDrawer,
+                    onPlaceClick = { showPlace = !showPlace },
+                    onTextClick = {
+                        showPlace = false
+                        onOpenTextPanel()
+                    },
                     onSearchClick = onNavigateToSearch,
                     onBookmarkClick = {
                         onToggleBookmark(currentPage.key)
                         coroutineScope.launch {
                             snackbarHostState.showSnackbar(bookmarkMessage)
                         }
-                    },
-                    onShareClick = { sharePage(context, currentPage) }
+                    }
                 )
             }
         }
@@ -241,7 +303,10 @@ fun HadithDetailContent(
                                 change.consume()
                                 endDrag(initialPage, velocity)
                             } else {
-                                isFullScreen = !isFullScreen
+                                // Last pass: a button under the finger has taken the tap by now
+                                val lift = awaitPointerEvent(PointerEventPass.Final).changes
+                                    .firstOrNull { it.id == down.id }
+                                if (lift?.isConsumed == false) isFullScreen = !isFullScreen
                             }
                             break
                         }
@@ -274,10 +339,24 @@ fun HadithDetailContent(
                 HadithPageContent(
                     currentPage = getPage(page),
                     fontSize = uiState.fontSize,
-                    scrollState = scrollStates.getOrPut(page) { ScrollState(0) }
+                    openSections = uiState.openSections,
+                    scrollState = scrollStates.getOrPut(page) { ScrollState(0) },
+                    onToggleSection = onToggleSection,
+                    onShare = { sharePage(context, it) }
                 )
             }
         }
+
+        PlacePanel(
+            visible = showPlace,
+            page = currentPage,
+            onOpenChapters = {
+                showPlace = false
+                onOpenChapters()
+            },
+            onDismiss = { showPlace = false },
+            modifier = Modifier.padding(top = paddingValues.calculateTopPadding())
+        )
     }
 }
 
@@ -285,73 +364,193 @@ fun HadithDetailContent(
 fun TopAppBarContent(
     currentPage: Page,
     isBookmarked: Boolean,
+    isPlaceShown: Boolean,
     onMenuClick: () -> Unit,
+    onPlaceClick: () -> Unit,
+    onTextClick: () -> Unit,
     onSearchClick: () -> Unit,
-    onBookmarkClick: () -> Unit,
-    onShareClick: () -> Unit
+    onBookmarkClick: () -> Unit
 ) {
-    TopAppBar(
-        navigationIcon = {
-            IconButton(onClick = onMenuClick) {
-                Icon(
-                    imageVector = ImageVector.vectorResource(R.drawable.ic_menu_24),
-                    contentDescription = stringResource(R.string.common_menu),
-                    tint = MaterialTheme.colorScheme.onSurfaceVariant
+    // Not a TopAppBar: its fixed height cuts the two lines when the phone's font is large
+    Row(
+        modifier = Modifier
+            .fillMaxWidth()
+            .background(MaterialTheme.colorScheme.surface)
+            .windowInsetsPadding(TopAppBarDefaults.windowInsets)
+            .heightIn(min = 64.dp)
+            .padding(horizontal = 4.dp),
+        verticalAlignment = Alignment.CenterVertically
+    ) {
+        BarButton(R.drawable.ic_menu_24, stringResource(R.string.common_menu), onMenuClick)
+
+        Column(
+            modifier = Modifier
+                .weight(1f)
+                .clip(RoundedCornerShape(12.dp))
+                .clickable(
+                    onClickLabel = stringResource(R.string.hadith_show_full_chapter_name),
+                    role = Role.Button,
+                    onClick = onPlaceClick
                 )
-            }
-        },
-        title = {
+                .padding(horizontal = 8.dp, vertical = 6.dp)
+        ) {
             Text(
                 text = currentPage.book.title,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
-                style = MaterialTheme.typography.titleLarge,
+                style = MaterialTheme.typography.titleMedium,
                 fontWeight = FontWeight.Bold,
                 overflow = TextOverflow.Ellipsis,
                 maxLines = 1
             )
-        },
-        actions = {
-            IconButton(onClick = onBookmarkClick) {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Text(
+                    text = currentPage.chapter.title,
+                    modifier = Modifier.weight(1f, fill = false),
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    overflow = TextOverflow.Ellipsis,
+                    maxLines = 1
+                )
                 Icon(
                     imageVector = ImageVector.vectorResource(
-                        if (isBookmarked) R.drawable.ic_bookmark_filled_24
-                        else R.drawable.ic_bookmark_24
+                        if (isPlaceShown) R.drawable.ic_expand_less_24 else R.drawable.ic_expand_more_24
                     ),
-                    contentDescription = stringResource(R.string.common_bookmarks),
-                    tint = if (isBookmarked)
-                        MaterialTheme.colorScheme.primary
-                    else MaterialTheme.colorScheme.onSurfaceVariant
+                    contentDescription = null,
+                    modifier = Modifier.size(18.dp),
+                    tint = MaterialTheme.colorScheme.onSurfaceVariant
                 )
             }
+        }
 
-            IconButton(onClick = onShareClick) {
-                Icon(
-                    imageVector = ImageVector.vectorResource(R.drawable.ic_share_24),
-                    contentDescription = stringResource(R.string.common_share),
-                    tint = MaterialTheme.colorScheme.onSurfaceVariant
-                )
-            }
-            
-            IconButton(onClick = onSearchClick) {
-                Icon(
-                    imageVector = ImageVector.vectorResource(R.drawable.ic_search_24),
-                    contentDescription = stringResource(R.string.common_search),
-                    tint = MaterialTheme.colorScheme.onSurfaceVariant
-                )
-            }
-        },
-        colors = TopAppBarDefaults.topAppBarColors(
-            containerColor = MaterialTheme.colorScheme.surface,
-            scrolledContainerColor = MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.9f)
+        BarButton(
+            if (isBookmarked) R.drawable.ic_bookmark_filled_24 else R.drawable.ic_bookmark_24,
+            stringResource(R.string.common_bookmarks),
+            onBookmarkClick,
+            if (isBookmarked) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurfaceVariant
         )
-    )
+        val textLabel = stringResource(R.string.common_text_and_theme)
+        IconButton(
+            onClick = onTextClick,
+            modifier = Modifier.semantics { contentDescription = textLabel }
+        ) {
+            Text(
+                text = "Aa",
+                modifier = Modifier.clearAndSetSemantics {},
+                fontSize = 20.sp,
+                fontWeight = FontWeight.Bold,
+                color = MaterialTheme.colorScheme.onSurfaceVariant
+            )
+        }
+        BarButton(R.drawable.ic_search_24, stringResource(R.string.common_search), onSearchClick)
+    }
 }
+
+@Composable
+private fun BarButton(
+    icon: Int,
+    label: String,
+    onClick: () -> Unit,
+    tint: Color = MaterialTheme.colorScheme.onSurfaceVariant
+) = IconButton(onClick = onClick) {
+    Icon(ImageVector.vectorResource(icon), contentDescription = label, tint = tint)
+}
+
+/** The chapter's full name, which the top bar cuts short, dropped down over the page. */
+@Composable
+private fun PlacePanel(
+    visible: Boolean,
+    page: Page,
+    onOpenChapters: () -> Unit,
+    onDismiss: () -> Unit,
+    modifier: Modifier
+) = Box(modifier.fillMaxSize()) {
+    AnimatedVisibility(visible, enter = fadeIn(), exit = fadeOut()) {
+        Box(
+            Modifier
+                .fillMaxSize()
+                .background(MaterialTheme.colorScheme.scrim.copy(alpha = 0.4f))
+                .clickable(
+                    interactionSource = null,
+                    indication = null,
+                    onClickLabel = stringResource(R.string.common_close),
+                    onClick = onDismiss
+                )
+        )
+    }
+    AnimatedVisibility(visible, enter = expandVertically(), exit = shrinkVertically()) {
+        Surface(
+            modifier = Modifier.fillMaxWidth(),
+            shape = RoundedCornerShape(bottomStart = 20.dp, bottomEnd = 20.dp)
+        ) {
+            Column(
+                modifier = Modifier
+                    .verticalScroll(rememberScrollState())
+                    .padding(start = 20.dp, end = 20.dp, top = 8.dp, bottom = 16.dp)
+            ) {
+                Text(
+                    text = page.book.title,
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                )
+                Text(
+                    text = page.chapter.title,
+                    style = MaterialTheme.typography.titleMedium,
+                    fontWeight = FontWeight.Bold,
+                    lineHeight = 30.sp
+                )
+                WideButton(
+                    R.drawable.ic_menu_book_24,
+                    stringResource(R.string.hadith_show_all_chapters),
+                    onOpenChapters,
+                    Modifier.padding(top = 12.dp)
+                )
+            }
+        }
+    }
+}
+
+@Composable
+private fun WideButton(icon: Int, label: String, onClick: () -> Unit, modifier: Modifier = Modifier) = OutlinedButton(
+    onClick = onClick,
+    modifier = modifier.fillMaxWidth().heightIn(min = 48.dp),
+    shape = RoundedCornerShape(12.dp),
+    border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant)
+) {
+    Icon(ImageVector.vectorResource(icon), contentDescription = null)
+    Spacer(Modifier.width(10.dp))
+    Text(label, style = MaterialTheme.typography.bodyLarge)
+}
+
+/** The longest comfortable line, for tablets. */
+private val MAX_TEXT_WIDTH = 680.dp
+
+private const val HEADING_SCALE = 0.92f
+private const val COMMENTARY_SCALE = 0.82f
+private const val LINE_HEIGHT = 1.95f
+
+/** The book's own words. */
+@Composable
+private fun BookText(
+    text: AnnotatedString,
+    size: Float,
+    modifier: Modifier = Modifier,
+    fontWeight: FontWeight? = null
+) = Text(
+    text = text,
+    modifier = modifier.fillMaxWidth(),
+    fontFamily = NotoNaskhFontFamily,
+    fontSize = size.sp,
+    lineHeight = (size * LINE_HEIGHT).sp,
+    fontWeight = fontWeight
+)
 
 @Composable
 fun HadithPageContent(
     currentPage: Page?,
     fontSize: Float,
-    scrollState: ScrollState
+    openSections: Set<Section>,
+    scrollState: ScrollState,
+    onToggleSection: (Section) -> Unit,
+    onShare: (Page) -> Unit
 ) {
     if(currentPage == null) {
         return LoadingContent()
@@ -360,88 +559,142 @@ fun HadithPageContent(
     Column(
         modifier = Modifier
             .fillMaxSize()
-            .padding(horizontal = 16.dp)
-            .verticalScroll(scrollState)
+            .verticalScroll(scrollState),
+        horizontalAlignment = Alignment.CenterHorizontally
     ) {
         Column(
             modifier = Modifier
-                .fillMaxWidth()
+                .widthIn(max = MAX_TEXT_WIDTH)
+                .navigationBarsPadding()
+                .padding(horizontal = 20.dp)
         ) {
-            Text(
-                text = when (currentPage) {
-                    is HadithPage -> currentPage.chapter.title
-                    is IntroPage -> stringResource(R.string.common_chapter_number, currentPage.chapter.id.arabic())
-                },
-                style = MaterialTheme.typography.titleSmall,
-                color = MaterialTheme.colorScheme.onSurfaceVariant
-            )
-            Text(
-                text = currentPage.heading,
-                style = MaterialTheme.typography.titleLarge,
-                fontWeight = FontWeight.Bold,
-                modifier = Modifier.padding(top = 4.dp)
-            )
-        }
-
-        Spacer(modifier = Modifier.height(8.dp))
-
-        Card(
-            modifier = Modifier
-                .fillMaxWidth(),
-            colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceBright),
-            shape = RoundedCornerShape(12.dp),
-            elevation = CardDefaults.cardElevation(2.dp)
-        ) {
-            Column(modifier = Modifier.padding(16.dp)) {
-                // The book's own text in 1.8 line height, the commentary in 1.6 (AppTest.hadithTextIn)
+            if (currentPage is IntroPage) {
                 Text(
-                    text = when (currentPage) {
-                        is HadithPage -> matnText(currentPage.matn)
-                        is IntroPage -> introText(currentPage.pieces)
-                    },
-                    modifier = Modifier.fillMaxWidth(),
-                    fontSize = fontSize.sp,
-                    lineHeight = (fontSize * 1.8f).sp,
-                    color = MaterialTheme.colorScheme.onSurface,
-                    style = MaterialTheme.typography.bodyLarge
+                    text = stringResource(R.string.common_chapter_number, currentPage.chapter.id.arabic()),
+                    style = MaterialTheme.typography.titleSmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant
                 )
-
-                if (currentPage is HadithPage) {
-                    if (currentPage.hadith.id == 577) {
-                        Icon(
-                            imageVector = ImageVector.vectorResource(R.drawable.hadith_577),
-                            contentDescription = stringResource(R.string.hadith_577_drawing),
-                            modifier = Modifier.align(Alignment.CenterHorizontally).padding(top = 12.dp),
-                            tint = MaterialTheme.colorScheme.onSurface
-                        )
-                    }
-                    val resources = LocalResources.current
-                    val commentary = commentaryText(currentPage, resources)
-                    if (commentary.isNotEmpty()) {
-                        CommentarySection(commentary, fontSize)
-                    }
-                    if (currentPage.narrators.isNotEmpty()) {
-                        CommentarySection(narratorsText(currentPage, resources), fontSize)
-                    }
-                }
             }
-        }
+            BookText(headingText(currentPage), fontSize * HEADING_SCALE, fontWeight = FontWeight.Bold)
+            HorizontalDivider(Modifier.padding(vertical = 12.dp))
 
-        Spacer(modifier = Modifier.height(16.dp))
+            BookText(
+                when (currentPage) {
+                    is HadithPage -> matnText(currentPage.matn)
+                    is IntroPage -> introText(currentPage.pieces)
+                },
+                fontSize
+            )
+
+            if (currentPage is HadithPage) {
+                if (currentPage.hadith.id == 577) {
+                    Icon(
+                        imageVector = ImageVector.vectorResource(R.drawable.hadith_577),
+                        contentDescription = stringResource(R.string.hadith_577_drawing),
+                        modifier = Modifier.align(Alignment.CenterHorizontally).padding(top = 12.dp),
+                        tint = MaterialTheme.colorScheme.onSurface
+                    )
+                }
+                Commentary(currentPage, fontSize * COMMENTARY_SCALE, openSections, onToggleSection)
+            }
+
+            WideButton(
+                R.drawable.ic_share_24,
+                stringResource(
+                    R.string.hadith_share,
+                    stringResource(if (currentPage is HadithPage) R.string.common_the_hadith else R.string.common_chapter_intro)
+                ),
+                { onShare(currentPage) },
+                Modifier.padding(vertical = 24.dp)
+            )
+        }
     }
 }
 
+/** Nuzhat al-Muttaqin's commentary: the sections the hadith has, and a cross-reference. */
 @Composable
-private fun CommentarySection(text: AnnotatedString, fontSize: Float) {
-    Spacer(modifier = Modifier.height(16.dp))
-    HorizontalDivider()
-    Spacer(modifier = Modifier.height(16.dp))
-    Text(
-        text = text,
-        modifier = Modifier.fillMaxWidth(),
-        fontSize = fontSize.sp,
-        lineHeight = (fontSize * 1.6f).sp,
-        color = MaterialTheme.colorScheme.onSurfaceVariant,
-        style = MaterialTheme.typography.bodyMedium
+private fun Commentary(page: HadithPage, size: Float, open: Set<Section>, onToggle: (Section) -> Unit) {
+    @Composable
+    fun section(section: Section, heading: Int, lines: List<SectionLine>, closedNote: String = "") =
+        CommentarySection(stringResource(heading), closedNote, lines, size, section in open) { onToggle(section) }
+
+    section(Section.MEANINGS, R.string.hadith_word_meanings_heading, meaningLines(page))
+    section(
+        Section.BENEFITS,
+        when {
+            page.benefits.isEmpty() -> R.string.hadith_shared_benefits_heading
+            page.benefitsShared -> R.string.hadith_benefits_with_other_hadiths_heading
+            else -> R.string.hadith_benefits_heading
+        },
+        benefitLines(page, stringResource(R.string.hadith_shared_benefits_heading))
     )
+    page.crossRef?.let {
+        HorizontalDivider(Modifier.padding(vertical = 14.dp))
+        BookText(AnnotatedString(it), size)
+    }
+    section(
+        Section.NARRATORS,
+        if (page.narrators.size == 1) R.string.hadith_narrator_biography_heading
+        else R.string.hadith_narrators_biographies_heading,
+        narratorLines(page),
+        page.narrators.joinToString("، ") { it.name }
+    )
+}
+
+@Composable
+private fun CommentarySection(
+    heading: String,
+    closedNote: String,
+    lines: List<SectionLine>,
+    size: Float,
+    isOpen: Boolean,
+    onToggle: () -> Unit
+) {
+    if (lines.isEmpty()) return
+    val state = stringResource(if (isOpen) R.string.common_open else R.string.common_closed)
+    HorizontalDivider(Modifier.padding(top = 14.dp))
+    Row(
+        modifier = Modifier
+            .fillMaxWidth()
+            .clickable(role = Role.Button, onClick = onToggle)
+            .semantics { stateDescription = state }
+            .heightIn(min = 52.dp)
+            .padding(vertical = 8.dp),
+        verticalAlignment = Alignment.CenterVertically
+    ) {
+        Column(Modifier.weight(1f)) {
+            Text(
+                text = heading,
+                style = MaterialTheme.typography.titleMedium,
+                fontWeight = FontWeight.Bold,
+                color = MaterialTheme.colorScheme.primary
+            )
+            if (!isOpen && closedNote.isNotEmpty()) {
+                Text(
+                    text = closedNote,
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                )
+            }
+        }
+        Icon(
+            imageVector = ImageVector.vectorResource(
+                if (isOpen) R.drawable.ic_expand_less_24 else R.drawable.ic_expand_more_24
+            ),
+            contentDescription = null,
+            tint = MaterialTheme.colorScheme.primary
+        )
+    }
+    if (isOpen) {
+        lines.forEach {
+            BookText(
+                buildAnnotatedString {
+                    withStyle(SpanStyle(fontWeight = FontWeight.Bold)) { append(it.bold) }
+                    append(it.text)
+                },
+                size,
+                Modifier.padding(bottom = 8.dp)
+            )
+        }
+    }
 }

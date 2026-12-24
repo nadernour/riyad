@@ -65,7 +65,6 @@ sealed interface Page {
     val chapter: Chapter
     val book: Book
     val title: String
-    val heading: String
     /** The page as plain text, for sharing. */
     val shareText: String
 }
@@ -86,7 +85,6 @@ data class HadithPage(
 ) : Page {
     override val key get() = PageKey.hadith(hadith.id)
     override val title get() = hadith.title
-    override val heading get() = "${hadith.id.arabic()} ${hadith.title}"
     override val shareText get() = text
     val text get() = matn.joinToString("") { it.text }.trim()
 }
@@ -98,7 +96,6 @@ data class IntroPage(
 ) : Page {
     override val key get() = PageKey.intro(chapter.id)
     override val title get() = chapter.title
-    override val heading get() = title
     override val shareText get() = introParts(pieces).joinToString("") { it.second }
 }
 

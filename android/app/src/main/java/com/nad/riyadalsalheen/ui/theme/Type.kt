@@ -13,6 +13,12 @@ val NotoSansFontFamily = FontFamily(
     Font(R.font.noto_sans_arabic_bold, FontWeight.Bold)
 )
 
+/** The book's own text. Not a variable font: Android 7 ignores a variable font's weights. */
+val NotoNaskhFontFamily = FontFamily(
+    Font(R.font.noto_naskh_arabic, FontWeight.Normal),
+    Font(R.font.noto_naskh_arabic_bold, FontWeight.Bold)
+)
+
 private val baseline = Typography()
 
 val Typography = Typography(

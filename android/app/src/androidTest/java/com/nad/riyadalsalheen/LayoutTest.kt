@@ -1,22 +1,21 @@
 package com.nad.riyadalsalheen
 
 import androidx.compose.ui.semantics.SemanticsActions
-import androidx.compose.ui.semantics.getOrNull
 import androidx.compose.ui.semantics.SemanticsNode
 import androidx.compose.ui.semantics.SemanticsProperties
 import androidx.compose.ui.test.SemanticsMatcher
 import androidx.compose.ui.test.hasAnyDescendant
+import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.onFirst
 import androidx.compose.ui.test.onRoot
 import androidx.compose.ui.test.performSemanticsAction
-import androidx.compose.ui.text.TextLayoutResult
+import androidx.compose.ui.unit.dp
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import org.junit.Assert.assertTrue
 import org.junit.Test
 import org.junit.runner.RunWith
-import kotlin.math.abs
 
 /** How the hadith page lays out its text on the screen it is on. */
 @RunWith(AndroidJUnit4::class)
@@ -28,16 +27,11 @@ class LayoutTest : AppTest() {
     private fun onScreen(matcher: SemanticsMatcher): SemanticsNode =
         rule.onAllNodes(matcher).fetchSemanticsNodes().first { it.positionInRoot.x.let { x -> x >= 0 && x < rootWidth } }
 
-    /** The commentary's text: drawn with a line height of 1.6 times its size, the last text on the page. */
-    private val commentary = SemanticsMatcher("the commentary text") { node ->
-        val layouts = mutableListOf<TextLayoutResult>()
-        node.config.getOrNull(SemanticsActions.GetTextLayoutResult)?.action?.invoke(layouts)
-        val style = layouts.firstOrNull()?.layoutInput?.style
-        style != null && abs(style.lineHeight.value - style.fontSize.value * 1.6f) < 0.01f
-    }
+    /** The share button, the last thing on the page. */
+    private val shareButton = hasText(string(R.string.hadith_share, string(R.string.common_the_hadith)))
 
     @Test
-    fun theLastLine_endsAboveTheNavigationBar() {
+    fun theEndOfThePage_endsAboveTheNavigationBar() {
         // On Android 7, v1's last lines stay under the navigation buttons.
         seed()
         launchAt(1).use { scenario ->
@@ -51,10 +45,19 @@ class LayoutTest : AppTest() {
                 bar = ViewCompat.getRootWindowInsets(a.window.decorView)!!
                     .getInsets(WindowInsetsCompat.Type.navigationBars()).bottom
             }
-            val last = onScreen(commentary)
+            val last = onScreen(shareButton)
             val bottom = last.positionInRoot.y + last.size.height
             val barTop = rule.onRoot().fetchSemanticsNode().size.height - bar
-            assertTrue("the text ends at $bottom px, the navigation bar starts at $barTop px", bottom <= barTop)
+            assertTrue("the page ends at $bottom px, the navigation bar starts at $barTop px", bottom <= barTop)
+        }
+    }
+
+    @Test
+    fun theTextIsNoWiderThanAComfortableLine() {
+        seed()
+        launchAt(1).use {
+            val width = with(rule.density) { onScreen(hadithTextIn(23f)).size.width.toDp() }
+            assertTrue("the text is $width wide", width <= 680.dp)
         }
     }
 }

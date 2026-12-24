@@ -1,21 +1,24 @@
 package com.nad.riyadalsalheen.ui.viewmodel
 
 import android.app.Application
+import android.content.res.Configuration
 import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.core.content.pm.PackageInfoCompat
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
 import com.nad.riyadalsalheen.data.AppPreferences
-import com.nad.riyadalsalheen.data.DEFAULT_FONT_SIZE
 import com.nad.riyadalsalheen.data.repository.BookRepository
 import com.nad.riyadalsalheen.data.simplify
+import com.nad.riyadalsalheen.model.AppTheme
 import com.nad.riyadalsalheen.model.Book
 import com.nad.riyadalsalheen.model.Chapter
 import com.nad.riyadalsalheen.model.Hadith
 import com.nad.riyadalsalheen.model.Page
 import com.nad.riyadalsalheen.model.PageRef
 import com.nad.riyadalsalheen.model.PageSummary
+import com.nad.riyadalsalheen.model.Section
+import com.nad.riyadalsalheen.model.TextSize
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
 
@@ -43,8 +46,10 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
     var currentPage = 0
     val searchResults = mutableStateOf(emptyList<Hadith>())
     val searchQuery = mutableStateOf("")
-    val systemTheme = mutableStateOf(true)
-    val fontSize = mutableFloatStateOf(DEFAULT_FONT_SIZE)
+    /** Null until the reader chooses one: the app follows the phone. */
+    val theme = mutableStateOf<AppTheme?>(null)
+    val fontSize = mutableFloatStateOf(TextSize.DEFAULT)
+    val openSections = mutableStateOf(emptySet<Section>())
     val bookmarks = mutableStateOf(emptyList<PageSummary>())
 
     val isInitialDataLoaded = mutableStateOf(false)
@@ -52,13 +57,18 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
 
     init {
         viewModelScope.launch {
-            preferences.initialize(PackageInfoCompat.getLongVersionCode(packageInfo), repository::hadithV1ToV2)
+            val systemIsDark = application.resources.configuration.uiMode and
+                    Configuration.UI_MODE_NIGHT_MASK == Configuration.UI_MODE_NIGHT_YES
+            preferences.initialize(
+                PackageInfoCompat.getLongVersionCode(packageInfo), systemIsDark, repository::hadithV1ToV2
+            )
+            theme.value = preferences.theme.first()
             hadithCount = repository.hadithCount()
             pages = repository.pages()
             pageIndex = pages.withIndex().associate { (i, page) -> page.key to i }
 
             fontSize.floatValue = preferences.fontSize.first()
-            systemTheme.value = preferences.systemTheme.first()
+            openSections.value = preferences.openSections.first()
             updateBookmarks()
 
             currentPage = preferences.readingProgress.first()?.let { pageIndex[it] } ?: 0
@@ -151,16 +161,20 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
         }
     }
 
-    fun toggleSystemTheme() {
-        viewModelScope.launch {
-            systemTheme.value = !systemTheme.value
-            preferences.saveSystemTheme(systemTheme.value)
-        }
+    fun chooseTheme(chosen: AppTheme) {
+        theme.value = chosen
+        viewModelScope.launch { preferences.saveTheme(chosen) }
+    }
+
+    fun toggleSection(section: Section) {
+        val open = section !in openSections.value
+        openSections.value = if (open) openSections.value + section else openSections.value - section
+        viewModelScope.launch { preferences.saveSectionOpen(section, open) }
     }
 
     fun updateFontSize(size: Float) {
         viewModelScope.launch {
-            fontSize.floatValue = size.coerceIn(14f, 30f)
+            fontSize.floatValue = size.coerceIn(TextSize.MIN, TextSize.MAX)
             preferences.saveFontSize(fontSize.floatValue)
         }
     }

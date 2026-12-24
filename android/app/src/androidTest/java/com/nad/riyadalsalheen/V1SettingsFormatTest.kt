@@ -1,16 +1,15 @@
 package com.nad.riyadalsalheen
 
-import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.onAllNodesWithText
-import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithText
-import androidx.compose.ui.test.performClick
 import androidx.datastore.preferences.core.booleanPreferencesKey
 import androidx.datastore.preferences.core.floatPreferencesKey
 import androidx.datastore.preferences.core.intPreferencesKey
 import androidx.datastore.preferences.core.stringPreferencesKey
 import androidx.test.core.app.ActivityScenario
+import androidx.test.espresso.Espresso
 import androidx.test.ext.junit.runners.AndroidJUnit4
+import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -42,14 +41,6 @@ class V1SettingsFormatTest : AppTest() {
     private val bookmarks = stringPreferencesKey("bookmarks")
     private val readingProgress = intPreferencesKey("reading_progress")
 
-    // Each check reads the open menu.
-
-    /** The font size the dialog shows (this closes the menu). */
-    private fun assertFontSize(size: Int) {
-        rule.onNodeWithContentDescription(string(R.string.common_font_size)).performClick()
-        rule.onNodeWithText(string(R.string.common_size, size.arabic())).assertIsDisplayed()
-    }
-
     /** The menu lists these bookmarks, in this order (it shows the three newest). */
     private fun assertMenuBookmarks(vararg ids: Int) {
         val tops = ids.map { rule.onNodeWithText(it.arabic()).fetchSemanticsNode().boundsInRoot.top }
@@ -59,10 +50,7 @@ class V1SettingsFormatTest : AppTest() {
     private fun assertNotListed(text: String) =
         assertTrue("$text is not listed", rule.onAllNodesWithText(text).fetchSemanticsNodes().isEmpty())
 
-    /** The theme button offers the other theme, so it tells which one is shown. */
-    private fun assertDark(dark: Boolean) =
-        rule.onNodeWithContentDescription(if (dark) string(R.string.common_switch_to_light_mode) else string(R.string.common_switch_to_dark_mode))
-            .assertIsDisplayed()
+    private val themeOppositeThePhone get() = if (systemIsDark) R.string.theme_light else R.string.theme_dark
 
     @Test
     fun theSettingsAreInFilesDatastoreSettings() {
@@ -81,7 +69,7 @@ class V1SettingsFormatTest : AppTest() {
     @Test
     fun readsTheFontSize() {
         seed(v1 = true) { it[fontSize] = 18f }
-        launchAt(1).use { openMenu(); assertFontSize(18) }
+        launchAt(1).use { openTextPanel(); assertSliderAt(18f) }
     }
 
     @Test
@@ -105,23 +93,24 @@ class V1SettingsFormatTest : AppTest() {
     @Test
     fun followsTheSystemThemeWhenSystemThemeIsTrue() {
         seed(v1 = true) { it[systemTheme] = true }
-        launchAt(1).use { openMenu(); assertDark(systemIsDark) }
+        launchAt(1).use { openTextPanel(); assertThemeIs(phonesTheme) }
+        assertEquals("no theme chosen", null, stored()[stringPreferencesKey("theme")])
     }
 
     @Test
     fun showsTheOppositeOfTheSystemThemeWhenSystemThemeIsFalse() {
         seed(v1 = true) { it[systemTheme] = false }
-        launchAt(1).use { openMenu(); assertDark(!systemIsDark) }
+        launchAt(1).use { openTextPanel(); assertThemeIs(themeOppositeThePhone) }
     }
 
     @Test
-    fun withNothingSaved_startsAtChapter1sIntroductionInSize24FollowingTheSystem() {
+    fun withNothingSaved_startsAtChapter1sIntroductionInTheDefaultSizeFollowingTheSystem() {
         seed(v1 = true)
         ActivityScenario.launch(MainActivity::class.java).use {
             waitForIntro(1)
-            openMenu()
-            assertDark(systemIsDark)
-            assertFontSize(24)
+            openTextPanel()
+            assertThemeIs(phonesTheme)
+            assertSliderAt(23f)
         }
     }
 
@@ -134,10 +123,13 @@ class V1SettingsFormatTest : AppTest() {
             it[systemTheme] = false
         }
         reopenAt(303).use {
+            openTextPanel()
+            assertThemeIs(themeOppositeThePhone)
+            assertSliderAt(28f)
+            Espresso.pressBack()   // closes the panel
+            rule.waitForIdle()
             openMenu()
-            assertDark(!systemIsDark)
             assertMenuBookmarks(303, 152)
-            assertFontSize(28)
         }
     }
 }

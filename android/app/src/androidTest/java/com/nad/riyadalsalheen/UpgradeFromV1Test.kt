@@ -1,9 +1,7 @@
 package com.nad.riyadalsalheen
 
-import androidx.compose.ui.test.assertIsDisplayed
-import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithText
-import androidx.compose.ui.test.performClick
+import androidx.test.espresso.Espresso
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
 import org.junit.Assert.assertTrue
@@ -33,14 +31,14 @@ class UpgradeFromV1Test : AppTest() {
         reopenAt(154).use {
             rule.waitForIdle()
             assertTrue("the hadith text in 28 sp", rule.onAllNodes(hadithTextIn(28f)).fetchSemanticsNodes().isNotEmpty())
+            openTextPanel()
+            assertSliderAt(28f)
+            assertThemeIs(if (systemIsDark) R.string.theme_light else R.string.theme_dark)   // v1 was switched away from the system's
+            Espresso.pressBack()   // closes the panel
+            rule.waitForIdle()
             openMenu()
-            // The theme button offers the other theme: v1 was switched away from the system's.
-            rule.onNodeWithContentDescription(if (systemIsDark) string(R.string.common_switch_to_dark_mode) else string(R.string.common_switch_to_light_mode))
-                .assertIsDisplayed()
             val tops = listOf(154, 152).map { rule.onNodeWithText(it.arabic()).fetchSemanticsNode().boundsInRoot.top }
             assertTrue("bookmarks 154 then 152, at $tops", tops[0] < tops[1])
-            rule.onNodeWithContentDescription(string(R.string.common_font_size)).performClick()
-            rule.onNodeWithText(string(R.string.common_size, 28.arabic())).assertIsDisplayed()
         }
     }
 }

@@ -22,6 +22,10 @@ import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import androidx.lifecycle.Lifecycle
 import androidx.test.espresso.Espresso
+import androidx.compose.ui.semantics.SemanticsActions
+import androidx.compose.ui.semantics.getOrNull
+import androidx.compose.ui.test.SemanticsMatcher
+import androidx.compose.ui.test.onAllNodesWithText
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
 import com.nad.riyadalsalheen.model.Book
@@ -66,6 +70,34 @@ class ScreensTest : AppTest() {
             rule.onNodeWithText("باب التوبة").performClick()   // its second chapter, which opens with its introduction
             waitForIntro(2)
         }
+    }
+
+    // The top bar's chapter name
+
+    @Test
+    fun theChapterName_dropsDownInFull_backClosesIt_andItsButtonOpensTheChapters() {
+        seed()
+        launchAt(5).use {
+            val button = string(R.string.hadith_show_all_chapters)
+            fun tapTheName() = rule.onNode(hasClickLabel(string(R.string.hadith_show_full_chapter_name))).performClick()
+            assertNotShown(rule.onAllNodesWithText(button))
+            tapTheName()
+            rule.onNodeWithText(button).assertIsDisplayed()
+            Espresso.pressBack()
+            rule.waitForIdle()
+            assertNotShown(rule.onAllNodesWithText(button))
+            waitForHadith(5)
+            tapTheName()
+            rule.onNodeWithText(button).performClick()
+            rule.onNodeWithText(string(R.string.common_chapter_count, 83.arabic())).assertIsDisplayed()   // the first book's
+            Espresso.pressBack()
+            waitForHadith(5)
+            assertNotShown(rule.onAllNodesWithText(button))
+        }
+    }
+
+    private fun hasClickLabel(label: String) = SemanticsMatcher("click label $label") {
+        it.config.getOrNull(SemanticsActions.OnClick)?.label == label
     }
 
     @Test
@@ -130,11 +162,11 @@ class ScreensTest : AppTest() {
                 }
                 return shown
             }
-            rule.onRoot().performTouchInput { click(center) }
+            rule.onNode(hadithHeading(5)).performTouchInput { click() }
             rule.waitUntil(timeoutMillis = 5_000) { !systemBarsShown() }
             rule.onNodeWithContentDescription(string(R.string.common_menu)).assertIsNotDisplayed()   // the top bar
             swipe(5)
-            rule.onRoot().performTouchInput { click(center) }
+            rule.onNode(hadithHeading(6)).performTouchInput { click() }
             // Not the system bars' return: under test the app's copy of their state stays "hidden"
             // although the system shows them again (seen with dumpsys window on the phone emulator).
             rule.onNodeWithContentDescription(string(R.string.common_menu)).assertIsDisplayed()

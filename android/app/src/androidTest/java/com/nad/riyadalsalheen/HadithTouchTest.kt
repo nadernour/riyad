@@ -9,16 +9,20 @@ import androidx.compose.ui.test.junit4.v2.createComposeRule
 import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.onRoot
+import androidx.compose.ui.test.performScrollTo
 import androidx.compose.ui.test.performTouchInput
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.test.ext.junit.runners.AndroidJUnit4
+import androidx.test.platform.app.InstrumentationRegistry
+import com.nad.riyadalsalheen.model.AppTheme
 import com.nad.riyadalsalheen.model.Book
 import com.nad.riyadalsalheen.model.Chapter
 import com.nad.riyadalsalheen.model.Hadith
 import com.nad.riyadalsalheen.model.HadithPage
 import com.nad.riyadalsalheen.model.MatnPiece
 import com.nad.riyadalsalheen.model.Role
+import com.nad.riyadalsalheen.model.Section
 import com.nad.riyadalsalheen.ui.screens.HadithDetailContent
 import com.nad.riyadalsalheen.ui.screens.HadithDetailUiState
 import com.nad.riyadalsalheen.ui.theme.RiyadalsalheenTheme
@@ -63,13 +67,16 @@ class HadithTouchTest {
     /** Where a settled page's title ends on the right (right to left, where it starts), measured when the screen first shows. */
     private var titleRight = 0.dp
 
+    private val toggled = mutableListOf<Section>()
+
     private fun show(start: Int = 1) {
         rule.setContent {
-            RiyadalsalheenTheme(darkTheme = false) {
+            RiyadalsalheenTheme(AppTheme.LIGHT) {
                 HadithDetailContent(
                     uiState = HadithDetailUiState(initPage = start - 1, pageCount = count),
                     getPage = { details(it + 1) },
-                    loadAndGetPage = { details(it + 1) }
+                    loadAndGetPage = { details(it + 1) },
+                    onToggleSection = { toggled += it }
                 )
             }
         }
@@ -401,6 +408,15 @@ class HadithTouchTest {
         assertEquals("top bar hidden", 0, page())
         rule.onRoot().performTouchInput { click(center) }
         assertEquals("top bar back", 1, page())
+    }
+
+    @Test
+    fun tapOnASectionHeading_togglesItAlone() {
+        show(1)
+        val heading = InstrumentationRegistry.getInstrumentation().targetContext.getString(R.string.hadith_benefits_heading)
+        rule.onAllNodesWithText(heading)[0].performScrollTo().performTouchInput { click() }
+        assertEquals(listOf(Section.BENEFITS), toggled)
+        assertEquals("top bar still shown", 1, page())
     }
 
     @Test

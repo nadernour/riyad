@@ -8,7 +8,8 @@ import androidx.test.uiautomator.UiAutomatorTestScope
 import androidx.test.uiautomator.descendants
 import androidx.test.uiautomator.textAsString
 import androidx.test.uiautomator.uiAutomator
-import org.junit.Assert.assertNull
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertTrue
 import org.junit.Assert.fail
 import org.junit.Before
 import org.junit.Test
@@ -106,32 +107,33 @@ class ReleaseTest {
     @Test
     fun theFontSizeAndTheme_areSavedAndKeptAfterARestart() = uiAutomator {
         open()
-        openMenu()
-        // The theme button offers the other theme; switch to it.
-        val toDark = onElementOrNull(2_000) { contentDescription?.toString() == "التبديل إلى الوضع الليلي" } != null
-        val offered = if (toDark) "التبديل إلى الوضع الليلي" else "التبديل إلى الوضع النهاري"
-        val other = if (toDark) "التبديل إلى الوضع النهاري" else "التبديل إلى الوضع الليلي"
-        button(offered).click()
-        button(other)
-        button("حجم الخط").click()   // closes the menu, opens the dialog
-        text("الحجم: ٢٤")
-        setSlider(18f)
-        text("الحجم: ١٨")
-        pressBack()   // closes the dialog
+        button("حجم الخط والمظهر").click()
+        assertEquals(23f, slider().rangeInfo.current, 0.01f)
+        text("ورقي").click()
+        setSlider(38f)
+        waitForStableInActiveWindow()
+        pressBack()   // closes the panel
         restart()
-        openMenu()
-        button(other)
-        assertNull("the theme came back as before", onElementOrNull(2_000) { contentDescription?.toString() == offered })
-        button("حجم الخط").click()
-        text("الحجم: ١٨")
+        button("حجم الخط والمظهر").click()
+        waitForStableInActiveWindow()
+        assertEquals(38f, slider().rangeInfo.current, 0.01f)
+        assertTrue("the theme was kept", activeWindowRoot().descendants().any { node ->
+            (node.isChecked || node.isSelected) &&
+                    (listOf(node) + node.descendants()).any { it.text?.toString() == "ورقي" }
+        })
     }
 
-    /** The font dialog's slider, set as accessibility services set one (it is the only one on screen). */
-    private fun UiAutomatorTestScope.setSlider(value: Float) {
-        val slider = activeWindowRoot().descendants().first { node ->
+    /** The text size's slider, the only one on screen. */
+    private fun UiAutomatorTestScope.slider(): AccessibilityNodeInfo {
+        button("حجم الخط")
+        return activeWindowRoot().descendants().first { node ->
             node.actionList.any { it.id == AccessibilityAction.ACTION_SET_PROGRESS.id }
         }
-        slider.performAction(AccessibilityAction.ACTION_SET_PROGRESS.id,
+    }
+
+    /** Set as accessibility services set one. */
+    private fun UiAutomatorTestScope.setSlider(value: Float) {
+        slider().performAction(AccessibilityAction.ACTION_SET_PROGRESS.id,
             Bundle().apply { putFloat(AccessibilityNodeInfo.ACTION_ARGUMENT_PROGRESS_VALUE, value) })
     }
 

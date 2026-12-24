@@ -11,16 +11,12 @@ import androidx.compose.material3.DrawerValue
 import androidx.compose.material3.ModalNavigationDrawer
 import androidx.compose.material3.rememberDrawerState
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
-import androidx.compose.runtime.setValue
 import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
-import com.nad.riyadalsalheen.ui.components.FontSizeDialog
+import com.nad.riyadalsalheen.model.AppTheme
 import com.nad.riyadalsalheen.ui.components.LoadingContent
 import com.nad.riyadalsalheen.ui.components.NavigationDrawer
 import com.nad.riyadalsalheen.ui.screens.AboutScreen
@@ -42,12 +38,12 @@ class MainActivity : ComponentActivity() {
         setContent {
             val viewModel: MainViewModel = viewModel()
 
-            val isDarkMode = if(viewModel.systemTheme.value) isSystemInDarkTheme() else !isSystemInDarkTheme()
-            RiyadalsalheenTheme (isDarkMode, activity = this) {
+            val theme = viewModel.theme.value ?: if (isSystemInDarkTheme()) AppTheme.DARK else AppTheme.LIGHT
+            RiyadalsalheenTheme(theme, activity = this) {
                 if (!viewModel.isInitialDataLoaded.value) {
                     LoadingContent()
                 } else {
-                    MainActivityComposable(viewModel)
+                    MainActivityComposable(viewModel, theme)
                 }
             }
 
@@ -56,10 +52,9 @@ class MainActivity : ComponentActivity() {
 }
 
 @Composable
-fun MainActivityComposable(viewModel: MainViewModel) {
+fun MainActivityComposable(viewModel: MainViewModel, theme: AppTheme) {
     val navController = rememberNavController()
     val drawerState = rememberDrawerState(initialValue = DrawerValue.Closed)
-    var showFontSizeDialog by remember { mutableStateOf(false) }
     val coroutineScope = rememberCoroutineScope()
 
     // Bookmarks, the menu and the chapters move the reader to the page, so back then leaves the
@@ -80,9 +75,7 @@ fun MainActivityComposable(viewModel: MainViewModel) {
                 onNavigateToBookmarks = { navController.navigate("bookmarks") },
                 onOpenChapters = { navController.navigate("chapters") },
                 onNavigateToPage = { moveReaderTo(it) },
-                onFontSizeChange = { showFontSizeDialog = true },
-                onClose = { coroutineScope.launch { drawerState.close() } },
-                onToggleDarkMode = { viewModel.toggleSystemTheme() }
+                onClose = { coroutineScope.launch { drawerState.close() } }
             )
         }
     ) {
@@ -98,7 +91,9 @@ fun MainActivityComposable(viewModel: MainViewModel) {
                 HadithDetailScreen(
                     initPage = pageIndex,
                     viewModel = viewModel,
+                    theme = theme,
                     onOpenDrawer = { coroutineScope.launch { drawerState.open() } },
+                    onOpenChapters = { navController.navigate("chapters") },
                     onNavigateToSearch = { navController.navigate("search") }
                 )
             }
@@ -145,14 +140,5 @@ fun MainActivityComposable(viewModel: MainViewModel) {
                 )
             }
         }
-    }
-
-    // Font Size Dialog
-    if (showFontSizeDialog) {
-        FontSizeDialog(
-            fontSize = viewModel.fontSize.floatValue,
-            onUpdateFontSize = {viewModel.updateFontSize(it)},
-            onDismiss = { showFontSizeDialog = false }
-        )
     }
 }
