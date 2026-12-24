@@ -1,20 +1,29 @@
 package com.nad.riyadalsalheen.ui.components
 
-import android.content.res.Resources
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.text.AnnotatedString
 import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.text.buildAnnotatedString
-import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.withStyle
-import com.nad.riyadalsalheen.R
+import com.nad.riyadalsalheen.model.arabic
 import com.nad.riyadalsalheen.model.HadithPage
 import com.nad.riyadalsalheen.model.IntroPart
 import com.nad.riyadalsalheen.model.IntroPiece
 import com.nad.riyadalsalheen.model.introParts
 import com.nad.riyadalsalheen.model.MatnPiece
+import com.nad.riyadalsalheen.model.Page
 import com.nad.riyadalsalheen.model.Role
+
+/** The page's title, after the hadith's number in the accent colour. */
+@Composable
+fun headingText(page: Page): AnnotatedString {
+    val number = SpanStyle(color = MaterialTheme.colorScheme.primary)
+    return buildAnnotatedString {
+        if (page is HadithPage) withStyle(number) { append("${page.hadith.id.arabic()} ") }
+        append(page.title)
+    }
+}
 
 /** The hadith text: the Prophet's words set apart, and Nawawi's own notes in it softer. */
 @Composable
@@ -37,57 +46,19 @@ fun matnText(pieces: List<MatnPiece>): AnnotatedString {
     }
 }
 
-/** The commentary of Nuzhat al-Muttaqin: word meanings, benefits, and a cross-reference. */
-fun commentaryText(page: HadithPage, resources: Resources): AnnotatedString {
-    val bold = SpanStyle(fontWeight = FontWeight.Bold)
-    return buildAnnotatedString {
-        fun heading(id: Int) {
-            if (length > 0) append("\n\n")
-            withStyle(bold) { append(resources.getString(id)) }
-        }
-        fun bullets(items: List<String>) = items.forEach { append("\n■ "); append(it) }
+/** A section's words: its lines, each with an opening in bold if it has one. */
+class SectionLine(val bold: String, val text: String)
 
-        if (page.meanings.isNotEmpty()) {
-            heading(R.string.hadith_word_meanings_heading)
-            page.meanings.forEach {
-                append("\n")
-                withStyle(bold) { append(it.term) }
-                append(" : ")
-                append(it.meaning)
-            }
-        }
-        if (page.benefits.isNotEmpty()) {
-            heading(
-                if (page.benefitsShared) R.string.hadith_benefits_with_other_hadiths_heading
-                else R.string.hadith_benefits_heading
-            )
-            bullets(page.benefits)
-        }
-        if (page.sharedBenefits.isNotEmpty()) {
-            heading(R.string.hadith_shared_benefits_heading)
-            bullets(page.sharedBenefits)
-        }
-        page.crossRef?.let {
-            if (length > 0) append("\n\n")
-            append(it)
-        }
-    }
+fun meaningLines(page: HadithPage) = page.meanings.map { SectionLine(it.term, ": ${it.meaning}") }
+
+/** The benefits, then those shared with other hadith, under their own heading if the hadith has both. */
+fun benefitLines(page: HadithPage, sharedHeading: String) = buildList {
+    page.benefits.forEach { add(SectionLine("", it)) }
+    if (page.benefits.isNotEmpty() && page.sharedBenefits.isNotEmpty()) add(SectionLine(sharedHeading, ""))
+    page.sharedBenefits.forEach { add(SectionLine("", it)) }
 }
 
-/** The narrators' biographies, in the order they appear in the hadith. */
-fun narratorsText(page: HadithPage, resources: Resources): AnnotatedString = buildAnnotatedString {
-    val heading = resources.getString(
-        if (page.narrators.size == 1) R.string.hadith_narrator_biography_heading
-        else R.string.hadith_narrators_biographies_heading
-    )
-    withStyle(SpanStyle(fontWeight = FontWeight.Bold)) { append(heading) }
-    page.narrators.forEach {
-        append("\n")
-        withStyle(SpanStyle(fontWeight = FontWeight.Bold)) { append(it.name) }
-        append(" ")
-        append(it.biography)
-    }
-}
+fun narratorLines(page: HadithPage) = page.narrators.map { SectionLine(it.name, " ${it.biography}") }
 
 /** A chapter's introduction: Nawawi's words, and each verse with its surah and ayahs. */
 @Composable

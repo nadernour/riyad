@@ -11,13 +11,9 @@ A free, offline Android app for reading Imam al-Nawawi's *Riyad al-Salihin* (Ø±Ù
 
 ## The app
 
-**Features.** Everything v1 does: one hadith per page with swiping, full-screen reading, book and chapter titles above each hadith, bookmarks, search by word (ignoring tashkeel) or number, browsing by book and chapter, font size, dark mode, reopening at the last page read, sharing, an About screen.
+**Features.** Everything v1 does: one hadith per page with swiping, full-screen reading, book and chapter titles above each hadith, bookmarks, search by word (ignoring tashkeel) or number, browsing by book and chapter, font size, themes, reopening at the last page read, sharing, an About screen.
 
 **New:** the narrator's biography, in a section at the end of the page; a page for each chapter's introduction (Nawawi's lead-ins and the verses he quotes, with surah and verse), before its first hadith.
-
-**Fixes** (what v2 still has to fix in v1):
-
-- A System/Light/Dark theme setting.
 
 **What it shows** is only the book's text: none of v1's commentary, and none of *Nuzhat*'s footnotes on the verses.
 
@@ -59,6 +55,7 @@ CLAUDE.md    what a Claude Code session needs to know
 - Word meanings, benefits and narrator biographies: *Nuzhat al-Muttaqin Sharh Riyad al-Salihin* by Dr. Mustafa Said al-Khin, Dr. Mustafa al-Bugha, Muhyiddin Mistu, Ali al-Sharbaji and Muhammad Amin Lutfi (Mu'assasat al-Risala)
 - Page scans and OCR text: [aljam3.com](https://aljam3.com)
 - Text of the Qur'an in the chapter introductions: [Tanzil](https://tanzil.net)
+- Fonts: Noto Naskh Arabic and Noto Sans Arabic (SIL Open Font License)
 - Cross-checks: [sunnah.com](https://sunnah.com) (through hadith-json) and [hadith-api](https://github.com/fawazahmed0/hadith-api) (public domain, Unlicense)
 
 The MIT License ([LICENSE](LICENSE)) covers the code only. The text of *Nuzhat al-Muttaqin* belongs to its authors and publisher.

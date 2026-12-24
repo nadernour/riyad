@@ -9,12 +9,15 @@ import androidx.compose.ui.semantics.getOrNull
 import androidx.compose.ui.test.ExperimentalTestApi
 import androidx.compose.ui.test.SemanticsMatcher
 import androidx.compose.ui.test.SemanticsNodeInteractionCollection
+import androidx.compose.ui.test.assertCountEquals
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.assertIsNotDisplayed
+import androidx.compose.ui.test.assertIsSelected
 import androidx.compose.ui.test.hasSetTextAction
 import androidx.compose.ui.test.hasText
+import androidx.compose.ui.test.isSelected
 import androidx.compose.ui.test.junit4.v2.createEmptyComposeRule
-import androidx.compose.ui.test.onAllNodesWithContentDescription
+import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.onRoot
@@ -35,6 +38,7 @@ import com.nad.riyadalsalheen.model.arabic
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.runBlocking
 import org.junit.After
+import org.junit.Assert.assertEquals
 import org.junit.AssumptionViolatedException
 import org.junit.Rule
 import org.junit.rules.TestRule
@@ -153,8 +157,33 @@ abstract class AppTest {
         rule.waitForIdle()
     }
 
-    /** The menu is closed: its font-size button is not on screen. */
-    fun assertMenuClosed() = assertNotShown(rule.onAllNodesWithContentDescription(string(R.string.common_font_size)))
+    /** The menu is closed: the version, at its foot, is not on screen. */
+    fun assertMenuClosed() {
+        val version = context.packageManager.getPackageInfo(context.packageName, 0).versionName!!
+        assertNotShown(rule.onAllNodesWithText(string(R.string.common_version, version)))
+    }
+
+    /** The panel with the text size and the theme, over the hadith page. */
+    fun openTextPanel() {
+        rule.onNodeWithContentDescription(string(R.string.common_text_and_theme)).performClick()
+        rule.waitForIdle()
+    }
+
+    /** The open panel's slider stands at [size]. */
+    fun assertSliderAt(size: Float) {
+        val info = rule.onNodeWithContentDescription(string(R.string.common_font_size))
+            .fetchSemanticsNode().config[SemanticsProperties.ProgressBarRangeInfo]
+        assertEquals("the slider", size, info.current, 0.01f)
+    }
+
+    /** The open panel marks this theme, and no other, as the one in use. */
+    fun assertThemeIs(label: Int) {
+        rule.onNodeWithText(string(label)).assertIsSelected()
+        rule.onAllNodes(isSelected()).assertCountEquals(1)
+    }
+
+    /** The theme that follows the phone, before the reader chooses one. */
+    val phonesTheme get() = if (systemIsDark) R.string.theme_dark else R.string.theme_light
 
     /** Open a screen from the menu, which closes. */
     fun openFromMenu(label: String) {
@@ -179,13 +208,13 @@ abstract class AppTest {
                 Configuration.UI_MODE_NIGHT_YES
 
     /**
-     * The hadith's own text, in [size] sp: the page draws it with a line height of 1.8 times its
-     * size (the commentary 1.6), which tells it from every other text.
+     * The hadith's own text, in [size] sp: with a line height of 1.95 times its size, which tells
+     * it from the interface's text; the title and the commentary have sizes of their own.
      */
     fun hadithTextIn(size: Float) = SemanticsMatcher("the hadith text in $size sp") { node ->
         val layouts = mutableListOf<TextLayoutResult>()
         node.config.getOrNull(SemanticsActions.GetTextLayoutResult)?.action?.invoke(layouts)
         val style = layouts.firstOrNull()?.layoutInput?.style
-        style != null && style.fontSize.value == size && abs(style.lineHeight.value - size * 1.8f) < 0.01f
+        style != null && style.fontSize.value == size && abs(style.lineHeight.value - size * 1.95f) < 0.01f
     }
 }

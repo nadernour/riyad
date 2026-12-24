@@ -6,7 +6,6 @@
     <string name="common_menu">القائمة</string>
     <string name="common_search">بحث</string>
     <string name="common_share">مشاركة</string>
-    <string name="common_ok">حسناً</string>
     <string name="common_cancel">إلغاء</string>
     <string name="common_clear">مسح</string>
     <string name="common_clear_all">مسح الكل</string>
@@ -14,9 +13,11 @@
     <string name="common_about_app">حول التطبيق</string>
     <string name="common_version">الإصدار %1$s</string>
     <string name="common_font_size">حجم الخط</string>
-    <string name="common_size">الحجم: %1$s</string>
-    <string name="common_switch_to_light_mode">التبديل إلى الوضع النهاري</string>
-    <string name="common_switch_to_dark_mode">التبديل إلى الوضع الليلي</string>
+    <string name="common_theme">المظهر</string>
+    <string name="common_text_and_theme">حجم الخط والمظهر</string>
+    <string name="common_close">إغلاق</string>
+    <string name="common_open">مفتوح</string>
+    <string name="common_closed">مغلق</string>
     <string name="common_the_hadith">الحديث</string>
     <string name="common_hadith_number">الحديث %1$s</string>
     <string name="common_hadith_count">%1$s حديث</string>
@@ -35,13 +36,23 @@
     <string name="common_no_results">لم يتم العثور على نتائج</string>
     <string name="common_results_count">عدد النتائج: %1$s</string>
 
+    <!-- Themes -->
+    <string name="theme_light">فاتح</string>
+    <string name="theme_dark">داكن</string>
+    <string name="theme_sepia">ورقي</string>
+    <string name="theme_gruvbox">جروفبوكس</string>
+    <string name="theme_black">أسود</string>
+
     <!-- Hadith page -->
-    <string name="hadith_word_meanings_heading">لغة الحديث :</string>
-    <string name="hadith_benefits_heading">أفاد الحديث :</string>
-    <string name="hadith_benefits_with_other_hadiths_heading">أفاد الحديث، مع أحاديث أخرى :</string>
-    <string name="hadith_shared_benefits_heading">فوائد مشتركة مع أحاديث أخرى :</string>
-    <string name="hadith_narrator_biography_heading">ترجمة الراوي :</string>
-    <string name="hadith_narrators_biographies_heading">تراجم الرواة :</string>
+    <string name="hadith_show_full_chapter_name">عرض اسم الباب كاملاً</string>
+    <string name="hadith_show_all_chapters">عرض جميع الأبواب</string>
+    <string name="hadith_share">مشاركة %1$s</string>
+    <string name="hadith_word_meanings_heading">لغة الحديث</string>
+    <string name="hadith_benefits_heading">أفاد الحديث</string>
+    <string name="hadith_benefits_with_other_hadiths_heading">أفاد الحديث، مع أحاديث أخرى</string>
+    <string name="hadith_shared_benefits_heading">فوائد مشتركة مع أحاديث أخرى</string>
+    <string name="hadith_narrator_biography_heading">ترجمة الراوي</string>
+    <string name="hadith_narrators_biographies_heading">تراجم الرواة</string>
     <string name="hadith_577_drawing">رسم توضيحي: مربع، وخط في وسطه خارج منه، وخطوط صغار على هذا الخط</string>
 
     <!-- Search -->

@@ -17,7 +17,6 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.material3.DrawerState
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
-import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.ModalDrawerSheet
 import androidx.compose.material3.Text
@@ -34,7 +33,6 @@ import androidx.compose.ui.unit.dp
 import com.nad.riyadalsalheen.R
 import com.nad.riyadalsalheen.model.PageSummary
 import com.nad.riyadalsalheen.model.arabic
-import com.nad.riyadalsalheen.ui.theme.LocalDarkTheme
 
 @Composable
 fun NavigationDrawer(
@@ -46,11 +44,8 @@ fun NavigationDrawer(
     onNavigateToPage: (String) -> Unit = {},
     onNavigateToAbout: () -> Unit = {},
     onOpenChapters: () -> Unit = {},
-    onFontSizeChange: () -> Unit = {},
-    onToggleDarkMode: () -> Unit = {},
     onClose: () -> Unit = {}
 ) {
-    val isDarkMode = LocalDarkTheme.current
     ModalDrawerSheet(
         drawerState = drawerState,
         modifier = Modifier.fillMaxWidth(0.85f),
@@ -83,35 +78,6 @@ fun NavigationDrawer(
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
                         modifier = Modifier.padding(top = 4.dp)
                     )
-                }
-
-                Column(
-                    horizontalAlignment = Alignment.End
-                ) {
-                    IconButton(onClick = onToggleDarkMode) {
-                        Icon(
-                            imageVector = ImageVector.vectorResource(
-                                if (isDarkMode) R.drawable.ic_dark_mode_24
-                                else R.drawable.ic_light_mode_24
-                            ),
-                            contentDescription = stringResource(
-                                if (isDarkMode) R.string.common_switch_to_light_mode
-                                else R.string.common_switch_to_dark_mode
-                            ),
-                            tint = MaterialTheme.colorScheme.onSurfaceVariant
-                        )
-                    }
-
-                    IconButton(onClick = {
-                        onFontSizeChange()
-                        onClose()
-                    }) {
-                        Icon(
-                            imageVector = ImageVector.vectorResource(R.drawable.ic_text_fields_24),
-                            contentDescription = stringResource(R.string.common_font_size),
-                            tint = MaterialTheme.colorScheme.onSurfaceVariant
-                        )
-                    }
                 }
             }
 

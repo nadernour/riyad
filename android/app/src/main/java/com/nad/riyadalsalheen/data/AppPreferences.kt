@@ -10,36 +10,44 @@ import androidx.datastore.preferences.core.floatPreferencesKey
 import androidx.datastore.preferences.core.longPreferencesKey
 import androidx.datastore.preferences.core.stringPreferencesKey
 import androidx.datastore.preferences.preferencesDataStore
+import com.nad.riyadalsalheen.model.AppTheme
 import com.nad.riyadalsalheen.model.PageKey
+import com.nad.riyadalsalheen.model.Section
+import com.nad.riyadalsalheen.model.TextSize
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.map
-
-const val DEFAULT_FONT_SIZE = 24f
 
 val Context.dataStore: DataStore<Preferences> by preferencesDataStore(name = "settings")
 
 class AppPreferences(private val context: Context) {
     companion object {
-        val SYSTEM_THEME = booleanPreferencesKey("SYSTEM_THEME")
+        val THEME = stringPreferencesKey("theme")
+        private val V1_SYSTEM_THEME = booleanPreferencesKey("SYSTEM_THEME")
         val FONT_SIZE = floatPreferencesKey("font_size")
         val BOOKMARKS = stringPreferencesKey("bookmarks")
         val READING_PROGRESS = stringPreferencesKey("reading_progress")
         val APP_VERSION = longPreferencesKey("app_version")
     }
 
-    // Save dark theme preference
-    // Save theme mode preference
-    suspend fun saveSystemTheme(systemTheme: Boolean) {
-        context.dataStore.edit { preferences ->
-            preferences[SYSTEM_THEME] = systemTheme
-        }
+    suspend fun saveTheme(theme: AppTheme) {
+        context.dataStore.edit { it[THEME] = theme.name }
     }
 
-    // Get theme mode preference
-    val systemTheme: Flow<Boolean> = context.dataStore.data
+    /** The theme the reader chose; null until they do, when the app follows the phone. */
+    val theme: Flow<AppTheme?> = context.dataStore.data
+        .map { preferences -> AppTheme.entries.find { it.name == preferences[THEME] } }
+
+    /** The sections open on every hadith. */
+    val openSections: Flow<Set<Section>> = context.dataStore.data
         .map { preferences ->
-            preferences[SYSTEM_THEME] ?: true
+            Section.entries.filter { preferences[sectionKey(it)] ?: it.startsOpen }.toSet()
         }
+
+    suspend fun saveSectionOpen(section: Section, open: Boolean) {
+        context.dataStore.edit { it[sectionKey(section)] = open }
+    }
+
+    private fun sectionKey(section: Section) = booleanPreferencesKey("section_open_${section.name}")
 
     // Save font size
     suspend fun saveFontSize(size: Float) {
@@ -51,7 +59,7 @@ class AppPreferences(private val context: Context) {
     // Get font size
     val fontSize: Flow<Float> = context.dataStore.data
         .map { preferences ->
-            preferences[FONT_SIZE] ?: DEFAULT_FONT_SIZE
+            (preferences[FONT_SIZE] ?: TextSize.DEFAULT).coerceIn(TextSize.MIN, TextSize.MAX)
         }
 
     /** A page's key (Page.kt): "87" for hadith 87, "c9" for chapter 9's introduction. */
@@ -107,10 +115,10 @@ class AppPreferences(private val context: Context) {
      * Before anything reads the settings: brings settings saved by an older version of the app
      * ([APP_VERSION] missing: v1, or a fresh install) up to [appVersion], one step at a time.
      */
-    suspend fun initialize(appVersion: Long, hadithV1ToV2: (Int) -> Int?) {
+    suspend fun initialize(appVersion: Long, systemIsDark: Boolean, hadithV1ToV2: (Int) -> Int?) {
         context.dataStore.edit { preferences ->
             val from = preferences[APP_VERSION] ?: 0
-            if (from < 20000) fromV1(preferences, hadithV1ToV2)
+            if (from < 20000) fromV1(preferences, systemIsDark, hadithV1ToV2)
             preferences[APP_VERSION] = appVersion
         }
     }
@@ -118,8 +126,13 @@ class AppPreferences(private val context: Context) {
     /**
      * v1 saved hadith by its own ids, the last one read as a number. Maps them to the book's
      * numbers with [hadithV1ToV2] (null: no such hadith, dropped) and saves the last one as its page key.
+     * Its theme was the phone's or the opposite of it: the opposite becomes the theme that shows now.
      */
-    private fun fromV1(preferences: MutablePreferences, hadithV1ToV2: (Int) -> Int?) {
+    private fun fromV1(preferences: MutablePreferences, systemIsDark: Boolean, hadithV1ToV2: (Int) -> Int?) {
+        if (preferences[V1_SYSTEM_THEME] == false) {
+            preferences[THEME] = (if (systemIsDark) AppTheme.LIGHT else AppTheme.DARK).name
+        }
+        preferences -= V1_SYSTEM_THEME
         // v1's number is under the same name: asMap reads it without casting it to text
         val lastRead = preferences.asMap()[READING_PROGRESS] as? Int
         if (lastRead != null) {
