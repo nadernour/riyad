@@ -1,0 +1,6 @@
+<!-- The Prophet's drawing ﷺ in hadith 577, as on page 497 of the book -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:height="91dp" android:viewportHeight="190" android:viewportWidth="440" android:width="210dp">
+
+    <path android:pathData="M340,88V8H8V182H340V112M18,100H432M82,100V54M118,100V54M165,100V32M204,100V54M240,100V54" android:strokeColor="@android:color/white" android:strokeWidth="6"/>
+
+</vector>
