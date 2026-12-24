@@ -1,56 +1,57 @@
 package com.nad.riyadalsalheen.ui.screens
 
-import androidx.compose.animation.AnimatedVisibility
-import androidx.compose.animation.expandVertically
-import androidx.compose.animation.fadeIn
-import androidx.compose.animation.fadeOut
-import androidx.compose.animation.shrinkVertically
-import androidx.compose.foundation.background
+import android.content.res.Resources
 import androidx.compose.foundation.clickable
-import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.LazyListState
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.lazy.rememberLazyListState
-import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.material3.Card
-import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
-import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
-import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.platform.LocalResources
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.res.vectorResource
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.selected
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.semantics.stateDescription
+import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import com.nad.riyadalsalheen.R
+import com.nad.riyadalsalheen.data.simplify
 import com.nad.riyadalsalheen.model.Book
 import com.nad.riyadalsalheen.model.Chapter
 import com.nad.riyadalsalheen.model.Page
 import com.nad.riyadalsalheen.model.arabic
+import com.nad.riyadalsalheen.ui.components.ListNote
 import com.nad.riyadalsalheen.ui.components.LoadingContent
+import com.nad.riyadalsalheen.ui.components.MAX_TEXT_WIDTH
+import com.nad.riyadalsalheen.ui.components.SearchField
+import com.nad.riyadalsalheen.ui.components.TitleBar
 
+/** The books, one of them open on its chapters: at first the reader's, with its chapter in view. */
 @Composable
 fun ChaptersScreen(
     books: List<Book>,
@@ -63,184 +64,130 @@ fun ChaptersScreen(
         return LoadingContent()
     }
 
-    var expandedBookId by remember { mutableIntStateOf(-1) }
-    val lazyListState = rememberLazyListState()
-    LaunchedEffect(Unit) {
-        lazyListState.animateScrollToItem(index = currentPage.book.id - 1)
-    }
+    val chaptersOf = remember(chapters) { chapters.groupBy { it.bookId } }
+    var openBook by rememberSaveable { mutableIntStateOf(currentPage.book.id) }
+    var filter by rememberSaveable { mutableStateOf("") }
+    val wanted = simplify(filter)
+    val listState = rememberLazyListState(
+        // its place among the rows, with two rows before it in view
+        initialFirstVisibleItemIndex = (books.indexOf(currentPage.book) + 1 +
+                chaptersOf[currentPage.book.id].orEmpty().indexOf(currentPage.chapter) - 2).coerceAtLeast(0)
+    )
+
+    @Composable
+    fun chapterRow(chapter: Chapter) = ListRow(
+        title = chapter.title,
+        isCurrent = chapter.id == currentPage.chapter.id,
+        style = MaterialTheme.typography.bodyMedium,
+        modifier = Modifier
+            .clickable { onNavigateToChapter(chapter.id) }
+            .padding(start = 20.dp)
+    )
 
     Scaffold(
-        topBar = {
-            TopAppBar(
-                title = { Text(stringResource(R.string.common_browse_chapters), style = MaterialTheme.typography.titleLarge) },
-                navigationIcon = {
-                    IconButton(onClick = onBackPressed) {
-                        Icon(
-                            imageVector = ImageVector.vectorResource(id = R.drawable.ic_arrow_back_24),
-                            contentDescription = stringResource(R.string.common_back)
-                        )
-                    }
-                }
-            )
-        }
+        topBar = { TitleBar(stringResource(R.string.common_chapters), onBackPressed) }
     ) { paddingValues ->
-        LazyColumn(
-            state = lazyListState,
-            modifier = Modifier
-                .fillMaxSize()
-                .padding(paddingValues),
-            contentPadding = PaddingValues(horizontal = 16.dp, vertical = 8.dp),
-            verticalArrangement = Arrangement.spacedBy(8.dp)
+        Column(
+            modifier = Modifier.fillMaxSize().padding(paddingValues),
+            horizontalAlignment = Alignment.CenterHorizontally
         ) {
-            items(books) { book ->
-                BookItem(
-                    book = book,
-                    chapters = chapters.filter { it.bookId == book.id },
-                    isExpanded = expandedBookId == book.id,
-                    isCurrentBook = currentPage.book.id == book.id,
-                    currentChapterId = currentPage.chapter.id,
-                    onExpandToggle = {
-                        expandedBookId = if (expandedBookId == book.id) -1 else book.id
-                    },
-                    onChapterClick = onNavigateToChapter
-                )
-            }
-        }
-    }
-}
-
-@Composable
-fun BookItem(
-    book: Book,
-    chapters: List<Chapter>,
-    isExpanded: Boolean,
-    isCurrentBook: Boolean,
-    currentChapterId: Int,
-    onExpandToggle: () -> Unit,
-    onChapterClick: (Int) -> Unit
-) {
-    Card(
-        modifier = Modifier.fillMaxWidth(),
-        colors = CardDefaults.cardColors(
-            containerColor = if (isCurrentBook)
-                MaterialTheme.colorScheme.secondaryContainer else MaterialTheme.colorScheme.surfaceBright
-        ),
-        shape = RoundedCornerShape(12.dp),
-        elevation = CardDefaults.cardElevation(
-            defaultElevation = if (isCurrentBook) 0.dp else 2.dp
-        )
-    ) {
-        Column {
-            // Book Header
-            Row(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .clickable { onExpandToggle() }
-                    .padding(16.dp),
-                verticalAlignment = Alignment.CenterVertically
-            ) {
-                Icon(
-                    imageVector = ImageVector.vectorResource(R.drawable.ic_menu_book_24),
-                    contentDescription = null,
-                    modifier = Modifier.size(24.dp),
-                    tint = if (isCurrentBook)
-                        MaterialTheme.colorScheme.primary
-                    else MaterialTheme.colorScheme.onSurfaceVariant
-                )
-
-                Spacer(modifier = Modifier.width(12.dp))
-
-                Column(modifier = Modifier.weight(1f)) {
-                    Text(
-                        text = book.title,
-                        style = MaterialTheme.typography.titleMedium,
-                        fontWeight = if (isCurrentBook) FontWeight.Bold else FontWeight.SemiBold,
-                        color = if (isCurrentBook)
-                            MaterialTheme.colorScheme.primary
-                        else MaterialTheme.colorScheme.onSurface
-                    )
-
-                    Text(
-                        text = stringResource(R.string.common_chapter_count, chapters.size.arabic()),
-                        style = MaterialTheme.typography.titleSmall,
-                        fontWeight = FontWeight.Medium,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant,
-                        modifier = Modifier.padding(top = 2.dp)
-                    )
-                }
-
-                Icon(
-                    imageVector = ImageVector.vectorResource(
-                        if (isExpanded)
-                            R.drawable.ic_expand_less_24
-                        else
-                            R.drawable.ic_expand_more_24
-                    ),
-                    contentDescription = null,
-                    modifier = Modifier.size(24.dp),
-                    tint = MaterialTheme.colorScheme.onSurfaceVariant
-                )
-            }
-
-            // Chapters list
-            AnimatedVisibility(
-                visible = isExpanded,
-                enter = expandVertically() + fadeIn(),
-                exit = shrinkVertically() + fadeOut()
-            ) {
-                Column {
-                    HorizontalDivider(
-                        color = MaterialTheme.colorScheme.outlineVariant.copy(alpha = 0.3f)
-                    )
-
-                    chapters.forEach { chapter ->
-                        ChapterItem(
-                            chapter = chapter,
-                            isSelected = chapter.id == currentChapterId,
-                            onClick = { onChapterClick(chapter.id) }
-                        )
+            SearchField(
+                text = filter,
+                hint = stringResource(R.string.chapters_find),
+                onChange = { filter = it },
+                modifier = Modifier.widthIn(max = MAX_TEXT_WIDTH).padding(horizontal = 16.dp, vertical = 4.dp)
+            )
+            val padding = PaddingValues(start = 20.dp, end = 20.dp, bottom = 16.dp)
+            if (wanted.isEmpty()) {
+                LazyColumn(Modifier.fillMaxSize(), listState, padding, horizontalAlignment = Alignment.CenterHorizontally) {
+                    books.forEach { book ->
+                        val isOpen = book.id == openBook
+                        val inBook = chaptersOf[book.id].orEmpty()
+                        item(key = "book ${book.id}") {
+                            BookRow(book, inBook.size, isOpen, book.id == currentPage.book.id) {
+                                openBook = if (isOpen) 0 else book.id
+                            }
+                        }
+                        if (isOpen) items(inBook, key = { it.id }) { chapterRow(it) }
                     }
                 }
+            } else {
+                val found = remember(wanted) { chapters.filter { wanted in simplify(it.title) } }
+                LazyColumn(
+                    Modifier.fillMaxSize(), remember(wanted) { LazyListState() }, padding,
+                    horizontalAlignment = Alignment.CenterHorizontally
+                ) {
+                    item {
+                        ListNote(if (found.isEmpty()) stringResource(R.string.common_no_results) else chapterCount(LocalResources.current, found.size))
+                    }
+                    items(found, key = { it.id }) { chapterRow(it) }
+                }
             }
         }
     }
 }
 
 @Composable
-fun ChapterItem(
-    chapter: Chapter,
-    isSelected: Boolean,
-    onClick: () -> Unit
-) {
+private fun BookRow(book: Book, chapters: Int, isOpen: Boolean, isCurrent: Boolean, onClick: () -> Unit) {
+    val state = stringResource(if (isOpen) R.string.common_open else R.string.common_closed)
+    ListRow(
+        title = book.title,
+        isCurrent = isCurrent,
+        style = MaterialTheme.typography.bodyLarge,
+        modifier = Modifier
+            .clickable(role = Role.Button, onClick = onClick)
+            .semantics { stateDescription = state }
+    ) {
+        Text(
+            text = chapterCount(LocalResources.current, chapters),
+            style = MaterialTheme.typography.bodySmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant
+        )
+        Icon(
+            imageVector = ImageVector.vectorResource(
+                if (isOpen) R.drawable.ic_expand_less_24 else R.drawable.ic_expand_more_24
+            ),
+            contentDescription = null,
+            modifier = Modifier.padding(start = 8.dp),
+            tint = MaterialTheme.colorScheme.onSurfaceVariant
+        )
+    }
+}
+
+@Composable
+private fun ListRow(
+    title: String,
+    isCurrent: Boolean,
+    style: TextStyle,
+    modifier: Modifier,
+    end: @Composable () -> Unit = {}
+) = Column(Modifier.widthIn(max = MAX_TEXT_WIDTH)) {
     Row(
         modifier = Modifier
             .fillMaxWidth()
-            .clickable { onClick() }
-            .background(
-                if (isSelected)
-                    MaterialTheme.colorScheme.secondaryContainer.copy(alpha = 0.3f)
-                else Color.Transparent
-            )
-            .padding(horizontal = 20.dp, vertical = 14.dp),
+            .then(modifier)
+            .semantics { if (isCurrent) selected = true }
+            .heightIn(min = 52.dp)
+            .padding(vertical = 8.dp),
         verticalAlignment = Alignment.CenterVertically
     ) {
         Text(
-            text = chapter.title,
-            style = MaterialTheme.typography.titleSmall,
-            fontWeight = if (isSelected) FontWeight.SemiBold else FontWeight.Medium,
-            color = if (isSelected)
-                MaterialTheme.colorScheme.primary
-            else MaterialTheme.colorScheme.onSurface,
-            modifier = Modifier.weight(1f)
+            text = title,
+            modifier = Modifier.weight(1f).padding(end = 12.dp),
+            style = style,
+            fontWeight = if (isCurrent) FontWeight.Bold else null,
+            color = if (isCurrent) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurface
         )
-
-        if (isSelected) {
-            Icon(
-                imageVector = ImageVector.vectorResource(R.drawable.ic_check_circle_24),
-                contentDescription = null,
-                modifier = Modifier.size(18.dp),
-                tint = MaterialTheme.colorScheme.primary
-            )
-        }
+        end()
     }
+    HorizontalDivider()
+}
+
+/** Not a plurals resource: that counts by the rules of the phone's language, which may not be Arabic. */
+fun chapterCount(resources: Resources, n: Int): String = when {
+    n == 1 -> resources.getString(R.string.chapters_one)
+    n == 2 -> resources.getString(R.string.chapters_two)
+    n % 100 in 3..10 -> resources.getString(R.string.chapters_few, n.arabic())
+    n % 100 > 10 -> resources.getString(R.string.chapters_many, n.arabic())
+    else -> resources.getString(R.string.chapters_hundreds, n.arabic())
 }

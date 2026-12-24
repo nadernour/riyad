@@ -1,5 +1,8 @@
 package com.nad.riyadalsalheen
 
+import androidx.compose.ui.test.onAllNodesWithContentDescription
+import org.junit.Assert.assertTrue
+import androidx.compose.ui.semantics.SemanticsNode
 import android.content.Context
 import android.content.res.Configuration
 import androidx.compose.ui.geometry.Offset
@@ -17,7 +20,6 @@ import androidx.compose.ui.test.hasSetTextAction
 import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.isSelected
 import androidx.compose.ui.test.junit4.v2.createEmptyComposeRule
-import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.onRoot
@@ -105,7 +107,21 @@ abstract class AppTest {
         rule.waitUntil(timeoutMillis = 10_000) { check(stored()) }
 
     fun hadithHeading(n: Int) = SemanticsMatcher("hadith $n's heading") { node ->
+        startsWithNumber(node, n) && SemanticsActions.OnClick !in node.config
+    }
+
+    /** Hadith [n] in a list: a search result or a bookmark. */
+    fun hadithRow(n: Int) = SemanticsMatcher("hadith $n's row") { node ->
+        startsWithNumber(node, n) && SemanticsActions.OnClick in node.config
+    }
+
+    private fun startsWithNumber(node: SemanticsNode, n: Int) =
         node.config.getOrNull(SemanticsProperties.Text).orEmpty().any { it.text.startsWith("${n.arabic()} ") }
+
+    /** The bookmarks screen lists these hadith, in this order. */
+    fun assertBookmarkRows(vararg ids: Int) {
+        val tops = ids.map { rule.onNode(hadithRow(it)).fetchSemanticsNode().boundsInRoot.top }
+        assertTrue("bookmarks ${ids.toList()} at $tops", tops.zipWithNext().all { (a, b) -> a < b })
     }
 
     fun waitForHadith(n: Int) {
@@ -157,11 +173,8 @@ abstract class AppTest {
         rule.waitForIdle()
     }
 
-    /** The menu is closed: the version, at its foot, is not on screen. */
-    fun assertMenuClosed() {
-        val version = context.packageManager.getPackageInfo(context.packageName, 0).versionName!!
-        assertNotShown(rule.onAllNodesWithText(string(R.string.common_version, version)))
-    }
+    /** The menu is closed: the calligraphy at its top is not on screen. */
+    fun assertMenuClosed() = assertNotShown(rule.onAllNodesWithContentDescription(string(R.string.app_name)))
 
     /** The panel with the text size and the theme, over the hadith page. */
     fun openTextPanel() {

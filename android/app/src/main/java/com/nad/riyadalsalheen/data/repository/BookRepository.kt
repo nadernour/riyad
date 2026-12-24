@@ -108,7 +108,7 @@ class BookRepository(context: Context) {
 
     /** The hadith whose text holds [simplified], a query already simplified, in the book's order. */
     fun searchHadiths(simplified: String): List<Hadith> = query(
-        "SELECT $HADITH_COLUMNS FROM hadith WHERE search_text LIKE '%' || ? || '%' ORDER BY id LIMIT 100",
+        "SELECT $HADITH_COLUMNS FROM hadith WHERE search_text LIKE '%' || ? || '%' ORDER BY id",
         simplified
     ) { hadith(it) }
 

@@ -57,7 +57,7 @@ fun MainActivityComposable(viewModel: MainViewModel, theme: AppTheme) {
     val drawerState = rememberDrawerState(initialValue = DrawerValue.Closed)
     val coroutineScope = rememberCoroutineScope()
 
-    // Bookmarks, the menu and the chapters move the reader to the page, so back then leaves the
+    // Bookmarks and the chapters move the reader to the page, so back then leaves the
     // app; a search result opens on top, so back returns to the results, then to the page before.
     fun moveReaderTo(key: String) = navController.navigate("hadithDetail/$key") {
         popUpTo("hadithDetail/{pageKey}") { inclusive = true }
@@ -68,13 +68,9 @@ fun MainActivityComposable(viewModel: MainViewModel, theme: AppTheme) {
         drawerContent = {
             NavigationDrawer(
                 drawerState = drawerState,
-                bookmarks = viewModel.bookmarks.value,
-                hadithCount = viewModel.hadithCount,
-                versionName = viewModel.packageInfo.versionName ?: "1.0.0",
-                onNavigateToAbout = { navController.navigate("about") },
-                onNavigateToBookmarks = { navController.navigate("bookmarks") },
                 onOpenChapters = { navController.navigate("chapters") },
-                onNavigateToPage = { moveReaderTo(it) },
+                onOpenBookmarks = { navController.navigate("bookmarks") },
+                onOpenAbout = { navController.navigate("about") },
                 onClose = { coroutineScope.launch { drawerState.close() } }
             )
         }
@@ -119,6 +115,7 @@ fun MainActivityComposable(viewModel: MainViewModel, theme: AppTheme) {
             }
             composable("about") {
                 AboutScreen(
+                    versionName = viewModel.packageInfo.versionName.orEmpty(),
                     onBackPressed = {
                         navController.navigateUp()
                     }

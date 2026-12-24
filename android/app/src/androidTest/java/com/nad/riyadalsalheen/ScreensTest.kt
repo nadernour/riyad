@@ -1,5 +1,9 @@
 package com.nad.riyadalsalheen
 
+import androidx.compose.ui.test.isSelected
+import androidx.compose.ui.test.hasClickAction
+import com.nad.riyadalsalheen.ui.screens.chapterCount
+import com.nad.riyadalsalheen.data.repository.BookRepository
 import android.content.Context
 import android.content.ContextWrapper
 import android.content.Intent
@@ -13,7 +17,6 @@ import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.onAllNodesWithContentDescription
 import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithText
-import androidx.compose.ui.test.onRoot
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollTo
 import androidx.compose.ui.test.performTouchInput
@@ -54,8 +57,8 @@ class ScreensTest : AppTest() {
     fun chaptersScreen_opensFromTheMenu_andItsBackButtonReturns() {
         seed()
         launchAt(5).use {
-            openFromMenu(string(R.string.common_browse_chapters))
-            rule.onNodeWithText(string(R.string.common_chapter_count, 83.arabic())).assertIsDisplayed()   // the first book's card, with its chapter count
+            openFromMenu(string(R.string.common_chapters))
+            rule.onNodeWithText(string(R.string.chapters_many, 83.arabic())).assertIsDisplayed()   // the first book, with its chapter count
             rule.onNodeWithContentDescription(string(R.string.common_back)).performClick()
             waitForHadith(5)
         }
@@ -65,11 +68,47 @@ class ScreensTest : AppTest() {
     fun chaptersScreen_aChapterOpensItsFirstPage() {
         seed()
         launchAt(5).use {
-            openFromMenu(string(R.string.common_browse_chapters))
-            rule.onNodeWithText(string(R.string.common_chapter_count, 83.arabic())).performClick()   // opens the first book's chapters
-            rule.onNodeWithText("باب التوبة").performClick()   // its second chapter, which opens with its introduction
+            openFromMenu(string(R.string.common_chapters))
+            rule.onNodeWithText("باب التوبة").performClick()   // the open book's second chapter, which opens with its introduction
             waitForIntro(2)
         }
+    }
+
+    @Test
+    fun chaptersScreen_opensOnTheReadersChapter() {
+        seed()
+        val repository = BookRepository(context)
+        val hadith = repository.getHadith(1000)!!
+        val chapter = repository.chapters.first { it.id == hadith.chapterId }.title
+        repository.close()
+        launchAt(1000).use {
+            openFromMenu(string(R.string.common_chapters))
+            rule.onNode(hasText(chapter) and isSelected() and hasClickAction()).assertIsDisplayed()
+        }
+    }
+
+    @Test
+    fun chaptersScreen_theFilter_listsTheMatchingChapters_andClearsAgain() {
+        seed()
+        launchAt(5).use {
+            openFromMenu(string(R.string.common_chapters))
+            type("التوبه")   // without the dots of ة, as many type it
+            rule.onNodeWithText("باب التوبة").assertIsDisplayed()
+            assertNotShown(rule.onAllNodesWithText(string(R.string.chapters_many, 83.arabic())))
+            rule.onNodeWithContentDescription(string(R.string.common_clear)).performClick()
+            rule.onNodeWithText(string(R.string.chapters_many, 83.arabic())).assertIsDisplayed()
+            type("ظظظظ")
+            rule.onNodeWithText(string(R.string.common_no_results)).assertIsDisplayed()
+        }
+    }
+
+    @Test
+    fun chapterCounts_followArabicGrammar() {
+        val counts = listOf(1, 2, 3, 10, 11, 83, 100, 103, 111).map { chapterCount(context.resources, it) }
+        assertEquals(
+            listOf("باب واحد", "بابان", "٣ أبواب", "١٠ أبواب", "١١ بابًا", "٨٣ بابًا", "١٠٠ باب", "١٠٣ أبواب", "١١١ بابًا"),
+            counts
+        )
     }
 
     // The top bar's chapter name
@@ -89,7 +128,7 @@ class ScreensTest : AppTest() {
             waitForHadith(5)
             tapTheName()
             rule.onNodeWithText(button).performClick()
-            rule.onNodeWithText(string(R.string.common_chapter_count, 83.arabic())).assertIsDisplayed()   // the first book's
+            rule.onNodeWithText(string(R.string.chapters_many, 83.arabic())).assertIsDisplayed()   // the first book
             Espresso.pressBack()
             waitForHadith(5)
             assertNotShown(rule.onAllNodesWithText(button))
@@ -127,8 +166,8 @@ class ScreensTest : AppTest() {
     fun bookmarksScreen_backReturnsToTheHadith() {
         seed { it[bookmarksKey] = "3" }
         launchAt(5).use {
-            openFromMenu(string(R.string.common_show_all_bookmarks))
-            rule.onNodeWithText(string(R.string.common_hadith_number, 3.arabic())).assertIsDisplayed()
+            openFromMenu(string(R.string.common_bookmarks))
+            rule.onNode(hadithRow(3)).assertIsDisplayed()
             Espresso.pressBack()
             waitForHadith(5)
         }
@@ -192,9 +231,9 @@ class ScreensTest : AppTest() {
         launchAt(1).use { scenario ->
             openSearch()
             type("12")
-            rule.waitUntilAtLeastOneExists(hasText(string(R.string.common_hadith_number, 12.arabic())), timeoutMillis = 10_000)
+            rule.waitUntilAtLeastOneExists(hadithRow(12), timeoutMillis = 10_000)
             scenario.recreate()
-            rule.waitUntilAtLeastOneExists(hasText(string(R.string.common_hadith_number, 12.arabic())), timeoutMillis = 10_000)
+            rule.waitUntilAtLeastOneExists(hadithRow(12), timeoutMillis = 10_000)
             rule.onNode(hasSetTextAction()).assert(hasText("12"))
         }
     }

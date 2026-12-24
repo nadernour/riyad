@@ -19,8 +19,11 @@ import com.nad.riyadalsalheen.model.PageRef
 import com.nad.riyadalsalheen.model.PageSummary
 import com.nad.riyadalsalheen.model.Section
 import com.nad.riyadalsalheen.model.TextSize
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.Job
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 
 const val MIN_SEARCH_LENGTH = 3
 
@@ -34,7 +37,6 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
 
     val books: List<Book> get() = repository.books
     val chapters: List<Chapter> get() = repository.chapters
-    var hadithCount = 0
 
     /** The reading order, and each page's place in it by its key. */
     var pages = emptyList<PageRef>()
@@ -54,6 +56,7 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
 
     val isInitialDataLoaded = mutableStateOf(false)
     val isSearching = mutableStateOf(false)
+    private var searchJob: Job? = null
 
     init {
         viewModelScope.launch {
@@ -63,7 +66,6 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
                 PackageInfoCompat.getLongVersionCode(packageInfo), systemIsDark, repository::hadithV1ToV2
             )
             theme.value = preferences.theme.first()
-            hadithCount = repository.hadithCount()
             pages = repository.pages()
             pageIndex = pages.withIndex().associate { (i, page) -> page.key to i }
 
@@ -121,12 +123,14 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
         }
 
         searchQuery.value = query
+        searchJob?.cancel()
+        isSearching.value = false
         if (query.isBlank()) {
             searchResults.value = emptyList()
             return
         }
 
-        viewModelScope.launch {
+        searchJob = viewModelScope.launch {
             isSearching.value = true
             val trimmedQuery = query.trim()
             val hadithId = trimmedQuery.toIntOrNull()
@@ -135,7 +139,7 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
             searchResults.value = if (hadithId != null) {
                 listOfNotNull(repository.getHadith(hadithId))
             } else if (simplified.length >= MIN_SEARCH_LENGTH) {
-                repository.searchHadiths(simplified)
+                withContext(Dispatchers.IO) { repository.searchHadiths(simplified) }
             } else {
                 emptyList()
             }
@@ -150,6 +154,14 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
     fun toggleBookmark(key: String) {
         viewModelScope.launch {
             preferences.toggleBookmark(key)
+            updateBookmarks()
+        }
+    }
+
+    /** Put back a bookmark just removed, at its [place] in the list. */
+    fun restoreBookmark(key: String, place: Int) {
+        viewModelScope.launch {
+            preferences.restoreBookmark(key, place)
             updateBookmarks()
         }
     }

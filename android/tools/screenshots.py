@@ -35,8 +35,7 @@ PKG = "com.nad.riyadalsalheen"
 MENU = "القائمة"
 BOOKMARK = "المفضلة"
 SEARCH = "بحث"
-NAVIGATE = "التنقل بين الأبواب"
-ALL_BOOKMARKS = "عرض جميع المفضلة"
+CHAPTERS = "الأبواب"
 ABOUT = "حول التطبيق"
 TEXT = "حجم الخط والمظهر"
 THEMES = {"light": "فاتح", "dark": "داكن"}
@@ -59,9 +58,9 @@ def dump():
     raise RuntimeError("no ui dump")
 
 
-def find(label, exact=True):
+def find(label, exact=True, attrs=("content-desc", "text")):
     for node in dump().iter("node"):
-        for attr in ("content-desc", "text"):
+        for attr in attrs:
             v = node.get(attr) or ""
             if (v == label) if exact else v.startswith(label):
                 x1, y1, x2, y2 = map(int, re.findall(r"\d+", node.get("bounds")))
@@ -69,10 +68,10 @@ def find(label, exact=True):
     return None
 
 
-def tap(label, exact=True, wait=1.5):
+def tap(label, exact=True, wait=1.5, **where):
     pos = None
     for _ in range(6):
-        pos = find(label, exact)
+        pos = find(label, exact, **where)
         if pos:
             break
         time.sleep(1)
@@ -80,6 +79,11 @@ def tap(label, exact=True, wait=1.5):
         raise RuntimeError(f"not found: {label.encode('unicode_escape').decode()}")
     adb("shell", "input", "tap", str(pos[0]), str(pos[1]))
     time.sleep(wait)
+
+
+def tap_row(label, wait):
+    """A row of the menu: by its text, since a button behind the menu can have the same label."""
+    tap(label, wait=wait, attrs=("text",))
 
 
 def back(wait=1.5):
@@ -107,7 +111,7 @@ def screens(theme):
     shot(f"{theme}-1-hadith")
     tap(MENU)
     shot(f"{theme}-2-drawer")
-    tap(NAVIGATE, wait=2.5)
+    tap_row(CHAPTERS, wait=2.5)
     shot(f"{theme}-3-chapters")
     back()
     tap(SEARCH)
@@ -120,11 +124,11 @@ def screens(theme):
     shot(f"{theme}-4-search")
     back()
     tap(MENU)
-    tap(ALL_BOOKMARKS, wait=2)
+    tap_row(BOOKMARK, wait=2)
     shot(f"{theme}-5-bookmarks")
     back()
     tap(MENU)
-    tap(ABOUT, wait=2)
+    tap_row(ABOUT, wait=2)
     shot(f"{theme}-6-about")
     back()
     tap(TEXT)

@@ -3,19 +3,15 @@ package com.nad.riyadalsalheen
 import androidx.compose.ui.semantics.SemanticsProperties
 import androidx.compose.ui.semantics.getOrNull
 import androidx.compose.ui.test.SemanticsMatcher
-import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.onAllNodesWithContentDescription
-import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollToNode
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import org.junit.Assert.assertEquals
-import org.junit.Assert.assertTrue
 import org.junit.Test
 import org.junit.runner.RunWith
-import com.nad.riyadalsalheen.model.arabic
 
 /**
  * The reading position and the bookmarks, through the app's own screens, and what each saves
@@ -63,33 +59,9 @@ class ReadingAndBookmarksTest : AppTest() {
         }
     }
 
-    // The menu
-
-    @Test
-    fun menuShowsTheThreeNewestBookmarks() {
-        seed { it[bookmarksKey] = "5,4,3,2,1" }
-        launchAt(1).use {
-            openMenu()
-            val tops = listOf(5, 4, 3).map { rule.onNodeWithText(it.arabic()).fetchSemanticsNode().boundsInRoot.top }
-            assertTrue("5, 4, 3 at $tops", tops.zipWithNext().all { (a, b) -> a < b })
-            assertTrue("the fourth newest is not listed", rule.onAllNodesWithText("٢").fetchSemanticsNodes().isEmpty())
-        }
-    }
-
-    @Test
-    fun menuBookmark_opensThatHadith() {
-        seed { it[bookmarksKey] = "57" }
-        launchAt(1).use {
-            openMenu()
-            rule.onNodeWithText("٥٧").performClick()
-            waitForHadith(57)
-            assertMenuClosed()
-        }
-    }
-
     // The bookmarks screen
 
-    private fun openBookmarksScreen() = openFromMenu(string(R.string.common_show_all_bookmarks))
+    private fun openBookmarksScreen() = openFromMenu(string(R.string.common_bookmarks))
 
     @Test
     fun bookmarksScreen_listsAll_andATapOpensThatHadith() {
@@ -98,21 +70,24 @@ class ReadingAndBookmarksTest : AppTest() {
             openBookmarksScreen()
             // the list of five, not the reader behind it
             val list = rule.onNode(SemanticsMatcher("a list of 5") { it.config.getOrNull(SemanticsProperties.CollectionInfo)?.rowCount == 5 })
-            for (n in listOf(57, 12, 5, 4, 3)) list.performScrollToNode(hasText(string(R.string.common_hadith_number, n.arabic())))
-            list.performScrollToNode(hasText(string(R.string.common_hadith_number, 12.arabic())))
-            rule.onNodeWithText(string(R.string.common_hadith_number, 12.arabic())).performClick()
+            for (n in listOf(57, 12, 5, 4, 3)) list.performScrollToNode(hadithRow(n))
+            list.performScrollToNode(hadithRow(12))
+            rule.onNode(hadithRow(12)).performClick()
             waitForHadith(12)
         }
     }
 
     @Test
-    fun bookmarksScreen_removesOne() {
-        seed { it[bookmarksKey] = "57,12" }
+    fun bookmarksScreen_removesOneAtOnce_andUndoPutsItBackInItsPlace() {
+        seed { it[bookmarksKey] = "57,12,5" }
         launchAt(1).use {
             openBookmarksScreen()
-            rule.onAllNodesWithContentDescription(string(R.string.common_remove_from_bookmarks))[0].performClick()
-            rule.onNodeWithText(string(R.string.common_remove)).performClick()
-            bookmarksSaved("12")
+            rule.onAllNodesWithContentDescription(string(R.string.common_remove_from_bookmarks))[1].performClick()
+            bookmarksSaved("57,5")
+            rule.onNodeWithText(string(R.string.common_undo)).performClick()
+            bookmarksSaved("57,12,5")
+            rule.waitForIdle()
+            assertBookmarkRows(57, 12, 5)
         }
     }
 
@@ -124,7 +99,7 @@ class ReadingAndBookmarksTest : AppTest() {
             rule.onNodeWithContentDescription(string(R.string.common_clear_all)).performClick()
             rule.onNodeWithText(string(R.string.common_clear)).performClick()
             bookmarksSaved("")
-            rule.onNodeWithText(string(R.string.bookmarks_no_bookmarked_hadiths)).assertExists()
+            rule.onNodeWithText(string(R.string.bookmarks_none_yet)).assertExists()
         }
         assertEquals("", stored()[bookmarksKey] ?: "")
     }
