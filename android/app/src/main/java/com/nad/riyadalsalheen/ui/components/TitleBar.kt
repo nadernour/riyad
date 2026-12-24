@@ -1,7 +1,6 @@
 package com.nad.riyadalsalheen.ui.components
 
 import androidx.compose.foundation.layout.RowScope
-import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
@@ -21,7 +20,6 @@ fun TitleBar(title: String, onBack: () -> Unit, actions: @Composable RowScope.()
 }
 
 /** A Back button, with anything in the title's place. */
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun BackBar(onBack: () -> Unit, actions: @Composable RowScope.() -> Unit = {}, title: @Composable () -> Unit) = TopAppBar(
     title = title,

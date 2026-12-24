@@ -29,7 +29,7 @@ class UpgradeFromV1Test : AppTest() {
         reopenAt(154).use {
             rule.waitForIdle()
             assertTrue("the hadith text in 28 sp", rule.onAllNodes(hadithTextIn(28f)).fetchSemanticsNodes().isNotEmpty())
-            openTextPanel()
+            openAppearancePanel()
             assertSliderAt(28f)
             assertThemeIs(if (systemIsDark) R.string.theme_light else R.string.theme_dark)   // v1 was switched away from the system's
             Espresso.pressBack()   // closes the panel

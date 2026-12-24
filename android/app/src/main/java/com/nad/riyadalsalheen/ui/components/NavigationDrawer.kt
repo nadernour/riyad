@@ -4,6 +4,7 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.WindowInsetsSides
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
@@ -58,7 +59,9 @@ fun NavigationDrawer(
 
     ModalDrawerSheet(
         drawerState = drawerState,
-        modifier = Modifier.width(min(360.dp, LocalWindowInfo.current.containerDpSize.width * 0.85f)),
+        modifier = Modifier
+            .width(min(360.dp, LocalWindowInfo.current.containerDpSize.width * 0.85f))
+            .drawBandBehindNavigationButtons(WindowInsetsSides.Start + WindowInsetsSides.Bottom, bandColorOverPanel()),
         drawerContainerColor = MaterialTheme.colorScheme.surface
     ) {
         Column(

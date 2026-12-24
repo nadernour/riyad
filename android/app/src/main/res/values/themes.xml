@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <style name="Theme.Riyadalsalheen" parent="android:Theme.Material.Light.NoActionBar" >
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- The app draws behind the system's bars, and behind the navigation buttons itself (SystemBars.kt) -->
+    <style name="Theme.Riyadalsalheen" parent="android:Theme.Material.Light.NoActionBar">
         <item name="android:windowBackground">@color/window_background</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">@bool/window_background_is_light</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">@bool/window_background_is_light</item>
+        <item name="android:enforceNavigationBarContrast" tools:targetApi="29">false</item>
     </style>
 </resources>

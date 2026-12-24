@@ -99,7 +99,7 @@ import com.nad.riyadalsalheen.ui.components.HideSystemBars
 import com.nad.riyadalsalheen.ui.components.LoadingContent
 import com.nad.riyadalsalheen.ui.components.MAX_TEXT_WIDTH
 import com.nad.riyadalsalheen.ui.components.SectionLine
-import com.nad.riyadalsalheen.ui.components.TextPanel
+import com.nad.riyadalsalheen.ui.components.AppearancePanel
 import com.nad.riyadalsalheen.ui.components.benefitLines
 import com.nad.riyadalsalheen.ui.components.headingText
 import com.nad.riyadalsalheen.ui.components.introText
@@ -139,7 +139,7 @@ fun HadithDetailScreen(
     onOpenChapters: () -> Unit,
     onNavigateToSearch: () -> Unit,
 ) {
-    var showTextPanel by remember { mutableStateOf(false) }
+    var showAppearancePanel by remember { mutableStateOf(false) }
     val uiState = HadithDetailUiState(
         initPage = initPage,
         pageCount = viewModel.pages.size,
@@ -155,18 +155,18 @@ fun HadithDetailScreen(
         loadAndGetPage = { viewModel.loadAndGetPage(it) },
         onToggleBookmark = { viewModel.toggleBookmark(it) },
         onToggleSection = { viewModel.toggleSection(it) },
-        onOpenTextPanel = { showTextPanel = true },
+        onOpenAppearancePanel = { showAppearancePanel = true },
         onOpenChapters = onOpenChapters,
         onNavigateToSearch = onNavigateToSearch
     )
 
-    if (showTextPanel) {
-        TextPanel(
+    if (showAppearancePanel) {
+        AppearancePanel(
             fontSize = viewModel.fontSize.floatValue,
             theme = theme,
             onFontSize = { viewModel.updateFontSize(it) },
             onTheme = { viewModel.chooseTheme(it) },
-            onDismiss = { showTextPanel = false }
+            onDismiss = { showAppearancePanel = false }
         )
     }
 }
@@ -179,7 +179,7 @@ fun HadithDetailContent(
     onOpenDrawer: () -> Unit = {},
     onOpenChapters: () -> Unit = {},
     onNavigateToSearch: () -> Unit = {},
-    onOpenTextPanel: () -> Unit = {},
+    onOpenAppearancePanel: () -> Unit = {},
     onToggleBookmark: (String) -> Unit = {},
     onToggleSection: (Section) -> Unit = {}
 ) {
@@ -226,7 +226,7 @@ fun HadithDetailContent(
                     onChapterClick = { showChapterPanel = !showChapterPanel },
                     onTextClick = {
                         showChapterPanel = false
-                        onOpenTextPanel()
+                        onOpenAppearancePanel()
                     },
                     onSearchClick = onNavigateToSearch,
                     onBookmarkClick = {

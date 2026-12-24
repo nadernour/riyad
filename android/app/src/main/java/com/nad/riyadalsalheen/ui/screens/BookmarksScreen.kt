@@ -1,8 +1,6 @@
 package com.nad.riyadalsalheen.ui.screens
 
-import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.material3.AlertDialog
@@ -27,10 +25,11 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.res.vectorResource
-import androidx.compose.ui.unit.dp
 import com.nad.riyadalsalheen.R
 import com.nad.riyadalsalheen.model.PageSummary
 import com.nad.riyadalsalheen.ui.components.ListNote
+import com.nad.riyadalsalheen.ui.components.fillAboveKeyboard
+import com.nad.riyadalsalheen.ui.components.paddingClearOfNavigationBar
 import com.nad.riyadalsalheen.ui.components.PageRow
 import com.nad.riyadalsalheen.ui.components.TitleBar
 import com.nad.riyadalsalheen.ui.viewmodel.MainViewModel
@@ -77,8 +76,8 @@ fun BookmarksScreen(
         snackbarHost = { SnackbarHost(snackbar) }
     ) { paddingValues ->
         LazyColumn(
-            modifier = Modifier.fillMaxSize().padding(paddingValues),
-            contentPadding = PaddingValues(start = 20.dp, end = 20.dp, bottom = 16.dp),
+            modifier = Modifier.fillMaxSize().fillAboveKeyboard(paddingValues),
+            contentPadding = paddingClearOfNavigationBar(paddingValues),
             horizontalAlignment = Alignment.CenterHorizontally
         ) {
             if (bookmarks.isEmpty()) {
