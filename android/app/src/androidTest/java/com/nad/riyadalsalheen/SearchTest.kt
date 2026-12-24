@@ -1,5 +1,14 @@
 package com.nad.riyadalsalheen
 
+import org.junit.Assert.assertTrue
+import org.junit.Assert.assertEquals
+import com.nad.riyadalsalheen.data.simplify
+import androidx.compose.ui.text.AnnotatedString
+import androidx.compose.ui.test.onNodeWithContentDescription
+import androidx.compose.ui.test.hasSetTextAction
+import androidx.compose.ui.test.assert
+import androidx.compose.ui.test.SemanticsMatcher
+import androidx.compose.ui.semantics.SemanticsProperties
 import androidx.compose.ui.test.ExperimentalTestApi
 import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.onNodeWithText
@@ -18,6 +27,8 @@ import org.junit.runner.RunWith
 @OptIn(ExperimentalTestApi::class)
 @RunWith(AndroidJUnit4::class)
 class SearchTest : AppTest() {
+
+    private fun waitForRow(n: Int) = rule.waitUntilAtLeastOneExists(hadithRow(n), timeoutMillis = 10_000)
 
     private fun waitFor(text: String) = rule.waitUntilAtLeastOneExists(hasText(text), timeoutMillis = 10_000)
 
@@ -42,8 +53,8 @@ class SearchTest : AppTest() {
         launchAt(1).use {
             openSearch()
             type("12")
-            waitFor(string(R.string.common_hadith_number, 12.arabic()))
-            rule.onNodeWithText(string(R.string.common_hadith_number, 12.arabic())).performClick()
+            waitForRow(12)
+            rule.onNode(hadithRow(12)).performClick()
             waitForHadith(12)
         }
     }
@@ -54,7 +65,7 @@ class SearchTest : AppTest() {
         launchAt(1).use {
             openSearch()
             type("١٢")
-            waitFor(string(R.string.common_hadith_number, 12.arabic()))
+            waitForRow(12)
         }
     }
 
@@ -65,7 +76,7 @@ class SearchTest : AppTest() {
         launchAt(1).use {
             openSearch()
             type(word)
-            waitFor(string(R.string.common_hadith_number, 40.arabic()))
+            waitForRow(40)
         }
     }
 
@@ -77,7 +88,7 @@ class SearchTest : AppTest() {
         launchAt(1).use {
             openSearch()
             type(word.first() + "\u064E" + word.drop(1))
-            waitFor(string(R.string.common_hadith_number, 40.arabic()))
+            waitForRow(40)
         }
     }
 
@@ -98,6 +109,56 @@ class SearchTest : AppTest() {
             openSearch()
             type("qqqqzzzz")
             waitFor(string(R.string.common_no_results))
+        }
+    }
+
+    @Test
+    fun theClearButton_emptiesTheBox() {
+        seed()
+        launchAt(1).use {
+            openSearch()
+            type("12")
+            rule.onNodeWithContentDescription(string(R.string.common_clear)).performClick()
+            rule.onNode(hasSetTextAction()).assert(SemanticsMatcher.expectValue(SemanticsProperties.EditableText, AnnotatedString("")))
+        }
+    }
+
+    @Test
+    fun aCommonWord_countsEveryHadithThatHasIt() {
+        seed()
+        val repository = BookRepository(context)
+        val all = (1..repository.hadithCount()).count { "رسول" in repository.getHadith(it)!!.searchText }
+        repository.close()
+        launchAt(1).use {
+            openSearch()
+            type("رسول")
+            waitFor(string(R.string.common_results_count, all.arabic()))
+        }
+    }
+
+    @Test
+    fun aNumber_showsItsHadith_withoutAskingForThreeLetters() {
+        seed()
+        launchAt(1).use {
+            openSearch()
+            type("12")
+            waitForRow(12)
+            rule.onNodeWithText(string(R.string.common_results_count, 1.arabic())).assertExists()
+        }
+    }
+
+    @Test
+    fun theWordFound_isMarkedInTheText_nearItsStart() {
+        seed()
+        val word = wordOf(40)
+        launchAt(1).use {
+            openSearch()
+            type(word)
+            waitForRow(40)
+            val text = rule.onNode(hadithRow(40)).fetchSemanticsNode().config[SemanticsProperties.Text].last()
+            val mark = text.spanStyles.single()
+            assertEquals(word, simplify(text.substring(mark.start, mark.end)))
+            assertTrue("marked at ${mark.start}", mark.start <= 75)
         }
     }
 }

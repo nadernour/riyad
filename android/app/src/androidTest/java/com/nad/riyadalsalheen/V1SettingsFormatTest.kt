@@ -1,7 +1,7 @@
 package com.nad.riyadalsalheen
 
-import androidx.compose.ui.test.onAllNodesWithText
-import androidx.compose.ui.test.onNodeWithText
+import androidx.compose.ui.test.onAllNodesWithContentDescription
+import androidx.compose.ui.test.assertCountEquals
 import androidx.datastore.preferences.core.booleanPreferencesKey
 import androidx.datastore.preferences.core.floatPreferencesKey
 import androidx.datastore.preferences.core.intPreferencesKey
@@ -14,7 +14,6 @@ import org.junit.Assert.assertTrue
 import org.junit.Test
 import org.junit.runner.RunWith
 import java.io.File
-import com.nad.riyadalsalheen.model.arabic
 
 /**
  * v1's saved settings, in the exact form v1 stores them: what v2 must read to carry a user's
@@ -41,15 +40,6 @@ class V1SettingsFormatTest : AppTest() {
     private val bookmarks = stringPreferencesKey("bookmarks")
     private val readingProgress = intPreferencesKey("reading_progress")
 
-    /** The menu lists these bookmarks, in this order (it shows the three newest). */
-    private fun assertMenuBookmarks(vararg ids: Int) {
-        val tops = ids.map { rule.onNodeWithText(it.arabic()).fetchSemanticsNode().boundsInRoot.top }
-        assertTrue("bookmarks ${ids.toList()} at $tops", tops.zipWithNext().all { (a, b) -> a < b })
-    }
-
-    private fun assertNotListed(text: String) =
-        assertTrue("$text is not listed", rule.onAllNodesWithText(text).fetchSemanticsNodes().isEmpty())
-
     private val themeOppositeThePhone get() = if (systemIsDark) R.string.theme_light else R.string.theme_dark
 
     @Test
@@ -75,18 +65,16 @@ class V1SettingsFormatTest : AppTest() {
     @Test
     fun readsTheBookmarksNewestFirst() {
         seed(v1 = true) { it[bookmarks] = "1893,152,153" }
-        launchAt(1).use { openMenu(); assertMenuBookmarks(1898, 152, 154) }
+        launchAt(1).use { openFromMenu(string(R.string.common_bookmarks)); assertBookmarkRows(1898, 152, 154) }
     }
 
     @Test
     fun skipsBookmarksThatAreNotHadiths() {
         seed(v1 = true) { it[bookmarks] = "300,abc,99999,152" }
         launchAt(1).use {
-            openMenu()
-            assertMenuBookmarks(303, 152)
-            assertNotListed("٣٠٠")
-            assertNotListed("٩٩٩٩٩")
-            assertNotListed("abc")
+            openFromMenu(string(R.string.common_bookmarks))
+            assertBookmarkRows(303, 152)
+            rule.onAllNodesWithContentDescription(string(R.string.common_remove_from_bookmarks)).assertCountEquals(2)
         }
     }
 
@@ -128,8 +116,8 @@ class V1SettingsFormatTest : AppTest() {
             assertSliderAt(28f)
             Espresso.pressBack()   // closes the panel
             rule.waitForIdle()
-            openMenu()
-            assertMenuBookmarks(303, 152)
+            openFromMenu(string(R.string.common_bookmarks))
+            assertBookmarkRows(303, 152)
         }
     }
 }

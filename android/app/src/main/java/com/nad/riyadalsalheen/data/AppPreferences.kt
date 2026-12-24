@@ -84,6 +84,14 @@ class AppPreferences(private val context: Context) {
         }
     }
 
+    suspend fun restoreBookmark(key: String, place: Int) {
+        context.dataStore.edit { preferences ->
+            val saved = preferences[BOOKMARKS].orEmpty().split(",").filter { it.isNotEmpty() && it != key }
+            val at = place.coerceAtMost(saved.size)
+            preferences[BOOKMARKS] = (saved.take(at) + key + saved.drop(at)).joinToString(",")
+        }
+    }
+
     suspend fun clearBookmarks() {
         context.dataStore.edit { it.remove(BOOKMARKS) }
     }

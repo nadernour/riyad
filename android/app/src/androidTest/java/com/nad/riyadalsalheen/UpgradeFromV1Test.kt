@@ -1,6 +1,5 @@
 package com.nad.riyadalsalheen
 
-import androidx.compose.ui.test.onNodeWithText
 import androidx.test.espresso.Espresso
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
@@ -8,7 +7,6 @@ import org.junit.Assert.assertTrue
 import org.junit.Assume.assumeTrue
 import org.junit.Test
 import org.junit.runner.RunWith
-import com.nad.riyadalsalheen.model.arabic
 
 /**
  * The second half of the upgrade test (`dev.py test`): v1 was installed and used (V1UseTest, in
@@ -36,9 +34,8 @@ class UpgradeFromV1Test : AppTest() {
             assertThemeIs(if (systemIsDark) R.string.theme_light else R.string.theme_dark)   // v1 was switched away from the system's
             Espresso.pressBack()   // closes the panel
             rule.waitForIdle()
-            openMenu()
-            val tops = listOf(154, 152).map { rule.onNodeWithText(it.arabic()).fetchSemanticsNode().boundsInRoot.top }
-            assertTrue("bookmarks 154 then 152, at $tops", tops[0] < tops[1])
+            openFromMenu(string(R.string.common_bookmarks))
+            assertBookmarkRows(154, 152)
         }
     }
 }

@@ -84,14 +84,13 @@ class ReleaseTest {
     }
 
     @Test
-    fun aBookmark_isListedInTheMenu_andKeptAfterARestart() = uiAutomator {
+    fun aBookmark_isListed_andKeptAfterARestart() = uiAutomator {
         open()   // at chapter 1's introduction: no swipe, so the tap can't land mid-swipe
         button("المفضلة").click()
         restart()
         openMenu()
-        text("باب")   // the menu lists an introduction as باب, a hadith by its number
-        text("عرض جميع المفضلة").click()
-        text("مقدمة الباب")
+        text("المفضلة").click()
+        button("إزالة من المفضلة")   // the bookmark's own button
     }
 
     @Test
@@ -100,7 +99,8 @@ class ReleaseTest {
         button("بحث").click()
         // Into the search field once it is on screen, not typed blind as key presses.
         onElement { className == "android.widget.EditText" }.text = "12"
-        text("الحديث ١٢").click()
+        onElement { textAsString()?.startsWith("١٢ ") == true }.click()
+        button("القائمة")   // on the hadith page, not the result's row
         hadith(12)
     }
 
@@ -141,9 +141,8 @@ class ReleaseTest {
     fun theChaptersScreen_opensAChaptersFirstPage() = uiAutomator {
         open()
         openMenu()
-        text("التنقل بين الأبواب").click()
-        text("٨٣ باب").click()   // the first book
-        text("باب التوبة").click()   // its second chapter, which opens with its introduction
+        text("الأبواب").click()
+        text("باب التوبة").click()   // the open book's second chapter, which opens with its introduction
         intro(2)
     }
 

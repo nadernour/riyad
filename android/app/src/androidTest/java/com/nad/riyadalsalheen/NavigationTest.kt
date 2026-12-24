@@ -1,5 +1,7 @@
 package com.nad.riyadalsalheen
 
+import androidx.compose.ui.test.hasText
+import androidx.compose.ui.test.hasClickAction
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.test.ComposeTimeoutException
 import androidx.compose.ui.test.hasSetTextAction
@@ -11,7 +13,6 @@ import androidx.lifecycle.Lifecycle
 import androidx.test.core.app.ActivityScenario
 import androidx.test.espresso.Espresso
 import androidx.test.ext.junit.runners.AndroidJUnit4
-import com.nad.riyadalsalheen.model.arabic
 import org.junit.Test
 import org.junit.runner.RunWith
 
@@ -73,11 +74,11 @@ class NavigationTest : AppTest() {
         val scenario = launchAt(5)
         openSearch()
         type("40")
-        rule.onNodeWithText(string(R.string.common_hadith_number, 40.arabic())).performClick()
+        rule.onNode(hadithRow(40)).performClick()
         waitForHadith(40)
         swipe(40); swipe(41); swipe(42, forward = false)
         back()
-        rule.onNodeWithText(string(R.string.common_hadith_number, 40.arabic())).assertExists()   // the search screen, its result kept
+        rule.onNode(hadithRow(40)).assertExists()   // the search screen, its result kept
         backFromSearch()
         waitForHadith(5)
         back()
@@ -88,8 +89,8 @@ class NavigationTest : AppTest() {
     fun anIntroductionBookmark_opens_swipesAcrossTheChapter_backLeaves_andTheAppReopensThere() {
         seed { it[bookmarksKey] = "c2,57" }
         val scenario = launchAt(5)
-        openFromMenu(string(R.string.common_show_all_bookmarks))
-        rule.onNodeWithText(string(R.string.common_chapter_intro)).performClick()
+        openFromMenu(string(R.string.common_bookmarks))
+        rule.onNode(hasText("باب التوبة") and hasClickAction()).performClick()
         waitForIntro(2)
         drag(); waitForHadith(13)
         drag(forward = false); waitForIntro(2)
@@ -100,15 +101,14 @@ class NavigationTest : AppTest() {
     }
 
     @Test
-    fun aMenuBookmark_thenAChapter_eachMoveThePage_andBackLeaves() {
+    fun aBookmark_thenAChapter_eachMoveThePage_andBackLeaves() {
         seed { it[bookmarksKey] = "57" }
         val scenario = launchAt(5)
-        openMenu()
-        rule.onNodeWithText("٥٧").performClick()
+        openFromMenu(string(R.string.common_bookmarks))
+        rule.onNode(hadithRow(57)).performClick()
         waitForHadith(57)
         swipe(57)
-        openFromMenu(string(R.string.common_browse_chapters))
-        rule.onNodeWithText(string(R.string.common_chapter_count, 83.arabic())).performClick()
+        openFromMenu(string(R.string.common_chapters))
         rule.onNodeWithText("باب التوبة").performClick()
         waitForIntro(2)
         back()
@@ -121,13 +121,13 @@ class NavigationTest : AppTest() {
         val scenario = launchAt(5)
         openSearch()
         type("40")
-        rule.onNodeWithText(string(R.string.common_hadith_number, 40.arabic())).performClick()
+        rule.onNode(hadithRow(40)).performClick()
         waitForHadith(40)
-        openFromMenu(string(R.string.common_show_all_bookmarks))
-        rule.onNodeWithText(string(R.string.common_hadith_number, 57.arabic())).performClick()
+        openFromMenu(string(R.string.common_bookmarks))
+        rule.onNode(hadithRow(57)).performClick()
         waitForHadith(57)   // the result's page moved to the bookmark, still above the search
         back()
-        rule.onNodeWithText(string(R.string.common_hadith_number, 40.arabic())).assertExists()
+        rule.onNode(hadithRow(40)).assertExists()
         backFromSearch()
         waitForHadith(5)
         back()

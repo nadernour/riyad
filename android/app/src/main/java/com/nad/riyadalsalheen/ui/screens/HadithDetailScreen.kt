@@ -97,6 +97,7 @@ import com.nad.riyadalsalheen.model.TextSize
 import com.nad.riyadalsalheen.model.arabic
 import com.nad.riyadalsalheen.ui.components.HideSystemBars
 import com.nad.riyadalsalheen.ui.components.LoadingContent
+import com.nad.riyadalsalheen.ui.components.MAX_TEXT_WIDTH
 import com.nad.riyadalsalheen.ui.components.SectionLine
 import com.nad.riyadalsalheen.ui.components.TextPanel
 import com.nad.riyadalsalheen.ui.components.benefitLines
@@ -521,9 +522,6 @@ private fun WideButton(icon: Int, label: String, onClick: () -> Unit, modifier: 
     Spacer(Modifier.width(10.dp))
     Text(label, style = MaterialTheme.typography.bodyLarge)
 }
-
-/** The longest comfortable line, for tablets. */
-private val MAX_TEXT_WIDTH = 680.dp
 
 private const val HEADING_SCALE = 0.92f
 private const val COMMENTARY_SCALE = 0.82f
