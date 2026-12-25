@@ -2,7 +2,8 @@
 .idea/
 *.iml
 
-# the passwords of the signing key android/riyad_keystore.jks: never in git
+# the signing key android/riyad_keystore.jks and its passwords: never in git
+*.jks
 local.properties
 
 # the content pipeline's downloads, scans, page images, OCR and Python environment (book_data/README.md)
