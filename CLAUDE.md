@@ -3,7 +3,7 @@
 - `README.md` has the build and the repository layout; `android/README.md` has the commands, the tests and what is left for later. Read them first.
 - **Show the owner Arabic on an artifact page, never in the terminal**, which doesn't render it well. Answers go back through buttons on the page, and a long review is sorted so the items most likely to need the owner first.
 - **Commit and push only when asked**; a push is its own question.
-- Everything is on `master`; v1 is at the tag `v1.0.0`. The signing key `android/riyad_keystore.jks` is committed on purpose: don't suggest removing it. Its passwords are in `android/local.properties`, never in git. It is Play's upload key: Play re-signs what it delivers with its own key, so a local build can't install over the app Play installed; to try an update as users get it, go through Play's internal testing.
+- Everything is on `master`; v1 is at the tag `v1.0.0`. The signing key `android/riyad_keystore.jks` and its passwords in `android/local.properties` are never in git, so copy both to a new computer by hand. The key is still in the older commits: the owner chose to leave the history alone and keep the key. It is Play's upload key: Play re-signs what it delivers with its own key, so a local build can't install over the app Play installed; to try an update as users get it, go through Play's internal testing.
 - **Small download, many devices:** any part of the app's stack can change if that makes the download smaller or lets the app run on more devices.
 
 ## Reviews
