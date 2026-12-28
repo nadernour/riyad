@@ -88,24 +88,32 @@ private const val BEFORE_MATCH = 70
 /** More than three lines hold, even on a tablet. */
 private const val SNIPPET_LENGTH = 900
 
-/** [text] from its start, or from a little before [query] with it in [mark]: found through [simplify]. */
+/**
+ * [text] from its start, or from a little before [query] with it in [mark]: found through
+ * [simplify]. If the query's words are apart, from before the first, with those in view marked.
+ */
 private fun snippet(text: String, query: String, mark: SpanStyle): AnnotatedString {
     val needle = simplify(query)
     val (simplified, from) = simplifyMapped(text)
-    val at = if (needle.isEmpty()) -1 else simplified.indexOf(needle)
-    if (at == -1) return AnnotatedString(text.take(SNIPPET_LENGTH))
+    val words = if (needle in simplified) listOf(needle) else needle.split(' ')
+    val at = words.map { simplified.indexOf(it) }.filter { it != -1 }.minOrNull()
+    if (needle.isEmpty() || at == null) return AnnotatedString(text.take(SNIPPET_LENGTH))
 
     val matchStart = from[at]
-    var matchEnd = from[at + needle.length - 1] + 1
-    while (matchEnd < text.length && isMark(text[matchEnd])) matchEnd++
     // from a word's start, never past the match
     val start = if (matchStart <= BEFORE_MATCH) 0
     else (text.indexOf(' ', matchStart - BEFORE_MATCH) + 1).coerceIn(1, matchStart)
+    val view = (if (start > 0) "…" else "") + text.drop(start).take(SNIPPET_LENGTH)
+    val (simplifiedView, fromView) = simplifyMapped(view)
     return buildAnnotatedString {
-        if (start > 0) append("…")
-        append(text, start, matchStart)
-        withStyle(mark) { append(text, matchStart, matchEnd) }
-        append(text, matchEnd, (matchEnd + SNIPPET_LENGTH).coerceAtMost(text.length))
+        append(view)
+        for (word in words) {
+            val found = simplifiedView.indexOf(word)
+            if (found == -1) continue
+            var end = fromView[found + word.length - 1] + 1
+            while (end < view.length && isMark(view[end])) end++
+            addStyle(mark, fromView[found], end)
+        }
     }
 }
 

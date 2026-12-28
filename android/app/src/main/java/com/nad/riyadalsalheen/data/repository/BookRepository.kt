@@ -106,11 +106,18 @@ class BookRepository(context: Context) {
         }
     }
 
-    /** The hadith whose text holds [simplified], a query already simplified, in the book's order. */
-    fun searchHadiths(simplified: String): List<Hadith> = query(
-        "SELECT $HADITH_COLUMNS FROM hadith WHERE search_text LIKE '%' || ? || '%' ORDER BY id",
-        simplified
-    ) { hadith(it) }
+    /**
+     * The hadith whose text holds every word of [simplified], a query already simplified, in any
+     * order: first those that hold it as typed, then the others, each in the book's order.
+     */
+    fun searchHadiths(simplified: String): List<Hadith> {
+        val words = simplified.split(' ').distinct().take(MAX_SEARCH_WORDS)
+        val holdsEveryWord = words.joinToString(" AND ") { "search_text LIKE '%' || ? || '%'" }
+        return query(
+            "SELECT $HADITH_COLUMNS FROM hadith WHERE $holdsEveryWord ORDER BY instr(search_text, ?) = 0, id",
+            *words.toTypedArray(), simplified
+        ) { hadith(it) }
+    }
 
     fun close() {
         database.close()
@@ -128,6 +135,9 @@ class BookRepository(context: Context) {
         }
 
     private companion object {
+        /** SQLite takes a limited number of values in one query, and a long text can be pasted in. */
+        const val MAX_SEARCH_WORDS = 100
+
         const val HADITH_COLUMNS = "id, chapter_id, title, search_text, " +
             "(SELECT group_concat(text, '') FROM (SELECT text FROM matn_pieces WHERE hadith_id = hadith.id ORDER BY seq))"
     }

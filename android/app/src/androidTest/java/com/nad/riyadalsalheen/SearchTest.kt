@@ -148,6 +148,19 @@ class SearchTest : AppTest() {
     }
 
     @Test
+    fun wordsThatAreApart_findTheHadith_andEachIsMarked() {
+        seed()
+        launchAt(5).use {
+            openSearch()
+            type("النيات الأعمال")
+            waitForRow(1)
+            val text = rule.onNode(hadithRow(1)).fetchSemanticsNode().config[SemanticsProperties.Text].last()
+            val marked = text.spanStyles.map { simplify(text.substring(it.start, it.end)) }
+            assertEquals(setOf("النيات", "الاعمال"), marked.toSet())
+        }
+    }
+
+    @Test
     fun theWordFound_isMarkedInTheText_nearItsStart() {
         seed()
         val word = wordOf(40)

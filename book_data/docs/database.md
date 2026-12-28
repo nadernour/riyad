@@ -111,10 +111,12 @@ No `PRAGMA user_version`: the version that tells the app to copy the database ag
 
 ## Search
 
-Hadith text only. A query of digits opens that hadith. Otherwise simplify the query exactly as the build simplifies `search_text` (`simplify` in `book_data/tools/arabic.py`; [`simplify.json`](simplify.json) has test cases for the app's tests) and, if it has 3 letters or more:
+Hadith text only. A query of digits opens that hadith. Otherwise simplify the query exactly as the build simplifies `search_text` (`simplify` in `book_data/tools/arabic.py`; [`simplify.json`](simplify.json) has test cases for the app's tests) and, if it has 3 letters or more, find the hadith that hold every one of its words, in any order; those that hold it as typed come first. For a query of two words (`:query` is the whole of it):
 
 ```sql
-SELECT id FROM hadith WHERE search_text LIKE '%' || ? || '%' ORDER BY id LIMIT 100;
+SELECT id FROM hadith
+WHERE search_text LIKE '%' || :word1 || '%' AND search_text LIKE '%' || :word2 || '%'
+ORDER BY instr(search_text, :query) = 0, id;
 ```
 
 ```kotlin

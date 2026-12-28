@@ -92,6 +92,32 @@ class RepositoryTest {
         assertEquals(1, results.first().id)
     }
 
+    @Test
+    fun search_findsTheWordsInAnyOrder_notOnlyTogether() {
+        // hadith 1 has both, apart and the other way round
+        val results = repository.searchHadiths(simplify("النيات الأعمال")).map { it.id }
+        assertTrue("hadith 1 in $results", 1 in results)
+        val both = (1..repository.hadithCount()).filter { id ->
+            val text = repository.getHadith(id)!!.searchText
+            "النيات" in text && "الاعمال" in text
+        }
+        assertEquals(both, results.sorted())
+    }
+
+    @Test
+    fun search_listsTheExactWordsFirst() {
+        val phrase = simplify("رسول الله")
+        val exact = repository.searchHadiths(phrase).map { phrase in it.searchText }
+        assertTrue("some hold it as typed, some don't", true in exact && false in exact)
+        assertEquals(exact.sortedDescending(), exact)
+    }
+
+    @Test
+    fun search_takesAVeryLongText() {
+        val words = (1..repository.hadithCount()).joinToString(" ") { repository.getHadith(it)!!.searchText }
+        assertTrue(repository.searchHadiths(words).isEmpty())
+    }
+
     /**
      * The build stores each hadith's text simplified by its own simplify (book_data/tools/arabic.py)
      * as search_text: the app's must give the same for every hadith, or a query typed as printed

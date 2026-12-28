@@ -57,7 +57,9 @@ APP = {
     "introduction": "SELECT p.text, s.name, p.ayah_from, p.ayah_to FROM intro_pieces p"
                     " LEFT JOIN surahs s ON s.number = p.surah WHERE p.chapter_id = ? ORDER BY p.seq",
     "v1 bookmark": "SELECT shift FROM v1_ids WHERE v1_from <= ? ORDER BY v1_from DESC LIMIT 1",
-    "search": "SELECT id FROM hadith WHERE search_text LIKE '%' || ? || '%' ORDER BY id LIMIT 100",
+    # for a query of two words
+    "search": "SELECT id FROM hadith WHERE search_text LIKE '%' || ? || '%' AND search_text LIKE '%' || ? || '%'"
+              " ORDER BY instr(search_text, ?) = 0, id",
 }
 WHOLE = {"reading order", "books", "search"}
 
@@ -291,14 +293,16 @@ def test_simplify_cases():
 
 
 def test_search_finds_the_hadith(db):
-    """A phrase from a hadith's text, typed with its marks and simplified as the app simplifies a query,
-    finds that hadith."""
+    """Two words from a hadith's text, typed with their marks and simplified as the app simplifies a query,
+    find that hadith in either order, and the hadith that hold them as typed come first."""
     for i, h in hadith().items():
         if i % 20:
             continue
-        ws = text(h).split()
-        phrase = simplify(" ".join(ws[len(ws) // 2:len(ws) // 2 + 4]))
-        if len(phrase.replace(" ", "")) < 3:
-            continue
-        found = column(db, APP["search"], phrase)
-        assert i in found or len(found) == 100, (i, phrase)
+        ws = simplify(text(h)).split()
+        one, two = ws[len(ws) // 2], ws[-1]
+        typed = f"{one} {two}"
+        found = column(db, APP["search"], one, two, typed)
+        assert i in found, (i, typed)
+        assert sorted(found) == sorted(column(db, APP["search"], two, one, f"{two} {one}")), (i, typed)
+        exact = [typed in db.execute("SELECT search_text FROM hadith WHERE id = ?", (n,)).fetchone()[0] for n in found]
+        assert exact == sorted(exact, reverse=True), (i, typed)
