@@ -1,6 +1,8 @@
 package com.nad.riyadalsalheen.ui.screens
 
+import android.content.ActivityNotFoundException
 import android.content.Intent
+import android.widget.Toast
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -91,7 +93,11 @@ fun AboutScreen(versionName: String, onBackPressed: () -> Unit) {
                     context.startActivity(Intent.createChooser(email, emailPicker))
                 }
                 Link(R.drawable.ic_code_24, R.string.about_github_project) {
-                    context.startActivity(Intent(Intent.ACTION_VIEW, GITHUB.toUri()))
+                    try {
+                        context.startActivity(Intent(Intent.ACTION_VIEW, GITHUB.toUri()))
+                    } catch (_: ActivityNotFoundException) {   // no browser, or it is turned off
+                        Toast.makeText(context, R.string.about_no_app_for_link, Toast.LENGTH_LONG).show()
+                    }
                 }
 
                 Text(

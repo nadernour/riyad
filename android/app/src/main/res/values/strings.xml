@@ -78,6 +78,7 @@
     <string name="about_send_email">مراسلة عبر البريد الإلكتروني</string>
     <string name="about_email_app_picker_title">إرسال بريد إلكتروني</string>
     <string name="about_github_project">مشروع التطبيق على GitHub</string>
+    <string name="about_no_app_for_link">لا يوجد تطبيق لفتح هذا الرابط</string>
     <string name="about_email_subject">ملاحظات حول تطبيق رياض الصالحين</string>
     <string name="about_footer_may_allah_benefit">نسأل الله أن ينفع بهذا العمل</string>
     <string name="about_footer_teach_us_dua">اللهم علمنا ما ينفعنا وانفعنا بما علمتنا</string>
