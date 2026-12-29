@@ -10,6 +10,7 @@ import androidx.compose.material3.ModalNavigationDrawer
 import androidx.compose.material3.rememberDrawerState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.Modifier
 import androidx.core.view.WindowCompat
 import androidx.lifecycle.viewmodel.compose.viewModel
@@ -54,6 +55,8 @@ fun MainActivityComposable(viewModel: MainViewModel, theme: AppTheme) {
     val navController = rememberNavController()
     val drawerState = rememberDrawerState(initialValue = DrawerValue.Closed)
     val coroutineScope = rememberCoroutineScope()
+    // Worked out once: a new start destination makes NavHost rebuild every screen
+    val startDestination = rememberSaveable { "hadithDetail/${viewModel.keyAt(viewModel.currentPage)}" }
 
     // Bookmarks and the chapters move the reader to the page, so back then leaves the
     // app; a search result opens on top, so back returns to the results, then to the page before.
@@ -75,7 +78,7 @@ fun MainActivityComposable(viewModel: MainViewModel, theme: AppTheme) {
     ) {
         NavHost(
             navController = navController,
-            startDestination = "hadithDetail/${viewModel.keyAt(viewModel.currentPage)}",
+            startDestination = startDestination,
             modifier = Modifier.drawBandBehindNavigationButtons(WindowInsetsSides.Horizontal + WindowInsetsSides.Bottom)
         ) {
             composable("hadithDetail/{pageKey}") { backStackEntry ->

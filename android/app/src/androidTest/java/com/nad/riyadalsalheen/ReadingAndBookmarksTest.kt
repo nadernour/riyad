@@ -1,15 +1,21 @@
 package com.nad.riyadalsalheen
 
+import androidx.compose.ui.semantics.SemanticsActions
 import androidx.compose.ui.semantics.SemanticsProperties
 import androidx.compose.ui.semantics.getOrNull
 import androidx.compose.ui.test.SemanticsMatcher
+import androidx.compose.ui.test.hasAnyDescendant
 import androidx.compose.ui.test.onAllNodesWithContentDescription
 import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollToNode
+import androidx.compose.ui.test.performSemanticsAction
+import androidx.test.core.app.ActivityScenario
+import androidx.test.espresso.Espresso
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertTrue
 import org.junit.Test
 import org.junit.runner.RunWith
 
@@ -40,6 +46,88 @@ class ReadingAndBookmarksTest : AppTest() {
         launchAt(10).use {
             swipe(10, forward = false)
             waitStored { it[lastPageKey] == "9" }
+        }
+    }
+
+    // The place in a long hadith: hadith 12
+
+    private fun page(hadith: Int = 12) = SemanticsMatcher.keyIsDefined(SemanticsProperties.VerticalScrollAxisRange) and
+        hasAnyDescendant(hadithHeading(hadith))
+
+    private fun scrolled(hadith: Int = 12): Float =
+        rule.onNode(page(hadith)).fetchSemanticsNode().config[SemanticsProperties.VerticalScrollAxisRange].value()
+
+    /** Scroll the page down by [pixels], and return where it then is. */
+    private fun scrollDown(pixels: Float = 1500f): Float {
+        rule.onNode(page()).performSemanticsAction(SemanticsActions.ScrollBy) { it(0f, pixels) }
+        rule.waitForIdle()
+        return scrolled().also { assertTrue("scrolled to $it", it > 500f) }
+    }
+
+    private fun assertStillAt(place: Float, hadith: Int = 12) {
+        rule.waitUntil(timeoutMillis = 10_000) { rule.onAllNodes(page(hadith)).fetchSemanticsNodes().size == 1 }
+        rule.waitForIdle()
+        assertEquals("the place in the hadith", place, scrolled(hadith), 3f)
+    }
+
+    private fun openLongHadith(): ActivityScenario<MainActivity> {
+        seed()
+        return launchAt(11).also { swipe(11) }
+    }
+
+    @Test
+    fun thePlace_isKept_whenTheScreenIsMadeAgain() {   // as turning the phone does
+        openLongHadith().use {
+            val place = scrollDown()
+            it.recreate()
+            assertStillAt(place)
+        }
+    }
+
+    @Test
+    fun thePlace_isKept_whenTheThemeChanges_andThePanelStaysOpen() {
+        openLongHadith().use {
+            val place = scrollDown()
+            openAppearancePanel()
+            rule.onNodeWithText(string(R.string.theme_sepia)).performClick()
+            assertThemeIs(R.string.theme_sepia)
+            Espresso.pressBack()   // closes the panel
+            assertStillAt(place)
+        }
+    }
+
+    @Test
+    fun thePlace_isKept_afterSearchAndBack() {
+        openLongHadith().use {
+            val place = scrollDown()
+            openSearch()
+            it.onActivity { activity -> activity.onBackPressedDispatcher.onBackPressed() }
+            assertStillAt(place)
+        }
+    }
+
+    @Test
+    fun thePlace_isKept_afterASearchResultAndBackTwice() {
+        openLongHadith().use {
+            val place = scrollDown()
+            openSearch()
+            type("40")
+            rule.onNode(hadithRow(40)).performClick()
+            waitForHadith(40)
+            it.onActivity { activity -> activity.onBackPressedDispatcher.onBackPressed() }
+            rule.waitForIdle()
+            it.onActivity { activity -> activity.onBackPressedDispatcher.onBackPressed() }
+            assertStillAt(place)
+        }
+    }
+
+    @Test
+    fun anotherHadith_opensAtItsTop() {
+        openLongHadith().use {
+            scrollDown()
+            swipe(12, forward = false)
+            it.recreate()
+            assertStillAt(0f, hadith = 11)
         }
     }
 

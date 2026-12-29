@@ -22,12 +22,14 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.calculateEndPadding
 import androidx.compose.foundation.layout.calculateStartPadding
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.navigationBars
 import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
@@ -53,12 +55,16 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.mutableStateMapOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
+import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -109,6 +115,8 @@ import com.nad.riyadalsalheen.ui.components.narratorLines
 import com.nad.riyadalsalheen.ui.theme.NotoNaskhFontFamily
 import com.nad.riyadalsalheen.ui.viewmodel.MainViewModel
 import kotlin.math.abs
+import kotlin.math.roundToInt
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
 
 fun sharePage(context: Context, page: Page) {
@@ -245,6 +253,7 @@ fun HadithDetailContent(
         )
 
         val scrollStates = remember { mutableStateMapOf<Int, ScrollState>() }
+        KeepPlace(scrollStates.getOrPut(pagerState.currentPage) { ScrollState(0) })
         val flingBehavior = ScrollableDefaults.flingBehavior()
 
         fun endDrag(initialPage: Int, velocity: Velocity) {
@@ -360,6 +369,31 @@ fun HadithDetailContent(
             onDismiss = { showChapterPanel = false },
             modifier = Modifier.padding(top = paddingValues.calculateTopPadding())
         )
+    }
+}
+
+/**
+ * Keeps the reader's place in the page that [scroll] scrolls, when the screen is made again, as
+ * turning the phone does. The place is how much of the page is above the screen, 0 to 1. Not
+ * pixels: turned, the page has another height.
+ */
+@Composable
+private fun KeepPlace(scroll: ScrollState) {
+    var place by rememberSaveable(scroll) { mutableFloatStateOf(0f) }
+    val navigationBar = WindowInsets.navigationBars
+    val density = LocalDensity.current
+
+    LaunchedEffect(scroll) {
+        // 1. Wait until the page is laid out: only then is its height known
+        snapshotFlow { scroll.maxValue }.first { it != Int.MAX_VALUE }
+        // without the space for the navigation bar, which comes late and goes in full screen
+        fun height() = (scroll.maxValue + scroll.viewportSize - navigationBar.getBottom(density)).coerceAtLeast(1)
+
+        // 2. Go to the place
+        if (place > 0f) scroll.scrollTo((place * height()).roundToInt())
+
+        // 3. Follow the reader from there
+        snapshotFlow { scroll.value / height().toFloat() }.collect { place = it }
     }
 }
 
