@@ -27,3 +27,6 @@ android/releasetest/build/
 android/captures/
 .externalNativeBuild/
 .cxx/
+
+# Claude Code's own files, such as its agents' working copies
+.claude/

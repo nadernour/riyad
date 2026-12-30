@@ -11,18 +11,17 @@ import androidx.compose.ui.test.ExperimentalTestApi
 import androidx.compose.ui.test.assert
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.assertIsNotDisplayed
-import androidx.compose.ui.test.click
 import androidx.compose.ui.test.hasSetTextAction
 import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.onAllNodesWithContentDescription
 import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithText
+import androidx.compose.ui.test.onRoot
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollTo
 import androidx.compose.ui.test.performTouchInput
+import androidx.compose.ui.test.swipeUp
 import androidx.core.content.IntentCompat
-import androidx.core.view.ViewCompat
-import androidx.core.view.WindowInsetsCompat
 import androidx.lifecycle.Lifecycle
 import androidx.test.espresso.Espresso
 import androidx.compose.ui.semantics.SemanticsActions
@@ -43,10 +42,11 @@ import com.nad.riyadalsalheen.model.IntroPage
 import com.nad.riyadalsalheen.model.arabic
 import com.nad.riyadalsalheen.ui.screens.sharePage
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
 import org.junit.Test
 import org.junit.runner.RunWith
 
-/** Moving between the app's screens, Back, full screen, rotation, and the text a shared hadith carries. */
+/** Moving between the app's screens, Back, the top bar, rotation, and the text a shared hadith carries. */
 @OptIn(ExperimentalTestApi::class)
 @RunWith(AndroidJUnit4::class)
 class ScreensTest : AppTest() {
@@ -187,29 +187,23 @@ class ScreensTest : AppTest() {
         }
     }
 
-    // Full screen, in the whole app
+    // The top bar, moved out of sight by scrolling
 
     @Test
-    fun aTap_hidesTheBars_swipingStillTurns_andASecondTapBringsThemBack() {
+    fun back_showsTheHiddenBar_andASecondBackLeaves() {
         seed()
-        launchAt(5).use { scenario ->
-            fun systemBarsShown(): Boolean {
-                var shown = false
-                scenario.onActivity { a ->
-                    shown = ViewCompat.getRootWindowInsets(a.window.decorView)!!
-                        .isVisible(WindowInsetsCompat.Type.systemBars())
-                }
-                return shown
-            }
-            rule.onNode(hadithHeading(5)).performTouchInput { click() }
-            rule.waitUntil(timeoutMillis = 5_000) { !systemBarsShown() }
-            rule.onNodeWithContentDescription(string(R.string.common_menu)).assertIsNotDisplayed()   // the top bar
-            swipe(5)
-            rule.onNode(hadithHeading(6)).performTouchInput { click() }
-            // Not the system bars' return: under test the app's copy of their state stays "hidden"
-            // although the system shows them again (seen with dumpsys window on the phone emulator).
-            rule.onNodeWithContentDescription(string(R.string.common_menu)).assertIsDisplayed()
-            waitForHadith(6)
+        launchAt(12).use { scenario ->
+            val menu = rule.onNodeWithContentDescription(string(R.string.common_menu))
+            fun back() = scenario.onActivity { it.onBackPressedDispatcher.onBackPressed() }
+            rule.onRoot().performTouchInput { swipeUp() }
+            rule.waitForIdle()
+            menu.assertIsNotDisplayed()
+            back()
+            rule.waitForIdle()
+            menu.assertIsDisplayed()
+            scenario.onActivity { assertFalse("still open", it.isFinishing) }
+            back()
+            rule.waitUntil(timeoutMillis = 5_000) { scenario.state != Lifecycle.State.RESUMED }
         }
     }
 

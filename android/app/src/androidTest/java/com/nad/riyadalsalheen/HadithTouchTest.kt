@@ -1,15 +1,26 @@
 package com.nad.riyadalsalheen
 
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.semantics.SemanticsActions
+import androidx.compose.ui.semantics.SemanticsProperties
+import androidx.compose.ui.test.SemanticsMatcher
 import androidx.compose.ui.test.TouchInjectionScope
 import androidx.compose.ui.test.assertIsNotDisplayed
 import androidx.compose.ui.test.click
 import androidx.compose.ui.test.getBoundsInRoot
+import androidx.compose.ui.test.hasAnyDescendant
+import androidx.compose.ui.test.hasScrollAction
+import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.junit4.v2.createComposeRule
 import androidx.compose.ui.test.onAllNodesWithText
+import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.onRoot
 import androidx.compose.ui.test.performScrollTo
+import androidx.compose.ui.test.performSemanticsAction
 import androidx.compose.ui.test.performTouchInput
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
@@ -59,8 +70,8 @@ class HadithTouchTest {
         Hadith(id = n, chapterId = n, title = "Title $n", searchText = "", text = ""),
         Chapter(n, n, "Chapter $n"),
         Book(n, "Book $n"),
-        matn = listOf(MatnPiece(Role.NARRATION, (1..80).joinToString("\n") { "Hadith $n, line $it" })),
-        meanings = emptyList(), benefits = listOf("Benefit $n"), sharedBenefits = emptyList(),
+        matn = listOf(MatnPiece(Role.NARRATION, (1..lines).joinToString("\n") { "Hadith $n, line $it" })),
+        meanings = emptyList(), benefits = List(benefits) { "Benefit $n" }, sharedBenefits = emptyList(),
         benefitsShared = false, crossRef = null, narrators = emptyList()
     )
 
@@ -68,12 +79,16 @@ class HadithTouchTest {
     private var titleRight = 0.dp
 
     private val toggled = mutableListOf<Section>()
+    private var lines = 80
+    private var benefits = 1
+    private var openSections by mutableStateOf(emptySet<Section>())
 
-    private fun show(start: Int = 1) {
+    private fun show(start: Int = 1, open: Set<Section> = emptySet()) {
+        openSections = open
         rule.setContent {
             RiyadalsalheenTheme(AppTheme.LIGHT) {
                 HadithDetailContent(
-                    uiState = HadithDetailUiState(initPage = start - 1, pageCount = count),
+                    uiState = HadithDetailUiState(initPage = start - 1, pageCount = count, openSections = openSections),
                     getPage = { details(it + 1) },
                     loadAndGetPage = { details(it + 1) },
                     onToggleSection = { toggled += it }
@@ -83,7 +98,7 @@ class HadithTouchTest {
         titleRight = titleX(start)
     }
 
-    /** The hadith whose book the top bar shows, or 0 when the bar is hidden (full screen). */
+    /** The hadith whose book the top bar names, also when the bar has moved out of sight. */
     private fun page(): Int {
         rule.waitForIdle()
         return (1..count).firstOrNull {
@@ -203,6 +218,24 @@ class HadithTouchTest {
         drag(0f, -0.2f, steps = 4, stepMs = 10)
         val moved = before - titleTop(1)
         assertTrue("glided $moved for a ${heightDp() * 0.2f} flick", moved > heightDp() * 0.3f)
+    }
+
+    @Test
+    fun aTouch_stopsTheGlide() {
+        show(1)
+        rule.mainClock.autoAdvance = false
+        drag(0f, -0.2f, steps = 4, stepMs = 10)
+        rule.mainClock.advanceTimeBy(100)
+        val gliding = titleTop(1)
+        rule.mainClock.advanceTimeBy(50)
+        assertTrue("the text still glides when the touch comes", titleTop(1) < gliding)
+        rule.onRoot().performTouchInput { down(center) }
+        rule.mainClock.advanceTimeBy(50)
+        val stopped = titleTop(1)
+        rule.mainClock.advanceTimeBy(500)
+        assertNear(stopped, titleTop(1), slack = 1.dp, what = "the title under a resting finger")
+        rule.onRoot().performTouchInput { up() }
+        rule.mainClock.autoAdvance = true
     }
 
     // Both at once
@@ -390,24 +423,120 @@ class HadithTouchTest {
     }
 
     @Test
-    fun pressThenCancelled_doesNotSwitchFullScreen() {
+    fun pressThenCancelled_doesNothing() {
         show(1)
+        val before = titleTop(1)
         rule.onRoot().performTouchInput {
             down(center)
             cancel()
         }
-        assertEquals("top bar still shown", 1, page())
+        assertSettledOn(1)
+        assertNear(before, titleTop(1), slack = 1.dp, what = "title after a cancelled press")
+    }
+
+    // The top bar moves with the text
+
+    /** Where the bar's book name sits, even out of sight. */
+    private fun barTop(n: Int = 1): Dp {
+        rule.waitForIdle()
+        val y = rule.onNodeWithText("Book $n").fetchSemanticsNode().positionInRoot.y
+        return with(rule.density) { y.toDp() }
+    }
+
+    /** A slow drag, which leaves nothing gliding when the finger lifts. */
+    private fun slowly(dy: Dp) = drag(0f, dy / heightDp(), steps = 30, stepMs = 50)
+
+    @Test
+    fun theBar_followsTheFinger_upAndDown_andStaysPartWay() {
+        show(1)
+        val (bar, title) = barTop() to titleTop(1)
+        slowly((-50).dp)
+        val moved = title - titleTop(1)
+        assertTrue("scrolled $moved", moved > 20.dp && moved < 55.dp)
+        assertNear(bar - moved, barTop(), slack = 1.dp, what = "the bar, moved as the text")
+        slowly(70.dp)
+        assertNear(bar, barTop(), slack = 1.dp, what = "the bar, back")
+    }
+
+    @Test
+    fun theBar_hides_andAScrollUpAnywhereBringsItBack() {
+        show(1)
+        val bar = barTop()
+        slowly((-300).dp)
+        rule.onNodeWithText("Book 1").assertIsNotDisplayed()
+        slowly(120.dp)
+        assertTrue("still down the page", titleTop(1) < 0.dp)
+        assertNear(bar, barTop(), slack = 1.dp, what = "the bar, back")
+    }
+
+    @Test
+    fun theBar_hidesOnAQuickFlick_andReturnsAtTheTop() {
+        show(1)
+        val (bar, title) = barTop() to titleTop(1)
+        drag(0f, -0.2f, steps = 4, stepMs = 10)
+        rule.onNodeWithText("Book 1").assertIsNotDisplayed()
+        repeat(3) { drag(0f, 0.4f, steps = 4, stepMs = 10) }
+        assertNear(title, titleTop(1), slack = 1.dp, what = "the title, at the top again")
+        assertNear(bar, barTop(), slack = 1.dp, what = "the bar, back")
+    }
+
+    @Test
+    fun anotherHadith_showsTheBar_alsoOneLeftPartWay() {
+        show(1)
+        val bar = barTop()
+        slowly((-300).dp)
+        drag(0.4f, 0f, steps = 20, stepMs = 50)
+        assertSettledOn(2)
+        assertNear(bar, barTop(2), slack = 1.dp, what = "the bar on the next hadith")
+        slowly((-300).dp)
+        drag(-0.4f, 0f, steps = 20, stepMs = 50)
+        assertSettledOn(1)
+        assertTrue("still down the page", titleTop(1) < 0.dp)
+        assertNear(bar, barTop(), slack = 1.dp, what = "the bar on the hadith left part way")
+    }
+
+    @Test
+    fun aPageMadeShorter_showsTheBar() {
+        lines = 1
+        benefits = 60   // open, they make the page long; closed, it fits the screen
+        show(1, open = setOf(Section.BENEFITS))
+        val bar = barTop()
+        slowly((-200).dp)
+        rule.onNodeWithText("Book 1").assertIsNotDisplayed()
+        openSections = emptySet()
+        assertNear(bar, barTop(), slack = 1.dp, what = "the bar, back")
     }
 
     // Taps
 
     @Test
-    fun tap_switchesFullScreenOnAndOff() {
+    fun aTapOnTheText_leavesTheBar() {
         show(1)
+        val bar = barTop()
         rule.onRoot().performTouchInput { click(center) }
-        assertEquals("top bar hidden", 0, page())
-        rule.onRoot().performTouchInput { click(center) }
-        assertEquals("top bar back", 1, page())
+        assertNear(bar, barTop(), slack = 1.dp, what = "the bar")
+    }
+
+    @Test
+    fun aTapBesideTheBarsButtons_doesNotReachTheTextUnderTheBar() {
+        benefits = 60   // enough to scroll their heading up to the bar
+        show(1, open = setOf(Section.BENEFITS))
+        val context = InstrumentationRegistry.getInstrumentation().targetContext
+        val heading = rule.onAllNodesWithText(context.getString(R.string.hadith_benefits_heading))[0]
+        val button = rule.onNodeWithContentDescription(context.getString(R.string.common_search))
+            .fetchSemanticsNode().boundsInRoot
+        // the bar's lower edge: under the button (48 dp), still in the bar (64 dp)
+        val edge = Offset(button.center.x, button.bottom + with(rule.density) { 4.dp.toPx() })
+        heading.performScrollTo()
+        // scrolled without the finger, which leaves the bar where it is
+        rule.onNode(hasScrollAction() and hasAnyDescendant(hasText(heading(1))) and SemanticsMatcher.keyIsDefined(SemanticsProperties.VerticalScrollAxisRange))
+            .performSemanticsAction(SemanticsActions.ScrollBy) { it(0f, heading.fetchSemanticsNode().boundsInRoot.center.y - edge.y) }
+        rule.waitForIdle()
+        val bounds = heading.fetchSemanticsNode().boundsInRoot
+        assertTrue("the heading $bounds is under $edge", edge.y in bounds.top..bounds.bottom)
+        rule.onRoot().performTouchInput { click(edge) }
+        rule.waitForIdle()
+        assertEquals(emptyList<Section>(), toggled)
     }
 
     @Test
@@ -416,13 +545,5 @@ class HadithTouchTest {
         val heading = InstrumentationRegistry.getInstrumentation().targetContext.getString(R.string.hadith_benefits_heading)
         rule.onAllNodesWithText(heading)[0].performScrollTo().performTouchInput { click() }
         assertEquals(listOf(Section.BENEFITS), toggled)
-        assertEquals("top bar still shown", 1, page())
-    }
-
-    @Test
-    fun drag_doesNotSwitchFullScreen() {
-        show(1)
-        drag(0f, -0.1f, steps = 10, stepMs = 30)
-        assertSettledOn(1)
     }
 }

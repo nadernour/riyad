@@ -4,17 +4,16 @@ import android.content.Context
 import android.content.Intent
 import androidx.activity.compose.BackHandler
 import androidx.compose.animation.AnimatedVisibility
-import androidx.compose.animation.core.animateDpAsState
+import androidx.compose.animation.core.animate
 import androidx.compose.animation.expandVertically
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
 import androidx.compose.animation.shrinkVertically
-import androidx.compose.animation.slideInVertically
-import androidx.compose.animation.slideOutVertically
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.ScrollState
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.gestures.ScrollScope
 import androidx.compose.foundation.gestures.ScrollableDefaults
 import androidx.compose.foundation.gestures.awaitEachGesture
 import androidx.compose.foundation.gestures.awaitFirstDown
@@ -23,6 +22,7 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.asPaddingValues
 import androidx.compose.foundation.layout.calculateEndPadding
 import androidx.compose.foundation.layout.calculateStartPadding
 import androidx.compose.foundation.layout.fillMaxSize
@@ -56,12 +56,14 @@ import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.derivedStateOf
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.mutableStateMapOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.runtime.snapshotFlow
@@ -69,8 +71,10 @@ import androidx.compose.runtime.withFrameNanos
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.clipToBounds
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.input.pointer.PointerEventPass
 import androidx.compose.ui.input.pointer.pointerInput
@@ -91,6 +95,7 @@ import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.text.withStyle
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.Velocity
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -102,7 +107,6 @@ import com.nad.riyadalsalheen.model.Page
 import com.nad.riyadalsalheen.model.Section
 import com.nad.riyadalsalheen.model.TextSize
 import com.nad.riyadalsalheen.model.arabic
-import com.nad.riyadalsalheen.ui.components.HideSystemBars
 import com.nad.riyadalsalheen.ui.components.LoadingContent
 import com.nad.riyadalsalheen.ui.components.MAX_TEXT_WIDTH
 import com.nad.riyadalsalheen.ui.components.SectionLine
@@ -210,10 +214,17 @@ fun HadithDetailContent(
     val snackbarHostState = remember { SnackbarHostState() }
     val coroutineScope = rememberCoroutineScope()
 
-    // FullScreen
-    var isFullScreen by remember { mutableStateOf(false) }
-    if (isFullScreen) {
-        HideSystemBars()
+    val scrollStates = remember { mutableStateMapOf<Int, ScrollState>() }
+
+    // How far the top bar has moved up, 0 or less: it follows the finger as the text does.
+    var barOffset by remember { mutableFloatStateOf(0f) }
+    suspend fun showBar() = animate(barOffset, 0f) { value, _ -> barOffset = value }
+    LaunchedEffect(pagerState.currentPage) {
+        showBar()
+        // The page leaves room for the bar at its top: empty if a page made shorter, as by closing
+        // a section, is scrolled less than the bar has moved.
+        snapshotFlow { (scrollStates[pagerState.currentPage]?.value ?: 0) + 1 < -barOffset }
+            .collect { hasGap -> if (hasGap) showBar() }
     }
 
     var showChapterPanel by remember { mutableStateOf(false) }
@@ -222,38 +233,44 @@ fun HadithDetailContent(
     Scaffold(
         snackbarHost = { SnackbarHost(snackbarHostState) },
         topBar = {
-            AnimatedVisibility(
-                visible = !isFullScreen,
-                enter = slideInVertically(initialOffsetY = { -it }),
-                exit = slideOutVertically(targetOffsetY = { -it })
-            ) {
-                TopAppBarContent(
-                    currentPage = currentPage,
-                    isBookmarked = isBookmarked,
-                    isChapterPanelShown = showChapterPanel,
-                    onMenuClick = onOpenDrawer,
-                    onChapterClick = { showChapterPanel = !showChapterPanel },
-                    onTextClick = {
-                        showChapterPanel = false
-                        onOpenAppearancePanel()
-                    },
-                    onSearchClick = onNavigateToSearch,
-                    onBookmarkClick = {
-                        onToggleBookmark(currentPage.key)
-                        coroutineScope.launch {
-                            snackbarHostState.showSnackbar(bookmarkMessage)
-                        }
+            TopAppBarContent(
+                currentPage = currentPage,
+                isBookmarked = isBookmarked,
+                isChapterPanelShown = showChapterPanel,
+                verticalOffset = { barOffset },
+                onMenuClick = onOpenDrawer,
+                onChapterClick = {
+                    coroutineScope.launch { showBar() }   // the panel hangs from it
+                    showChapterPanel = !showChapterPanel
+                },
+                onTextClick = {
+                    showChapterPanel = false
+                    onOpenAppearancePanel()
+                },
+                onSearchClick = onNavigateToSearch,
+                onBookmarkClick = {
+                    onToggleBookmark(currentPage.key)
+                    coroutineScope.launch {
+                        snackbarHostState.showSnackbar(bookmarkMessage)
                     }
-                )
-            }
+                }
+            )
         }
     ) { paddingValues ->
-        val animatedPadding by animateDpAsState(
-            targetValue = if (isFullScreen) 0.dp else paddingValues.calculateTopPadding(),
-            label = "contentPaddingAnim"
-        )
+        val statusBarHeight = TopAppBarDefaults.windowInsets.asPaddingValues().calculateTopPadding()
+        val topBarHeight = paddingValues.calculateTopPadding() - statusBarHeight
+        val topBarHeightPx by rememberUpdatedState(with(LocalDensity.current) { topBarHeight.toPx() })
+        // Scrolls a page, and moves the bar as far as the page really went. Returns that distance.
+        fun scrollPage(page: Int, pixels: Float): Float {
+            val scrolled = scrollStates[page]?.dispatchRawDelta(pixels) ?: 0f
+            if (page == pagerState.currentPage) {   // not a page left while it still glides
+                barOffset = (barOffset - scrolled).coerceIn(-topBarHeightPx, 0f)
+            }
+            return scrolled
+        }
+        val isBarHidden by remember { derivedStateOf { barOffset < -topBarHeightPx / 2 } }
+        BackHandler(isBarHidden) { coroutineScope.launch { showBar() } }
 
-        val scrollStates = remember { mutableStateMapOf<Int, ScrollState>() }
         KeepPlace(scrollStates.getOrPut(pagerState.currentPage) { ScrollState(0) }, uiState.fontSize)
         val flingBehavior = ScrollableDefaults.flingBehavior()
 
@@ -274,9 +291,13 @@ fun HadithDetailContent(
             if (abs(velocity.y) > abs(velocity.x) && abs(pagerState.currentPageOffsetFraction) < .1) {
                 val currentPage = pagerState.currentPage
                 coroutineScope.launch {
+                    // Inside the page's own scroll { }, so that a new touch stops the glide
                     scrollStates[currentPage]?.scroll {
+                        val glide = object : ScrollScope {
+                            override fun scrollBy(pixels: Float) = scrollPage(currentPage, pixels)
+                        }
                         with(flingBehavior) {
-                            performFling(-velocity.y)
+                            glide.performFling(-velocity.y)
                         }
                     }
                 }
@@ -290,7 +311,7 @@ fun HadithDetailContent(
         Box(modifier = Modifier
             .fillMaxSize()
             .padding(
-                top = animatedPadding,
+                top = statusBarHeight,
                 start = paddingValues.calculateStartPadding(LocalLayoutDirection.current),
                 end = paddingValues.calculateEndPadding(LocalLayoutDirection.current),
                 bottom = 0.dp
@@ -315,11 +336,6 @@ fun HadithDetailContent(
                             if (dragging) {
                                 change.consume()
                                 endDrag(initialPage, velocity)
-                            } else {
-                                // Last pass: a button under the finger has taken the tap by now
-                                val lift = awaitPointerEvent(PointerEventPass.Final).changes
-                                    .firstOrNull { it.id == down.id }
-                                if (lift?.isConsumed == false) isFullScreen = !isFullScreen
                             }
                             break
                         }
@@ -337,7 +353,7 @@ fun HadithDetailContent(
                         if (abs(dx) > abs(dy)) {
                             pagerState.dispatchRawDelta(dx)
                         } else if (abs(pagerState.currentPageOffsetFraction) < .1) {
-                            scrollStates[pagerState.currentPage]?.dispatchRawDelta(-dy)
+                            scrollPage(pagerState.currentPage, -dy)
                         }
                     }
                 }
@@ -354,6 +370,7 @@ fun HadithDetailContent(
                     fontSize = uiState.fontSize,
                     openSections = uiState.openSections,
                     scrollState = scrollStates.getOrPut(page) { ScrollState(0) },
+                    topPadding = topBarHeight,
                     onToggleSection = onToggleSection,
                     onShare = { sharePage(context, it) }
                 )
@@ -388,7 +405,7 @@ private fun KeepPlace(scroll: ScrollState, fontSize: Float) {
         withFrameNanos {}   // past the layout in the last size
         // 1. Wait until the page is laid out: only then is its height known
         snapshotFlow { scroll.maxValue }.first { it != Int.MAX_VALUE }
-        // without the space for the navigation bar, which comes late and goes in full screen
+        // without the space for the navigation bar, which comes late
         fun height() = (scroll.maxValue + scroll.viewportSize - navigationBar.getBottom(density)).coerceAtLeast(1)
 
         // 2. Go to the place
@@ -404,6 +421,7 @@ fun TopAppBarContent(
     currentPage: Page,
     isBookmarked: Boolean,
     isChapterPanelShown: Boolean,
+    verticalOffset: () -> Float,
     onMenuClick: () -> Unit,
     onChapterClick: () -> Unit,
     onTextClick: () -> Unit,
@@ -414,8 +432,11 @@ fun TopAppBarContent(
     Row(
         modifier = Modifier
             .fillMaxWidth()
-            .background(MaterialTheme.colorScheme.surface)
             .windowInsetsPadding(TopAppBarDefaults.windowInsets)
+            .clipToBounds()   // moved up, the bar doesn't show behind the status bar
+            .graphicsLayer { translationY = verticalOffset() }
+            .pointerInput(Unit) {}   // a tap beside a button doesn't reach the text under the bar
+            .background(MaterialTheme.colorScheme.surface)
             .heightIn(min = 64.dp)
             .padding(horizontal = 4.dp),
         verticalAlignment = Alignment.CenterVertically
@@ -585,6 +606,7 @@ fun HadithPageContent(
     fontSize: Float,
     openSections: Set<Section>,
     scrollState: ScrollState,
+    topPadding: Dp,
     onToggleSection: (Section) -> Unit,
     onShare: (Page) -> Unit
 ) {
@@ -602,7 +624,7 @@ fun HadithPageContent(
             modifier = Modifier
                 .widthIn(max = MAX_TEXT_WIDTH)
                 .navigationBarsPadding()
-                .padding(horizontal = 20.dp)
+                .padding(start = 20.dp, top = topPadding, end = 20.dp)
         ) {
             if (currentPage is IntroPage) {
                 Text(
