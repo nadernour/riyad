@@ -114,6 +114,7 @@ import com.nad.riyadalsalheen.ui.components.AppearancePanel
 import com.nad.riyadalsalheen.ui.components.benefitLines
 import com.nad.riyadalsalheen.ui.components.headingText
 import com.nad.riyadalsalheen.ui.components.introText
+import com.nad.riyadalsalheen.ui.components.keepScreenOnWhileReading
 import com.nad.riyadalsalheen.ui.components.matnText
 import com.nad.riyadalsalheen.ui.components.meaningLines
 import com.nad.riyadalsalheen.ui.components.narratorLines
@@ -231,6 +232,7 @@ fun HadithDetailContent(
     BackHandler(showChapterPanel) { showChapterPanel = false }
 
     Scaffold(
+        modifier = Modifier.keepScreenOnWhileReading(),
         snackbarHost = { SnackbarHost(snackbarHostState) },
         topBar = {
             TopAppBarContent(

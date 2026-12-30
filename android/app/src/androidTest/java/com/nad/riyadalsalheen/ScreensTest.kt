@@ -22,7 +22,9 @@ import androidx.compose.ui.test.performScrollTo
 import androidx.compose.ui.test.performTouchInput
 import androidx.compose.ui.test.swipeUp
 import androidx.core.content.IntentCompat
+import androidx.core.view.allViews
 import androidx.lifecycle.Lifecycle
+import androidx.test.core.app.ActivityScenario
 import androidx.test.espresso.Espresso
 import androidx.compose.ui.semantics.SemanticsActions
 import androidx.compose.ui.semantics.getOrNull
@@ -40,6 +42,7 @@ import com.nad.riyadalsalheen.model.Verse
 import com.nad.riyadalsalheen.model.IntroPiece
 import com.nad.riyadalsalheen.model.IntroPage
 import com.nad.riyadalsalheen.model.arabic
+import com.nad.riyadalsalheen.ui.components.READING_TIME
 import com.nad.riyadalsalheen.ui.screens.sharePage
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
@@ -184,6 +187,41 @@ class ScreensTest : AppTest() {
             assertEquals("the app is still open", Lifecycle.State.RESUMED, scenario.state)
             assertMenuClosed()
             waitForHadith(5)
+        }
+    }
+
+    // The phone's screen: kept on for reading only
+
+    private fun assertKeptOn(expected: Boolean, scenario: ActivityScenario<MainActivity>) {
+        rule.waitForIdle()
+        scenario.onActivity { a ->
+            assertEquals("the screen is kept on", expected, a.window.decorView.allViews.any { it.keepScreenOn })
+        }
+    }
+
+    @Test
+    fun thePhonesScreen_isKeptOnWhileAHadithIsShown_andNotOnAnotherScreen() {
+        seed()
+        launchAt(5).use { scenario ->
+            assertKeptOn(true, scenario)
+            openFromMenu(string(R.string.common_chapters))
+            assertKeptOn(false, scenario)
+            Espresso.pressBack()
+            waitForHadith(5)
+            assertKeptOn(true, scenario)
+        }
+    }
+
+    @Test
+    fun thePhonesScreen_isLetGoAfterTheReadingTime_andATouchKeepsItOnAgain() {
+        seed()
+        launchAt(5).use { scenario ->
+            rule.mainClock.advanceTimeBy(READING_TIME.inWholeMilliseconds - 10_000)
+            assertKeptOn(true, scenario)
+            rule.mainClock.advanceTimeBy(20_000)
+            assertKeptOn(false, scenario)
+            swipe(5)
+            assertKeptOn(true, scenario)
         }
     }
 
