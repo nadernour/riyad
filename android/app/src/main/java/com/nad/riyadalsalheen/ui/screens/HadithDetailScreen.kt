@@ -65,6 +65,7 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.runtime.snapshotFlow
+import androidx.compose.runtime.withFrameNanos
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -253,7 +254,7 @@ fun HadithDetailContent(
         )
 
         val scrollStates = remember { mutableStateMapOf<Int, ScrollState>() }
-        KeepPlace(scrollStates.getOrPut(pagerState.currentPage) { ScrollState(0) })
+        KeepPlace(scrollStates.getOrPut(pagerState.currentPage) { ScrollState(0) }, uiState.fontSize)
         val flingBehavior = ScrollableDefaults.flingBehavior()
 
         fun endDrag(initialPage: Int, velocity: Velocity) {
@@ -374,16 +375,17 @@ fun HadithDetailContent(
 
 /**
  * Keeps the reader's place in the page that [scroll] scrolls, when the screen is made again, as
- * turning the phone does. The place is how much of the page is above the screen, 0 to 1. Not
- * pixels: turned, the page has another height.
+ * turning the phone does, and when [fontSize] changes. The place is how much of the page is above
+ * the screen, 0 to 1. Not pixels: turned, or in another size, the page has another height.
  */
 @Composable
-private fun KeepPlace(scroll: ScrollState) {
+private fun KeepPlace(scroll: ScrollState, fontSize: Float) {
     var place by rememberSaveable(scroll) { mutableFloatStateOf(0f) }
     val navigationBar = WindowInsets.navigationBars
     val density = LocalDensity.current
 
-    LaunchedEffect(scroll) {
+    LaunchedEffect(scroll, fontSize) {
+        withFrameNanos {}   // past the layout in the last size
         // 1. Wait until the page is laid out: only then is its height known
         snapshotFlow { scroll.maxValue }.first { it != Int.MAX_VALUE }
         // without the space for the navigation bar, which comes late and goes in full screen

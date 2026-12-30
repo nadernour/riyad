@@ -11,6 +11,7 @@ import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollToNode
 import androidx.compose.ui.test.performSemanticsAction
+import androidx.datastore.preferences.core.floatPreferencesKey
 import androidx.test.core.app.ActivityScenario
 import androidx.test.espresso.Espresso
 import androidx.test.ext.junit.runners.AndroidJUnit4
@@ -118,6 +119,26 @@ class ReadingAndBookmarksTest : AppTest() {
             rule.waitForIdle()
             it.onActivity { activity -> activity.onBackPressedDispatcher.onBackPressed() }
             assertStillAt(place)
+        }
+    }
+
+    @Test
+    fun thePlace_isKept_whenTheTextSizeChanges() {
+        // of the whole page: what can be scrolled and the screen's height
+        fun part() = rule.onNode(page()).fetchSemanticsNode().let { node ->
+            node.config[SemanticsProperties.VerticalScrollAxisRange].run { value() / (maxValue() + node.size.height) }
+        }
+        openLongHadith().use {
+            scrollDown()
+            val before = part()
+            openAppearancePanel()
+            for (size in listOf(38f, 17f, 23f)) {
+                rule.onNodeWithContentDescription(string(R.string.common_font_size))
+                    .performSemanticsAction(SemanticsActions.SetProgress) { set -> set(size) }
+                waitStored { saved -> saved[floatPreferencesKey("font_size")] == size }
+                rule.waitForIdle()
+                assertEquals("the part of the page above, in $size sp", before, part(), 0.02f)
+            }
         }
     }
 
