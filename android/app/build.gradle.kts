@@ -8,7 +8,7 @@ plugins {
 // The app's version: the one place to change it. versionName shows it in the menu; versionCode,
 // which Android and Play compare (v1 on Play is 1), is computed from it: 2.0.0 is 20000, 2.1.3 is
 // 20103, so each part must stay below 100.
-val appVersion = "2.0.0"
+val appVersion = "2.1.0"
 val (major, minor, patch) = appVersion.split(".").map { it.toInt() }
 check(minor < 100 && patch < 100) { "appVersion $appVersion: minor and patch must be below 100" }
 
