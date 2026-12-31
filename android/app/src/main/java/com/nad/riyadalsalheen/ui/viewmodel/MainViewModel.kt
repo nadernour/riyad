@@ -46,6 +46,10 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
 
     /** The page shown, as its place in [pages]. */
     var currentPage = 0
+
+    /** Whether the reader has ever left the book's first page. If not, they get the swipe hint. */
+    var hasChangedPage = false
+
     val searchResults = mutableStateOf(emptyList<Hadith>())
     val searchQuery = mutableStateOf("")
     /** Null until the reader chooses one: the app follows the phone. */
@@ -73,7 +77,9 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
             openSections.value = preferences.openSections.first()
             updateBookmarks()
 
-            currentPage = preferences.readingProgress.first()?.let { pageIndex[it] } ?: 0
+            val savedPage = preferences.readingProgress.first()
+            currentPage = savedPage?.let { pageIndex[it] } ?: 0
+            hasChangedPage = savedPage != null   // a page is saved only once the reader changes page
             updateCachedPages()
 
             isInitialDataLoaded.value = true
@@ -105,6 +111,7 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
     fun loadAndGetPage(index: Int): Page? {
         if (currentPage != index) {
             currentPage = index
+            hasChangedPage = true
             updateCachedPages()
             val key = keyAt(index)
             viewModelScope.launch {

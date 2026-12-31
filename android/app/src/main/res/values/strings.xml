@@ -41,6 +41,7 @@
     <string name="hadith_show_full_chapter_name">عرض اسم الباب كاملاً</string>
     <string name="hadith_show_all_chapters">عرض جميع الأبواب</string>
     <string name="hadith_share">مشاركة %1$s</string>
+    <string name="hadith_swipe_hint">اسحب إلى اليمين للصفحة التالية</string>
     <string name="hadith_word_meanings_heading">لغة الحديث</string>
     <string name="hadith_benefits_heading">أفاد الحديث</string>
     <string name="hadith_benefits_with_other_hadiths_heading">أفاد الحديث، مع أحاديث أخرى</string>

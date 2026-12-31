@@ -110,6 +110,7 @@ import com.nad.riyadalsalheen.model.arabic
 import com.nad.riyadalsalheen.ui.components.LoadingContent
 import com.nad.riyadalsalheen.ui.components.MAX_TEXT_WIDTH
 import com.nad.riyadalsalheen.ui.components.SectionLine
+import com.nad.riyadalsalheen.ui.components.SwipeHint
 import com.nad.riyadalsalheen.ui.components.AppearancePanel
 import com.nad.riyadalsalheen.ui.components.benefitLines
 import com.nad.riyadalsalheen.ui.components.headingText
@@ -169,6 +170,7 @@ fun HadithDetailScreen(
         loadAndGetPage = { viewModel.loadAndGetPage(it) },
         onToggleBookmark = { viewModel.toggleBookmark(it) },
         onToggleSection = { viewModel.toggleSection(it) },
+        needsSwipeHint = { !viewModel.hasChangedPage },
         onOpenAppearancePanel = { showAppearancePanel = true },
         onOpenChapters = onOpenChapters,
         onNavigateToSearch = onNavigateToSearch
@@ -195,7 +197,8 @@ fun HadithDetailContent(
     onNavigateToSearch: () -> Unit = {},
     onOpenAppearancePanel: () -> Unit = {},
     onToggleBookmark: (String) -> Unit = {},
-    onToggleSection: (Section) -> Unit = {}
+    onToggleSection: (Section) -> Unit = {},
+    needsSwipeHint: () -> Boolean = { false }
 ) {
     // Pager state for swipe navigation
     val pagerState = rememberPagerState(
@@ -378,6 +381,8 @@ fun HadithDetailContent(
                 )
             }
         }
+
+        SwipeHint(pagerState.currentPage, isNeeded = needsSwipeHint)
 
         ChapterPanel(
             visible = showChapterPanel,
