@@ -1,5 +1,7 @@
 package com.nad.riyadalsalheen
 
+import androidx.compose.ui.test.assertIsNotFocused
+import androidx.compose.ui.test.isFocused
 import org.junit.Assert.assertTrue
 import org.junit.Assert.assertEquals
 import com.nad.riyadalsalheen.data.simplify
@@ -109,6 +111,23 @@ class SearchTest : AppTest() {
             openSearch()
             type("qqqqzzzz")
             waitFor(string(R.string.common_no_results))
+        }
+    }
+
+    @Test
+    fun theBoxIsReadyToTypeIn_butNotOnComingBackToTheResults() {
+        seed()
+        launchAt(1).use { scenario ->
+            openSearch()
+            rule.waitUntil(timeoutMillis = 5_000) { rule.onAllNodes(hasSetTextAction() and isFocused()).fetchSemanticsNodes().isNotEmpty() }
+            type("12")
+            waitForRow(12)
+            rule.onNode(hadithRow(12)).performClick()
+            waitForHadith(12)
+            scenario.onActivity { it.onBackPressedDispatcher.onBackPressed() }
+            waitForRow(12)
+            rule.mainClock.advanceTimeBy(1_000)
+            rule.onNode(hasSetTextAction()).assertIsNotFocused()
         }
     }
 

@@ -8,8 +8,11 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.material3.Scaffold
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.focus.FocusRequester
@@ -38,9 +41,13 @@ fun SearchScreen(
     val query = viewModel.searchQuery.value
     val results = viewModel.searchResults.value
     val focusRequester = remember { FocusRequester() }
+    // The keyboard opens with the screen, not on coming back to its results
+    var wasOpened by rememberSaveable { mutableStateOf(false) }
     LaunchedEffect(Unit) {
+        if (wasOpened) return@LaunchedEffect
         delay(100)
         focusRequester.requestFocus()
+        wasOpened = true
     }
 
     Scaffold(
