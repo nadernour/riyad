@@ -490,7 +490,7 @@ fun TopAppBarContent(
 
         BarButton(
             if (isBookmarked) R.drawable.ic_bookmark_filled_24 else R.drawable.ic_bookmark_24,
-            stringResource(R.string.common_bookmarks),
+            stringResource(if (isBookmarked) R.string.common_remove_from_bookmarks else R.string.common_add_to_bookmarks),
             onBookmarkClick,
             if (isBookmarked) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurfaceVariant
         )

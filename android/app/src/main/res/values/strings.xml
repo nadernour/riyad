@@ -24,6 +24,7 @@
     <string name="common_chapter_intro">مقدمة الباب</string>
     <string name="common_bookmarks">المفضلة</string>
     <string name="common_clear_all_bookmarks">مسح جميع المفضلات</string>
+    <string name="common_add_to_bookmarks">إضافة إلى المفضلة</string>
     <string name="common_remove_from_bookmarks">إزالة من المفضلة</string>
     <string name="common_added_to_bookmarks">تمت إضافة %1$s إلى المفضلة</string>
     <string name="common_removed_from_bookmarks">تمت إزالة %1$s من المفضلة</string>

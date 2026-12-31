@@ -86,7 +86,7 @@ class ReleaseTest {
     @Test
     fun aBookmark_isListed_andKeptAfterARestart() = uiAutomator {
         open()   // at chapter 1's introduction: no swipe, so the tap can't land mid-swipe
-        button("المفضلة").click()
+        button("إضافة إلى المفضلة").click()
         restart()
         openMenu()
         text("المفضلة").click()

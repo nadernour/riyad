@@ -158,12 +158,12 @@ class ReadingAndBookmarksTest : AppTest() {
     fun bookmarkButton_addsTheNewestFirst_andASecondTapRemoves() {
         seed()
         launchAt(1).use {
-            rule.onNodeWithContentDescription(string(R.string.common_bookmarks)).performClick()
+            rule.onNodeWithContentDescription(string(R.string.common_add_to_bookmarks)).performClick()
             bookmarksSaved("1")
             swipe(1)
-            rule.onNodeWithContentDescription(string(R.string.common_bookmarks)).performClick()
+            rule.onNodeWithContentDescription(string(R.string.common_add_to_bookmarks)).performClick()
             bookmarksSaved("2,1")
-            rule.onNodeWithContentDescription(string(R.string.common_bookmarks)).performClick()
+            rule.onNodeWithContentDescription(string(R.string.common_remove_from_bookmarks)).performClick()
             bookmarksSaved("1")
         }
     }
