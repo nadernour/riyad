@@ -3,6 +3,9 @@ package com.nad.riyadalsalheen
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.layout.WindowInsetsSides
 import androidx.compose.material3.DrawerValue
@@ -80,7 +83,10 @@ fun MainActivityComposable(viewModel: MainViewModel, theme: AppTheme) {
         NavHost(
             navController = navController,
             startDestination = startDestination,
-            modifier = Modifier.drawBandBehindNavigationButtons(WindowInsetsSides.Horizontal + WindowInsetsSides.Bottom)
+            modifier = Modifier.drawBandBehindNavigationButtons(WindowInsetsSides.Horizontal + WindowInsetsSides.Bottom),
+            // A swipe back fades, as the Back button does; the library would shrink the screen
+            predictivePopEnterTransition = { fadeIn(tween(700)) },
+            predictivePopExitTransition = { fadeOut(tween(700)) }
         ) {
             composable("hadithDetail/{pageKey}") { backStackEntry ->
                 // a page's key (Page.kt): "87" for hadith 87, "c9" for chapter 9's introduction
