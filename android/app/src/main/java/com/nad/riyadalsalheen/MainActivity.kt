@@ -58,8 +58,8 @@ fun MainActivityComposable(viewModel: MainViewModel, theme: AppTheme) {
     // Worked out once: a new start destination makes NavHost rebuild every screen
     val startDestination = rememberSaveable { "hadithDetail/${viewModel.keyAt(viewModel.currentPage)}" }
 
-    // Bookmarks and the chapters move the reader to the page, so back then leaves the
-    // app; a search result opens on top, so back returns to the results, then to the page before.
+    // A search result or a bookmark opens on top, so back returns to its list, then to the page
+    // before; the chapters move the reader to the page, so back then leaves the app.
     fun moveReaderTo(key: String) = navController.navigate("hadithDetail/$key") {
         popUpTo("hadithDetail/{pageKey}") { inclusive = true }
     }
@@ -70,7 +70,8 @@ fun MainActivityComposable(viewModel: MainViewModel, theme: AppTheme) {
             NavigationDrawer(
                 drawerState = drawerState,
                 onOpenChapters = { navController.navigate("chapters") },
-                onOpenBookmarks = { navController.navigate("bookmarks") },
+                // one bookmarks list at a time: opened again, it takes the place of the last and its page
+                onOpenBookmarks = { navController.navigate("bookmarks") { popUpTo("bookmarks") { inclusive = true } } },
                 onOpenAbout = { navController.navigate("about") },
                 onClose = { coroutineScope.launch { drawerState.close() } }
             )
@@ -110,7 +111,7 @@ fun MainActivityComposable(viewModel: MainViewModel, theme: AppTheme) {
             composable("bookmarks") {
                 BookmarksScreen(
                     viewModel = viewModel,
-                    onPageSelected = { moveReaderTo(it) },
+                    onPageSelected = { navController.navigate("hadithDetail/$it") },
                     onBackPressed = {
                         navController.navigateUp()
                     }

@@ -19,9 +19,9 @@ import org.junit.runner.RunWith
 
 /**
  * Journeys through several screens, checking after each step which page is shown and where Back
- * goes. Swiping adds no step. A search result opens on top of the page, so Back returns to the
- * results, then to the page before; bookmarks, the menu and the chapters move the page itself, so
- * Back then leaves the app. In the reading order, hadith 12 ends chapter 1, then come chapter 2's
+ * goes. Swiping adds no step. A search result or a bookmark opens on top of the page, so Back
+ * returns to its list, then to the page before; the chapters move the page itself, so Back then
+ * leaves the app. In the reading order, hadith 12 ends chapter 1, then come chapter 2's
  * introduction and its hadith 13.
  */
 @RunWith(AndroidJUnit4::class)
@@ -109,7 +109,7 @@ class NavigationTest : AppTest() {
     }
 
     @Test
-    fun anIntroductionBookmark_opens_swipesAcrossTheChapter_backLeaves_andTheAppReopensThere() {
+    fun anIntroductionBookmark_opens_swipesAcrossTheChapter_backReturnsToTheList_thenToThePageBefore() {
         seed { it[bookmarksKey] = "c2,57" }
         val scenario = launchAt(5)
         openFromMenu(string(R.string.common_bookmarks))
@@ -119,12 +119,33 @@ class NavigationTest : AppTest() {
         drag(forward = false); waitForIntro(2)
         drag(forward = false); waitForHadith(12)
         back()
+        rule.onNode(hadithRow(57)).assertExists()   // the bookmarks
+        back()
+        waitForHadith(5)
+        back()
         assertLeft(scenario)
-        reopenAt(12).close()
+        reopenAt(5).close()
     }
 
     @Test
-    fun aBookmark_thenAChapter_eachMoveThePage_andBackLeaves() {
+    fun aBookmark_thenAnother_backReturnsToTheListOnce() {
+        seed { it[bookmarksKey] = "57,30" }
+        val scenario = launchAt(5)
+        for (n in listOf(57, 30)) {
+            openFromMenu(string(R.string.common_bookmarks))
+            rule.onNode(hadithRow(n)).performClick()
+            waitForHadith(n)
+        }
+        back()
+        rule.onNode(hadithRow(57)).assertExists()
+        back()
+        waitForHadith(5)
+        back()
+        assertLeft(scenario)
+    }
+
+    @Test
+    fun aBookmark_thenAChapter_whichMovesItsPage_backReturnsToTheBookmarks() {
         seed { it[bookmarksKey] = "57" }
         val scenario = launchAt(5)
         openFromMenu(string(R.string.common_bookmarks))
@@ -135,11 +156,15 @@ class NavigationTest : AppTest() {
         rule.onNodeWithText("باب التوبة").performClick()
         waitForIntro(2)
         back()
+        rule.onNode(hadithRow(57)).assertExists()
+        back()
+        waitForHadith(5)
+        back()
         assertLeft(scenario)
     }
 
     @Test
-    fun aSearchResult_thenABookmark_backReturnsToTheResults() {
+    fun aSearchResult_thenABookmark_backGoesThroughEach() {
         seed { it[bookmarksKey] = "57" }
         val scenario = launchAt(5)
         openSearch()
@@ -148,7 +173,11 @@ class NavigationTest : AppTest() {
         waitForHadith(40)
         openFromMenu(string(R.string.common_bookmarks))
         rule.onNode(hadithRow(57)).performClick()
-        waitForHadith(57)   // the result's page moved to the bookmark, still above the search
+        waitForHadith(57)
+        back()
+        rule.onNode(hadithRow(57)).assertExists()
+        back()
+        waitForHadith(40)
         back()
         rule.onNode(hadithRow(40)).assertExists()
         backFromSearch()
