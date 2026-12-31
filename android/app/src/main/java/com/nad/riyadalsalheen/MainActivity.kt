@@ -92,7 +92,8 @@ fun MainActivityComposable(viewModel: MainViewModel, theme: AppTheme) {
                     theme = theme,
                     onOpenDrawer = { coroutineScope.launch { drawerState.open() } },
                     onOpenChapters = { navController.navigate("chapters") },
-                    onNavigateToSearch = { navController.navigate("search") }
+                    // one search at a time: a new one takes the place of the last and its result
+                    onNavigateToSearch = { navController.navigate("search") { popUpTo("search") { inclusive = true } } }
                 )
             }
             composable("search") {

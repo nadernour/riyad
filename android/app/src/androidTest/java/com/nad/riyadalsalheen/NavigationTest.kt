@@ -8,6 +8,7 @@ import androidx.compose.ui.test.hasSetTextAction
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.onRoot
 import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performTextReplacement
 import androidx.compose.ui.test.performTouchInput
 import androidx.lifecycle.Lifecycle
 import androidx.test.core.app.ActivityScenario
@@ -82,6 +83,27 @@ class NavigationTest : AppTest() {
         rule.onNode(hadithRow(40)).assertExists()   // the search screen, its result kept
         backFromSearch()
         waitForHadith(5)
+        back()
+        assertLeft(scenario)
+    }
+
+    @Test
+    fun searchingAgainFromAResult_replacesTheLastSearch() {
+        seed()
+        val scenario = launchAt(5)
+        openSearch()
+        type("40")
+        rule.onNode(hadithRow(40)).performClick()
+        waitForHadith(40)
+        openSearch()
+        rule.onNode(hasSetTextAction()).performTextReplacement("50")
+        rule.waitForIdle()
+        rule.onNode(hadithRow(50)).performClick()
+        waitForHadith(50)
+        back()
+        rule.onNode(hadithRow(50)).assertExists()
+        backFromSearch()
+        waitForHadith(5)   // not hadith 40 and its search, which would now list 50
         back()
         assertLeft(scenario)
     }
